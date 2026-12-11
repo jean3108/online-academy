@@ -55,12 +55,14 @@ erDiagram
 
 Les symboles aux extrémités de chaque lien indiquent, pour chaque côté, **le minimum et le maximum** de participations :
 
-| Notation | Lecture |
-| --- | --- |
-| `\|\|` | exactement un |
-| `\|o` | zéro ou un |
-| `}o` | zéro ou plusieurs |
-| `}\|` | un ou plusieurs |
+| Symbole à gauche du lien | Symbole à droite du lien | Lecture |
+| --- | --- | --- |
+| `\|\|` | `\|\|` | exactement un |
+| `\|o` | `o\|` | zéro ou un |
+| `}o` | `o{` | zéro ou plusieurs |
+| `}\|` | `\|{` | un ou plusieurs |
+
+Le symbole est le même, retourné comme dans un miroir selon le côté où il se trouve : le trait vertical signifie « un », le petit cercle « zéro », et le pied de corbeau (`}` ou `{`) « plusieurs ».
 
 Ainsi `AUTEUR }o--o{ EVENEMENT` se lit : « un auteur participe à zéro, un ou plusieurs événements ; un événement accueille zéro, un ou plusieurs auteurs ». Les cardinalités sont décisives, parce que **le type d'association détermine la traduction** :
 
@@ -357,8 +359,11 @@ setup: |-
   CREATE TABLE evenements (id INTEGER PRIMARY KEY, titre TEXT NOT NULL, date_evenement TEXT NOT NULL, lieu TEXT NOT NULL, capacite INTEGER NOT NULL CHECK (capacite > 0));
   INSERT INTO evenements VALUES (1, 'Rencontre autour de la science-fiction', '2024-09-14', 'Lyon', 40), (2, 'Lecture publique', '2024-10-05', 'Paris', 25);
 starter: |-
+  -- À compléter : NOT NULL, clés étrangères et clé primaire composée
   CREATE TABLE inscriptions (
-    -- à compléter
+    evenement_id     INTEGER,
+    client_id        INTEGER,
+    date_inscription TEXT
   );
 
   INSERT OR IGNORE INTO inscriptions VALUES (1, 1, '2024-08-01'), (1, 1, '2024-08-02'), (1, 5, '2024-08-03'), (2, 1, '2024-08-10');

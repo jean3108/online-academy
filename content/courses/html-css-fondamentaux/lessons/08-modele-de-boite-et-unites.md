@@ -106,19 +106,19 @@ Une marge extérieure sépare la boîte de ses voisines. Deux comportements surp
 | `em` | Relative | Taille de police de l'élément | Espacements proportionnels au texte |
 | `rem` | Relative | Taille de police de la racine (`html`) | **Tailles de texte, espacements** |
 | `vw`, `vh` | Relative | 1 % de la largeur / hauteur de la fenêtre | Éléments plein écran, titres fluides |
-| `ch` | Relative | Largeur du caractère « 0 » | Longueur de ligne de texte |
+| `ch` | Relative | Largeur du caractère « 0 » | Longueur de ligne de texte |
 
 Par défaut, `1rem` vaut 16 px, mais l'utilisateur peut augmenter cette taille de base dans les réglages de son navigateur. Un texte en `rem` suit ce réglage ; un texte en `px` l'ignore. C'est une raison d'accessibilité de préférer `rem`.
 
 ```html run
 <p class="px">Texte en 20px : fixe.</p>
 <p class="rem">Texte en 1.25rem : proportionnel à la taille de base.</p>
-<p class="mesure">Ce paragraphe limite sa largeur à 40ch afin de rester agréable à lire : une ligne idéale compte environ 60 à 75 caractères.</p>
+<p class="mesure">Ce paragraphe limite sa largeur à 60ch afin de rester agréable à lire : une ligne idéale compte environ 60 à 75 caractères.</p>
 
 <style>
   .px { font-size: 20px; }
   .rem { font-size: 1.25rem; }
-  .mesure { max-width: 40ch; }
+  .mesure { max-width: 60ch; }
 </style>
 ```
 
@@ -181,31 +181,31 @@ settings:
 questions:
   - type: numeric
     prompt: |-
-      Avec `box-sizing: content-box`, un bloc a `width: 200px`, `padding: 20px` et `border: 5px solid`. Quelle est sa largeur totale en pixels, marges exclues ?
+      Avec `box-sizing: content-box`, un bloc a `width: 200px`, `padding: 20px` et `border: 5px solid`. Quelle est sa largeur totale en pixels, marges exclues ?
     answer: 250
     tolerance: 0
     unit: px
     explanation: "200 (contenu) + 2 × 20 (padding) + 2 × 5 (bordure) = 250. Avec `border-box`, on aurait obtenu 200."
     difficulty: moyen
   - type: single
-    prompt: Quelle déclaration centre horizontalement un bloc de largeur fixée ?
+    prompt: Quelle déclaration centre horizontalement un bloc de largeur fixée ?
     choices:
-      - text: "`text-align: center`"
-        feedback: Cela centre le texte à l'intérieur du bloc, pas le bloc lui-même.
       - text: "`margin: 0 auto`"
         correct: true
+      - text: "`text-align: center`"
+        feedback: Cela centre le texte à l'intérieur du bloc, pas le bloc lui-même.
       - text: "`padding: auto`"
     explanation: Avec `auto` sur les marges gauche et droite, le navigateur répartit l'espace restant de chaque côté.
     difficulty: facile
   - type: numeric
-    prompt: "Un paragraphe a `margin-bottom: 30px`, le suivant `margin-top: 20px`. Quel est l'écart vertical entre eux, en pixels ?"
+    prompt: "Un paragraphe a `margin-bottom: 30px`, le suivant `margin-top: 20px`. Quel est l'écart vertical entre eux, en pixels ?"
     answer: 30
     tolerance: 0
     unit: px
-    explanation: Les marges verticales adjacentes fusionnent ; la plus grande l'emporte. L'écart est donc 30 px et non 50 px.
+    explanation: Les marges verticales adjacentes fusionnent ; la plus grande l'emporte. L'écart est donc 30 px et non 50 px.
     difficulty: difficile
   - type: single
-    prompt: Pourquoi privilégier `rem` pour les tailles de texte ?
+    prompt: Pourquoi privilégier `rem` pour les tailles de texte ?
     choices:
       - text: Parce qu'il est plus court à écrire.
       - text: Parce qu'il respecte la taille de base choisie par l'utilisateur dans son navigateur.

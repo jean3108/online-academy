@@ -238,7 +238,7 @@ questions:
     difficulty: moyen
   - type: single
     prompt: |-
-      Table `clients(id, nom, code_postal, ville)` avec la clé `id`, où `code_postal → ville`. Que faire ?
+      Table `clients(id, nom, code_postal, ville)` avec la clé `id`, où l'on suppose que chaque `code_postal` correspond à une seule `ville` (`code_postal → ville`). Que faire ?
     choices:
       - text: Rien, la table est en 3NF
       - text: Extraire `code_postal, ville` dans une table `villes` (dépendance transitive)

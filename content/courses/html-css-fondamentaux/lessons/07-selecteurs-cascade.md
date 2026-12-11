@@ -211,7 +211,7 @@ settings:
 questions:
   - type: single
     prompt: |-
-      Quelle est la couleur du paragraphe ?
+      Quelle est la couleur du paragraphe ?
 
       ```html
       <p class="a" id="b">Texte</p>
@@ -222,11 +222,11 @@ questions:
       p { color: green; }
       ```
     choices:
-      - text: Rouge
-        correct: true
+      - text: Vert
       - text: Bleu
         feedback: "`p.a` vaut (0, 1, 1), inférieur à `#b` qui vaut (1, 0, 0), peu importe l'ordre."
-      - text: Vert
+      - text: Rouge
+        correct: true
     explanation: L'identifiant pèse dans la colonne A, la plus forte. La règle `#b` l'emporte donc, même écrite en premier.
     difficulty: moyen
   - type: truefalse
@@ -235,12 +235,12 @@ questions:
     explanation: Les colonnes se comparent de gauche à droite. Une classe (0, 1, 0) bat toujours des types (0, 0, 10).
     difficulty: difficile
   - type: single
-    prompt: Laquelle de ces propriétés est héritée par défaut ?
+    prompt: Laquelle de ces propriétés est héritée par défaut ?
     choices:
-      - text: "`border`"
-      - text: "`margin`"
       - text: "`color`"
         correct: true
+      - text: "`margin`"
+      - text: "`border`"
       - text: "`background`"
     explanation: "`color` et les propriétés de typographie se transmettent aux enfants. Les propriétés de boîte (`border`, `margin`, `padding`, `background`) ne s'héritent pas."
     difficulty: facile

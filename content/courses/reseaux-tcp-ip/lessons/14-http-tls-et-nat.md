@@ -259,7 +259,7 @@ questions:
       - text: L'accès est interdit au client malgré une requête valide
         correct: true
       - text: La ressource a été déplacée définitivement
-    explanation: 403 Forbidden est une erreur de la famille 4xx : le serveur comprend la demande mais refuse de l'exécuter.
+    explanation: "403 Forbidden est une erreur de la famille 4xx : le serveur comprend la demande mais refuse de l'exécuter."
     difficulty: moyen
   - type: multiple
     prompt: Que garantit TLS ?

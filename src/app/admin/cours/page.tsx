@@ -97,7 +97,7 @@ export default async function CoursesAdminPage({ searchParams }: { searchParams:
               <TableHead>Auteur</TableHead>
               <TableHead>Inscrits</TableHead>
               <TableHead>Origine</TableHead>
-              <TableHead><span className="sr-only">Actions</span></TableHead>
+              <TableHead className="text-right">Actions</TableHead>
             </TableRow>
           </TableHeader>
           <TableBody>

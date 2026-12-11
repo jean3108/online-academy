@@ -356,7 +356,7 @@ flowchart LR
   E --> F[LIMIT : tronquer]
 ```
 
-Conséquence pratique : `WHERE` ne voit pas les alias du `SELECT` (il s'exécute avant), alors que `ORDER BY` les voit.
+Conséquence pratique : en SQL standard, `WHERE` ne voit pas les alias du `SELECT` (il s'exécute avant), alors que `ORDER BY` les voit. SQLite est plus tolérant et accepte parfois un alias dans `WHERE`, mais PostgreSQL ou SQL Server le refuseraient : n'en prenez pas l'habitude, répétez plutôt l'expression.
 
 ```fill
 title: Compléter une requête de classement

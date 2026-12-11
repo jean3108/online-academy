@@ -5,7 +5,7 @@ duration: 30
 kind: lesson
 ---
 
-Vous voulez épingler un badge « Nouveau » dans le coin d'une carte, ou garder l'en-tête visible quand on défile. Sans comprendre comment le navigateur place les éléments par défaut, on empile les astuces et la page devient fragile. Cette leçon pose les règles du jeu avant d'attaquer Flexbox et Grid.
+Vous voulez épingler un badge « Nouveau » dans le coin d'une carte, ou garder l'en-tête visible quand on défile. Sans comprendre comment le navigateur place les éléments par défaut, on empile les astuces et la page devient fragile. Cette leçon pose les règles du jeu avant d'attaquer Flexbox et Grid.
 
 **Objectifs de la leçon**
 
@@ -46,7 +46,7 @@ Sans aucune règle, les éléments se placent dans le **flux normal** : les blo
 ```
 
 :::warning `display: none` n'est pas `visibility: hidden`
-`display: none` retire l'élément du flux **et** de l'arbre d'accessibilité. `visibility: hidden` le rend invisible mais garde sa place. Pour masquer un texte visuellement tout en le gardant pour les lecteurs d'écran, on utilise une classe « visually-hidden » à base de `position: absolute` et de dimensions minuscules.
+`display: none` retire l'élément du flux **et** de l'arbre d'accessibilité. `visibility: hidden` le rend invisible mais garde sa place. Pour masquer un texte visuellement tout en le gardant pour les lecteurs d'écran, on utilise une classe « visually-hidden » à base de `position: absolute` et de dimensions minuscules.
 :::
 
 ## `position` : sortir du flux (ou pas)
@@ -69,7 +69,7 @@ flowchart TD
 | `relative` | Reste dans le flux, mais peut être décalé par rapport à **sa position d'origine** ; l'espace d'origine reste réservé |
 | `absolute` | Retiré du flux ; positionné par rapport à son **plus proche ancêtre positionné** (sinon la page) |
 | `fixed` | Retiré du flux ; positionné par rapport à la **fenêtre** et ne bouge pas au défilement |
-| `sticky` | Se comporte comme `relative` puis se « colle » à une position quand on défile jusqu'à elle |
+| `sticky` | Se comporte comme `relative` puis se « colle » à une position quand on défile jusqu'à elle |
 
 Le motif le plus courant combine deux positions : un parent en `position: relative` (sans décalage) sert de **repère** à un enfant en `position: absolute`.
 
@@ -147,7 +147,7 @@ Quand le contenu est plus grand que sa boîte, il **déborde**. La propriété `
 title: Un bouton fixé en bas à droite
 language: html
 instructions: |-
-  Le bouton « ↑ Haut » doit rester **fixé** à 1 rem du bord bas et du bord droit de la fenêtre, quel que soit le défilement. Complétez la règle `.haut`, sans modifier le HTML.
+  Le bouton « ↑ Haut » doit rester **fixé** à 1 rem du bord bas et du bord droit de la fenêtre, quel que soit le défilement. Complétez la règle `.haut`, sans modifier le HTML.
 starter: |-
   <p>Défilez dans cette longue page.</p>
   <div style="height: 150vh"></div>
@@ -188,10 +188,10 @@ hints:
 ```match
 title: Valeur de position et comportement
 pairs:
-  - [static, Position normale du flux ; top et left sont ignorés]
-  - [relative, Décalé depuis sa position d'origine ; l'espace reste réservé]
-  - [absolute, Retiré du flux ; repéré par l'ancêtre positionné le plus proche]
-  - [fixed, Collé à la fenêtre ; ne bouge pas au défilement]
+  - [static, Position normale du flux ; top et left sont ignorés]
+  - [relative, Décalé depuis sa position d'origine ; l'espace reste réservé]
+  - [absolute, Retiré du flux ; repéré par l'ancêtre positionné le plus proche]
+  - [fixed, Collé à la fenêtre ; ne bouge pas au défilement]
   - [sticky, Normal puis collé à un seuil de défilement]
 ```
 
@@ -202,23 +202,23 @@ settings:
   feedback: immediate
 questions:
   - type: single
-    prompt: "Vous appliquez `width: 200px` à un `<span>` sans autre règle. Que se passe-t-il ?"
+    prompt: "Vous appliquez `width: 200px` à un `<span>` sans autre règle. Que se passe-t-il ?"
     choices:
-      - text: Le span mesure 200 px de large.
-        feedback: Un élément `inline` ignore `width` et `height`.
       - text: La largeur est ignorée.
         correct: true
+      - text: Le span mesure 200 px de large.
+        feedback: Un élément `inline` ignore `width` et `height`.
       - text: Le span devient un bloc.
     explanation: "Les éléments `inline` ne prennent pas `width`/`height`. Il faut `display: inline-block` (ou `block`)."
     difficulty: moyen
   - type: single
-    prompt: "Un enfant en `position: absolute` s'affiche en haut de la fenêtre au lieu de rester dans sa carte. Quelle est la cause la plus probable ?"
+    prompt: "Un enfant en `position: absolute` s'affiche en haut de la fenêtre au lieu de rester dans sa carte. Quelle est la cause la plus probable ?"
     choices:
+      - text: "L'enfant a besoin de `display: block`."
+      - text: L'enfant n'a pas de `z-index`.
       - text: "La carte n'a pas `position: relative` (ni aucune autre position)."
         correct: true
-      - text: L'enfant n'a pas de `z-index`.
-      - text: "L'enfant a besoin de `display: block`."
-    explanation: Un élément absolu se repère par rapport à l'ancêtre positionné le plus proche ; sans ancêtre positionné, c'est la page.
+    explanation: Un élément absolu se repère par rapport à l'ancêtre positionné le plus proche ; sans ancêtre positionné, c'est la page.
     difficulty: moyen
   - type: truefalse
     prompt: "`top: 20px` déplace un élément qui a `position: static`."
@@ -226,16 +226,16 @@ questions:
     explanation: Les décalages ne fonctionnent que sur un élément positionné (relative, absolute, fixed ou sticky).
     difficulty: moyen
   - type: single
-    prompt: Quelle valeur garde l'espace d'origine de l'élément réservé quand on le décale ?
+    prompt: Quelle valeur garde l'espace d'origine de l'élément réservé quand on le décale ?
     choices:
+      - text: "`absolute`"
       - text: "`relative`"
         correct: true
-      - text: "`absolute`"
       - text: "`fixed`"
-    explanation: "`absolute` et `fixed` sortent l'élément du flux : sa place d'origine est reprise par les voisins."
+    explanation: "`absolute` et `fixed` sortent l'élément du flux : sa place d'origine est reprise par les voisins."
     difficulty: moyen
   - type: short
-    prompt: Quelle propriété contrôle l'ordre de superposition de deux éléments positionnés ?
+    prompt: Quelle propriété contrôle l'ordre de superposition de deux éléments positionnés ?
     answers:
       - z-index
       - "`z-index`"
@@ -246,7 +246,7 @@ questions:
 :::remember À retenir
 - Le flux normal empile les blocs et aligne les éléments en ligne ; `display` change ce comportement.
 - `relative` décale en gardant l'espace ; `absolute` se repère par rapport à l'ancêtre positionné ; `fixed` se colle à la fenêtre ; `sticky` se colle après défilement.
-- Le duo « parent `relative` + enfant `absolute` » place un badge ou une icône dans un coin.
+- Le duo « parent `relative` + enfant `absolute` » place un badge ou une icône dans un coin.
 - `z-index` ordonne la superposition ; `overflow` gère le contenu qui déborde.
 
 Pour disposer des éléments proprement en ligne ou en colonne, rendez-vous dans la leçon Flexbox.

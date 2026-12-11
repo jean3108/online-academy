@@ -16,7 +16,7 @@ settings:
   feedback: end
 questions:
   - type: single
-    prompt: Quelle partie de l'URL `https://exemple.fr:443/cours/page.html?id=3` désigne la ressource demandée sur le serveur ?
+    prompt: Quelle partie de l'URL `https://exemple.fr:443/cours/page.html?id=3` désigne la ressource demandée sur le serveur ?
     choices:
       - text: "`exemple.fr`"
       - text: "`/cours/page.html`"
@@ -39,9 +39,9 @@ questions:
   - type: single
     prompt: Que fait `<meta charset="utf-8">` ?
     choices:
-      - text: Il choisit la police du site.
       - text: Il déclare l'encodage, pour que les caractères accentués s'affichent correctement.
         correct: true
+      - text: Il choisit la police du site.
       - text: Il active le mode mobile.
         feedback: C'est le rôle de la balise `meta viewport`.
     explanation: Sans déclaration d'encodage correcte, `é` peut s'afficher `Ã©`.
@@ -58,13 +58,13 @@ questions:
     explanation: "`head` contient des informations sur le document. `h1` et `nav` sont du contenu visible, donc dans `body`."
     difficulty: moyen
   - type: single
-    prompt: Une page contient trois fiches de produits indépendantes, chacune pouvant être republiée seule. Quel élément est le plus adapté pour chaque fiche ?
+    prompt: Une page contient trois fiches de produits indépendantes, chacune pouvant être republiée seule. Quel élément est le plus adapté pour chaque fiche ?
     choices:
       - text: "`<section>`"
         feedback: "`section` regroupe un thème. Une fiche autonome relève plutôt d'`article`."
+      - text: "`<aside>`"
       - text: "`<article>`"
         correct: true
-      - text: "`<aside>`"
       - text: "`<div>`"
     explanation: Un contenu qui garde son sens isolé est un `article`.
     difficulty: moyen
@@ -74,7 +74,7 @@ questions:
     explanation: Sauter un niveau brouille le plan de la page. Choisissez le niveau pour la hiérarchie et ajustez la taille en CSS.
     difficulty: moyen
   - type: single
-    prompt: Une image est un simple filet décoratif entre deux sections. Quel attribut `alt` choisir ?
+    prompt: Une image est un simple filet décoratif entre deux sections. Quel attribut `alt` choisir ?
     choices:
       - text: "`alt=\"filet\"`"
       - text: "`alt=\"\"`"
@@ -93,17 +93,17 @@ questions:
     explanation: Le doctype précède tout, puis la racine `html`, l'en-tête `head` et enfin le corps `body`.
     difficulty: facile
   - type: single
-    prompt: Quel est le bon intitulé de lien ?
+    prompt: Quel est le bon intitulé de lien ?
     choices:
-      - text: Cliquez ici
       - text: Télécharger le guide d'installation (PDF, 2 Mo)
         correct: true
+      - text: Cliquez ici
       - text: Lien
     explanation: Un intitulé doit se comprendre hors contexte, car les lecteurs d'écran listent les liens d'une page.
     difficulty: moyen
   - type: truefalse
     prompt: Un `<input>` sans attribut `name` est quand même envoyé avec le formulaire.
     answer: false
-    explanation: "Sans `name`, la donnée n'a pas de clé : le navigateur ne l'inclut pas dans la requête."
+    explanation: "Sans `name`, la donnée n'a pas de clé : le navigateur ne l'inclut pas dans la requête."
     difficulty: difficile
 ````

@@ -116,11 +116,11 @@ Voici une page minuscule. Le bloc ci-dessous est **modifiable** : changez le te
 ```
 
 :::info Le navigateur est votre meilleur outil
-Sur n'importe quelle page, un clic droit puis « Inspecter » (ou la touche F12) ouvre les outils de développement. Vous y voyez le HTML reçu, le CSS appliqué et les requêtes échangées. Nous y reviendrons en détail.
+Sur n'importe quelle page, un clic droit puis « Inspecter » (ou la touche F12) ouvre les outils de développement. Vous y voyez le HTML reçu, le CSS appliqué et les requêtes échangées. Nous y reviendrons en détail.
 :::
 
 ```match
-title: Qui fait quoi ?
+title: Qui fait quoi ?
 instructions: Associez chaque technologie à son rôle.
 pairs:
   - [HTML, Décrire la structure et le sens du contenu]
@@ -153,23 +153,23 @@ settings:
   feedback: immediate
 questions:
   - type: single
-    prompt: Dans l'URL `https://exemple.fr/contact.html#carte`, quelle partie n'est jamais envoyée au serveur ?
+    prompt: Dans l'URL `https://exemple.fr/contact.html#carte`, quelle partie n'est jamais envoyée au serveur ?
     choices:
       - text: "`/contact.html`"
         feedback: Le chemin est bien envoyé, c'est ce qui permet au serveur de savoir quoi renvoyer.
+      - text: "`https`"
       - text: "`#carte`"
         correct: true
-      - text: "`https`"
       - text: "`exemple.fr`"
     explanation: Le fragment (`#carte`) est traité par le navigateur seul, pour se placer dans la page. Le chemin, lui, identifie la ressource demandée.
     difficulty: facile
   - type: single
-    prompt: Un navigateur reçoit le code `404`. Que signifie-t-il ?
+    prompt: Un navigateur reçoit le code `404`. Que signifie-t-il ?
     choices:
-      - text: Le serveur a rencontré une erreur interne.
-        feedback: Cela correspond au code 500.
       - text: La ressource demandée est introuvable.
         correct: true
+      - text: Le serveur a rencontré une erreur interne.
+        feedback: Cela correspond au code 500.
       - text: La ressource a été déplacée définitivement.
       - text: La requête a réussi.
     explanation: "`404` signale une ressource introuvable. Une erreur interne serait un `500`, un déplacement définitif un `301`."
@@ -177,7 +177,7 @@ questions:
   - type: truefalse
     prompt: Le CSS décide du sens des contenus (titre, liste, lien) tandis que le HTML décide de leur apparence.
     answer: false
-    explanation: C'est l'inverse. HTML décrit le sens et la structure ; CSS décrit l'apparence.
+    explanation: C'est l'inverse. HTML décrit le sens et la structure ; CSS décrit l'apparence.
     difficulty: facile
   - type: ordering
     prompt: Remettez dans l'ordre les étapes de l'affichage d'une page.
@@ -186,7 +186,7 @@ questions:
       - Le serveur renvoie le document HTML
       - Le navigateur lit le HTML et demande le CSS et les images
       - Le navigateur assemble et affiche la page
-    explanation: Le document HTML arrive en premier ; c'est en le lisant que le navigateur découvre les autres ressources à demander.
+    explanation: Le document HTML arrive en premier ; c'est en le lisant que le navigateur découvre les autres ressources à demander.
     difficulty: moyen
 ````
 

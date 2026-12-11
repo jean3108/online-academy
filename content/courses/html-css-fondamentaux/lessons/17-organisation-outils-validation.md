@@ -77,7 +77,7 @@ Visez des sélecteurs d'une classe (`.carte__titre`), pas des chaînes comme `di
 
 ## Les outils de développement
 
-Tous les navigateurs modernes intègrent des outils de développement (F12, ou clic droit puis « Inspecter »). Ils sont à CSS ce qu'est le débogueur à un programme.
+Tous les navigateurs modernes intègrent des outils de développement (F12, ou clic droit puis « Inspecter »). Ils sont à CSS ce qu'est le débogueur à un programme.
 
 | Panneau | Ce qu'il permet |
 | --- | --- |
@@ -151,7 +151,7 @@ La validation ne garantit pas l'accessibilité (un `alt` peut être valide mais 
 title: Corriger un document invalide
 language: html
 instructions: |-
-  Ce document comporte plusieurs erreurs que le validateur signalerait. Corrigez-les : `lang` manquant, `meta charset` manquant, `title` manquant, `img` sans `alt`, deux éléments avec le même `id`, balises mal imbriquées, et utilisation d'un `div` dans un `p`.
+  Ce document comporte plusieurs erreurs que le validateur signalerait. Corrigez-les : `lang` manquant, `meta charset` manquant, `title` manquant, `img` sans `alt`, deux éléments avec le même `id`, balises mal imbriquées, et utilisation d'un `div` dans un `p`.
 starter: |-
   <!DOCTYPE html>
   <html>
@@ -180,7 +180,7 @@ solution: |-
   </html>
 hints:
   - "`lang`, `meta charset` et `title` se placent sur `html` et dans `head`."
-  - Un `id` est unique ; un `p` n'accepte pas de `div`.
+  - Un `id` est unique ; un `p` n'accepte pas de `div`.
   - Fermez les balises dans l'ordre inverse de l'ouverture.
 ```
 
@@ -203,14 +203,14 @@ questions:
     prompt: Dans la convention BEM, que désigne `.carte__titre` ?
     choices:
       - text: Un bloc
-      - text: Un élément du bloc `carte`
-        correct: true
       - text: Un modificateur de `carte`
         feedback: Un modificateur s'écrit avec deux tirets, comme `.carte--rouge`.
-    explanation: Le double souligné relie un bloc à l'un de ses éléments ; le double tiret indique une variante.
+      - text: Un élément du bloc `carte`
+        correct: true
+    explanation: Le double souligné relie un bloc à l'un de ses éléments ; le double tiret indique une variante.
     difficulty: moyen
   - type: single
-    prompt: "Dans l'inspecteur, votre déclaration `color: green` apparaît barrée. Que signifie-t-il ?"
+    prompt: "Dans l'inspecteur, votre déclaration `color: green` apparaît barrée. Que signifie-t-il ?"
     choices:
       - text: Le navigateur ne connaît pas la propriété `color`.
       - text: Une autre déclaration prioritaire sur le même élément l'a emporté.
@@ -225,7 +225,7 @@ questions:
     explanation: Elles sont temporaires, locales et disparaissent au rechargement. Reportez ensuite la correction dans votre code.
     difficulty: facile
   - type: multiple
-    prompt: Lesquelles de ces erreurs seraient signalées par le validateur HTML ?
+    prompt: Lesquelles de ces erreurs seraient signalées par le validateur HTML ?
     choices:
       - text: Deux éléments avec le même `id`
         correct: true
@@ -237,11 +237,11 @@ questions:
     explanation: Le validateur contrôle la syntaxe et la structure. Le contraste relève d'un contrôle d'accessibilité distinct.
     difficulty: difficile
   - type: short
-    prompt: Quelle touche ouvre habituellement les outils de développement du navigateur ?
+    prompt: Quelle touche ouvre habituellement les outils de développement du navigateur ?
     answers:
       - F12
       - f12
-    explanation: F12 ouvre les outils sur la plupart des navigateurs ; le clic droit puis « Inspecter » fonctionne aussi.
+    explanation: F12 ouvre les outils sur la plupart des navigateurs ; le clic droit puis « Inspecter » fonctionne aussi.
     difficulty: facile
 ````
 

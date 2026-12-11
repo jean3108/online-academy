@@ -1,5 +1,5 @@
 ---
-title: "Flexbox : aligner et répartir sur un axe"
+title: "Flexbox : aligner et répartir sur un axe"
 summary: Conteneur flex, axes, justify-content, align-items, gap, wrap et propriétés des éléments.
 duration: 35
 kind: lesson
@@ -46,7 +46,7 @@ flowchart LR
 - **L'axe principal** suit `flex-direction` : `row` (défaut, de gauche à droite) ou `column` (de haut en bas). Les propriétés `justify-content` et les tailles `flex` agissent dessus.
 - **L'axe transversal** lui est perpendiculaire. `align-items` agit dessus.
 
-Si vous passez en `flex-direction: column`, les rôles s'inversent : `justify-content` devient vertical. C'est la raison pour laquelle on parle d'axes et non de « horizontal » et « vertical ».
+Si vous passez en `flex-direction: column`, les rôles s'inversent : `justify-content` devient vertical. C'est la raison pour laquelle on parle d'axes et non de « horizontal » et « vertical ».
 
 ## Aligner et répartir
 
@@ -130,11 +130,11 @@ Les enfants disposent de leurs propres réglages, résumés par le raccourci `fl
 </style>
 ```
 
-Ici `flex: 0 0 8rem` signifie « ne grandis pas, ne rétrécis pas, base de 8 rem » ; `flex: 1` signifie « prends le reste ».
+Ici `flex: 0 0 8rem` signifie « ne grandis pas, ne rétrécis pas, base de 8 rem » ; `flex: 1` signifie « prends le reste ».
 
 Avec `flex-wrap: wrap`, une galerie se répartit sur plusieurs lignes, et un `flex: 1 1 12rem` fait que chaque carte mesure au moins environ 12 rem avant de passer à la ligne.
 
-:::tip Quand choisir Flexbox ?
+:::tip Quand choisir Flexbox ?
 Flexbox excelle pour un contenu à **une dimension** : une rangée ou une colonne. Quand vous voulez contrôler lignes **et** colonnes ensemble, passez à Grid (leçon suivante).
 :::
 
@@ -148,7 +148,7 @@ Flexbox excelle pour un contenu à **une dimension** : une rangée ou une colon
 title: Une barre d'actions
 language: html
 instructions: |-
-  Faites de `.actions` un conteneur Flexbox : les trois boutons doivent être alignés sur une ligne, séparés par `1rem`, et poussés à **droite** du conteneur. Le bouton « Annuler » doit rester à gauche, isolé des deux autres (utilisez `margin-right: auto` sur lui).
+  Faites de `.actions` un conteneur Flexbox : les trois boutons doivent être alignés sur une ligne, séparés par `1rem`, et poussés à **droite** du conteneur. Le bouton « Annuler » doit rester à gauche, isolé des deux autres (utilisez `margin-right: auto` sur lui).
 starter: |-
   <div class="actions">
     <button class="annuler">Annuler</button>
@@ -186,7 +186,7 @@ solution: |-
     }
   </style>
 hints:
-  - "`display: flex` active la rangée ; `gap` règle l'espacement."
+  - "`display: flex` active la rangée ; `gap` règle l'espacement."
   - "`justify-content: flex-end` pousse les éléments à droite de l'axe principal."
   - Une marge `auto` absorbe l'espace libre et repousse les voisins.
 ```
@@ -212,12 +212,12 @@ settings:
   feedback: immediate
 questions:
   - type: single
-    prompt: "Dans un conteneur avec `flex-direction: row`, quelle propriété répartit les éléments horizontalement ?"
+    prompt: "Dans un conteneur avec `flex-direction: row`, quelle propriété répartit les éléments horizontalement ?"
     choices:
-      - text: "`align-items`"
-        feedback: "`align-items` agit sur l'axe transversal, ici vertical."
       - text: "`justify-content`"
         correct: true
+      - text: "`align-items`"
+        feedback: "`align-items` agit sur l'axe transversal, ici vertical."
       - text: "`flex-wrap`"
     explanation: "`justify-content` agit sur l'axe principal, qui est horizontal en `row`."
     difficulty: facile
@@ -225,9 +225,9 @@ questions:
     prompt: "Vous passez à `flex-direction: column`. Que fait maintenant `justify-content` ?"
     choices:
       - text: Il agit toujours horizontalement.
+      - text: Il ne fait plus rien.
       - text: Il agit verticalement, car l'axe principal est devenu vertical.
         correct: true
-      - text: Il ne fait plus rien.
     explanation: Les axes suivent la direction. `justify-content` agit toujours sur l'axe principal, quel qu'il soit.
     difficulty: moyen
   - type: truefalse
@@ -243,10 +243,10 @@ questions:
       - text: "`flex: 1`"
         correct: true
       - text: "`order: 1`"
-    explanation: "`flex: 1` donne à l'élément une part de l'espace libre : il s'étire pour remplir le reste."
+    explanation: "`flex: 1` donne à l'élément une part de l'espace libre : il s'étire pour remplir le reste."
     difficulty: moyen
   - type: short
-    prompt: Quelle propriété ajoute un espace régulier entre les éléments d'un conteneur flex, sans utiliser de marges ?
+    prompt: Quelle propriété ajoute un espace régulier entre les éléments d'un conteneur flex, sans utiliser de marges ?
     answers:
       - gap
       - "`gap`"

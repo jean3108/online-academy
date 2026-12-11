@@ -91,7 +91,7 @@ export default async function ProgramsAdminPage({ searchParams }: { searchParams
               <TableHead>Cours</TableHead>
               <TableHead>Inscrits</TableHead>
               <TableHead>Origine</TableHead>
-              <TableHead><span className="sr-only">Actions</span></TableHead>
+              <TableHead className="text-right">Actions</TableHead>
             </TableRow>
           </TableHeader>
           <TableBody>

@@ -204,12 +204,12 @@ questions:
         correct: true
       - text: Autorisé par défaut
       - text: La décision dépend du client
-    explanation: La première règle correspondante s'applique. Le refus général étant en tête, la règle 2 est inopérante : il faut inverser l'ordre.
+    explanation: "La première règle correspondante s'applique. Le refus général étant en tête, la règle 2 est inopérante : il faut inverser l'ordre."
     difficulty: moyen
   - type: truefalse
     prompt: Le NAT remplace un pare-feu, puisque les machines internes ne sont pas joignables depuis Internet.
     answer: false
-    explanation: Le NAT n'est pas conçu pour la sécurité : il ne filtre pas le trafic sortant ni les menaces autorisées, et une redirection de port suffit à exposer un service.
+    explanation: "Le NAT n'est pas conçu pour la sécurité : il ne filtre pas le trafic sortant ni les menaces autorisées, et une redirection de port suffit à exposer un service."
     difficulty: moyen
   - type: short
     prompt: Comment appelle-t-on la zone réseau séparée où l'on place les serveurs publics, entre Internet et le réseau interne ?

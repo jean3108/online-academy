@@ -93,7 +93,7 @@ questions:
       - text: Placer les serveurs publics dans une DMZ
         correct: true
       - text: Autoriser tout le trafic sortant et entrant, puis bloquer au cas par cas
-        feedback: La bonne pratique est inverse : tout refuser et n'autoriser que le nécessaire.
+        feedback: "La bonne pratique est inverse : tout refuser et n'autoriser que le nécessaire."
       - text: Chiffrer les accès distants (SSH, VPN)
         correct: true
     explanation: Segmentation, DMZ et chiffrement sont des mesures éprouvées. La politique doit être « refuser par défaut ».

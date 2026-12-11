@@ -732,7 +732,7 @@ questions:
     answers:
       - "'La %'"
     placeholder: "'...'"
-    explanation: "`%` remplace n'importe quelle suite de caractères. `'La %'` impose l'espace et exclut donc « Labyrinthe » ; `'La%'` serait un peu plus large."
+    explanation: "`%` remplace n'importe quelle suite de caractères. `'La %'` impose l'espace et exclut donc « Labyrinthe » ; `'La%'` serait plus large et ne répondrait pas à la question."
     difficulty: moyen
 ```
 

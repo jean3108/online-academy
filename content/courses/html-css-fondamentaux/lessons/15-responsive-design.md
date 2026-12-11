@@ -1,5 +1,5 @@
 ---
-title: "Responsive design : une page pour tous les écrans"
+title: "Responsive design : une page pour tous les écrans"
 summary: Viewport, mobile first, media queries, images adaptatives et unités fluides.
 duration: 35
 kind: lesson
@@ -16,7 +16,7 @@ Votre page est parfaite sur votre écran d'ordinateur. Vous l'ouvrez sur un tél
 
 ## Le viewport
 
-Sans indication, un navigateur mobile suppose que la page a été conçue pour un grand écran : il l'affiche à environ 980 px de large puis la réduit. Résultat : un texte microscopique. La balise suivante, dans `<head>`, dit « adapte-toi à la largeur réelle de l'appareil ».
+Sans indication, un navigateur mobile suppose que la page a été conçue pour un grand écran : il l'affiche à environ 980 px de large puis la réduit. Résultat : un texte microscopique. La balise suivante, dans `<head>`, dit « adapte-toi à la largeur réelle de l'appareil ».
 
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -69,7 +69,7 @@ Essayez la démonstration : l'aperçu a une largeur limitée, mais la fenêtre 
 ```
 
 :::tip Tester sans changer d'appareil
-Dans les outils de développement (F12), le bouton « mode appareil » (icône téléphone/tablette) simule des écrans de diverses tailles et un toucher. Vérifiez toujours au moins une largeur d'environ 360 px.
+Dans les outils de développement (F12), le bouton « mode appareil » (icône téléphone/tablette) simule des écrans de diverses tailles et un toucher. Vérifiez toujours au moins une largeur d'environ 360 px.
 :::
 
 Les media queries ne servent pas qu'à la largeur. D'autres conditions utiles :
@@ -141,7 +141,7 @@ Un défilement horizontal sur mobile est presque toujours un bug : un élément
 title: Passer de une à trois colonnes
 language: html
 instructions: |-
-  Écrivez le CSS en approche mobile first : par défaut une colonne avec `1rem` d'espace ; à partir de `40rem`, deux colonnes ; à partir de `64rem`, trois colonnes. Complétez les media queries.
+  Écrivez le CSS en approche mobile first : par défaut une colonne avec `1rem` d'espace ; à partir de `40rem`, deux colonnes ; à partir de `64rem`, trois colonnes. Complétez les media queries.
 starter: |-
   <div class="cartes">
     <article>A</article><article>B</article><article>C</article>
@@ -191,11 +191,11 @@ settings:
   feedback: immediate
 questions:
   - type: single
-    prompt: Que signifie « mobile first » ?
+    prompt: Que signifie « mobile first » ?
     choices:
+      - text: Concevoir uniquement pour les téléphones et ignorer les ordinateurs.
       - text: Écrire le CSS de base pour les petits écrans, puis l'enrichir avec `min-width`.
         correct: true
-      - text: Ne pas prendre en charge les ordinateurs.
       - text: Écrire d'abord pour ordinateur puis supprimer des règles avec `max-width`.
         feedback: C'est l'approche inverse (desktop first).
     explanation: On part de la disposition la plus simple et on ajoute de la complexité quand l'espace le permet.
@@ -206,26 +206,26 @@ questions:
     explanation: Les navigateurs mobiles supposent une page conçue pour le bureau et la miniaturisent. La balise viewport demande la largeur réelle de l'appareil.
     difficulty: moyen
   - type: single
-    prompt: Quelle règle empêche une image de dépasser son conteneur tout en conservant ses proportions ?
+    prompt: Quelle règle empêche une image de dépasser son conteneur tout en conservant ses proportions ?
     choices:
-      - text: "`img { width: 100%; height: 100%; }`"
-        feedback: Les deux valeurs à 100 % peuvent déformer l'image.
       - text: "`img { max-width: 100%; height: auto; }`"
         correct: true
+      - text: "`img { width: 100%; height: 100%; }`"
+        feedback: Les deux valeurs à 100 % peuvent déformer l'image.
       - text: "`img { overflow: hidden; }`"
     explanation: "`max-width: 100%` plafonne la largeur, `height: auto` garde le ratio."
     difficulty: moyen
   - type: single
-    prompt: Dans quelle situation faut-il choisir `<picture>` plutôt que `srcset` seul ?
+    prompt: Dans quelle situation faut-il choisir `<picture>` plutôt que `srcset` seul ?
     choices:
-      - text: Pour proposer plusieurs résolutions du même cadrage
       - text: Pour changer de cadrage ou de format selon une condition
         correct: true
+      - text: Pour proposer plusieurs résolutions du même cadrage
       - text: Pour ajouter un texte alternatif
     explanation: "`srcset` convient pour plusieurs tailles d'une même image. `<picture>` sert aux changements de direction artistique ou de format."
     difficulty: difficile
   - type: short
-    prompt: Quelle fonction CSS borne une valeur entre un minimum et un maximum tout en la laissant fluide ? Écrivez son nom.
+    prompt: Quelle fonction CSS borne une valeur entre un minimum et un maximum tout en la laissant fluide ? Écrivez son nom.
     answers:
       - clamp
       - clamp()

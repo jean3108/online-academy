@@ -216,7 +216,7 @@ questions:
   - type: truefalse
     prompt: Le message DHCPDISCOVER est envoyé en unicast vers l'adresse du serveur DHCP.
     answer: false
-    explanation: Le client n'a ni adresse, ni connaissance du serveur : il diffuse son message (255.255.255.255) à tout le réseau local.
+    explanation: "Le client n'a ni adresse, ni connaissance du serveur : il diffuse son message (255.255.255.255) à tout le réseau local."
     difficulty: moyen
   - type: short
     prompt: Quelle commande interroge un serveur DNS et affiche les enregistrements d'un nom (outil détaillé, courant sous Linux) ?

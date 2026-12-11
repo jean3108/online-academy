@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord — Online Academy</title>
+<meta name="description" content="Votre progression, votre série, vos prochaines échéances et votre activité de questions.">
+<script>try{var t=localStorage.getItem('oa-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8.5 8.5 0 1020 14.5z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9"/><path d="M8 11V7a4 4 0 018 0v4"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11"/><path d="M5 15V4h11"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 17.5v.5"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4z"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2c1 4 6 6 6 12a6 6 0 01-12 0c0-3 2-4 3-6 1 1 1.5 2 2 2 1-2 1-5 1-8z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></symbol>
+</defs></svg>
+
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="index.html" aria-label="Online Academy — accueil"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" fill="none"/><path d="M1.5 22.5L22.5 1.5V22.5Z" fill="currentColor" stroke="none"/></svg><span>Online Academy</span></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="index.html#catalogue">Catalogue</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="index.html#ecoles">Écoles</a>
+      <a href="course.html">Apprendre</a>
+      <a href="dashboard.html" aria-current="page">Tableau de bord</a>
+    </nav>
+    <div class="bar__end">
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Basculer en mode sombre" title="Clair / sombre"><svg class="i sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="i moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <a class="user-chip" href="dashboard.html" aria-label="Camille Durand — mon compte"><span class="avatar" aria-hidden="true">CD</span><span class="name">Camille</span></a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><svg class="i " aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="dash">
+<div class="container">
+  <div class="grid dash__hello">
+    <h1 class="display h-xl">Bonjour Camille. <span class="muted">Reprenez où vous étiez.</span></h1>
+    <p class="meta label">Vendredi 11 décembre 2026<br>Semaine 14 · Lycée Condorcet, 1re NSI</p>
+  </div>
+
+  <div class="grid">
+    <section class="resume" aria-labelledby="h-res">
+      <span class="cover cover--inv" aria-hidden="true"><span class="cover__no">01</span><span class="cover__glyph"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 28h14M34 28h14M28 8v14M28 34v14"/><rect x="22" y="22" width="12" height="12"/></svg>PY</span><span class="cover__band"></span></span>
+      <div class="resume__main">
+        <p class="label label--ink">Reprendre · Module 02 — Variables et types</p>
+        <h2 id="h-res" class="display">Python — les fondamentaux</h2>
+        <div class="resume__next"><span class="label">Prochaine leçon</span><span style="font-size:20px;font-weight:600">2.3 Variables et types de base</span><span class="muted" style="font-size:15px">12 min · quiz de 3 questions à la fin</span></div>
+        <div class="progress-wrap"><div class="pl"><span class="label label--ink">Progression</span><span class="label label--ink num">38 % · 16 / 42 leçons</span></div><div class="progress is-active" role="progressbar" aria-valuenow="38" aria-valuemin="0" aria-valuemax="100" aria-label="Progression Python"><i style="width:38%"></i></div></div>
+        <div class="resume__cta"><a class="btn btn--lg" href="course.html">Reprendre la leçon <svg class="i i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--ghost btn--lg" href="#">Voir le plan</a></div>
+      </div>
+    </section>
+    <aside class="kpis" aria-label="Série, expérience et badges">
+      <div class="kpi"><span class="label label--ink">Série</span><span class="label">Record : 21 jours</span><span class="kpi__v">12<small>jours</small></span><span></span>
+        <div class="week" role="img" aria-label="Activité de la semaine : lundi à vendredi, six jours sur sept"><i class="on">L</i><i class="on">M</i><i class="on">M</i><i class="on">J</i><i class="on today">V</i><i>S</i><i>D</i></div></div>
+      <div class="kpi"><span class="label label--ink">Expérience</span><span class="label">Niveau 7</span><span class="kpi__v">2 480<small>XP</small></span><span class="label num" style="justify-self:end">520 avant niveau 8</span></div>
+      <div class="kpi" style="border-bottom:0"><span class="label label--ink">Badges</span><span class="label">9 sur 24</span><span class="kpi__v">9<small>/ 24</small></span><span class="label" style="justify-self:end"><a class="link" href="#badges">Voir tout</a></span></div>
+    </aside>
+  </div>
+
+  <div class="grid dash__mid">
+    <section class="col-prog" aria-labelledby="h-prog">
+      <div class="block-title"><h2 id="h-prog" class="display h-md">Progression par parcours</h2><span class="label">3 parcours</span></div>
+      <article class="prog-row"><span class="no" aria-hidden="true">01</span><div><h3 class="display">Développeur web full-stack</h3></div><span class="pct">58 %</span>
+        <div class="bar progress is-active" role="progressbar" aria-valuenow="58" aria-valuemin="0" aria-valuemax="100" aria-label="Progression Développeur web full-stack"><i style="width:58%"></i></div>
+        <div class="sub"><span>Étape : JavaScript moderne</span><span>4 / 7 cours · Fin prévue mars 2027</span></div></article><article class="prog-row"><span class="no" aria-hidden="true">02</span><div><h3 class="display">Données &amp; analyse</h3></div><span class="pct">32 %</span>
+        <div class="bar progress " role="progressbar" aria-valuenow="32" aria-valuemin="0" aria-valuemax="100" aria-label="Progression Données &amp; analyse"><i style="width:32%"></i></div>
+        <div class="sub"><span>Étape : SQL et bases de données</span><span>1 / 5 cours · Fin prévue mai 2027</span></div></article><article class="prog-row"><span class="no" aria-hidden="true">03</span><div><h3 class="display">Systèmes &amp; réseaux</h3></div><span class="pct">9 %</span>
+        <div class="bar progress " role="progressbar" aria-valuenow="9" aria-valuemin="0" aria-valuemax="100" aria-label="Progression Systèmes &amp; réseaux"><i style="width:9%"></i></div>
+        <div class="sub"><span>Étape : Réseaux &amp; TCP/IP</span><span>0 / 6 cours · Non planifié</span></div></article>
+    </section>
+    <section class="col-due" aria-labelledby="h-due">
+      <div class="block-title"><h2 id="h-due" class="display h-md">Prochaines échéances</h2><span class="label">3 à venir</span></div>
+      <a class="due" href="#"><span class="due__d">14<small>déc.</small></span><span><h3>Exercice noté — Calculatrice de TVA</h3><span class="muted" style="font-size:14px">Python · à rendre avant 23 h 59</span></span><span class="label">Dans 3 j</span></a><a class="due" href="#"><span class="due__d">18<small>déc.</small></span><span><h3>Quiz de module — Jointures SQL</h3><span class="muted" style="font-size:14px">SQL et bases de données · 20 min</span></span><span class="label">Dans 7 j</span></a><a class="due" href="#"><span class="due__d">06<small>janv.</small></span><span><h3>Projet — Page d’accueil accessible</h3><span class="muted" style="font-size:14px">HTML, CSS et accessibilité · en binôme</span></span><span class="label">Dans 26 j</span></a>
+    </section>
+  </div>
+
+  <div class="grid dash__bot">
+    <section class="col-badges" id="badges" aria-labelledby="h-bad">
+      <div class="block-title"><h2 id="h-bad" class="display h-md">Derniers badges</h2><span class="label">9 / 24</span></div>
+      <div class="badges">
+        <div class="badge"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22"/><circle class="f" cx="28" cy="28" r="9"/></svg><b>Premier programme</b><span class="label">3 nov.</span></div>
+        <div class="badge"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="6" width="44" height="44"/><path d="M6 50L50 6"/></svg><b>Série de 7 jours</b><span class="label">19 nov.</span></div>
+        <div class="badge"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 6L52 50H4z"/><path class="f" d="M28 30l12 20H16z"/></svg><b>Quiz sans faute</b><span class="label">2 déc.</span></div>
+        <div class="badge off"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22"/></svg><b>Série de 30 jours</b><span class="label">18 / 30</span></div>
+        <div class="badge off"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="6" width="44" height="44"/></svg><b>Premier cours terminé</b><span class="label">38 %</span></div>
+        <div class="badge off"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 6L52 50H4z"/></svg><b>Entraide : 10 réponses</b><span class="label">4 / 10</span></div>
+      </div>
+    </section>
+    <section class="col-chart" aria-labelledby="h-chart">
+      <div class="block-title"><h2 id="h-chart" class="display h-md">Temps d’étude, 12 semaines</h2><span class="label">Heures par semaine</span></div>
+      <figure class="chart">
+        <svg viewBox="0 0 640 220" role="img" aria-label="Courbe du temps d’étude hebdomadaire : de 2 heures en septembre à 9 heures cette semaine, l’objectif étant de 6 heures.">
+          <g class="axis"><line x1="40" y1="190" x2="630" y2="190" style="stroke:var(--border-strong)"/><line x1="40" y1="130" x2="630" y2="130" class="axis"/><line x1="40" y1="70" x2="630" y2="70" class="axis"/><line x1="40" y1="10" x2="630" y2="10" class="axis"/></g>
+          <text x="0" y="194">0 h</text><text x="0" y="134">3 h</text><text x="0" y="74">6 h</text><text x="0" y="14">9 h</text>
+          <line x1="40" y1="70" x2="630" y2="70" class="ln2"/>
+          <polyline class="ln" points="40,170 90,158 140,162 190,140 240,146 290,120 340,126 390,96 440,104 490,70 540,60 590,32"/>
+          <circle class="pt" cx="590" cy="32" r="6" style="fill:var(--accent);stroke:var(--accent)"/>
+          <text x="40" y="212">SEPT.</text><text x="290" y="212">OCT.</text><text x="440" y="212">NOV.</text><text x="560" y="212">CETTE SEM.</text>
+        </svg>
+        <figcaption class="legend"><span><i></i>Temps d’étude</span><span><i class="d"></i>Objectif : 6 h</span></figcaption>
+      </figure>
+    </section>
+  </div>
+
+  <section class="act" aria-labelledby="h-act">
+    <div class="block-title"><h2 id="h-act" class="display h-md">Activité Q&amp;R</h2><a class="link" href="#">Toutes mes questions</a></div>
+    <div class="act-list">
+      <article class="act-row"><div class="a1 label">Il y a 2 h</div><div class="a2"><p class="label label--ink" style="margin-bottom:4px">Réponse de Mme Haddad</p><h3>« Pourquoi input() renvoie-t-il toujours du texte ? »</h3><p class="muted" style="font-size:14px">Python — les fondamentaux · Leçon 2.3</p></div><div class="a3"><span class="tag tag--ok">Répondue</span></div></article><article class="act-row"><div class="a1 label">Hier</div><div class="a2"><p class="label label--ink" style="margin-bottom:4px">Votre question privée</p><h3>« Mon exercice ne passe pas le test 2 »</h3><p class="muted" style="font-size:14px">Python — les fondamentaux · Exercice 2.5</p></div><div class="a3"><span class="tag tag--info">En attente</span></div></article><article class="act-row"><div class="a1 label">10 déc.</div><div class="a2"><p class="label label--ink" style="margin-bottom:4px">Vous avez aidé Lucas M.</p><h3>« Différence entre INNER JOIN et LEFT JOIN »</h3><p class="muted" style="font-size:14px">SQL et bases de données · Leçon 3.4</p></div><div class="a3"><span class="label label--ink">+5 XP</span></div></article>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container grid">
+    <div class="foot__brand">
+      <a class="brand" href="index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" fill="none"/><path d="M1.5 22.5L22.5 1.5V22.5Z" fill="currentColor" stroke="none"/></svg><span>Online Academy</span></a>
+      <p class="foot__big">Apprendre l’informatique, calmement.</p>
+    </div>
+    <nav class="foot__col" aria-labelledby="f1"><h2 id="f1">Apprendre</h2><ul><li><a href="index.html#catalogue">Catalogue</a></li><li><a href="index.html#parcours">Parcours</a></li><li><a href="course.html">Lecteur de leçon</a></li><li><a href="dashboard.html">Tableau de bord</a></li></ul></nav>
+    <nav class="foot__col" aria-labelledby="f2"><h2 id="f2">Écoles</h2><ul><li><a href="index.html#ecoles">Partenaires</a></li><li><a href="#">Créer mon espace</a></li><li><a href="#">Personnaliser la marque</a></li><li><a href="#">Espace enseignant</a></li></ul></nav>
+    <nav class="foot__col" aria-labelledby="f3"><h2 id="f3">Aide</h2><ul><li><a href="#">FAQ</a></li><li><a href="#">Contact</a></li><li><a href="#">Accessibilité</a></li><li><a href="#">Statut</a></li></ul></nav>
+    <div class="foot__bottom"><span>© 2026 Online Academy. Tous droits réservés.</span><span><a class="link" href="#">Mentions légales</a> · <a class="link" href="#">Confidentialité</a> · <a class="link" href="#">Conditions</a></span></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 ---
 title: Quiz final du cours
-summary: Quinze questions pour valider l'ensemble du cours, du modèle relationnel à la sécurité.
+summary: Dix-neuf questions pour valider l'ensemble du cours, du modèle relationnel à la sécurité.
 duration: 30
 kind: quiz
 ---
@@ -132,7 +132,7 @@ questions:
     difficulty: moyen
   - type: numeric
     prompt: |-
-      Combien de lignes renvoie la requête suivante qui garde tous les clients mais ne joint que les commandes annulées ? Comptez celles où `nb` vaut 0.
+      Parmi les lignes renvoyées par la requête suivante, combien ont une valeur `nb` égale à 0 ?
 
       ```sql
       SELECT c.id, COUNT(o.id) AS nb
@@ -152,6 +152,52 @@ questions:
         correct: true
     explanation: "Un index trié permet de se positionner à partir du début de la valeur. Un motif qui commence par `%` oblige à examiner chaque titre. `LIKE 'Fon%'` (préfixe fixe) peut utiliser l'index dans la plupart des SGBD."
     difficulty: difficile
+  - type: single
+    prompt: Quelle contrainte déclarée dans `CREATE TABLE livres` empêche d'enregistrer un stock négatif ?
+    choices:
+      - text: "`UNIQUE (stock)`"
+      - text: "`CHECK (stock >= 0)`"
+        correct: true
+      - text: "`stock INTEGER PRIMARY KEY`"
+      - text: "`stock INTEGER REFERENCES livres(id)`"
+    explanation: "`CHECK` exprime une condition que chaque ligne doit respecter. `UNIQUE` interdirait que deux livres aient le même stock, et une clé primaire ou étrangère n'a aucun rapport avec le signe de la valeur."
+    difficulty: facile
+  - type: single
+    prompt: Que contient réellement une vue ordinaire, créée avec `CREATE VIEW` ?
+    choices:
+      - text: Une copie figée des lignes au moment de la création
+      - text: La définition d'une requête, réexécutée à chaque lecture
+        correct: true
+      - text: Un index qui accélère la requête
+    explanation: "Une vue ne stocke pas de données : elle reflète toujours l'état courant des tables d'origine, mais n'accélère rien par elle-même."
+    difficulty: facile
+  - type: numeric
+    prompt: |-
+      Combien de lignes sont modifiées par cette instruction ? (Deux livres appartiennent au genre 3, Policier.)
+
+      ```sql
+      UPDATE livres
+      SET prix_cents = prix_cents + 100
+      WHERE genre_id = 3;
+      ```
+    answer: 2
+    explanation: "Seules les lignes qui satisfont le `WHERE` sont modifiées : les deux policiers. Sans `WHERE`, les 15 livres l'auraient été."
+    difficulty: moyen
+  - type: single
+    prompt: |-
+      Que renvoie cette requête dans la base de la librairie, où un livre a un `auteur_id` à `NULL` ?
+
+      ```sql
+      SELECT nom FROM auteurs
+      WHERE id NOT IN (SELECT auteur_id FROM livres);
+      ```
+    choices:
+      - text: Marguerite Duras, l'auteure sans livre
+      - text: Aucune ligne
+        correct: true
+      - text: Une erreur, car la sous-requête contient un `NULL`
+    explanation: "La liste produite par la sous-requête contient un `NULL` : `id NOT IN (…, NULL)` est inconnu pour chaque auteur, donc aucune ligne n'est gardée. Il aurait fallu `NOT EXISTS`, ou filtrer `auteur_id IS NOT NULL` dans la sous-requête."
+    difficulty: moyen
   - type: multiple
     prompt: Quelles lignes Python sont vulnérables à l'injection SQL ?
     choices:

@@ -64,7 +64,7 @@ Un tableau présente des **données à deux dimensions**. Ne l'employez jamais p
 | `<th>` | Une cellule d'en-tête ; `scope="col"` ou `scope="row"` précise ce qu'elle décrit |
 | `<td>` | Une cellule de données |
 
-Pour fusionner des cellules, utilisez `colspan` (colonnes) et `rowspan` (lignes). Les attributs `scope` permettent à un lecteur d'écran d'annoncer « Web, coefficient, 3 » plutôt qu'un simple « 3 ».
+Pour fusionner des cellules, utilisez `colspan` (colonnes) et `rowspan` (lignes). Les attributs `scope` permettent à un lecteur d'écran d'annoncer « Web, coefficient, 3 » plutôt qu'un simple « 3 ».
 
 ## Un formulaire de base
 
@@ -174,7 +174,7 @@ Elle améliore l'expérience, mais un utilisateur malveillant peut la contourner
 title: Un formulaire de contact accessible
 language: html
 instructions: |-
-  Réécrivez ce formulaire pour qu'il soit correct : chaque champ doit avoir un `label` relié par `for`/`id`, le champ e-mail doit être de type `email` et obligatoire, le message doit être un `textarea`, et le bouton doit être un bouton d'envoi.
+  Réécrivez ce formulaire pour qu'il soit correct : chaque champ doit avoir un `label` relié par `for`/`id`, le champ e-mail doit être de type `email` et obligatoire, le message doit être un `textarea`, et le bouton doit être un bouton d'envoi.
 starter: |-
   <form action="/contact" method="post">
     Nom : <input type="text" name="nom">
@@ -201,7 +201,7 @@ solution: |-
 hints:
   - Chaque champ reçoit un `id` ; le `label` correspondant a `for` égal à cet `id`.
   - Le type `email` et l'attribut `required` font la validation.
-  - Un `button type="submit"` envoie le formulaire ; `type="button"` ne fait rien.
+  - Un `button type="submit"` envoie le formulaire ; `type="button"` ne fait rien.
 ```
 
 ```match
@@ -222,9 +222,9 @@ questions:
   - type: single
     prompt: Quel est le rôle de l'attribut `for` d'un `<label>` ?
     choices:
-      - text: Il indique l'adresse où envoyer les données.
       - text: Il contient l'`id` du champ auquel l'étiquette est associée.
         correct: true
+      - text: Il indique l'adresse où envoyer les données.
       - text: Il rend le champ obligatoire.
         feedback: Le caractère obligatoire est géré par l'attribut `required` du champ.
     explanation: "`for` référence l'`id` du champ. Le clic sur le texte active alors le champ, et les lecteurs d'écran annoncent l'étiquette."
@@ -235,26 +235,26 @@ questions:
     explanation: Le texte indicatif disparaît à la saisie, a souvent un faible contraste et n'est pas toujours annoncé. Il complète un label, il ne le remplace pas.
     difficulty: moyen
   - type: single
-    prompt: Quelle balise indique qu'une cellule décrit toute sa colonne ?
+    prompt: Quelle balise indique qu'une cellule décrit toute sa colonne ?
     choices:
-      - text: "`<td scope=\"col\">`"
       - text: "`<th scope=\"col\">`"
         correct: true
+      - text: "`<td scope=\"col\">`"
       - text: "`<caption>`"
-    explanation: "`<th>` est la cellule d'en-tête ; `scope=\"col\"` précise qu'elle s'applique à la colonne."
+    explanation: "`<th>` est la cellule d'en-tête ; `scope=\"col\"` précise qu'elle s'applique à la colonne."
     difficulty: moyen
   - type: single
-    prompt: Quel attribut permet de n'accepter qu'un code à cinq chiffres ?
+    prompt: Quel attribut permet de n'accepter qu'un code à cinq chiffres ?
     choices:
       - text: "`maxlength=\"5\"`"
         feedback: Cela limite la longueur mais accepterait des lettres.
+      - text: "`min=\"5\"`"
       - text: "`pattern=\"[0-9]{5}\"`"
         correct: true
-      - text: "`min=\"5\"`"
-    explanation: "`pattern` applique une expression régulière : `[0-9]{5}` signifie exactement cinq chiffres."
+    explanation: "`pattern` applique une expression régulière : `[0-9]{5}` signifie exactement cinq chiffres."
     difficulty: moyen
   - type: short
-    prompt: Quel attribut de `<input>` nomme la donnée envoyée au serveur ?
+    prompt: Quel attribut de `<input>` nomme la donnée envoyée au serveur ?
     answers:
       - name
       - "`name`"

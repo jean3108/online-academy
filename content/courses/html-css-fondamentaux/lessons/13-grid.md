@@ -1,5 +1,5 @@
 ---
-title: "CSS Grid : composer des mises en page en deux dimensions"
+title: "CSS Grid : composer des mises en page en deux dimensions"
 summary: Définir colonnes et lignes, placer les éléments, zones nommées et grilles adaptatives.
 duration: 35
 kind: lesson
@@ -63,12 +63,12 @@ Les lignes de la grille sont numérotées à partir de 1 ; une grille de 3 colo
 <style>
   .grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; }
   .grille div { background: lightgreen; padding: 1rem; font-family: sans-serif; }
-  .large { grid-column: span 2; background: gold !important; }
-  .haut  { grid-row: span 2; background: lightcoral !important; }
+  .grille .large { grid-column: span 2; background: gold; }
+  .grille .haut  { grid-row: span 2; background: lightcoral; }
 </style>
 ```
 
-`grid-column: span 2` signifie « occupe 2 colonnes ». On peut aussi viser des lignes précises : `grid-column: 1 / 3` va de la ligne 1 à la ligne 3.
+`grid-column: span 2` signifie « occupe 2 colonnes ». On peut aussi viser des lignes précises : `grid-column: 1 / 3` va de la ligne 1 à la ligne 3.
 
 ## Les zones nommées
 
@@ -139,7 +139,7 @@ C'est l'un des motifs les plus utiles du CSS moderne : une galerie qui passe de
 Les deux se combinent : une page en Grid, avec une barre de navigation en Flexbox à l'intérieur de l'en-tête.
 
 :::tip Les outils de développement dessinent la grille
-Dans Firefox et Chrome, un petit badge « grid » à côté d'un élément active la superposition qui montre lignes, colonnes et numéros. Précieux pour comprendre ce qu'on a écrit.
+Dans Firefox et Chrome, un petit badge « grid » à côté d'un élément active la superposition qui montre lignes, colonnes et numéros. Précieux pour comprendre ce qu'on a écrit.
 :::
 
 ## Exercices
@@ -211,15 +211,15 @@ questions:
   - type: single
     prompt: "Que produit `grid-template-columns: 1fr 2fr` ?"
     choices:
-      - text: Deux colonnes égales
       - text: Deux colonnes, la seconde deux fois plus large que la première
         correct: true
+      - text: Deux colonnes égales
       - text: Une colonne de 1 px et une de 2 px
         feedback: "`fr` n'est pas une unité de pixel, mais une fraction de l'espace disponible."
     explanation: "`fr` répartit l'espace disponible en parts proportionnelles."
     difficulty: facile
   - type: single
-    prompt: Vous voulez une galerie dont le nombre de colonnes s'adapte à la largeur disponible, chaque colonne mesurant au moins 12 rem. Quelle déclaration convient ?
+    prompt: Vous voulez une galerie dont le nombre de colonnes s'adapte à la largeur disponible, chaque colonne mesurant au moins 12 rem. Quelle déclaration convient ?
     choices:
       - text: "`grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr))`"
         correct: true
@@ -228,25 +228,25 @@ questions:
     explanation: "`auto-fit` crée autant de colonnes que possible, `minmax(12rem, 1fr)` impose le minimum de 12 rem et laisse les colonnes se partager le reste."
     difficulty: difficile
   - type: truefalse
-    prompt: "Grid et Flexbox sont exclusifs : on ne peut pas imbriquer l'un dans l'autre."
+    prompt: "Grid et Flexbox sont exclusifs : on ne peut pas imbriquer l'un dans l'autre."
     answer: false
-    explanation: "Ils se combinent très bien : une page en Grid, avec des composants en Flexbox à l'intérieur."
+    explanation: "Ils se combinent très bien : une page en Grid, avec des composants en Flexbox à l'intérieur."
     difficulty: facile
   - type: short
-    prompt: Quelle propriété décrit une mise en page sous forme de zones nommées ? (nom complet)
+    prompt: Quelle propriété décrit une mise en page sous forme de zones nommées ? (nom complet)
     answers:
       - grid-template-areas
       - "`grid-template-areas`"
     explanation: "`grid-template-areas` associe des chaînes à des zones, et `grid-area` rattache chaque élément à sa zone."
     difficulty: moyen
   - type: single
-    prompt: Pour aligner des boutons sur une seule ligne et les répartir, quel outil est le plus naturel ?
+    prompt: Pour aligner des boutons sur une seule ligne et les répartir, quel outil est le plus naturel ?
     choices:
-      - text: Flexbox
-        correct: true
-      - text: Grid avec zones nommées
       - text: Des tableaux HTML
         feedback: Un tableau sert aux données, jamais à la mise en page.
+      - text: Grid avec zones nommées
+      - text: Flexbox
+        correct: true
     explanation: Pour un seul axe, Flexbox est le plus simple. Grid devient pertinent quand lignes et colonnes se contrôlent ensemble.
     difficulty: moyen
 ````

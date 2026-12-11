@@ -42,7 +42,7 @@ print("Bouclage  :", ipaddress.ip_address("::1").is_loopback)
 
 ## Préfixes et types d'adresses
 
-Comme en IPv4, on utilise un **préfixe** noté `/n`. La convention est simple : un réseau local utilise toujours un **/64** : les 64 premiers bits identifient le sous-réseau, les 64 derniers l'interface.
+Comme en IPv4, on utilise un **préfixe** noté `/n`. La convention est simple : un réseau local utilise en pratique un **/64** : les 64 premiers bits identifient le sous-réseau, les 64 derniers l'interface.
 
 Un fournisseur d'accès attribue souvent un **/56** ou un **/48** à un client, ce qui laisse 256 ou 65 536 sous-réseaux /64. On ne se demande plus si on a assez d'adresses, on organise les réseaux de manière claire.
 

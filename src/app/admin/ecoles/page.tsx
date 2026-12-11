@@ -51,9 +51,7 @@ export default async function SchoolsAdminPage() {
               <TableHead>Habillage</TableHead>
               <TableHead>Visibilité</TableHead>
               <TableHead>Origine</TableHead>
-              <TableHead>
-                <span className="sr-only">Actions</span>
-              </TableHead>
+              <TableHead className="text-right">Actions</TableHead>
             </TableRow>
           </TableHeader>
           <TableBody>

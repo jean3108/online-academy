@@ -49,7 +49,7 @@ export default async function UsersPage({ searchParams }: { searchParams: Promis
     <>
       <PageHeader
         title="Utilisateurs"
-        description={`${total} ${pluralize(total, "compte")} ${filters.q || filters.role || filters.status ? "correspondant aux filtres" : "au total"}.`}
+        description={`${pluralize(total, "compte")} ${filters.q || filters.role || filters.status ? "correspondant aux filtres" : "au total"}.`}
         actions={
           <>
             <a href={`/admin/utilisateurs/export${exportQuery ? `?${exportQuery}` : ""}`} className={buttonVariants({ variant: "outline" })}>
@@ -100,9 +100,7 @@ export default async function UsersPage({ searchParams }: { searchParams: Promis
               <TableHead>Statut</TableHead>
               <TableHead>Inscrit le</TableHead>
               <TableHead>Dernière visite</TableHead>
-              <TableHead>
-                <span className="sr-only">Actions</span>
-              </TableHead>
+              <TableHead className="text-right">Actions</TableHead>
             </TableRow>
           </TableHeader>
           <TableBody>

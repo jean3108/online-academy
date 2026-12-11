@@ -254,8 +254,8 @@ Dans la table `livres`, la colonne `auteur_id` contient le **numéro** d'un aute
 ```mermaid
 %% caption: Les tables de la librairie et leurs liens (clé étrangère côté « plusieurs »)
 erDiagram
-  AUTEURS ||--o{ LIVRES : "écrit"
-  GENRES ||--o{ LIVRES : "classe"
+  AUTEURS |o--o{ LIVRES : "écrit"
+  GENRES |o--o{ LIVRES : "classe"
   CLIENTS ||--o{ COMMANDES : "passe"
   COMMANDES ||--|{ LIGNES_COMMANDE : "contient"
   LIVRES ||--o{ LIGNES_COMMANDE : "figure dans"

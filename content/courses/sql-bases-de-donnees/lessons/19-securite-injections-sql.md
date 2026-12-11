@@ -81,6 +81,25 @@ La saisie malveillante est traitée comme un e-mail très étrange : elle ne co
 Aucune variable venant de l'extérieur (formulaire, URL, fichier, API) ne doit jamais être concaténée dans une requête. Si vous voyez `+`, `f"..."` ou `.format()` à l'intérieur d'une chaîne SQL, c'est une alerte.
 :::
 
+## Deux cas pratiques : LIKE et IN
+
+Deux situations déroutent souvent les débutants. Pour une recherche avec `LIKE`, les jokers `%` se placent **dans la valeur transmise**, jamais dans la requête :
+
+```python
+saisie = "lic"
+db.execute("SELECT id, nom FROM clients WHERE nom LIKE ?", (f"%{saisie}%",))
+```
+
+Pour une liste `IN (...)` dont la taille varie, on fabrique autant de marqueurs que de valeurs, et seulement les marqueurs (jamais les valeurs) sont assemblés dans le texte :
+
+```python
+ids = [1, 3, 8]
+marqueurs = ",".join("?" * len(ids))          # "?,?,?"
+db.execute(f"SELECT nom FROM clients WHERE id IN ({marqueurs})", ids)
+```
+
+Ici, la f-string ne contient que des `?` produits par votre code : aucune donnée extérieure n'entre dans le texte de la requête, et les valeurs voyagent toujours séparément.
+
 ## Ce qu'on ne peut pas paramétrer : colonnes, tables, ordre
 
 Les paramètres remplacent des **valeurs**, pas des noms de colonnes, de tables ou des mots-clés. `ORDER BY ?` ne trierait pas sur la colonne voulue (il trierait sur la valeur littérale). Pour laisser l'utilisateur choisir le tri, on applique une **liste blanche** : on ne garde que des valeurs autorisées, écrites dans le code.

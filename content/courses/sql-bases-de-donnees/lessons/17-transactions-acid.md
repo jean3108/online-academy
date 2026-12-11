@@ -196,7 +196,16 @@ Deux remèdes :
 1. **Écrire l'opération, pas le résultat** : `UPDATE livres SET stock = stock - 1 WHERE id = 10 AND stock > 0` est atomique et ne se perd jamais.
 2. **Utiliser une transaction avec un niveau d'isolation adapté** (selon le SGBD : verrous, `SERIALIZABLE`…) quand la logique est plus complexe.
 
-Les SGBD proposent plusieurs **niveaux d'isolation** : plus ils sont stricts, plus les transactions sont protégées les unes des autres, au prix de performances moindres. Pour un débutant, retenez le principe : *une transaction ne doit voir ni les écritures non validées des autres, ni subir de mises à jour perdues*.
+Les SGBD proposent plusieurs **niveaux d'isolation** : plus ils sont stricts, plus les transactions sont protégées les unes des autres, au prix de performances moindres. Le standard SQL en définit quatre, selon les anomalies qu'ils autorisent encore :
+
+| Niveau | Lecture sale | Lecture non répétable | Lecture fantôme |
+| --- | --- | --- | --- |
+| `READ UNCOMMITTED` | possible | possible | possible |
+| `READ COMMITTED` | impossible | possible | possible |
+| `REPEATABLE READ` | impossible | impossible | possible |
+| `SERIALIZABLE` | impossible | impossible | impossible |
+
+Une **lecture sale** consiste à voir une écriture que son auteur n'a pas encore validée (et qu'il peut annuler). Une **lecture non répétable** : relire la même ligne dans une transaction et obtenir une autre valeur, parce qu'une autre transaction l'a validée entre-temps. Une **lecture fantôme** : relire un ensemble de lignes et voir apparaître de nouvelles lignes. Les moteurs diffèrent dans les détails (PostgreSQL travaille par défaut en `READ COMMITTED`, MySQL InnoDB en `REPEATABLE READ`) ; SQLite, qui n'autorise qu'une seule écriture à la fois, se comporte comme du `SERIALIZABLE`. Pour un débutant, retenez le principe : *une transaction ne doit voir ni les écritures non validées des autres, ni subir de mises à jour perdues*.
 
 :::tip Gardez les transactions courtes
 Une transaction ouverte maintient des verrous. N'y mettez que les écritures qui doivent réussir ensemble, jamais d'attente d'une saisie utilisateur ou d'un appel réseau.
@@ -340,7 +349,7 @@ hints:
 title: Annuler une opération hasardeuse
 language: sql
 instructions: |-
-  Un script de test supprime toutes les lignes de commande. Encadrez-le dans une transaction et **annulez-la**, de sorte que le nombre de lignes de commande (`nb_lignes`) reste à 17.
+  Un script de test supprime toutes les lignes de commande. Conservez le `DELETE`, encadrez-le dans une transaction et **annulez-la**, de sorte que le nombre de lignes de commande (`nb_lignes`) reste à 17.
 setup: |-
   CREATE TABLE genres (id INTEGER PRIMARY KEY, libelle TEXT NOT NULL);
   CREATE TABLE auteurs (id INTEGER PRIMARY KEY, nom TEXT NOT NULL, pays TEXT, annee_naissance INTEGER);
@@ -480,6 +489,15 @@ questions:
       - text: Une violation de clé étrangère
     explanation: Deux ventes ont eu lieu, mais le stock n'a baissé que d'une unité. Écrire `stock = stock - 1` directement dans l'`UPDATE` évite ce problème.
     difficulty: moyen
+  - type: single
+    prompt: "Une transaction lit une ligne, une autre transaction modifie puis valide cette ligne, et la première la relit : elle obtient une valeur différente. Comment nomme-t-on cette anomalie ?"
+    choices:
+      - text: Une lecture sale
+      - text: Une lecture non répétable
+        correct: true
+      - text: Une violation de durabilité
+    explanation: "La seconde transaction a validé sa modification : il ne s'agit donc pas d'une lecture sale (qui porterait sur une écriture non validée). Relire une même ligne et la trouver changée est une lecture non répétable, que `REPEATABLE READ` et `SERIALIZABLE` empêchent."
+    difficulty: difficile
   - type: truefalse
     prompt: "Une instruction `UPDATE` qui modifie 100 lignes est appliquée en entier ou pas du tout, même sans `BEGIN`."
     answer: true

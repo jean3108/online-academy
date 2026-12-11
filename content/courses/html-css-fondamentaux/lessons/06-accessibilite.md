@@ -1,5 +1,5 @@
 ---
-title: "Accessibilité web : concevoir pour tout le monde"
+title: "Accessibilité web : concevoir pour tout le monde"
 summary: Alternatives textuelles, titres, labels, contrastes, clavier et ARIA en bref.
 duration: 30
 kind: lesson
@@ -11,7 +11,7 @@ Imaginez utiliser un site sans souris, ou sans voir l'écran, ou sous un soleil 
 
 - Citer les quatre principes d'un contenu accessible.
 - Repérer et corriger les défauts d'accessibilité les plus fréquents.
-- Calculer si un contraste de couleurs respecte le niveau AA.
+- Vérifier si un contraste de couleurs respecte le niveau AA.
 - Utiliser ARIA à bon escient, c'est-à-dire rarement.
 
 ## Les quatre principes
@@ -48,7 +48,7 @@ Voici le contrôle que vous pouvez faire sur n'importe quelle page.
 Que faudrait-il corriger ? Le titre est un `div` stylé au lieu d'un `h1`. L'image n'a pas d'`alt`. Le texte cliquable est un `div`, inaccessible au clavier : c'est un `<button>`. Le gris `#aaa` sur blanc est trop pâle. Le champ n'a pas de `label`.
 
 :::tip Utilisez les éléments natifs
-Un `<button>` est focalisable au clavier, activable avec Entrée et Espace, et annoncé « bouton » : tout cela gratuitement. Un `div` cliquable demande beaucoup de code pour approcher le même résultat, et y arrive rarement.
+Un `<button>` est focalisable au clavier, activable avec Entrée et Espace, et annoncé « bouton » : tout cela gratuitement. Un `div` cliquable demande beaucoup de code pour approcher le même résultat, et y arrive rarement.
 :::
 
 ## Contraste et couleur
@@ -89,7 +89,7 @@ Essayez : cliquez dans l'aperçu, puis appuyez sur Tab plusieurs fois.
 <a href="#">Dernier lien</a>
 ```
 
-Ajoutez en tête de page un **lien d'évitement** (« Aller au contenu ») pour que les utilisateurs du clavier puissent sauter la navigation : `<a href="#contenu">Aller au contenu</a>`, avec `<main id="contenu">` plus bas.
+Ajoutez en tête de page un **lien d'évitement** (« Aller au contenu ») pour que les utilisateurs du clavier puissent sauter la navigation : `<a href="#contenu">Aller au contenu</a>`, avec `<main id="contenu">` plus bas.
 
 ## ARIA en bref
 
@@ -115,7 +115,7 @@ Ajoutez en tête de page un **lien d'évitement** (« Aller au contenu ») pour 
 <button aria-label="Fermer la fenêtre">✕</button>
 ```
 
-Quand une page possède plusieurs `<nav>`, `aria-label` les distingue : « Navigation principale » et « Pied de page ». Le bouton de fermeture, lui, n'a que le symbole ✕ : sans `aria-label`, le lecteur annoncerait un mystérieux « multiplié ».
+Quand une page possède plusieurs `<nav>`, `aria-label` les distingue : « Navigation principale » et « Pied de page ». Le bouton de fermeture, lui, n'a que le symbole ✕ : sans `aria-label`, le lecteur annoncerait un mystérieux « multiplié ».
 
 ## Exercices
 
@@ -123,7 +123,7 @@ Quand une page possède plusieurs `<nav>`, `aria-label` les distingue : « Navi
 title: Corriger un formulaire inaccessible
 language: html
 instructions: |-
-  Corrigez le code pour qu'il soit accessible : un vrai titre `h1`, une image avec un `alt` informatif, un champ e-mail relié à un `label`, et un vrai `button` à la place du `div` cliquable.
+  Corrigez le code pour qu'il soit accessible : un vrai titre `h1`, une image avec un `alt` informatif, un champ e-mail relié à un `label`, et un vrai `button` à la place du `div` cliquable.
 starter: |-
   <div style="font-size: 2rem; font-weight: bold">Newsletter</div>
   <img src="chat.jpg">
@@ -140,7 +140,7 @@ solution: |-
 hints:
   - Le titre de la page est un `h1` ; la taille se règle en CSS.
   - Le `label` utilise `for`, qui reprend l'`id` du champ.
-  - Un `div` n'est pas focalisable au clavier ; utilisez `button`.
+  - Un `div` n'est pas focalisable au clavier ; utilisez `button`.
 ```
 
 ```match
@@ -160,15 +160,15 @@ settings:
   feedback: immediate
 questions:
   - type: single
-    prompt: Quel rapport de contraste minimal (niveau AA) pour un texte de taille normale ?
+    prompt: Quel rapport de contraste minimal (niveau AA) pour un texte de taille normale ?
     choices:
-      - text: "3 : 1"
+      - text: "3 : 1"
         feedback: Ce seuil concerne les textes larges et les éléments d'interface.
-      - text: "4,5 : 1"
+      - text: "4,5 : 1"
         correct: true
-      - text: "7 : 1"
-      - text: "21 : 1"
-    explanation: "Le niveau AA demande 4,5 : 1 pour le texte normal. 7 : 1 correspond au niveau AAA ; 21 : 1 est le maximum (noir sur blanc)."
+      - text: "7 : 1"
+      - text: "21 : 1"
+    explanation: "Le niveau AA demande 4,5 : 1 pour le texte normal. 7 : 1 correspond au niveau AAA ; 21 : 1 est le maximum (noir sur blanc)."
     difficulty: moyen
   - type: truefalse
     prompt: Un message d'erreur qui passe simplement un champ en rouge est suffisant du point de vue de l'accessibilité.
@@ -176,17 +176,17 @@ questions:
     explanation: La couleur ne doit jamais être le seul moyen de transmettre une information. Ajoutez un texte (et éventuellement une icône).
     difficulty: facile
   - type: single
-    prompt: Une page a deux éléments `<nav>`. Comment aider un utilisateur de lecteur d'écran à les distinguer ?
+    prompt: Une page a deux éléments `<nav>`. Comment aider un utilisateur de lecteur d'écran à les distinguer ?
     choices:
-      - text: Mettre l'un en gras
       - text: Donner à chacun un `aria-label` différent
         correct: true
+      - text: Mettre l'un en gras
       - text: Mettre `aria-hidden="true"` sur le second
         feedback: Cela rendrait le second menu invisible pour les lecteurs d'écran.
     explanation: "`aria-label` donne un nom à chaque région de navigation, annoncé par le lecteur d'écran."
     difficulty: moyen
   - type: multiple
-    prompt: Lesquels de ces éléments sont accessibles au clavier sans ajout de code ?
+    prompt: Lesquels de ces éléments sont accessibles au clavier sans ajout de code ?
     choices:
       - text: "`<button>`"
         correct: true
@@ -197,12 +197,12 @@ questions:
     explanation: Les éléments interactifs natifs reçoivent le focus et s'activent au clavier. Un `div` ou un `span` n'en ont pas la capacité par défaut.
     difficulty: moyen
   - type: short
-    prompt: Quelle touche permet de passer d'un élément focalisable au suivant ?
+    prompt: Quelle touche permet de passer d'un élément focalisable au suivant ?
     answers:
       - Tab
       - tabulation
       - touche Tab
-    explanation: La touche Tab avance dans l'ordre du code source ; Maj + Tab recule.
+    explanation: La touche Tab avance dans l'ordre du code source ; Maj + Tab recule.
     difficulty: facile
 ````
 

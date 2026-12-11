@@ -233,11 +233,11 @@ questions:
         correct: true
       - text: Câble débranché
         feedback: Si le câble était débranché, elle ne joindrait pas non plus son propre réseau.
-      - text: Le routeur n'a pas de route retour vers la machine
+      - text: Le routeur local n'a pas de route par défaut vers l'opérateur
         correct: true
       - text: Le masque est faux et place Internet dans le même réseau
         correct: true
-    explanation: Les symptômes indiquent une couche IP incomplète. Passerelle, route retour et masque erroné sont les suspects classiques.
+    explanation: Les symptômes indiquent une couche IP incomplète. Passerelle, route par défaut du routeur et masque erroné sont les suspects classiques.
     difficulty: difficile
 ```
 

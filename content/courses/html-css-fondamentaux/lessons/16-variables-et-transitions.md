@@ -16,7 +16,7 @@ Le bleu de votre marque apparaît quarante fois dans la feuille de style. Le cli
 
 ## Les propriétés personnalisées
 
-Une **propriété personnalisée** (on dit souvent « variable CSS ») commence par deux tirets. On la déclare dans une règle, on la lit avec `var()`. Pour une portée globale, on la place sur `:root` (l'élément `html`).
+Une **propriété personnalisée** (on dit souvent « variable CSS ») commence par deux tirets. On la déclare dans une règle, on la lit avec `var()`. Pour une portée globale, on la place sur `:root` (l'élément `html`).
 
 ```html run
 <button class="btn">Acheter</button>
@@ -149,7 +149,7 @@ Certaines personnes ressentent des nausées ou des vertiges devant des animation
 title: Un thème avec variables
 language: html
 instructions: |-
-  Remplacez les couleurs en dur par des variables : définissez `--primaire: #0b6bcb` et `--texte: #1f2933` sur `:root`, puis utilisez `var()` pour la couleur de fond du bouton et la couleur du paragraphe. Ajoutez une transition de `.2s` sur le fond du bouton et une couleur plus sombre au survol.
+  Remplacez les couleurs en dur par des variables : définissez `--primaire: #0b6bcb` et `--texte: #1f2933` sur `:root`, puis utilisez `var()` pour la couleur de fond du bouton et la couleur du paragraphe. Ajoutez une transition de `.2s` sur le fond du bouton et une couleur plus sombre au survol.
 starter: |-
   <p>Un texte important.</p>
   <button>Valider</button>
@@ -195,7 +195,7 @@ hints:
 title: Variables et animations
 cards:
   - front: ":root"
-    back: L'élément racine du document ; l'endroit habituel pour déclarer des variables globales.
+    back: L'élément racine du document ; l'endroit habituel pour déclarer des variables globales.
   - front: var(--nom, repli)
     back: Lit une propriété personnalisée, avec une valeur de repli si elle est absente.
   - front: transition
@@ -215,14 +215,14 @@ settings:
   feedback: immediate
 questions:
   - type: single
-    prompt: Quelle écriture déclare correctement une variable CSS globale ?
+    prompt: Quelle écriture déclare correctement une variable CSS globale ?
     choices:
-      - text: "`:root { --accent: #0b6bcb; }`"
-        correct: true
+      - text: "`:root { var(accent): #0b6bcb; }`"
       - text: "`:root { $accent: #0b6bcb; }`"
         feedback: "`$` est la syntaxe des préprocesseurs (Sass), pas du CSS natif."
-      - text: "`:root { var(accent): #0b6bcb; }`"
-    explanation: Une propriété personnalisée commence par deux tirets ; `var()` sert uniquement à la lire.
+      - text: "`:root { --accent: #0b6bcb; }`"
+        correct: true
+    explanation: Une propriété personnalisée commence par deux tirets ; `var()` sert uniquement à la lire.
     difficulty: facile
   - type: truefalse
     prompt: Une propriété personnalisée redéfinie sur un élément s'applique aussi à ses descendants.
@@ -239,16 +239,16 @@ questions:
     explanation: "`all` anime toute propriété qui change, y compris des propriétés coûteuses et inattendues."
     difficulty: moyen
   - type: single
-    prompt: Quelle media query permet d'atténuer les animations pour les personnes sensibles au mouvement ?
+    prompt: Quelle media query permet d'atténuer les animations pour les personnes sensibles au mouvement ?
     choices:
       - text: "`@media (prefers-reduced-motion: reduce)`"
         correct: true
       - text: "`@media (prefers-color-scheme: dark)`"
       - text: "`@media (min-width: 40rem)`"
-    explanation: Elle reflète un réglage du système de l'utilisateur ; vous y neutralisez ou réduisez les animations.
+    explanation: Elle reflète un réglage du système de l'utilisateur ; vous y neutralisez ou réduisez les animations.
     difficulty: moyen
   - type: short
-    prompt: Quelle fonction CSS lit la valeur d'une propriété personnalisée ?
+    prompt: Quelle fonction CSS lit la valeur d'une propriété personnalisée ?
     answers:
       - var
       - var()

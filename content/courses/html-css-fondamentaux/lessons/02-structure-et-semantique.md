@@ -45,7 +45,7 @@ Chaque ligne a une raison d'être.
 | `<body>` | Tout ce qui s'affiche dans la fenêtre |
 
 :::definition Élément, balise, attribut
-Un **élément** est l'ensemble ouvrante + contenu + fermante. Une **balise** est le marqueur `<p>` ou `</p>`. Un **attribut** est une information ajoutée dans la balise ouvrante : `lang="fr"`. Certains éléments sont « vides » et n'ont pas de balise fermante : `<meta>`, `<img>`, `<br>`, `<input>`.
+Un **élément** est l'ensemble ouvrante + contenu + fermante. Une **balise** est le marqueur `<p>` ou `</p>`. Un **attribut** est une information ajoutée dans la balise ouvrante : `lang="fr"`. Certains éléments sont « vides » et n'ont pas de balise fermante : `<meta>`, `<img>`, `<br>`, `<input>`.
 :::
 
 Dans `<head>`, rien ne s'affiche dans la page : ce sont des informations *sur* la page. Dans `<body>`, tout est visible.
@@ -84,7 +84,7 @@ flowchart TB
 | `<div>` | Un conteneur **sans sens**, seulement pour grouper à des fins de mise en forme |
 
 :::tip Le test de la suppression
-Pour savoir si `<section>` est justifié, demandez-vous : « Aurait-il un titre naturel ? ». Si non, c'est probablement un `<div>`. Et si le contenu pouvait être publié seul (flux RSS, partage), c'est un `<article>`.
+Pour savoir si `<section>` est justifié, demandez-vous : « Aurait-il un titre naturel ? ». Si non, c'est probablement un `<div>`. Et si le contenu pouvait être publié seul (flux RSS, partage), c'est un `<article>`.
 :::
 
 Voici une page structurée. Remarquez que sans CSS, l'aspect reste simple mais la structure est claire.
@@ -136,7 +136,7 @@ On ne peut pas mettre n'importe quoi dans n'importe quoi. Un `<p>` ne peut pas c
 title: Écrire une page structurée
 language: html
 instructions: |-
-  Complétez la page pour qu'elle contienne, dans l'ordre : un `header` avec un titre `h1`, un `main` avec un `article` contenant un titre `h2` et un paragraphe, puis un `footer` avec un paragraphe. Utilisez les bonnes balises sémantiques et aucun `div`.
+  Complétez la page pour qu'elle contienne, dans l'ordre : un `header` avec un titre `h1`, un `main` avec un `article` contenant un titre `h2` et un paragraphe, puis un `footer` avec un paragraphe. Utilisez les bonnes balises sémantiques et aucun `div`.
 starter: |-
   <!-- À compléter -->
   <div>
@@ -161,7 +161,7 @@ solution: |-
   </footer>
 hints:
   - Remplacez chaque div par l'élément qui décrit son rôle.
-  - L'article est le contenu principal ; il se place dans main.
+  - L'article est le contenu principal ; il se place dans main.
   - Le pied de page se place après main et contient un paragraphe.
 ```
 
@@ -189,14 +189,14 @@ settings:
   feedback: immediate
 questions:
   - type: single
-    prompt: Quel élément doit exister en un seul exemplaire par page et contenir son contenu principal ?
+    prompt: Quel élément doit exister en un seul exemplaire par page et contenir son contenu principal ?
     choices:
       - text: "`<section>`"
-      - text: "`<main>`"
-        correct: true
+      - text: "`<div>`"
       - text: "`<article>`"
         feedback: Une page peut contenir plusieurs articles.
-      - text: "`<div>`"
+      - text: "`<main>`"
+        correct: true
     explanation: "`<main>` désigne le contenu principal et ne doit apparaître qu'une fois. `<article>` et `<section>` peuvent se répéter."
     difficulty: facile
   - type: single
@@ -207,7 +207,7 @@ questions:
       - text: Dans `<head>`
         correct: true
       - text: Juste avant `<!DOCTYPE html>`
-    explanation: "`<title>` appartient à l'en-tête du document : il alimente l'onglet, les favoris et les résultats de recherche."
+    explanation: "`<title>` appartient à l'en-tête du document : il alimente l'onglet, les favoris et les résultats de recherche."
     difficulty: facile
   - type: truefalse
     prompt: L'attribut `lang` de la balise `html` n'a aucun effet pratique.
@@ -215,7 +215,7 @@ questions:
     explanation: Il aide les lecteurs d'écran à choisir la bonne prononciation, les navigateurs à proposer une traduction et la correction orthographique à utiliser la bonne langue.
     difficulty: moyen
   - type: multiple
-    prompt: Lesquels de ces éléments sont de type bloc par défaut ?
+    prompt: Lesquels de ces éléments sont de type bloc par défaut ?
     choices:
       - text: "`<p>`"
         correct: true
@@ -226,13 +226,13 @@ questions:
     explanation: "`p` et `div` occupent toute la largeur. `span` et `strong` restent dans le fil du texte."
     difficulty: moyen
   - type: short
-    prompt: Quel élément sans signification particulière sert de simple conteneur de bloc ?
+    prompt: Quel élément sans signification particulière sert de simple conteneur de bloc ?
     answers:
       - div
       - "<div>"
       - "`div`"
     placeholder: Nom de la balise
-    explanation: "`<div>` regroupe sans rien dire sur le contenu ; on l'emploie quand aucun élément sémantique ne convient."
+    explanation: "`<div>` regroupe sans rien dire sur le contenu ; on l'emploie quand aucun élément sémantique ne convient."
     difficulty: facile
 ````
 

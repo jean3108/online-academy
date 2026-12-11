@@ -477,7 +477,7 @@ a{color:inherit}
 }
 .plan-toggle-ic{display:none}
 @media (max-width:900px){.plan-toggle-ic{display:block}}
-@media (min-width:901px){.plan__head summary{pointer-events:none}.plan__sum-prog{padding:0}}
+@media (min-width:901px){.plan__head summary{pointer-events:none}}
 
 /* ==========================================================================
    Tableau de bord
@@ -569,3 +569,14 @@ a{color:inherit}
   .kpi__v{font-size:52px}
   .due__d{font-size:30px}
 }
+
+/* Correctifs */
+[hidden]{display:none!important}
+.plan__sum-prog{padding:0 24px}
+.hero__sub{margin-top:24px}
+@media (max-width:900px){.plan__sum-prog{padding:0 var(--pad) 14px}.hero__sub{margin-top:28px}}
+@media (max-width:900px){
+  .codeblock__bar{flex-wrap:wrap;padding:8px 12px}
+  .plan__head[open] .plan__sum-prog{padding-top:0}
+}
+.plan__head>summary+*{display:block}

@@ -16,17 +16,17 @@ settings:
   feedback: end
 questions:
   - type: single
-    prompt: Quel code de statut HTTP signale une ressource introuvable ?
+    prompt: Quel code de statut HTTP signale une ressource introuvable ?
     choices:
-      - text: "`200`"
       - text: "`404`"
         correct: true
+      - text: "`200`"
       - text: "`500`"
         feedback: "`500` signale une erreur interne du serveur, pas une ressource absente."
     explanation: "`404` indique que le serveur n'a pas trouvé la ressource demandée."
     difficulty: facile
   - type: single
-    prompt: Quel élément doit apparaître une seule fois par page et contenir son contenu principal ?
+    prompt: Quel élément doit apparaître une seule fois par page et contenir son contenu principal ?
     choices:
       - text: "`<article>`"
       - text: "`<main>`"
@@ -40,31 +40,31 @@ questions:
     explanation: Les niveaux de titre expriment la hiérarchie et ne doivent pas être choisis pour leur taille. La taille se règle en CSS.
     difficulty: facile
   - type: single
-    prompt: Quel attribut associe un `<label>` à son champ ?
+    prompt: Quel attribut associe un `<label>` à son champ ?
     choices:
-      - text: "`for`, qui reprend l'`id` du champ"
-        correct: true
+      - text: "`href`"
       - text: "`name`, qui reprend le `name` du champ"
         feedback: "`name` identifie la donnée envoyée, il ne relie pas l'étiquette."
-      - text: "`href`"
+      - text: "`for`, qui reprend l'`id` du champ"
+        correct: true
     explanation: "`for` référence l'`id` du champ associé."
     difficulty: moyen
   - type: short
-    prompt: Quelle valeur d'attribut `alt` convient à une image purement décorative ? Écrivez-la, guillemets compris.
+    prompt: Quelle valeur d'attribut `alt` convient à une image purement décorative ? Écrivez-la, guillemets compris.
     answers:
       - '""'
       - "alt=\"\""
     explanation: Un `alt` vide (présent mais sans contenu) indique que l'image doit être ignorée par les lecteurs d'écran.
     difficulty: moyen
   - type: numeric
-    prompt: "Quel est le rapport de contraste minimal (niveau AA) pour un texte normal ? Donnez le premier nombre du rapport « X : 1 »."
+    prompt: "Quel est le rapport de contraste minimal (niveau AA) pour un texte normal ? Donnez le premier nombre du rapport « X : 1 »."
     answer: 4.5
     tolerance: 0
     explanation: Le niveau AA exige 4,5 pour 1 pour le texte normal.
     difficulty: moyen
   - type: single
     prompt: |-
-      Quelle couleur aura le titre ?
+      Quelle couleur aura le titre ?
 
       ```html
       <h1 class="titre" id="haut">Bonjour</h1>
@@ -75,15 +75,15 @@ questions:
       #haut { color: blue; }
       ```
     choices:
-      - text: Vert
-      - text: Orange
-        feedback: Une classe est moins spécifique qu'un identifiant.
       - text: Bleu
         correct: true
-    explanation: "`#haut` vaut (1, 0, 0), `.titre` (0, 1, 0) et `h1` (0, 0, 1) : l'identifiant l'emporte."
+      - text: Orange
+        feedback: Une classe est moins spécifique qu'un identifiant.
+      - text: Vert
+    explanation: "`#haut` vaut (1, 0, 0), `.titre` (0, 1, 0) et `h1` (0, 0, 1) : l'identifiant l'emporte."
     difficulty: moyen
   - type: multiple
-    prompt: Quelles propriétés sont héritées par défaut ?
+    prompt: Quelles propriétés sont héritées par défaut ?
     choices:
       - text: "`color`"
         correct: true
@@ -91,17 +91,17 @@ questions:
         correct: true
       - text: "`border`"
       - text: "`margin`"
-    explanation: Les propriétés de texte se transmettent aux enfants ; les propriétés de boîte non.
+    explanation: Les propriétés de texte se transmettent aux enfants ; les propriétés de boîte non.
     difficulty: moyen
   - type: numeric
-    prompt: "Un bloc a `box-sizing: content-box`, `width: 300px`, `padding: 10px` et `border: 5px solid`. Quelle est sa largeur totale en pixels ?"
+    prompt: "Un bloc a `box-sizing: content-box`, `width: 300px`, `padding: 10px` et `border: 5px solid`. Quelle est sa largeur totale en pixels ?"
     answer: 330
     tolerance: 0
     unit: px
     explanation: "300 + 2 × 10 + 2 × 5 = 330. Avec `border-box`, elle serait de 300 px."
     difficulty: moyen
   - type: single
-    prompt: Quelle unité respecte le réglage de taille de texte de l'utilisateur ?
+    prompt: Quelle unité respecte le réglage de taille de texte de l'utilisateur ?
     choices:
       - text: "`px`"
       - text: "`rem`"
@@ -110,17 +110,17 @@ questions:
     explanation: "`rem` est relatif à la taille de la racine, modifiable par l'utilisateur."
     difficulty: facile
   - type: single
-    prompt: Dans un conteneur flex en `row`, comment centrer verticalement ses enfants ?
+    prompt: Dans un conteneur flex en `row`, comment centrer verticalement ses enfants ?
     choices:
-      - text: "`justify-content: center`"
-        feedback: Cela centre sur l'axe principal, ici horizontal.
       - text: "`align-items: center`"
         correct: true
+      - text: "`justify-content: center`"
+        feedback: Cela centre sur l'axe principal, ici horizontal.
       - text: "`vertical-align: center`"
     explanation: "`align-items` agit sur l'axe transversal, vertical en `row`."
     difficulty: moyen
   - type: single
-    prompt: Quelle déclaration crée une galerie dont le nombre de colonnes s'adapte, chacune d'au moins 12 rem ?
+    prompt: Quelle déclaration crée une galerie dont le nombre de colonnes s'adapte, chacune d'au moins 12 rem ?
     choices:
       - text: "`grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr))`"
         correct: true
@@ -129,13 +129,13 @@ questions:
     explanation: "`auto-fit` et `minmax` créent autant de colonnes que l'espace le permet."
     difficulty: difficile
   - type: single
-    prompt: "Un enfant en `position: absolute` se retrouve dans le coin de la page au lieu de sa carte. Que faut-il ajouter à la carte ?"
+    prompt: "Un enfant en `position: absolute` se retrouve dans le coin de la page au lieu de sa carte. Que faut-il ajouter à la carte ?"
     choices:
-      - text: "`position: relative`"
-        correct: true
-      - text: "`display: block`"
       - text: "`z-index: 1` sans position"
         feedback: "`z-index` ne règle pas le repère de positionnement."
+      - text: "`display: block`"
+      - text: "`position: relative`"
+        correct: true
     explanation: Un ancêtre positionné sert de repère à un enfant absolu.
     difficulty: moyen
   - type: ordering

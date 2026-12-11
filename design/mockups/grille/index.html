@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Academy — Apprendre l’informatique, sans détour</title>
+<meta name="description" content="Cours, parcours et exercices d’informatique en français, avec quiz assistés par IA, playground de code et entraide.">
+<script>try{var t=localStorage.getItem('oa-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8.5 8.5 0 1020 14.5z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9"/><path d="M8 11V7a4 4 0 018 0v4"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11"/><path d="M5 15V4h11"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 17.5v.5"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4z"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2c1 4 6 6 6 12a6 6 0 01-12 0c0-3 2-4 3-6 1 1 1.5 2 2 2 1-2 1-5 1-8z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></symbol>
+</defs></svg>
+
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="index.html" aria-label="Online Academy — accueil"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" fill="none"/><path d="M1.5 22.5L22.5 1.5V22.5Z" fill="currentColor" stroke="none"/></svg><span>Online Academy</span></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="index.html#catalogue">Catalogue</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="index.html#ecoles">Écoles</a>
+      <a href="course.html">Apprendre</a>
+      <a href="dashboard.html">Tableau de bord</a>
+    </nav>
+    <div class="bar__end">
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Basculer en mode sombre" title="Clair / sombre"><svg class="i sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="i moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <a class="btn btn--ghost btn--sm hide-sm" href="dashboard.html">Connexion</a><a class="btn btn--sm hide-sm" href="course.html">Commencer</a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><svg class="i " aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="gridlines" aria-hidden="true"><div class="container" style="height:100%"><div class="grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div>
+  <div class="container">
+    <div class="hero__top"><span class="label label--ink">Formation en informatique</span><span class="label hide-sm">Année 2026 — 2027 · Inscriptions ouvertes</span></div>
+    <div class="grid">
+      <h1 id="h-hero" class="display h-xxl hero__title">Apprendre l’informatique, <span class="u">sans détour.</span></h1>
+      <div class="hero__art" aria-hidden="true">
+        <svg viewBox="0 0 300 300"><rect x="1" y="1" width="298" height="298" fill="none" stroke="currentColor" stroke-width="2"/><path d="M1 299L299 1" stroke="currentColor" stroke-width="2"/><rect x="1" y="150" width="149" height="149" fill="currentColor"/><circle cx="215" cy="85" r="52" fill="var(--accent)"/><path d="M150 150H299" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+    </div>
+    <div class="grid hero__sub">
+      <div class="hero__lede">
+        <p class="lede">Des cours clairs, des exercices qui se corrigent tout de suite et quelqu’un pour répondre à vos questions. Vous avancez à votre rythme ; nous gardons le cap avec vous.</p>
+      </div>
+      <div class="hero__cta">
+        <a class="btn btn--lg" href="course.html">Commencer gratuitement <svg class="i i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="link" href="#catalogue">Parcourir le catalogue</a>
+      </div>
+      <dl class="hero__stats">
+        <div class="stat-row"><dt>Cours</dt><dd>24</dd></div>
+        <div class="stat-row"><dt>Leçons</dt><dd>612</dd></div>
+        <div class="stat-row"><dt>Écoles partenaires</dt><dd>14</dd></div>
+        <div class="stat-row"><dt>Réponse moyenne</dt><dd>3 h 20</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="parcours" aria-labelledby="h-par">
+  <div class="container">
+    <div class="grid section__head">
+      <div class="section__num" aria-hidden="true">01</div>
+      <div class="section__title"><p class="label label--ink">Parcours</p><h2 id="h-par" class="display h-xl">Un cap, des étapes.</h2></div>
+      <p class="section__aside">Un parcours assemble plusieurs cours dans le bon ordre, avec un certificat à la clé.</p>
+    </div>
+    <div class="cells">
+      <a class="cell" href="course.html">
+        <span class="cover" aria-hidden="true"><span class="cover__no">01</span><span class="cover__glyph"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M20 14L6 28l14 14M36 14l14 14-14 14M31 10L25 46"/></svg>&lt;/&gt;</span><span class="cover__band"></span></span>
+        <div class="cell__meta"><span class="label">7 cours</span><span class="label">240 h</span></div>
+        <div><h3 class="display">Développeur web full-stack</h3><p class="muted" style="margin-top:10px">De HTML à la mise en production : front, back, base de données et déploiement.</p></div>
+        <div class="cell__foot"><span>Débutant → Intermédiaire</span><svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></div>
+      </a><a class="cell" href="course.html">
+        <span class="cover" aria-hidden="true"><span class="cover__no">02</span><span class="cover__glyph"><svg viewBox="0 0 56 56" aria-hidden="true"><ellipse cx="28" cy="14" rx="18" ry="7"/><path d="M10 14v28c0 4 8 7 18 7s18-3 18-7V14M10 28c0 4 8 7 18 7s18-3 18-7"/></svg>SQL</span><span class="cover__band"></span></span>
+        <div class="cell__meta"><span class="label">5 cours</span><span class="label">150 h</span></div>
+        <div><h3 class="display">Données &amp; analyse</h3><p class="muted" style="margin-top:10px">Modéliser, interroger et analyser des données avec SQL et Python.</p></div>
+        <div class="cell__foot"><span>Débutant → Intermédiaire</span><svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></div>
+      </a><a class="cell" href="course.html">
+        <span class="cover" aria-hidden="true"><span class="cover__no">03</span><span class="cover__glyph"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="12" cy="12" r="5"/><circle cx="44" cy="16" r="5"/><circle cx="28" cy="46" r="5"/><path d="M16 14l24 2M14 17l12 25M42 21L31 42"/></svg>TCP/IP</span><span class="cover__band"></span></span>
+        <div class="cell__meta"><span class="label">6 cours</span><span class="label">190 h</span></div>
+        <div><h3 class="display">Systèmes &amp; réseaux</h3><p class="muted" style="margin-top:10px">Du câble au cloud : protocoles, Linux, sécurité et administration.</p></div>
+        <div class="cell__foot"><span>Intermédiaire</span><svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="catalogue" aria-labelledby="h-cat">
+  <div class="container">
+    <div class="grid section__head">
+      <div class="section__num" aria-hidden="true">02</div>
+      <div class="section__title"><p class="label label--ink">Catalogue</p><h2 id="h-cat" class="display h-xl">Tous les cours.</h2></div>
+      <p class="section__aside">Chaque ligne est un cours. Cliquez n’importe où pour l’ouvrir.</p>
+    </div>
+    <div class="rows" role="list">
+      <div class="rows__head grid label" aria-hidden="true"><span style="grid-column:1/3">N°</span><span style="grid-column:3/8">Cours</span><span style="grid-column:8/10">Niveau</span><span style="grid-column:10/12">Durée</span></div>
+      <a class="row" role="listitem" href="course.html">
+        <span class="row__no" aria-hidden="true">01</span>
+        <div class="row__title"><h3 class="display">Python — les fondamentaux</h3><p class="muted">Variables, boucles, fonctions, fichiers. Un premier vrai programme dès la semaine 1.</p></div>
+        <div class="row__meta"><span class="row__lvl label">Débutant</span><span class="row__dur label">18 h · 42 leçons</span></div>
+        <span class="row__go"><svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">Ouvrir le cours</span></span>
+      </a><a class="row" role="listitem" href="course.html">
+        <span class="row__no" aria-hidden="true">02</span>
+        <div class="row__title"><h3 class="display">SQL et bases de données</h3><p class="muted">Modèle relationnel, jointures, agrégations, index et transactions.</p></div>
+        <div class="row__meta"><span class="row__lvl label">Débutant</span><span class="row__dur label">14 h · 36 leçons</span></div>
+        <span class="row__go"><svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">Ouvrir le cours</span></span>
+      </a><a class="row" role="listitem" href="course.html">
+        <span class="row__no" aria-hidden="true">03</span>
+        <div class="row__title"><h3 class="display">Réseaux &amp; TCP/IP</h3><p class="muted">Modèle en couches, adressage IP, DNS, HTTP et diagnostic avec Wireshark.</p></div>
+        <div class="row__meta"><span class="row__lvl label">Intermédiaire</span><span class="row__dur label">16 h · 38 leçons</span></div>
+        <span class="row__go"><svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">Ouvrir le cours</span></span>
+      </a><a class="row" role="listitem" href="course.html">
+        <span class="row__no" aria-hidden="true">04</span>
+        <div class="row__title"><h3 class="display">HTML, CSS et accessibilité</h3><p class="muted">Structurer, styliser et rendre accessible. Mise en page avec Grid et Flexbox.</p></div>
+        <div class="row__meta"><span class="row__lvl label">Débutant</span><span class="row__dur label">12 h · 30 leçons</span></div>
+        <span class="row__go"><svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">Ouvrir le cours</span></span>
+      </a><a class="row" role="listitem" href="course.html">
+        <span class="row__no" aria-hidden="true">05</span>
+        <div class="row__title"><h3 class="display">JavaScript moderne</h3><p class="muted">Le langage, le DOM, les modules, l’asynchrone et les API du navigateur.</p></div>
+        <div class="row__meta"><span class="row__lvl label">Intermédiaire</span><span class="row__dur label">20 h · 48 leçons</span></div>
+        <span class="row__go"><svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">Ouvrir le cours</span></span>
+      </a><a class="row" role="listitem" href="course.html">
+        <span class="row__no" aria-hidden="true">06</span>
+        <div class="row__title"><h3 class="display">Git et travail en équipe</h3><p class="muted">Historique, branches, revues de code et intégration continue.</p></div>
+        <div class="row__meta"><span class="row__lvl label">Débutant</span><span class="row__dur label">6 h · 18 leçons</span></div>
+        <span class="row__go"><svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">Ouvrir le cours</span></span>
+      </a>
+    </div>
+    <p style="margin-top:28px"><a class="link" href="#">Voir les 24 cours</a></p>
+  </div>
+</section>
+
+<section class="section" id="ecoles" aria-labelledby="h-eco">
+  <div class="container">
+    <div class="grid section__head">
+      <div class="section__num" aria-hidden="true">03</div>
+      <div class="section__title"><p class="label label--ink">Écoles partenaires</p><h2 id="h-eco" class="display h-xl">À vos couleurs, sur notre grille.</h2></div>
+      <p class="section__aside">Chaque école garde sa marque : quelques variables CSS, et toute la plateforme s’adapte.</p>
+    </div>
+    <div class="cells schools" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+      
+      <article class="school" data-school="lumiere">
+        <div class="school__top"><h3 class="display school__name">École Polytechnique Lumière</h3><span class="label">Lyon</span></div>
+        <div class="mini" aria-hidden="true">
+          <div class="mini__bar"><span class="mini__dot"></span><span class="mini__name">Lumière</span></div>
+          <div class="mini__title">Bienvenue dans votre espace de formation</div>
+          <div class="mini__row"><span class="mini__btn">Reprendre</span><span class="mini__link">Voir le plan</span><span class="mini__tag">Python</span></div>
+          <div class="mini__prog"><i></i></div>
+        </div>
+        <div class="swatches" aria-hidden="true"><i class="sw-primary"></i><i class="sw-soft"></i><i class="sw-bg"></i><i class="sw-text"></i></div>
+        <p class="token-line">--primary: #1B3FB8;<br>--primary-soft, --radius, --font-display…</p>
+      </article>
+      <article class="school" data-school="nantes">
+        <div class="school__top"><h3 class="display school__name">Atelier Numérique de Nantes</h3><span class="label">Nantes</span></div>
+        <div class="mini" aria-hidden="true">
+          <div class="mini__bar"><span class="mini__dot"></span><span class="mini__name">Nantes</span></div>
+          <div class="mini__title">Bienvenue dans votre espace de formation</div>
+          <div class="mini__row"><span class="mini__btn">Reprendre</span><span class="mini__link">Voir le plan</span><span class="mini__tag">Python</span></div>
+          <div class="mini__prog"><i></i></div>
+        </div>
+        <div class="swatches" aria-hidden="true"><i class="sw-primary"></i><i class="sw-soft"></i><i class="sw-bg"></i><i class="sw-text"></i></div>
+        <p class="token-line">--primary: #0E6B4D;<br>--primary-soft, --radius, --font-display…</p>
+      </article>
+      <article class="school" data-school="kepler">
+        <div class="school__top"><h3 class="display school__name">Institut Kepler</h3><span class="label">Toulouse</span></div>
+        <div class="mini" aria-hidden="true">
+          <div class="mini__bar"><span class="mini__dot"></span><span class="mini__name">Kepler</span></div>
+          <div class="mini__title">Bienvenue dans votre espace de formation</div>
+          <div class="mini__row"><span class="mini__btn">Reprendre</span><span class="mini__link">Voir le plan</span><span class="mini__tag">Python</span></div>
+          <div class="mini__prog"><i></i></div>
+        </div>
+        <div class="swatches" aria-hidden="true"><i class="sw-primary"></i><i class="sw-soft"></i><i class="sw-bg"></i><i class="sw-text"></i></div>
+        <p class="token-line">--primary: #5A2DB0;<br>--primary-soft, --radius, --font-display…</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="fonctionnalites" aria-labelledby="h-fn">
+  <div class="container">
+    <div class="grid section__head">
+      <div class="section__num" aria-hidden="true">04</div>
+      <div class="section__title"><p class="label label--ink">Fonctionnalités</p><h2 id="h-fn" class="display h-xl">Ce qui aide vraiment à apprendre.</h2></div>
+      <p class="section__aside">Pas de gadget : quatre outils qui servent la compréhension.</p>
+    </div>
+
+    <article class="feat">
+      <div class="feat__no label">A — Quiz</div>
+      <div class="feat__txt"><h3 class="display h-lg">Des quiz qui s’adaptent à vous.</h3><p>Sept types de questions, une correction expliquée, et un assistant IA qui propose de nouvelles questions sur ce que vous avez raté. L’enseignant relit toujours avant publication.</p>
+        <ul><li>QCM, vrai/faux, texte à trous, code à compléter, appariement</li><li>Révisions espacées : les notions fragiles reviennent</li><li>Génération assistée, validée par l’enseignant</li></ul></div>
+      <div class="feat__demo pane" aria-hidden="true">
+        <div class="pane__bar"><span class="label label--ink">Question 4 / 10</span><span class="tag tag--info">Généré par IA</span></div>
+        <div class="pane__body"><p class="display h-md" style="margin-bottom:16px">Que renvoie <span class="mono" style="font-size:.8em">len("Réseau")</span> ?</p>
+        <div class="opts"><div class="opt" style="cursor:default;min-height:48px"><span class="key">A</span><span class="radio"></span><span>5</span><span></span></div><div class="opt is-right" style="cursor:default;min-height:48px"><span class="key">B</span><span class="radio"></span><span>6</span><span class="res"><svg class="i i--sm" aria-hidden="true"><use href="#i-check"/></svg></span></div><div class="opt" style="cursor:default;min-height:48px;border-bottom:0"><span class="key">C</span><span class="radio"></span><span>7</span><span></span></div></div></div>
+      </div>
+    </article>
+
+    <article class="feat">
+      <div class="feat__no label">B — Playground</div>
+      <div class="feat__txt"><h3 class="display h-lg">Du code, directement dans la leçon.</h3><p>Modifiez l’exemple, exécutez-le, observez le résultat. Aucune installation : Python, SQL et JavaScript tournent dans votre navigateur.</p>
+        <ul><li>Éditeur avec coloration et numéros de ligne</li><li>Exercices avec tests automatiques</li><li>Solution disponible après trois essais</li></ul></div>
+      <div class="feat__demo pane" aria-hidden="true">
+        <div class="pane__bar"><span class="label label--ink">exercice_03.py</span><span class="tag tag--ok"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg> 3 / 3 tests</span></div>
+        <pre class="code" style="padding:14px 0"><code><span class="ln" data-n="1"><span class="k">def</span> moyenne(notes):</span><span class="ln" data-n="2">    <span class="k">return</span> <span class="k">sum</span>(notes) / <span class="k">len</span>(notes)</span><span class="ln" data-n="3"></span><span class="ln" data-n="4"><span class="k">print</span>(moyenne([<span class="s">12</span>, <span class="s">15</span>, <span class="s">9</span>]))</span></code></pre>
+        <div class="out"><span class="label">Sortie</span>12.0</div>
+      </div>
+    </article>
+
+    <article class="feat">
+      <div class="feat__no label">C — Q&amp;R</div>
+      <div class="feat__txt"><h3 class="display h-lg">Une question&nbsp;? Posez-la, ici.</h3><p>Chaque leçon a son fil de questions. Publiques, pour que tout le monde en profite ; privées, quand vous préférez demander à l’enseignant sans témoin.</p>
+        <ul><li>Réponse moyenne en moins de quatre heures</li><li>Les bonnes réponses remontent dans la FAQ du cours</li><li>Aucune question n’est trop simple</li></ul></div>
+      <div class="feat__demo pane" aria-hidden="true">
+        <div class="pane__bar"><span class="label label--ink">Leçon 2.3 · Questions</span><span class="tag"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg> Privée</span></div>
+        <div class="pane__body"><p style="font-weight:600">Pourquoi <span class="mono">input()</span> renvoie-t-il toujours du texte ?</p><p class="muted" style="font-size:14px;margin-top:4px">Lucas M. · il y a 2 h</p>
+        <div class="reply"><span class="label label--ink">Réponse · Mme Haddad, enseignante</span><p style="font-size:15px">Parce que le clavier ne transmet que des caractères. À vous de convertir : <span class="mono">int(input())</span>.</p></div></div>
+      </div>
+    </article>
+
+    <article class="feat">
+      <div class="feat__no label">D — Suivi</div>
+      <div class="feat__txt"><h3 class="display h-lg">Une progression que l’on voit.</h3><p>Série quotidienne, points d’expérience, certificats vérifiables. Juste ce qu’il faut de motivation, jamais de pression.</p>
+        <ul><li>Reprise exacte là où vous vous êtes arrêté·e</li><li>Certificats avec code de vérification public</li><li>Classements facultatifs par classe</li></ul></div>
+      <div class="feat__demo pane" aria-hidden="true">
+        <div class="pane__bar"><span class="label label--ink">Progression</span><span class="label">12 semaines</span></div>
+        <div class="pane__body"><svg viewBox="0 0 400 140" style="width:100%;height:auto;overflow:visible"><line x1="0" y1="130" x2="400" y2="130" stroke="var(--border-strong)"/><line x1="0" y1="70" x2="400" y2="70" stroke="var(--border)"/><polyline points="0,120 36,110 72,112 108,92 144,96 180,80 216,70 252,74 288,48 324,40 360,30 396,18" fill="none" stroke="var(--text)" stroke-width="2"/><circle cx="396" cy="18" r="5" fill="var(--accent)"/></svg>
+        <div class="progress is-active" style="margin-top:18px"><i style="width:72%"></i></div></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-cta">
+  <div class="container grid">
+    <div class="band__title"><p class="label" style="margin-bottom:24px">Prêt·e ?</p><h2 id="h-cta" class="display h-xxl">Une leçon pour commencer. Gratuite.</h2></div>
+    <div class="band__cta"><a class="btn btn--accent btn--lg" href="course.html">Essayer la première leçon <svg class="i i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--ghost btn--lg" href="#ecoles">Équiper mon école</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container grid">
+    <div class="foot__brand">
+      <a class="brand" href="index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" fill="none"/><path d="M1.5 22.5L22.5 1.5V22.5Z" fill="currentColor" stroke="none"/></svg><span>Online Academy</span></a>
+      <p class="foot__big">Apprendre l’informatique, calmement.</p>
+    </div>
+    <nav class="foot__col" aria-labelledby="f1"><h2 id="f1">Apprendre</h2><ul><li><a href="index.html#catalogue">Catalogue</a></li><li><a href="index.html#parcours">Parcours</a></li><li><a href="course.html">Lecteur de leçon</a></li><li><a href="dashboard.html">Tableau de bord</a></li></ul></nav>
+    <nav class="foot__col" aria-labelledby="f2"><h2 id="f2">Écoles</h2><ul><li><a href="index.html#ecoles">Partenaires</a></li><li><a href="#">Créer mon espace</a></li><li><a href="#">Personnaliser la marque</a></li><li><a href="#">Espace enseignant</a></li></ul></nav>
+    <nav class="foot__col" aria-labelledby="f3"><h2 id="f3">Aide</h2><ul><li><a href="#">FAQ</a></li><li><a href="#">Contact</a></li><li><a href="#">Accessibilité</a></li><li><a href="#">Statut</a></li></ul></nav>
+    <div class="foot__bottom"><span>© 2026 Online Academy. Tous droits réservés.</span><span><a class="link" href="#">Mentions légales</a> · <a class="link" href="#">Confidentialité</a> · <a class="link" href="#">Conditions</a></span></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

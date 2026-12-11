@@ -347,7 +347,7 @@ Dans les SGBD à gestion de droits (PostgreSQL, MySQL…), on peut alors **autor
 
 ## Des vues pour des calculs réutilisables
 
-On peut construire des vues sur des agrégats, puis des requêtes sur ces vues : chaque niveau devient plus simple.
+On peut construire des vues sur des agrégats, puis des requêtes sur ces vues : chaque niveau devient plus simple. Ici, la vue `v_total_commande` calcule le total de chaque commande ; la requête finale n'a plus qu'à la relier aux clients.
 
 ```playground
 language: sql
@@ -439,17 +439,19 @@ setup: |-
     (8, 9, 1),
     (9, 13, 2),
     (10, 11, 1), (10, 2, 1), (10, 9, 1);
+code: |-
   CREATE VIEW v_total_commande AS
   SELECT lc.commande_id, SUM(lc.quantite * l.prix_cents) AS total_cents
   FROM lignes_commande AS lc
   JOIN livres AS l ON l.id = lc.livre_id
   GROUP BY lc.commande_id;
-code: |-
+  
+  -- Les cinq plus grosses commandes, avec le nom du client
   SELECT c.nom, o.date_commande, t.total_cents
   FROM v_total_commande AS t
   JOIN commandes AS o ON o.id = t.commande_id
   JOIN clients AS c ON c.id = o.client_id
-  ORDER BY t.total_cents DESC
+  ORDER BY t.total_cents DESC, o.id
   LIMIT 5;
 ```
 
@@ -460,6 +462,12 @@ code: |-
 :::
 
 Pour supprimer une vue : `DROP VIEW v_catalogue;` (les tables d'origine ne sont pas touchées). `CREATE VIEW IF NOT EXISTS` évite l'erreur si elle existe déjà.
+
+SQLite n'a pas d'ordre pour *modifier* la définition d'une vue : on la supprime puis on la recrée (`DROP VIEW IF EXISTS v_catalogue;` puis `CREATE VIEW v_catalogue AS ...`). PostgreSQL propose `CREATE OR REPLACE VIEW`. Gardez donc les définitions de vues dans vos scripts de création de schéma, comme celles des tables.
+
+:::tip Nommer les colonnes d'une vue
+Les colonnes de la vue prennent le nom du `SELECT` sous-jacent : donnez un alias (`AS prix_eur`) à chaque expression calculée, sinon le nom devient illisible. On peut aussi les nommer explicitement : `CREATE VIEW v_prix (titre, prix_eur) AS SELECT titre, prix_cents / 100.0 FROM livres;`.
+:::
 
 ```match
 title: Vue ou table ?

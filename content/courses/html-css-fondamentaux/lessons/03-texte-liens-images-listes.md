@@ -5,7 +5,7 @@ duration: 30
 kind: lesson
 ---
 
-Un article sans titres ni listes est un mur de texte. Une image sans description est invisible pour une personne aveugle. Un lien intitulé « cliquez ici » ne dit rien à personne. Les éléments de contenu de HTML sont simples, mais bien les utiliser fait toute la différence.
+Un article sans titres ni listes est un mur de texte. Une image sans description est invisible pour une personne aveugle. Un lien intitulé « cliquez ici » ne dit rien à personne. Les éléments de contenu de HTML sont simples, mais bien les utiliser fait toute la différence.
 
 **Objectifs de la leçon**
 
@@ -67,11 +67,11 @@ Le lien est ce qui fait du web un *réseau*. L'élément `<a>` (ancre) porte un 
 Un chemin **relatif** part du fichier courant : `contact.html` désigne un fichier voisin, `../` remonte d'un dossier, `images/photo.jpg` descend dans un sous-dossier. Préférez-le pour les liens internes : le site reste fonctionnel s'il change de domaine.
 
 :::tip Un intitulé qui se suffit à lui-même
-Un lecteur d'écran peut lister tous les liens d'une page, hors contexte. « En savoir plus » répété dix fois est inutilisable. Écrivez « Lire l'article sur les tomates » plutôt que « cliquez ici ».
+Un lecteur d'écran peut lister tous les liens d'une page, hors contexte. « En savoir plus » répété dix fois est inutilisable. Écrivez « Lire l'article sur les tomates » plutôt que « cliquez ici ».
 :::
 
 :::warning target="_blank"
-Ouvrir un lien dans un nouvel onglet (`target="_blank"`) désoriente certaines personnes. Si vous le faites, prévenez-les dans l'intitulé, par exemple « (nouvel onglet) ».
+Ouvrir un lien dans un nouvel onglet (`target="_blank"`) désoriente certaines personnes. Si vous le faites, prévenez-les dans l'intitulé, par exemple « (nouvel onglet) ».
 :::
 
 ## Les images
@@ -82,14 +82,14 @@ Ouvrir un lien dans un nouvel onglet (`target="_blank"`) désoriente certaines p
 <img src="images/tomate.jpg" alt="Tomate cœur de bœuf coupée en deux sur une planche" width="400" height="300">
 ```
 
-Les attributs `width` et `height` réservent la place de l'image avant son chargement et évitent que le texte « saute » quand elle apparaît.
+Les attributs `width` et `height` réservent la place de l'image avant son chargement et évitent que le texte « saute » quand elle apparaît.
 
 Rédiger un bon `alt` :
 
 - une image **informative** reçoit une description courte de ce qu'elle apporte ;
 - une image **décorative** reçoit `alt=""` (vide, mais présent), pour être ignorée ;
 - une image qui est un lien décrit la **destination**, pas l'image ;
-- on n'écrit pas « image de… » : le lecteur d'écran l'annonce déjà.
+- on n'écrit pas « image de… » : le lecteur d'écran l'annonce déjà.
 
 Pour associer une légende, utilisez `<figure>` et `<figcaption>`. Ici l'image est dessinée en SVG intégré pour que l'exemple fonctionne sans fichier externe.
 
@@ -140,7 +140,7 @@ HTML propose trois sortes de listes. Chacune exprime une relation différente en
 title: Un article bien structuré
 language: html
 instructions: |-
-  Transformez le texte brut en HTML : un `h1` « Les bienfaits du vélo », un paragraphe d'introduction avec le mot « santé » en `strong`, un `h2` « Pourquoi pédaler ? » suivi d'une liste à puces de trois avantages, puis un lien vers `https://www.mozilla.org` intitulé « Découvrir Mozilla ».
+  Transformez le texte brut en HTML : un `h1` « Les bienfaits du vélo », un paragraphe d'introduction avec le mot « santé » en `strong`, un `h2` « Pourquoi pédaler ? » suivi d'une liste à puces de trois avantages, puis un lien vers `https://www.mozilla.org` intitulé « Découvrir Mozilla ».
 starter: |-
   Les bienfaits du vélo
   Le vélo est bon pour la santé.
@@ -160,7 +160,7 @@ solution: |-
   </ul>
   <p><a href="https://www.mozilla.org">Découvrir Mozilla</a></p>
 hints:
-  - Chaque ligne de texte devient un élément ; commencez par les titres.
+  - Chaque ligne de texte devient un élément ; commencez par les titres.
   - Les trois avantages sont des éléments `li` dans un `ul`.
   - Le lien est de la forme `<a href="…">intitulé</a>` ; placez-le dans un paragraphe.
 ```
@@ -182,25 +182,25 @@ settings:
   feedback: immediate
 questions:
   - type: single
-    prompt: Vous voulez mettre un titre en petits caractères sur votre page. Quelle est la bonne approche ?
+    prompt: Vous voulez mettre un titre en petits caractères sur votre page. Quelle est la bonne approche ?
     choices:
       - text: Utiliser un `<h6>` à la place d'un `<h2>`.
         feedback: On ne choisit pas le niveau d'un titre pour sa taille, car cela casse le plan de la page.
+      - text: Utiliser un paragraphe en gras.
       - text: Garder le bon niveau de titre et régler la taille en CSS.
         correct: true
-      - text: Utiliser un paragraphe en gras.
     explanation: Le niveau de titre exprime la hiérarchie du contenu. La taille relève du CSS.
     difficulty: facile
   - type: single
     prompt: Depuis `blog/articles/post.html`, quel `href` pointe vers `blog/index.html` ?
     choices:
-      - text: "`index.html`"
-        feedback: Ce chemin chercherait `blog/articles/index.html`.
       - text: "`../index.html`"
         correct: true
+      - text: "`index.html`"
+        feedback: Ce chemin chercherait `blog/articles/index.html`.
       - text: "`/blog/articles/index.html`"
       - text: "`articles/index.html`"
-    explanation: "`../` remonte d'un dossier : on passe de `blog/articles` à `blog`."
+    explanation: "`../` remonte d'un dossier : on passe de `blog/articles` à `blog`."
     difficulty: moyen
   - type: truefalse
     prompt: Une image purement décorative doit avoir `alt=""` (attribut présent mais vide).
@@ -208,7 +208,7 @@ questions:
     explanation: L'attribut vide indique aux lecteurs d'écran d'ignorer l'image. Omettre l'attribut `alt` est une erreur, car le lecteur annonce alors souvent le nom du fichier.
     difficulty: moyen
   - type: single
-    prompt: Quelle liste convient pour les étapes d'une recette ?
+    prompt: Quelle liste convient pour les étapes d'une recette ?
     choices:
       - text: "`<ul>`"
       - text: "`<ol>`"
@@ -217,7 +217,7 @@ questions:
     explanation: L'ordre des étapes compte, donc une liste ordonnée `<ol>`. Une `<ul>` convient quand l'ordre est indifférent.
     difficulty: facile
   - type: short
-    prompt: Quel attribut de `<a>` contient l'adresse de destination du lien ?
+    prompt: Quel attribut de `<a>` contient l'adresse de destination du lien ?
     answers:
       - href
       - "`href`"

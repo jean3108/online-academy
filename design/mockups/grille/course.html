@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variables et types de base — Python, les fondamentaux — Online Academy</title>
+<meta name="description" content="Leçon 2.3 du cours Python — les fondamentaux : variables, types de base et conversions.">
+<script>try{var t=localStorage.getItem('oa-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8.5 8.5 0 1020 14.5z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9"/><path d="M8 11V7a4 4 0 018 0v4"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11"/><path d="M5 15V4h11"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 17.5v.5"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4z"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2c1 4 6 6 6 12a6 6 0 01-12 0c0-3 2-4 3-6 1 1 1.5 2 2 2 1-2 1-5 1-8z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></symbol>
+</defs></svg>
+
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="index.html" aria-label="Online Academy — accueil"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" fill="none"/><path d="M1.5 22.5L22.5 1.5V22.5Z" fill="currentColor" stroke="none"/></svg><span>Online Academy</span></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="index.html#catalogue">Catalogue</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="index.html#ecoles">Écoles</a>
+      <a href="course.html" aria-current="page">Apprendre</a>
+      <a href="dashboard.html">Tableau de bord</a>
+    </nav>
+    <div class="bar__end">
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Basculer en mode sombre" title="Clair / sombre"><svg class="i sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="i moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <a class="user-chip" href="dashboard.html" aria-label="Camille Durand — mon compte"><span class="avatar" aria-hidden="true">CD</span><span class="name">Camille</span></a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><svg class="i " aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="reader">
+  <aside class="plan" aria-label="Plan du cours">
+    <div class="plan__in">
+      <details class="plan__head" open>
+        <summary>
+          <span><span class="label">Cours 01</span><span class="display plan__title" style="display:block">Python — les fondamentaux</span></span>
+          <svg class="i plan-toggle-ic" aria-hidden="true"><use href="#i-chev"/></svg>
+        </summary>
+        <div class="plan__sum-prog">
+          <div class="plan__prog"><span class="label label--ink">Progression</span><span class="label label--ink num">38 % · 16 / 42</span></div>
+          <div class="progress is-active" role="progressbar" aria-valuenow="38" aria-valuemin="0" aria-valuemax="100" aria-label="Progression dans le cours"><i style="width:38%"></i></div>
+        </div>
+      <div style="padding-top:24px"></div>
+      <details class="mod"><summary><span class="num label">01</span><span class="t">Premiers pas</span><svg class="i i--sm" aria-hidden="true"><use href="#i-chev"/></svg></summary><ul class="lessons"><li><a href="#"><svg class="i st done" aria-hidden="true"><use href="#i-check"/></svg><span>Installer Python<span class="sr-only"> (terminée)</span></span><span class="dur">6 min</span></a></li><li><a href="#"><svg class="i st done" aria-hidden="true"><use href="#i-check"/></svg><span>Votre premier programme<span class="sr-only"> (terminée)</span></span><span class="dur">8 min</span></a></li><li><a href="#"><svg class="i st done" aria-hidden="true"><use href="#i-check"/></svg><span>L’interpréteur et l’éditeur<span class="sr-only"> (terminée)</span></span><span class="dur">9 min</span></a></li></ul></details>
+      <details class="mod" open><summary><span class="num label">02</span><span class="t">Variables et types</span><svg class="i i--sm" aria-hidden="true"><use href="#i-chev"/></svg></summary><ul class="lessons"><li><a href="#"><svg class="i st done" aria-hidden="true"><use href="#i-check"/></svg><span>Les expressions<span class="sr-only"> (terminée)</span></span><span class="dur">10 min</span></a></li><li><a href="#"><svg class="i st done" aria-hidden="true"><use href="#i-check"/></svg><span>Les chaînes de caractères<span class="sr-only"> (terminée)</span></span><span class="dur">14 min</span></a></li><li><a href="#" aria-current="page"><span class="st" aria-hidden="true" style="border:1.5px solid currentColor;border-radius:9999px;width:14px;height:14px;margin:3px 1px"></span><span>Variables et types de base</span><span class="dur">12 min</span></a></li><li><a href="#"><span class="st" aria-hidden="true" style="border:1.5px solid currentColor;border-radius:9999px;width:14px;height:14px;margin:3px 1px"></span><span>Conversions et saisie</span><span class="dur">11 min</span></a></li><li><a href="#"><span class="st" aria-hidden="true" style="border:1.5px solid currentColor;border-radius:9999px;width:14px;height:14px;margin:3px 1px"></span><span>Exercice : calculatrice de TVA</span><span class="dur">20 min</span></a></li></ul></details>
+      <details class="mod"><summary><span class="num label">03</span><span class="t">Conditions et boucles</span><svg class="i i--sm" aria-hidden="true"><use href="#i-chev"/></svg></summary><ul class="lessons"><li><a href="#"><span class="st" aria-hidden="true" style="border:1.5px solid currentColor;border-radius:9999px;width:14px;height:14px;margin:3px 1px"></span><span>if, elif, else</span><span class="dur">12 min</span></a></li><li><a href="#"><span class="st" aria-hidden="true" style="border:1.5px solid currentColor;border-radius:9999px;width:14px;height:14px;margin:3px 1px"></span><span>La boucle while</span><span class="dur">10 min</span></a></li><li><a href="#"><span class="st" aria-hidden="true" style="border:1.5px solid currentColor;border-radius:9999px;width:14px;height:14px;margin:3px 1px"></span><span>La boucle for</span><span class="dur">13 min</span></a></li></ul></details>
+      <details class="mod"><summary><span class="num label">04</span><span class="t">Fonctions</span><svg class="i i--sm" aria-hidden="true"><use href="#i-chev"/></svg></summary><ul class="lessons"><li><a href="#"><svg class="i st lock" aria-hidden="true"><use href="#i-lock"/></svg><span>Définir une fonction</span><span class="dur">12 min</span></a></li><li><a href="#"><svg class="i st lock" aria-hidden="true"><use href="#i-lock"/></svg><span>Paramètres et retours</span><span class="dur">14 min</span></a></li></ul></details>
+      <details class="mod"><summary><span class="num label">05</span><span class="t">Listes et dictionnaires</span><svg class="i i--sm" aria-hidden="true"><use href="#i-chev"/></svg></summary><ul class="lessons"><li><a href="#"><svg class="i st lock" aria-hidden="true"><use href="#i-lock"/></svg><span>Les listes</span><span class="dur">15 min</span></a></li><li><a href="#"><svg class="i st lock" aria-hidden="true"><use href="#i-lock"/></svg><span>Les dictionnaires</span><span class="dur">15 min</span></a></li></ul></details>
+      </details>
+    </div>
+  </aside>
+
+  <main id="main" class="lesson">
+    <nav class="crumbs label" aria-label="Fil d’Ariane"><a href="index.html#catalogue">Catalogue</a><span aria-hidden="true">/</span><a href="#">Python — les fondamentaux</a><span aria-hidden="true">/</span><a href="#">02 Variables et types</a></nav>
+    <header class="lesson__head">
+      <p class="label label--ink" style="margin-bottom:20px">Leçon 2.3 · 12 min de lecture</p>
+      <h1 class="display h-xl">Variables et types de base</h1>
+      <div class="lesson__meta"><span class="tag"><svg class="i " aria-hidden="true"><use href="#i-eye"/></svg> Débutant</span><span class="tag tag--info">+30 XP</span><span class="label">Mis à jour le 3 décembre 2026 · Mme Haddad</span></div>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="Sections de la leçon">
+      <button class="tab" role="tab" id="t-lecon" aria-selected="true" aria-controls="p-lecon">Leçon</button>
+      <button class="tab" role="tab" id="t-q" aria-selected="false" tabindex="-1" aria-controls="p-q">Questions <span class="count">4</span></button>
+      <button class="tab" role="tab" id="t-faq" aria-selected="false" tabindex="-1" aria-controls="p-faq">FAQ</button>
+      <button class="tab" role="tab" id="t-n" aria-selected="false" tabindex="-1" aria-controls="p-n">Notes <span class="count">2</span></button>
+    </div>
+
+    <section class="panel" id="p-lecon" role="tabpanel" aria-labelledby="t-lecon" tabindex="0">
+      <div class="lesson__body">
+        <article class="prose">
+          <h2 id="s1"><span class="n">01</span>Une variable, c’est un nom</h2>
+          <p>Un programme manipule des valeurs : un prénom, un âge, une note. Pour ne pas les perdre, on leur donne un <strong>nom</strong>. Ce nom s’appelle une <em>variable</em>, et le signe <code>=</code> sert à lui associer une valeur.</p>
+          <div class="codeblock">
+            <div class="codeblock__bar"><span class="label label--ink">variables.py</span><span style="display:flex;gap:8px"><button class="btn btn--ghost btn--sm" type="button" data-copy="code1"><svg class="i i--sm" aria-hidden="true"><use href="#i-copy"/></svg><span>Copier</span></button><button class="btn btn--sm" type="button" data-run="out1"><svg class="i i--sm" aria-hidden="true"><use href="#i-play"/></svg><span>Exécuter</span></button></span></div>
+<pre class="code" id="code1" tabindex="0"><code><span class="ln" data-n="1"><span class="c"># Une variable associe un nom à une valeur</span></span><span class="ln" data-n="2">prenom = <span class="s">"Camille"</span></span><span class="ln" data-n="3">age = <span class="s">17</span></span><span class="ln" data-n="4">note = <span class="s">14.5</span></span><span class="ln" data-n="5"></span><span class="ln" data-n="6">message = <span class="k">f</span><span class="s">"{prenom} a {age} ans"</span></span><span class="ln" data-n="7"><span class="k">print</span>(message)</span><span class="ln" data-n="8"><span class="k">print</span>(<span class="k">type</span>(note))  <span class="c"># Quel type Python a-t-il choisi ?</span></span></code></pre>
+            <div class="out" id="out1"><span class="label">Sortie</span>Camille a 17 ans<br>&lt;class 'float'&gt;</div>
+          </div>
+          <p>Remarquez que nous n’avons jamais écrit « <code>note</code> est un nombre à virgule ». Python le déduit tout seul de la valeur : c’est le <strong>typage dynamique</strong>.</p>
+
+          <h2 id="s2"><span class="n">02</span>Les quatre types à connaître</h2>
+          <p>Pour commencer, quatre types suffisent. Vous les rencontrerez dans presque chaque programme.</p>
+          <div class="table-wrap"><table><thead><tr><th scope="col">Type</th><th scope="col">Sert à</th><th scope="col">Exemple</th></tr></thead><tbody>
+            <tr><td>int</td><td>Nombres entiers</td><td><code>42</code></td></tr>
+            <tr><td>float</td><td>Nombres décimaux</td><td><code>3.14</code></td></tr>
+            <tr><td>str</td><td>Texte</td><td><code>"bonjour"</code></td></tr>
+            <tr><td>bool</td><td>Vrai ou faux</td><td><code>True</code></td></tr>
+          </tbody></table></div>
+          <aside class="callout" aria-label="Astuce"><span class="label"><svg class="i i--sm" aria-hidden="true"><use href="#i-bulb"/></svg> Astuce</span><p>En cas de doute, demandez à Python : <code>type(ma_variable)</code> affiche le type exact. C’est le réflexe le plus utile pour comprendre une erreur.</p></aside>
+
+          <h2 id="s3"><span class="n">03</span>Bien nommer ses variables</h2>
+          <ul class="bul">
+            <li>Utilisez des minuscules et des <code>underscores</code> : <code>prix_ttc</code>, pas <code>PrixTTC</code>.</li>
+            <li>Un nom décrit son contenu : <code>age_utilisateur</code> vaut mieux que <code>x</code>.</li>
+            <li>Un nom ne commence jamais par un chiffre et ne contient pas d’espace.</li>
+          </ul>
+          <aside class="callout callout--danger" aria-label="Attention"><span class="label"><svg class="i i--sm" aria-hidden="true"><use href="#i-alert"/></svg> Attention</span><p>Le signe <code>=</code> n’est pas une égalité mathématique, c’est une <strong>affectation</strong>. Pour comparer deux valeurs, on écrit <code>==</code>.</p></aside>
+
+          <form class="quiz" data-quiz data-correct="b" aria-labelledby="q1">
+            <div class="quiz__head"><span class="label label--ink">Vérifiez-vous · Question 1 / 3</span><span class="tag" data-status>Non répondu</span></div>
+            <div class="quiz__body">
+              <fieldset style="border:0;padding:0;margin:0;min-width:0">
+                <legend class="q" id="q1">Quel est le type de <code>x</code> après <code>x = 3 / 2</code> ?</legend>
+                <div class="opts">
+                  <label class="opt"><span class="key">A</span><input type="radio" name="q1" value="a"><span class="radio"></span><span><code>int</code></span><span class="res"><svg class="i i--sm" aria-hidden="true"><use href="#i-x"/></svg><span class="sr-only">Incorrect</span></span></label>
+                  <label class="opt"><span class="key">B</span><input type="radio" name="q1" value="b"><span class="radio"></span><span><code>float</code></span><span class="res"><svg class="i i--sm" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">Correct</span></span></label>
+                  <label class="opt"><span class="key">C</span><input type="radio" name="q1" value="c"><span class="radio"></span><span><code>str</code></span><span class="res"><svg class="i i--sm" aria-hidden="true"><use href="#i-x"/></svg><span class="sr-only">Incorrect</span></span></label>
+                  <label class="opt"><span class="key">D</span><input type="radio" name="q1" value="d"><span class="radio"></span><span><code>bool</code></span><span class="res"><svg class="i i--sm" aria-hidden="true"><use href="#i-x"/></svg><span class="sr-only">Incorrect</span></span></label>
+                </div>
+              </fieldset>
+              <div class="feedback feedback--ok" role="status"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg><div><strong>Bonne réponse</strong><p>En Python 3, l’opérateur <code>/</code> renvoie toujours un <code>float</code>, même si le résultat est « rond » : <code>4 / 2</code> donne <code>2.0</code>. Pour une division entière, utilisez <code>//</code>.</p></div></div>
+              <div class="feedback feedback--ko" role="status"><svg class="i " aria-hidden="true"><use href="#i-x"/></svg><div><strong>Pas tout à fait</strong><p>L’opérateur <code>/</code> renvoie toujours un <code>float</code> en Python 3. Pour obtenir un entier, il faut utiliser la division entière <code>//</code>. Relisez la section 02 puis réessayez.</p></div></div>
+              <div class="quiz__foot"><button class="btn" type="submit" data-check disabled>Vérifier ma réponse</button><button class="btn btn--ghost" type="button" data-reset hidden>Réessayer</button><span class="label">+10 XP si réussi</span></div>
+            </div>
+          </form>
+
+          <nav class="pager" aria-label="Navigation entre les leçons">
+            <a href="#" rel="prev"><span class="label">← Précédente</span><span class="go">Les chaînes de caractères</span></a>
+            <a href="#" rel="next"><span class="label">Suivante →</span><span class="go">Conversions et saisie <svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+          </nav>
+        </article>
+        <nav class="toc" aria-label="Dans cette leçon"><p class="label label--ink">Dans cette leçon</p><ol><li><a href="#s1" class="is-on">01 Une variable, c’est un nom</a></li><li><a href="#s2">02 Les quatre types</a></li><li><a href="#s3">03 Bien nommer</a></li><li><a href="#q1">Quiz · 3 questions</a></li></ol></nav>
+      </div>
+    </section>
+
+    <section class="panel" id="p-q" role="tabpanel" aria-labelledby="t-q" tabindex="0" hidden>
+      <div class="qa-grid">
+        <div>
+          <h2 class="display h-md" style="margin-bottom:20px">Poser une question</h2>
+          <form data-demo>
+            <div class="seg" role="radiogroup" aria-label="Visibilité de la question"><label><input type="radio" name="vis" value="pub" checked><span><svg class="i i--sm" aria-hidden="true"><use href="#i-eye"/></svg> Publique</span></label><label><input type="radio" name="vis" value="priv"><span><svg class="i i--sm" aria-hidden="true"><use href="#i-lock"/></svg> Privée</span></label></div>
+            <label class="field"><span>Titre</span><input class="input" type="text" placeholder="Ex. : pourquoi input() renvoie du texte ?"></label>
+            <label class="field"><span>Votre question</span><textarea class="textarea" placeholder="Décrivez ce que vous avez essayé et ce que vous obtenez."></textarea></label>
+            <p style="margin-top:12px;font-size:14px" class="muted">Publique : visible par toute la classe. Privée : visible uniquement par l’enseignant.</p>
+            <p style="margin-top:20px"><button class="btn" type="submit">Envoyer la question</button></p>
+            <p data-msg hidden class="tag tag--ok" style="margin-top:12px"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg> Question envoyée</p>
+          </form>
+          <div class="thread" role="list" aria-label="Questions de la leçon">
+            <article class="post" role="listitem"><span class="avatar" aria-hidden="true">LM</span><div>
+              <div class="post__head"><strong>Lucas M.</strong><span class="tag"><svg class="i " aria-hidden="true"><use href="#i-eye"/></svg> Publique</span><span class="label">il y a 2 h</span></div>
+              <h3 class="display">Pourquoi <span class="mono" style="font-size:.85em">input()</span> renvoie-t-il toujours du texte ?</h3>
+              <p>J’essaie d’additionner deux nombres saisis au clavier mais j’obtiens « 35 » au lieu de 8.</p>
+              <div class="reply"><span class="label label--ink">Réponse · Mme Haddad, enseignante <span class="tag tag--ok" style="margin-left:6px">Résolue</span></span><p>Le clavier ne transmet que des caractères. Convertissez : <code>int(input())</code>. On y revient dans la leçon suivante.</p></div>
+              <div class="post__actions"><a class="link" href="#">Utile (12)</a><a class="link" href="#">Répondre</a></div>
+            </div></article>
+            <article class="post" role="listitem"><span class="avatar avatar--outline" aria-hidden="true">NB</span><div>
+              <div class="post__head"><strong>Nadia B.</strong><span class="tag tag--warn"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg> Privée</span><span class="label">hier</span></div>
+              <h3 class="display">Mon exercice ne passe pas le test 2</h3>
+              <p>Je pense que mon code est juste, pouvez-vous le relire ?</p>
+              <div class="post__actions"><span class="tag tag--info">En attente de l’enseignant</span></div>
+            </div></article>
+            <article class="post" role="listitem"><span class="avatar avatar--outline" aria-hidden="true">TR</span><div>
+              <div class="post__head"><strong>Thomas R.</strong><span class="tag"><svg class="i " aria-hidden="true"><use href="#i-eye"/></svg> Publique</span><span class="label">12 déc.</span></div>
+              <h3 class="display">Différence entre <span class="mono" style="font-size:.85em">==</span> et <span class="mono" style="font-size:.85em">=</span> ?</h3>
+              <p>Je mélange souvent les deux, un moyen mnémotechnique ?</p>
+              <div class="post__actions"><a class="link" href="#">Voir les 3 réponses</a></div>
+            </div></article>
+          </div>
+        </div>
+        <aside><div class="side-note"><p class="label label--ink" style="margin-bottom:6px">Avant de poser</p><ul><li><svg class="i i--sm" aria-hidden="true"><use href="#i-check"/></svg><span>Relisez l’énoncé et le message d’erreur.</span></li><li><svg class="i i--sm" aria-hidden="true"><use href="#i-check"/></svg><span>Collez votre code, pas une capture.</span></li><li><svg class="i i--sm" aria-hidden="true"><use href="#i-check"/></svg><span>Cherchez dans la FAQ du cours.</span></li></ul></div></aside>
+      </div>
+    </section>
+
+    <section class="panel" id="p-faq" role="tabpanel" aria-labelledby="t-faq" tabindex="0" hidden>
+      <div class="faq">
+        <details open><summary><span class="label">01</span><span>Faut-il déclarer le type d’une variable ?</span><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="ans">Non. Python est à typage dynamique : le type est déduit de la valeur. Vous pouvez même réaffecter la variable avec une valeur d’un autre type, même si ce n’est pas toujours une bonne idée.</div></details>
+        <details><summary><span class="label">02</span><span>Majuscules et minuscules : cela change-t-il quelque chose ?</span><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="ans">Oui. <code>age</code> et <code>Age</code> sont deux variables différentes. Par convention, on écrit les noms en minuscules avec des underscores.</div></details>
+        <details><summary><span class="label">03</span><span>Peut-on utiliser des accents dans un nom de variable ?</span><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="ans">Python l’accepte, mais évitez-le : vos collègues et vos outils ne sont pas tous prêts à les lire.</div></details>
+        <details><summary><span class="label">04</span><span>Comment supprimer une variable ?</span><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="ans">Avec <code>del ma_variable</code>. En pratique, on le fait rarement : la variable disparaît d’elle-même à la fin de son bloc.</div></details>
+      </div>
+    </section>
+
+    <section class="panel" id="p-n" role="tabpanel" aria-labelledby="t-n" tabindex="0" hidden>
+      <div class="notes">
+        <form data-demo>
+          <h2 class="display h-md" style="margin-bottom:8px">Ma note sur cette leçon</h2>
+          <p class="muted" style="font-size:15px">Visible par vous seul·e. Enregistrée automatiquement.</p>
+          <label class="field"><span>Note</span><textarea class="textarea" style="min-height:180px" placeholder="Ce que je retiens…">Penser à toujours vérifier le type avec type() avant de comparer.</textarea></label>
+          <p style="margin-top:16px"><button class="btn" type="submit">Enregistrer</button></p>
+          <p data-msg hidden class="tag tag--ok" style="margin-top:12px"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg> Note enregistrée</p>
+        </form>
+        <div>
+          <h2 class="display h-md" style="margin-bottom:8px">Mes notes du cours</h2>
+          <div class="note"><p class="label">Leçon 2.2 · 28 nov.</p><blockquote>Les f-strings s’écrivent avec un f devant les guillemets.</blockquote><a class="link" href="#">Modifier</a></div>
+          <div class="note"><p class="label">Leçon 1.3 · 21 nov.</p><blockquote>Utiliser un éditeur avec coloration pour repérer les fautes de frappe.</blockquote><a class="link" href="#">Modifier</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="container grid">
+    <div class="foot__brand">
+      <a class="brand" href="index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" fill="none"/><path d="M1.5 22.5L22.5 1.5V22.5Z" fill="currentColor" stroke="none"/></svg><span>Online Academy</span></a>
+      <p class="foot__big">Apprendre l’informatique, calmement.</p>
+    </div>
+    <nav class="foot__col" aria-labelledby="f1"><h2 id="f1">Apprendre</h2><ul><li><a href="index.html#catalogue">Catalogue</a></li><li><a href="index.html#parcours">Parcours</a></li><li><a href="course.html">Lecteur de leçon</a></li><li><a href="dashboard.html">Tableau de bord</a></li></ul></nav>
+    <nav class="foot__col" aria-labelledby="f2"><h2 id="f2">Écoles</h2><ul><li><a href="index.html#ecoles">Partenaires</a></li><li><a href="#">Créer mon espace</a></li><li><a href="#">Personnaliser la marque</a></li><li><a href="#">Espace enseignant</a></li></ul></nav>
+    <nav class="foot__col" aria-labelledby="f3"><h2 id="f3">Aide</h2><ul><li><a href="#">FAQ</a></li><li><a href="#">Contact</a></li><li><a href="#">Accessibilité</a></li><li><a href="#">Statut</a></li></ul></nav>
+    <div class="foot__bottom"><span>© 2026 Online Academy. Tous droits réservés.</span><span><a class="link" href="#">Mentions légales</a> · <a class="link" href="#">Confidentialité</a> · <a class="link" href="#">Conditions</a></span></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

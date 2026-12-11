@@ -18,8 +18,8 @@ Vous êtes chargé de créer la page d'accueil de **l'Atelier Lumière**, un pet
 La page contient :
 
 1. un **en-tête** avec le nom de l'atelier et une navigation de trois liens ;
-2. une section **« Nos ateliers »** : trois cartes (titre, description, durée) ;
-3. une section **« Nous contacter »** : un formulaire (nom, e-mail, message) avec validation native ;
+2. une section **« Nos ateliers »** : trois cartes (titre, description, durée) ;
+3. une section **« Nous contacter »** : un formulaire (nom, e-mail, message) avec validation native ;
 4. un **pied de page** avec les mentions ;
 5. un rendu **adaptatif** : une colonne sur mobile, trois colonnes à partir de `48rem` ;
 6. des **variables CSS** pour couleurs et espaces, un contraste AA, un focus visible, un lien d'évitement.
@@ -36,7 +36,7 @@ Commencez par le contenu seul, sans style. Une bonne structure se lit même sans
 title: Étape 1 — Le squelette sémantique
 language: html
 instructions: |-
-  Écrivez la structure de la page avec : un lien d'évitement vers `#contenu`, un `header` contenant un `h1` et un `nav` (avec `aria-label="Navigation principale"`) de trois liens, un `main` d'identifiant `contenu` avec deux `section` titrées en `h2`, et un `footer`. La section « Nos ateliers » contient trois `article` (un `h3` et un `p` chacun).
+  Écrivez la structure de la page avec : un lien d'évitement vers `#contenu`, un `header` contenant un `h1` et un `nav` (avec `aria-label="Navigation principale"`) de trois liens, un `main` d'identifiant `contenu` avec deux `section` titrées en `h2`, et un `footer`. La section « Nos ateliers » contient trois `article` (un `h3` et un `p` chacun).
 starter: |-
   <!-- À compléter : lien d'évitement, header, nav, main, sections, footer -->
 solution: |-
@@ -90,8 +90,8 @@ solution: |-
     <p>© 2026 Atelier Lumière. Tous droits réservés.</p>
   </footer>
 hints:
-  - L'ordre des éléments du document suit l'ordre de lecture ; le lien d'évitement est le premier.
-  - Le formulaire va dans la section « Nous contacter » ; chaque champ a un `label` relié.
+  - L'ordre des éléments du document suit l'ordre de lecture ; le lien d'évitement est le premier.
+  - Le formulaire va dans la section « Nous contacter » ; chaque champ a un `label` relié.
   - Le `main` porte l'`id` ciblé par le lien d'évitement.
 ```
 
@@ -171,7 +171,7 @@ Une colonne par défaut, trois colonnes à partir de `48rem`. Les cartes reçoiv
 title: Étape 3 — La grille de cartes mobile first
 language: html
 instructions: |-
-  Complétez le CSS : `.cartes` est une grille d'une colonne avec `var(--espace)` d'espacement ; à partir de `48rem`, trois colonnes égales. Chaque `.carte` a un fond `var(--surface)`, une bordure `1px solid var(--bordure)`, un rayon `var(--rayon)` et un padding `var(--espace)`.
+  Complétez le CSS : `.cartes` est une grille d'une colonne avec `var(--espace)` d'espacement ; à partir de `48rem`, trois colonnes égales. Chaque `.carte` a un fond `var(--surface)`, une bordure `1px solid var(--bordure)`, un rayon `var(--rayon)` et un padding `var(--espace)`.
 starter: |-
   <section class="cartes">
     <article class="carte"><h3>Initiation</h3><p>3 h</p></article>
@@ -206,13 +206,13 @@ solution: |-
     }
   </style>
 hints:
-  - "`display: grid` suffit pour une colonne ; les trois colonnes arrivent dans la media query."
+  - "`display: grid` suffit pour une colonne ; les trois colonnes arrivent dans la media query."
   - La media query s'écrit avec `min-width` pour rester mobile first.
 ```
 
 ## Étape 4 : le formulaire stylé
 
-Un formulaire accessible reste lisible : étiquettes au-dessus des champs, champs de pleine largeur, bouton clair, focus visible.
+Un formulaire accessible reste lisible : étiquettes au-dessus des champs, champs de pleine largeur, bouton clair, focus visible. La bordure d'un champ est un élément d'interface : elle exige un contraste d'au moins 3 : 1 avec le fond, d'où une variable `--champ` plus sombre (`#767676`) que la bordure décorative des cartes.
 
 ```fill
 title: Styler le formulaire
@@ -225,7 +225,7 @@ text: |-
   .formulaire textarea {
     width: {{100%}};
     padding: .6rem .75rem;
-    border: 1px solid var(--bordure);
+    border: 1px solid var(--champ);
     border-radius: var(--rayon);
     font: inherit;
   }
@@ -247,7 +247,7 @@ Voici une version complète de référence. Comparez-la à la vôtre : l'object
   <style>
     :root {
       --fond: #fffdf8; --texte: #1f2933; --primaire: #8a4b08; --primaire-fonce: #6a3906;
-      --surface: #ffffff; --bordure: #d9cbb5; --espace: 1rem; --rayon: .5rem;
+      --surface: #ffffff; --bordure: #d9cbb5; --champ: #767676; --espace: 1rem; --rayon: .5rem;
     }
     *, *::before, *::after { box-sizing: border-box; }
     body { margin: 0; background: var(--fond); color: var(--texte); font-family: system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.6; }
@@ -268,12 +268,12 @@ Voici une version complète de référence. Comparez-la à la vôtre : l'object
     .formulaire { max-width: 36rem; }
     .formulaire p { margin: 0 0 var(--espace); }
     .formulaire label { display: block; font-weight: 600; margin-bottom: .25rem; }
-    .formulaire input, .formulaire textarea { width: 100%; padding: .6rem .75rem; border: 1px solid #8a8a8a; border-radius: var(--rayon); font: inherit; }
+    .formulaire input, .formulaire textarea { width: 100%; padding: .6rem .75rem; border: 1px solid var(--champ); border-radius: var(--rayon); font: inherit; }
     .formulaire button { background: var(--primaire); color: #fff; border: 0; padding: .7rem 1.4rem; border-radius: var(--rayon); font: inherit; cursor: pointer; transition: background-color .2s ease; }
     .formulaire button:hover { background: var(--primaire-fonce); }
     .pied { border-top: 1px solid var(--bordure); text-align: center; padding: var(--espace); }
     @media (min-width: 48rem) { .cartes { grid-template-columns: repeat(3, 1fr); } }
-    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+    @media (prefers-reduced-motion: reduce) { .carte, .formulaire button { transition: none; } }
   </style>
 </head>
 <body>
@@ -322,13 +322,13 @@ Avant de considérer le projet terminé, passez en revue chaque point.
 - [ ] Tab permet de tout atteindre et le focus est toujours visible.
 - [ ] Le texte respecte un contraste d'au moins 4,5 : 1.
 - [ ] À 360 px de large, aucun défilement horizontal ; à 48 rem, trois colonnes.
-- [ ] Aucune couleur n'est répétée en dur : tout passe par des variables.
+- [ ] Les couleurs de la charte (fond, texte, primaire, bordure) viennent de variables, pas de valeurs répétées dans les règles.
 
 ```accordion
 items:
   - title: Pour aller plus loin
     md: |-
-      Ajoutez une image dans chaque carte avec `srcset` et un `alt` descriptif. Ajoutez un thème sombre avec `prefers-color-scheme: dark` en redéfinissant seulement les variables. Enfin, testez la page avec le lecteur d'écran de votre système pendant dix minutes : c'est l'expérience la plus instructive.
+      Ajoutez une image dans chaque carte avec `srcset` et un `alt` descriptif. Ajoutez un thème sombre avec `prefers-color-scheme: dark` en redéfinissant seulement les variables. Enfin, testez la page avec le lecteur d'écran de votre système pendant dix minutes : c'est l'expérience la plus instructive.
   - title: Les erreurs les plus courantes
     md: |-
       Un `label` sans `for` correspondant à un `id`. Une grille qui ne se met pas en trois colonnes parce que la media query utilise `max-width`. Un lien d'évitement invisible même au focus, parce que la règle `:focus` manque.

@@ -1,6 +1,6 @@
 ---
 title: Quiz du module 3 — Maîtriser la mise en page
-summary: "Flux, positionnement, Flexbox et Grid : vérifiez que vous savez choisir le bon outil."
+summary: "Flux, positionnement, Flexbox et Grid : vérifiez que vous savez choisir le bon outil."
 duration: 15
 kind: quiz
 ---
@@ -16,23 +16,23 @@ settings:
   feedback: end
 questions:
   - type: single
-    prompt: Quel élément est de type bloc par défaut ?
+    prompt: Quel élément est de type bloc par défaut ?
     choices:
-      - text: "`<span>`"
       - text: "`<div>`"
         correct: true
+      - text: "`<span>`"
       - text: "`<a>`"
     explanation: "`div` occupe toute la largeur disponible. `span` et `a` sont en ligne."
     difficulty: facile
   - type: single
-    prompt: Quelle valeur de `position` retire un élément du flux et le repère par rapport à la fenêtre ?
+    prompt: Quelle valeur de `position` retire un élément du flux et le repère par rapport à la fenêtre ?
     choices:
       - text: "`relative`"
       - text: "`absolute`"
         feedback: "`absolute` se repère par rapport à l'ancêtre positionné le plus proche, pas forcément la fenêtre."
+      - text: "`sticky`"
       - text: "`fixed`"
         correct: true
-      - text: "`sticky`"
     explanation: "`fixed` se repère par rapport à la fenêtre et ne bouge pas au défilement."
     difficulty: moyen
   - type: truefalse
@@ -41,7 +41,7 @@ questions:
     explanation: "`display: none` retire l'élément du flux. C'est `visibility: hidden` qui conserve la place."
     difficulty: moyen
   - type: single
-    prompt: "Dans un conteneur `display: flex` en `flex-direction: row`, quelle propriété centre les éléments verticalement ?"
+    prompt: "Dans un conteneur `display: flex` en `flex-direction: row`, quelle propriété centre les éléments verticalement ?"
     choices:
       - text: "`justify-content: center`"
       - text: "`align-items: center`"
@@ -50,16 +50,16 @@ questions:
     explanation: En ligne, l'axe transversal est vertical, et `align-items` agit dessus.
     difficulty: moyen
   - type: single
-    prompt: Dans un conteneur flex, comment faire occuper à `main` tout l'espace restant à côté d'un menu fixe ?
+    prompt: Dans un conteneur flex, comment faire occuper à `main` tout l'espace restant à côté d'un menu fixe ?
     choices:
+      - text: "`position: absolute` sur `main`"
+      - text: "`display: block` sur `main`"
       - text: "`flex: 1` sur `main`"
         correct: true
-      - text: "`display: block` sur `main`"
-      - text: "`position: absolute` sur `main`"
     explanation: "`flex: 1` donne au contenu une part de l'espace libre."
     difficulty: moyen
   - type: numeric
-    prompt: "Une grille a `grid-template-columns: repeat(4, 1fr)`. Combien de colonnes compte-t-elle ?"
+    prompt: "Une grille a `grid-template-columns: repeat(4, 1fr)`. Combien de colonnes compte-t-elle ?"
     answer: 4
     tolerance: 0
     explanation: "`repeat(4, 1fr)` équivaut à `1fr 1fr 1fr 1fr`."
@@ -87,7 +87,7 @@ questions:
     explanation: On crée d'abord la structure HTML, puis on active la grille, on décrit les colonnes et on règle les espaces.
     difficulty: facile
   - type: single
-    prompt: "Un enfant en `position: absolute` doit se placer dans le coin de sa carte. Que faut-il ajouter à la carte ?"
+    prompt: "Un enfant en `position: absolute` doit se placer dans le coin de sa carte. Que faut-il ajouter à la carte ?"
     choices:
       - text: "`position: relative`"
         correct: true

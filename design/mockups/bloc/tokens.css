@@ -1,0 +1,99 @@
+/* Bloc — néo-brutalisme doux : tokens (contrat + extensions décoratives) */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap");
+
+:root {
+  color-scheme: light;
+  --bg: #FFF6E5;
+  --bg-subtle: #FBE9C9;
+  --surface: #FFFFFF;
+  --surface-2: #FFFBF2;
+  --border: #E6D9BE;
+  --border-strong: #15130F;
+  --text: #15130F;
+  --text-muted: #5A5347;
+  --text-subtle: #675F52;
+  --primary: #1B36D6;
+  --primary-hover: #1429AD;
+  --primary-fg: #FFFFFF;
+  --primary-soft: #DCE3FF;
+  --accent: #FFD23F;
+  --accent-fg: #15130F;
+  --accent-soft: #FFF1BF;
+  --success: #12704A;
+  --success-soft: #D5F2E1;
+  --warning: #8A5A00;
+  --warning-soft: #FFEDB8;
+  --danger: #B8241A;
+  --danger-soft: #FFDAD3;
+  --info: #1B36D6;
+  --info-soft: #DCE3FF;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --radius-full: 999px;
+  --shadow-sm: 2px 2px 0 var(--border-strong);
+  --shadow: 4px 4px 0 var(--border-strong);
+  --shadow-lg: 8px 8px 0 var(--border-strong);
+  --font-display: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Space Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  --ring: #1B36D6;
+
+  /* Extensions décoratives (aplats cernés d'encre, identiques dans les deux modes) */
+  --deco-lilac: #C4A1FF;
+  --deco-mint: #A8EFC9;
+  --deco-coral: #FFB8A3;
+  --deco-sky: #9DD6FF;
+  --deco-ink: #15130F;     /* encre fixe : texte sur aplats décoratifs */
+  --deco-paper: #FFF6E5;   /* crème fixe : texte sur fond encre */
+  --grid-line: rgba(21, 19, 15, 0.07);
+  --dot: rgba(21, 19, 15, 0.22);
+  --overlay: rgba(21, 19, 15, 0.55);
+  --deco-dot: rgba(21, 19, 15, 0.28); /* trame sur aplats pastel (fixe) */
+
+  /* Code (sombre dans les deux modes) */
+  --code-bg: #15130F;
+  --code-fg: #FBF3E4;
+  --code-bar: #2B2720;
+  --code-keyword: #FFD23F;
+  --code-string: #A8EFC9;
+  --code-function: #9DD6FF;
+  --code-number: #FFB8A3;
+  --code-comment: #A39A88;
+  --code-border: #15130F;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #16140F;
+  --bg-subtle: #0F0D0A;
+  --surface: #211E18;
+  --surface-2: #2B2720;
+  --border: #3A352B;
+  --border-strong: #E6DCC8;
+  --text: #FBF3E4;
+  --text-muted: #B9AF9C;
+  --text-subtle: #9C9381;
+  --primary: #8FA2FF;
+  --primary-hover: #A6B5FF;
+  --primary-fg: #0B1030;
+  --primary-soft: #1F2650;
+  --accent: #FFD23F;
+  --accent-fg: #15130F;
+  --accent-soft: #3A3010;
+  --success: #6FD9A4;
+  --success-soft: #14301F;
+  --warning: #F2C14E;
+  --warning-soft: #3A3010;
+  --danger: #FF8B7B;
+  --danger-soft: #3D1814;
+  --info: #8FA2FF;
+  --info-soft: #1F2650;
+  --ring: #8FA2FF;
+  --grid-line: rgba(230, 220, 200, 0.06);
+  --dot: rgba(230, 220, 200, 0.2);
+  --overlay: rgba(0, 0, 0, 0.7);
+  --code-bg: #0F0D0A;
+  --code-bar: #211E18;
+  --code-border: #E6DCC8;
+}
