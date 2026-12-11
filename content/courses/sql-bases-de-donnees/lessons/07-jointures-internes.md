@@ -937,7 +937,7 @@ questions:
       JOIN auteurs;
       ```
     choices:
-      - text: Il manque la condition `ON a.id = l.auteur_id` (ici : `ON auteurs.id = livres.auteur_id`)
+      - text: "Il manque la condition `ON auteurs.id = livres.auteur_id`"
         correct: true
       - text: "`JOIN` doit être écrit en minuscules"
       - text: Il faut remplacer `JOIN` par `FROM`

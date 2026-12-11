@@ -332,7 +332,7 @@ code: |-
   WHERE id NOT IN (SELECT auteur_id FROM livres WHERE auteur_id IS NOT NULL);
 ```
 
-*Lisez le résultat de la dernière requête* : seule la dernière instruction affiche son résultat dans le bac à sable.
+Le bac à sable affiche un résultat par requête : le premier est vide, le second contient Marguerite Duras.
 
 ## EXISTS et les sous-requêtes corrélées
 

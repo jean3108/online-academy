@@ -1,0 +1,165 @@
+Baccalauréat général
+
+Numérique et sciences informatiques (NSI)
+Ce document rassemble sous forme consolidée les dispositions en vigueur à compter de la
+session 2024 concernant la définition de l’épreuve terminale de l’enseignement de
+spécialité « numérique et sciences informatiques » du baccalauréat général.
+
+Textes de référence
+
+      Note de service n° 2020-030 du 11-2-2020 (NOR : MENE2001797N) relative à l’épreuve
+       de l’enseignement de spécialité « numérique et sciences informatiques » (NSI) de la
+       classe de terminale de la voie générale à compter de la session 2021 de l’examen du
+       baccalauréat
+      Note de service modificative du 12-7-2021 (NOR : MENE2121274N) relative à
+       l’adaptation du périmètre d’évaluation de l’enseignement de spécialité numérique et
+       sciences informatiques de la classe de terminale à compter de la session 2022
+       Les dispositions de cette note de service ont été abrogées.
+      Note de service modificative du 27-9-2022 (NOR : MENE2226770N) relative aux
+       modifications de certaines modalités de passation des épreuves terminales
+       d’enseignements de spécialité
+      Note de service modificative du 6-12-2022 (NOR : MENE2230418N) relative à la
+       modification de la partie pratique de l’épreuve de l’enseignement de spécialité
+       numérique et sciences informatiques à compter de la session 2023
+      Note de service modificative du 26-9-2023 (NOR : MENE2317750N) relative à la
+       modification de certaines modalités de passation des épreuves terminales
+       d’enseignements de spécialité
+      Note de service modificative du 26-9-2023 (NOR : MENE23232020N) relative au
+       programme d’examen des épreuves terminales d’enseignements de spécialité des
+       voies générale et technologique
+
+
+
+
+Note de service relative aux modalités d'évaluation des candidats
+Version consolidée – août 2024                                                           1
+Objectifs
+
+L’épreuve porte sur le programme de l’enseignement de spécialité de la classe de terminale
+en vigueur. Les notions du programme de la classe de première en vigueur non
+approfondies en classe de terminale, doivent être connues et mobilisables. Elles ne peuvent
+cependant pas constituer un ressort essentiel du sujet.
+
+Nature de l’épreuve
+
+L’épreuve terminale obligatoire de spécialité est composée de deux parties : une partie
+écrite et une partie pratique, chacune notée sur 20. La note de la partie écrite a un
+coefficient de 0,75 et celle de la partie pratique a un coefficient de 0,25. La note globale de
+l’épreuve est donnée sur 20 points.
+
+Partie écrite
+
+Durée : 3 heures 30
+
+Modalités
+
+Le sujet comporte trois exercices indépendants les uns des autres, qui permettent d’évaluer
+les connaissances et compétences des candidats.
+
+Partie pratique
+
+Durée : 1 heure
+
+Modalités
+
+La partie pratique consiste en la résolution de deux exercices sur ordinateur, chacun étant
+noté sur 10 points.
+
+Le candidat est évalué sur la base d’un dialogue avec un professeur-examinateur. Un
+examinateur évalue au maximum quatre élèves. L’examinateur ne peut pas évaluer un élève
+qu’il a eu en classe durant l’année en cours.
+
+L’évaluation de cette partie se déroule au cours du deuxième trimestre pendant la période
+de l’épreuve écrite de spécialité.
+
+Premier exercice
+
+Le premier exercice consiste à programmer un algorithme figurant explicitement au
+programme, ne présentant pas de difficulté particulière, dont on fournit une spécification. Il
+s’agit donc de restituer un algorithme rencontré et travaillé à plusieurs reprises en cours de
+formation. Le sujet peut proposer un jeu de test avec les réponses attendues pour
+permettre au candidat de vérifier son travail.
+
+
+Note de service relative aux modalités d'évaluation des candidats
+Version consolidée – août 2024                                                           2
+Deuxième exercice
+
+Pour le second exercice, un programme est fourni au candidat. Cet exercice ne demande
+pas l’écriture complète d’un programme, mais permet de valider des compétences de
+programmation suivant des modalités variées : le candidat doit, par exemple, compléter un
+programme « à trous » afin de répondre à une spécification donnée, ou encore compléter
+un programme pour le documenter, ou encore compléter un programme en ajoutant des
+assertions, etc.
+
+  Absence, dispense et aménagement de la partie pratique
+
+  Toute absence non justifiée d’un candidat scolaire le jour fixé pour l’évaluation de la
+  partie pratique entraîne l’attribution de la note zéro pour cette partie de l’épreuve.
+  Dans le cas d’une absence justifiée, une épreuve pour le candidat concerné, doit, dans
+  toute la mesure du possible, être organisée au sein de l’établissement et, en tout état
+  de cause, avant la fin de l’année scolaire. Dans l’hypothèse où le candidat ne peut se
+  voir finalement attribuer de note à l’épreuve pratique pour des raisons justifiées, il en
+  est déclaré dispensé.
+
+  Les candidats scolaires en situation de handicap peuvent être dispensés par l’autorité
+  académique, à leur demande et sur proposition du médecin désigné par la
+  commission des droits et de l’autonomie des personnes handicapées, de l’épreuve
+  pratique lorsque leur trouble est incompatible avec les activités de manipulation mises
+  en œuvre pendant les séances de travaux pratiques. L’objectif est que le maximum de
+  candidats en situation de handicap puisse passer l’épreuve.
+
+  En fonction de l’avis médical, les adaptations peuvent porter sur le choix des types de
+  situations proposés au tirage au sort, sur l’aménagement du poste de travail, sur la
+  majoration du temps imparti, sur l’aide d’un secrétaire, sur la présentation voire
+  l’adaptation de cette situation. Dans ce dernier cas, la situation retenue et adaptée
+  doit permettre une évaluation authentique des compétences visées.
+
+  Les candidats individuels et les candidats des établissements d’enseignement privés
+  hors contrat sont dispensés de cette épreuve pratique. Pour ces catégories de
+  candidats régulièrement dispensés, la note de l’épreuve de spécialité numérique et
+  sciences informatiques est constituée de la note obtenue à la partie écrite de l’épreuve
+  rapportée à 20 points.
+
+  Les candidats inscrits au Centre national d’enseignement à distance ne sont pas
+  dispensés de l’épreuve pratique.
+
+Épreuve de remplacement
+
+Il n’y a pas d’épreuve de remplacement pour la partie pratique : en cas d’absence justifiée,
+la note éventuellement obtenue au cours de l’année scolaire concernant l’évaluation des
+compétences expérimentales est reportée et prise en compte.
+
+
+
+Note de service relative aux modalités d'évaluation des candidats
+Version consolidée – août 2024                                                          3
+Épreuve orale de contrôle
+
+Durée : 20 minutes
+
+Temps de préparation : 20 minutes
+
+Le programme sur lequel peut porter l’épreuve orale de contrôle est identique au
+programme de l’épreuve écrite.
+
+L’épreuve consiste en une interrogation du candidat visant à apprécier sa maîtrise des
+attendus du programme.
+
+Pour préparer l’entretien, l’examinateur propose au moins deux questions au candidat,
+portant sur des parties différentes du programme. Le candidat dispose d’un temps de
+préparation de 20 minutes et peut, au cours de l’entretien, s’appuyer sur les notes prises
+pendant la préparation.
+
+L’examinateur veillera à faciliter l’expression du candidat et à lui permettre de mettre en
+avant ses connaissances et compétences.
+
+Les conditions matérielles (en particulier la présence d’un tableau, d’un ordinateur) et les
+énoncés des questions posées seront adaptés aux modalités orales de cette épreuve.
+
+
+
+
+Note de service relative aux modalités d'évaluation des candidats
+Version consolidée – août 2024                                                           4
+

@@ -659,7 +659,7 @@ questions:
   - type: truefalse
     prompt: "`AVG(annee)` calcule la moyenne en comptant les `NULL` comme des zéros."
     answer: false
-    explanation: Les agrégats ignorent les `NULL` : la moyenne ne porte que sur les années connues. Les remplacer par 0 avec `COALESCE` fausserait fortement le résultat.
+    explanation: "Les agrégats ignorent les `NULL` : la moyenne ne porte que sur les années connues. Les remplacer par 0 avec `COALESCE` fausserait fortement le résultat."
     difficulty: moyen
   - type: numeric
     prompt: |-
