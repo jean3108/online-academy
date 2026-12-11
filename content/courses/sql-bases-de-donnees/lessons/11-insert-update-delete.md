@@ -850,6 +850,15 @@ questions:
     answer: false
     explanation: "`DELETE` vide la table de ses lignes mais conserve sa structure. C'est `DROP TABLE livres` qui supprime la table."
     difficulty: moyen
+  - type: single
+    prompt: "Le livre n°6 a un stock de 0. Que donne `UPDATE livres SET stock = stock - 1 WHERE id = 6;` avec la table telle que nous l'avons créée ?"
+    choices:
+      - text: Une erreur, car un stock ne peut pas être négatif
+      - text: Le stock reste à 0, car SQL refuse de descendre sous zéro
+      - text: "Le stock passe à -1 : rien dans la table n'interdit cette valeur"
+        correct: true
+    explanation: "SQL ne connaît pas le sens de la colonne : tant qu'aucune contrainte (par exemple `CHECK (stock >= 0)`, vue dans la leçon suivante) ne l'interdit, la valeur -1 est acceptée. C'est à la base de poser les garde-fous, pas seulement au programme."
+    difficulty: difficile
   - type: short
     prompt: "Quelle instruction préviendrait le plus sûrement d'un `DELETE` mal ciblé ? Écrivez le mot-clé de l'ordre à exécuter d'abord avec la même condition."
     answers:

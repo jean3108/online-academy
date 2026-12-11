@@ -527,8 +527,11 @@ setup: |-
     (9, 13, 2),
     (10, 11, 1), (10, 2, 1), (10, 9, 1);
 starter: |-
+  -- À compléter : NOT NULL, clés étrangères, CHECK, colonne commentaire et clé primaire composée
   CREATE TABLE avis (
-    -- à compléter
+    client_id INTEGER,
+    livre_id  INTEGER,
+    note      INTEGER
   );
 
   INSERT OR IGNORE INTO avis (client_id, livre_id, note)
