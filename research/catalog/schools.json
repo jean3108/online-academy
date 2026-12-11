@@ -1,0 +1,1179 @@
+{
+  "schools": [
+    {
+      "slug": "3w-academy",
+      "name": "3W Academy",
+      "shortName": "3W Academy",
+      "kind": "école privée d'informatique",
+      "sector": "privé",
+      "city": "Paris",
+      "website": "https://3wacademy.fr/",
+      "region": "france-remote",
+      "researchRef": "france-remote/3w-academy",
+      "programs": [
+        "tp-cda"
+      ]
+    },
+    {
+      "slug": "afpa-territoire-digital",
+      "name": "Afpa - Territoire Digital",
+      "shortName": "Afpa",
+      "kind": "organisme de formation continue (public)",
+      "sector": "public",
+      "city": "Montreuil (93), télétravail national",
+      "website": "https://www.afpa.fr/centre/territoire-digital",
+      "region": "france-remote",
+      "researchRef": "france-remote/afpa-territoire-digital",
+      "programs": [
+        "tp-dwwm",
+        "tp-cda",
+        "tp-tssr",
+        "tp-ais"
+      ]
+    },
+    {
+      "slug": "aivancity",
+      "name": "aivancity (Online MSc Applied AI & Data Science)",
+      "shortName": "aivancity",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Paris-Villejuif / Nice / en ligne",
+      "website": "https://www.aivancity.ai/",
+      "region": "france-remote",
+      "researchRef": "france-remote/aivancity",
+      "programs": [
+        "data-engineer"
+      ]
+    },
+    {
+      "slug": "alphorm",
+      "name": "Alphorm",
+      "shortName": "Alphorm",
+      "kind": "plateforme e-learning",
+      "sector": "privé",
+      "city": "En ligne (Paris)",
+      "website": "https://www.alphorm.com",
+      "region": "france-remote",
+      "researchRef": "france-remote/alphorm",
+      "programs": []
+    },
+    {
+      "slug": "alyra",
+      "name": "Alyra (école Blockchain & IA)",
+      "shortName": "Alyra",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne",
+      "website": "https://www.alyra.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/alyra",
+      "programs": []
+    },
+    {
+      "slug": "amu-licence-info-ead",
+      "name": "Aix-Marseille Université - Licence Informatique EAD (EADS, UFR Sciences)",
+      "shortName": "Aix-Marseille Université",
+      "kind": "université",
+      "sector": "public",
+      "city": "Marseille",
+      "website": "https://sciences.univ-amu.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/amu-licence-info-ead",
+      "programs": [
+        "licence-informatique-l1",
+        "licence-informatique-l2",
+        "licence-informatique-l3"
+      ]
+    },
+    {
+      "slug": "artefact-school-of-data",
+      "name": "Artefact School of Data",
+      "shortName": "Artefact School of Data",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Paris",
+      "website": "https://schoolofdata.artefact.com/en",
+      "region": "france-remote",
+      "researchRef": "france-remote/artefact-school-of-data",
+      "programs": [
+        "data-engineer"
+      ]
+    },
+    {
+      "slug": "cegos",
+      "name": "Cegos",
+      "shortName": "Cegos",
+      "kind": "organisme formation continue",
+      "sector": "privé",
+      "city": "Paris La Défense (réseau national)",
+      "website": "https://www.cegos.com",
+      "region": "france-remote",
+      "researchRef": "france-remote/cegos",
+      "programs": []
+    },
+    {
+      "slug": "cesi",
+      "name": "CESI École d'Ingénieurs",
+      "shortName": "CESI École d'Ingénieurs",
+      "kind": "école d'ingénieurs",
+      "sector": "privé (association)",
+      "city": "Nanterre / multi-campus",
+      "website": "https://www.cesi.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/cesi",
+      "programs": [
+        "cesi-manager-infra-cybersecurite"
+      ]
+    },
+    {
+      "slug": "cnam-informatique",
+      "name": "Cnam - département Informatique (EPN05, FOAD)",
+      "shortName": "Cnam",
+      "kind": "établissement public (grand établissement)",
+      "sector": "public",
+      "city": "Paris (enseignement à distance national)",
+      "website": "https://www.cnam.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/cnam-informatique",
+      "programs": [
+        "cnam-licence-informatique",
+        "licence-informatique-l1",
+        "licence-informatique-l2",
+        "licence-informatique-l3",
+        "master-informatique",
+        "tp-cda"
+      ]
+    },
+    {
+      "slug": "cned",
+      "name": "CNED (Centre national d'enseignement à distance)",
+      "shortName": "CNED",
+      "kind": "organisme public d'enseignement à distance",
+      "sector": "public",
+      "city": "Poitiers / Futuroscope (Chasseneuil-du-Poitou), activité 100 % à distance",
+      "website": "https://www.cned.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/cned",
+      "programs": [
+        "bts-ciel-ir",
+        "bts-sio-slam",
+        "bts-sio-sisr"
+      ]
+    },
+    {
+      "slug": "codeur-com",
+      "name": "Codeur.com",
+      "shortName": "Codeur.com",
+      "kind": "place de marché freelance",
+      "sector": "privé",
+      "city": "En ligne",
+      "website": "https://www.codeur.com",
+      "region": "france-remote",
+      "researchRef": "france-remote/codeur-com",
+      "programs": []
+    },
+    {
+      "slug": "connect-ynov-campus",
+      "name": "Connect Ynov Campus (Ynov)",
+      "shortName": "Connect Ynov Campus",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "En ligne (siège Mérignac)",
+      "website": "https://www.ynov.com/campus/connect",
+      "region": "france-remote",
+      "researchRef": "france-remote/connect-ynov-campus",
+      "programs": []
+    },
+    {
+      "slug": "consortium-e-miage",
+      "name": "Consortium e-MIAGE (Lyon 1, Nantes, Grenoble, Toulouse...)",
+      "shortName": "Consortium e-MIAGE",
+      "kind": "université (consortium de masters MIAGE à distance)",
+      "sector": "public",
+      "city": "Multi-sites (détail : Nantes Université, Lyon 1)",
+      "website": "https://polytech.univ-lyon1.fr/english-version/programs/computer-science/e-miage",
+      "region": "france-remote",
+      "researchRef": "france-remote/consortium-e-miage",
+      "programs": [
+        "emiage-nantes-m1",
+        "master-miage"
+      ]
+    },
+    {
+      "slug": "databird",
+      "name": "DataBird",
+      "shortName": "DataBird",
+      "kind": "bootcamp / organisme de formation",
+      "sector": "privé",
+      "city": "Paris (75011)",
+      "website": "https://www.data-bird.co",
+      "region": "france-remote",
+      "researchRef": "france-remote/databird",
+      "programs": [
+        "data-analyst"
+      ]
+    },
+    {
+      "slug": "dawan",
+      "name": "Dawan",
+      "shortName": "Dawan",
+      "kind": "organisme formation continue",
+      "sector": "privé",
+      "city": "Paris (agences régionales : Bordeaux, Lille, Lyon, Marseille, Montpellier, Nantes, Nice, Paris, Rennes, Strasbourg, Toulouse)",
+      "website": "https://www.dawan.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/dawan",
+      "programs": [
+        "tp-tssr",
+        "tp-cda",
+        "testeur-logiciel"
+      ]
+    },
+    {
+      "slug": "diginamic",
+      "name": "Diginamic",
+      "shortName": "Diginamic",
+      "kind": "centre de formation",
+      "sector": "privé",
+      "city": "Montpellier / Nantes / en ligne",
+      "website": "https://www.diginamic.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/diginamic",
+      "programs": [
+        "data-engineer"
+      ]
+    },
+    {
+      "slug": "eni-ecole-informatique",
+      "name": "ENI École Informatique",
+      "shortName": "ENI École Informatique",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Nantes (campus en ligne)",
+      "website": "https://www.eni-ecole.fr/",
+      "region": "france-remote",
+      "researchRef": "france-remote/eni-ecole-informatique",
+      "programs": [
+        "eni-admin-systeme-devops",
+        "tp-dwwm",
+        "tp-devops",
+        "testeur-logiciel",
+        "developpeur-ia",
+        "tp-tssr"
+      ]
+    },
+    {
+      "slug": "fun-mooc",
+      "name": "France Université Numérique (FUN MOOC)",
+      "shortName": "France Université Numérique",
+      "kind": "plateforme e-learning publique (GIP)",
+      "sector": "public",
+      "city": "Paris (en ligne)",
+      "website": "https://www.fun-mooc.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/fun-mooc",
+      "programs": [
+        "nsi-premiere",
+        "nsi-terminale"
+      ]
+    },
+    {
+      "slug": "holberton-school-france",
+      "name": "Holberton School France",
+      "shortName": "Holberton School France",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "7 campus + Virtual Campus",
+      "website": "https://www.holbertonschool.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/holberton-school-france",
+      "programs": [
+        "holberton-agentic-ai",
+        "tp-dwwm",
+        "tp-cda"
+      ]
+    },
+    {
+      "slug": "icademie",
+      "name": "Icademie",
+      "shortName": "Icademie",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne (campus Paris, Toulon, Aix-Marseille)",
+      "website": "https://www.icademie.com",
+      "region": "france-remote",
+      "researchRef": "france-remote/icademie",
+      "programs": [
+        "tp-cda",
+        "tp-dwwm"
+      ]
+    },
+    {
+      "slug": "ied-paris-8",
+      "name": "IED - Institut d'Enseignement à Distance, Université Paris 8",
+      "shortName": "IED",
+      "kind": "université (institut d'enseignement à distance)",
+      "sector": "public",
+      "city": "Saint-Denis",
+      "website": "https://ied.univ-paris8.fr/",
+      "region": "france-remote",
+      "researchRef": "france-remote/ied-paris-8",
+      "programs": [
+        "ied-paris8-licence",
+        "licence-informatique-l1",
+        "licence-informatique-l2",
+        "licence-informatique-l3"
+      ]
+    },
+    {
+      "slug": "imt",
+      "name": "Institut Mines-Télécom",
+      "shortName": "Institut Mines-Télécom",
+      "kind": "école d'ingénieurs",
+      "sector": "public",
+      "city": "Palaiseau (siège) / Évry / Alès / Douai",
+      "website": "https://www.imt.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/imt",
+      "programs": []
+    },
+    {
+      "slug": "insa-lyon-if-distanciel",
+      "name": "INSA Lyon - Ingénieur informatique distanciel",
+      "shortName": "INSA Lyon",
+      "kind": "école d'ingénieurs",
+      "sector": "public",
+      "city": "Villeurbanne",
+      "website": "https://www.insa-lyon.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/insa-lyon-if-distanciel",
+      "programs": []
+    },
+    {
+      "slug": "ipssi",
+      "name": "IPSSI (cursus 100 % à distance)",
+      "shortName": "IPSSI",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Paris / en ligne (campus Paris 12e, Nice, Lyon, Montpellier, Bordeaux, Lille…)",
+      "website": "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/",
+      "region": "france-remote",
+      "researchRef": "france-remote/ipssi",
+      "programs": [
+        "tp-ais"
+      ]
+    },
+    {
+      "slug": "ironhack",
+      "name": "Ironhack (campus remote, France)",
+      "shortName": "Ironhack",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "En ligne",
+      "website": "https://www.ironhack.com/fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/ironhack",
+      "programs": [
+        "data-engineer"
+      ]
+    },
+    {
+      "slug": "iscod",
+      "name": "ISCOD",
+      "shortName": "ISCOD",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne (groupe Oktogone, Sophia-Antipolis)",
+      "website": "https://www.iscod.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/iscod",
+      "programs": [
+        "tp-tssr",
+        "tp-cda",
+        "tp-devops"
+      ]
+    },
+    {
+      "slug": "jedha",
+      "name": "Jedha Bootcamp",
+      "shortName": "Jedha Bootcamp",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "Paris (14 campus France/Europe) + distanciel",
+      "website": "https://www.jedha.co",
+      "region": "france-remote",
+      "researchRef": "france-remote/jedha",
+      "programs": []
+    },
+    {
+      "slug": "la-capsule",
+      "name": "La Capsule",
+      "shortName": "La Capsule",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "Paris / campus virtuel 100 % à distance",
+      "website": "https://www.lacapsule.academy",
+      "region": "france-remote",
+      "researchRef": "france-remote/la-capsule",
+      "programs": [
+        "tp-cda",
+        "data-analyst"
+      ]
+    },
+    {
+      "slug": "le-wagon",
+      "name": "Le Wagon",
+      "shortName": "Le Wagon",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "Paris / online",
+      "website": "https://www.lewagon.com/fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/le-wagon",
+      "programs": [
+        "lewagon-web-ia",
+        "lewagon-data-science"
+      ]
+    },
+    {
+      "slug": "les-sherpas",
+      "name": "Les Sherpas",
+      "shortName": "Les Sherpas",
+      "kind": "plateforme de cours particuliers",
+      "sector": "privé",
+      "city": "En ligne",
+      "website": "https://sherpas.com",
+      "region": "france-remote",
+      "researchRef": "france-remote/les-sherpas",
+      "programs": []
+    },
+    {
+      "slug": "liora",
+      "name": "Liora (ex DataScientest)",
+      "shortName": "Liora",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne (siège Courbevoie/Puteaux)",
+      "website": "https://liora.io",
+      "region": "france-remote",
+      "researchRef": "france-remote/liora",
+      "programs": [
+        "data-analyst",
+        "tp-cda",
+        "data-engineer"
+      ]
+    },
+    {
+      "slug": "livementor",
+      "name": "LiveMentor",
+      "shortName": "LiveMentor",
+      "kind": "plateforme e-learning (formations entrepreneuriat/freelance avec mentors)",
+      "sector": "privé",
+      "city": "Paris (missions 100 % télétravail)",
+      "website": "https://www.welcometothejungle.com/fr/companies/livementor",
+      "region": "france-remote",
+      "researchRef": "france-remote/livementor",
+      "programs": []
+    },
+    {
+      "slug": "m2i-formation",
+      "name": "M2i Formation",
+      "shortName": "M2i Formation",
+      "kind": "organisme de formation continue",
+      "sector": "privé",
+      "city": "Paris (réseau national, ~40 centres)",
+      "website": "https://www.m2iformation.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/m2i-formation",
+      "programs": [
+        "tp-ais",
+        "tp-tssr",
+        "tp-tai"
+      ]
+    },
+    {
+      "slug": "malt",
+      "name": "Malt (formateurs freelances)",
+      "shortName": "Malt",
+      "kind": "place de marché freelance",
+      "sector": "privé",
+      "city": "En ligne",
+      "website": "https://www.malt.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/malt",
+      "programs": []
+    },
+    {
+      "slug": "oclock",
+      "name": "O'clock",
+      "shortName": "O'clock",
+      "kind": "école en ligne (organisme de formation, téléprésentiel)",
+      "sector": "privé",
+      "city": "En ligne (100 % téléprésentiel)",
+      "website": "https://oclock.io",
+      "region": "france-remote",
+      "researchRef": "france-remote/oclock",
+      "programs": [
+        "oclock-dwwm",
+        "tp-dwwm",
+        "tp-tssr",
+        "tp-cda",
+        "tp-ais"
+      ]
+    },
+    {
+      "slug": "openclassrooms",
+      "name": "OpenClassrooms",
+      "shortName": "OpenClassrooms",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne (siège Paris)",
+      "website": "https://openclassrooms.com",
+      "region": "france-remote",
+      "researchRef": "france-remote/openclassrooms",
+      "programs": []
+    },
+    {
+      "slug": "simplon",
+      "name": "Simplon.co",
+      "shortName": "Simplon.co",
+      "kind": "centre de formation",
+      "sector": "associatif (entreprise sociale, label Grande École du Numérique)",
+      "city": "Montreuil (réseau national de campus, présentiel/distanciel)",
+      "website": "https://simplon.co",
+      "region": "france-remote",
+      "researchRef": "france-remote/simplon",
+      "programs": [
+        "tp-dwwm",
+        "tp-cda",
+        "developpeur-ia",
+        "data-analyst",
+        "data-engineer",
+        "tp-ais",
+        "tp-tai"
+      ]
+    },
+    {
+      "slug": "skill-and-you-educatel",
+      "name": "Skill and You / Educatel (groupe Studi)",
+      "shortName": "Skill and You / Educatel",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne (siège Levallois-Perret)",
+      "website": "https://www.skillandyou.com",
+      "region": "france-remote",
+      "researchRef": "france-remote/skill-and-you-educatel",
+      "programs": [
+        "tp-tai"
+      ]
+    },
+    {
+      "slug": "studi",
+      "name": "Studi",
+      "shortName": "Studi",
+      "kind": "école en ligne",
+      "sector": "privé (groupe Galileo Global Education)",
+      "city": "En ligne (Montpellier / Niort)",
+      "website": "https://www.studi.com",
+      "region": "france-remote",
+      "researchRef": "france-remote/studi",
+      "programs": [
+        "studi-bachelor-java",
+        "data-analyst"
+      ]
+    },
+    {
+      "slug": "superprof",
+      "name": "Superprof",
+      "shortName": "Superprof",
+      "kind": "plateforme e-learning",
+      "sector": "privé",
+      "city": "En ligne",
+      "website": "https://www.superprof.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/superprof",
+      "programs": []
+    },
+    {
+      "slug": "tenors",
+      "name": "Tenors",
+      "shortName": "Tenors",
+      "kind": "plateforme de mise en relation établissements / intervenants",
+      "sector": "privé",
+      "city": "En ligne",
+      "website": "https://www.tenors.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/tenors",
+      "programs": []
+    },
+    {
+      "slug": "the-intelligence-academy",
+      "name": "The Intelligence Academy",
+      "shortName": "The Intelligence Academy",
+      "kind": "organisme formation continue",
+      "sector": "privé (certifié Qualiopi, éligible CPF/OPCO)",
+      "city": "En ligne (France, DOM, Belgique, Suisse)",
+      "website": "https://www.the-intelligence-academy.com",
+      "region": "france-remote",
+      "researchRef": "france-remote/the-intelligence-academy",
+      "programs": []
+    },
+    {
+      "slug": "tutkit",
+      "name": "TutKit.com",
+      "shortName": "TutKit.com",
+      "kind": "plateforme e-learning (tutoriels vidéo)",
+      "sector": "privé",
+      "city": "En ligne",
+      "website": "https://www.tutkit.com",
+      "region": "france-remote",
+      "researchRef": "france-remote/tutkit",
+      "programs": []
+    },
+    {
+      "slug": "umlp-sup-fc",
+      "name": "Université Marie et Louis Pasteur (SUP-FC) - filière Informatique à distance",
+      "shortName": "Université Marie et Louis Pasteur",
+      "kind": "université (service de formation à distance SUP-FC / CTU)",
+      "sector": "public",
+      "city": "Besançon",
+      "website": "https://sup-fc.univ-fcomte.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/umlp-sup-fc",
+      "programs": [
+        "master-informatique"
+      ]
+    },
+    {
+      "slug": "unilim-cvtic",
+      "name": "Université de Limoges - CVTIC (Campus Virtuel TIC)",
+      "shortName": "Université de Limoges",
+      "kind": "université (campus virtuel de la Faculté des Sciences et Techniques)",
+      "sector": "public",
+      "city": "Limoges",
+      "website": "https://www.sciences.unilim.fr/tic",
+      "region": "france-remote",
+      "researchRef": "france-remote/unilim-cvtic",
+      "programs": [
+        "master-informatique"
+      ]
+    },
+    {
+      "slug": "upjv-e-miage",
+      "name": "Université de Picardie Jules Verne - e-MIAGE (FOAD)",
+      "shortName": "Université de Picardie Jules Verne",
+      "kind": "université",
+      "sector": "public",
+      "city": "Amiens",
+      "website": "https://www.u-picardie.fr",
+      "region": "france-remote",
+      "researchRef": "france-remote/upjv-e-miage",
+      "programs": [
+        "master-miage"
+      ]
+    },
+    {
+      "slug": "wild-code-school",
+      "name": "Wild Code School (groupe Simplon)",
+      "shortName": "Wild Code School",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "6 campus + campus à distance",
+      "website": "https://www.wildcodeschool.com",
+      "region": "france-remote",
+      "researchRef": "france-remote/wild-code-school",
+      "programs": [
+        "wild-code-school-cda-eco",
+        "tp-tssr",
+        "tp-cda",
+        "data-analyst",
+        "developpeur-ia",
+        "tp-devops",
+        "tp-ais",
+        "tp-tai",
+        "data-engineer"
+      ]
+    },
+    {
+      "slug": "2i-academy-montpellier",
+      "name": "2i Academy (groupe M2i / réseau Skolae) - Montpellier",
+      "shortName": "2i Academy",
+      "kind": "école privée (alternance)",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://2iacademy.com/",
+      "region": "montpellier",
+      "researchRef": "montpellier/2i-academy-montpellier",
+      "programs": [
+        "tp-dwwm",
+        "tp-cda",
+        "tp-tssr",
+        "tp-ais",
+        "tp-devops",
+        "testeur-logiciel",
+        "bts-sio-slam",
+        "bts-sio-sisr"
+      ]
+    },
+    {
+      "slug": "adrar-formation-montpellier",
+      "name": "ADRAR Formation - Montpellier",
+      "shortName": "ADRAR Formation",
+      "kind": "CFA / organisme de formation",
+      "sector": "associatif",
+      "city": "Montpellier",
+      "website": "https://www.adrar-formation.com/formation-montpellier/",
+      "region": "montpellier",
+      "researchRef": "montpellier/adrar-formation-montpellier",
+      "programs": [
+        "tp-dwwm",
+        "tp-cda",
+        "bts-sio-slam",
+        "bts-sio-sisr",
+        "tp-tai",
+        "tp-tssr",
+        "tp-ais"
+      ]
+    },
+    {
+      "slug": "afpa-saint-jean-de-vedas",
+      "name": "Afpa - centre de Montpellier / Saint-Jean-de-Védas",
+      "shortName": "Afpa",
+      "kind": "centre de formation",
+      "sector": "public (Afpa)",
+      "city": "Saint-Jean-de-Védas",
+      "website": "https://www.afpa.fr",
+      "region": "montpellier",
+      "researchRef": "montpellier/afpa-saint-jean-de-vedas",
+      "programs": [
+        "tp-dwwm",
+        "tp-cda",
+        "tp-ais",
+        "tp-tssr"
+      ]
+    },
+    {
+      "slug": "artfx-montpellier",
+      "name": "ARTFX Montpellier",
+      "shortName": "ARTFX Montpellier",
+      "kind": "école privée (indépendante)",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://artfx.school/",
+      "region": "montpellier",
+      "researchRef": "montpellier/artfx-montpellier",
+      "programs": [
+        "bts-sio-slam"
+      ]
+    },
+    {
+      "slug": "avama-mauguio",
+      "name": "AVAMA Association - campus Montpellier (Mauguio)",
+      "shortName": "AVAMA Association",
+      "kind": "CFA",
+      "sector": "associatif",
+      "city": "Mauguio",
+      "website": "https://www.avama.org/",
+      "region": "montpellier",
+      "researchRef": "montpellier/avama-mauguio",
+      "programs": [
+        "bts-ciel-ir"
+      ]
+    },
+    {
+      "slug": "cesi-montpellier",
+      "name": "CESI campus de Montpellier",
+      "shortName": "CESI campus de Montpellier",
+      "kind": "école d'ingénieurs",
+      "sector": "privé (association à but non lucratif)",
+      "city": "Mauguio (Montpellier)",
+      "website": "https://montpellier.cesi.fr",
+      "region": "montpellier",
+      "researchRef": "montpellier/cesi-montpellier",
+      "programs": [
+        "tp-cda"
+      ]
+    },
+    {
+      "slug": "cnam-occitanie-montpellier",
+      "name": "Cnam Occitanie - centre de Montpellier",
+      "shortName": "Cnam Occitanie",
+      "kind": "organisme formation continue",
+      "sector": "public",
+      "city": "Montpellier",
+      "website": "https://www.cnam-occitanie.fr/",
+      "region": "montpellier",
+      "researchRef": "montpellier/cnam-occitanie-montpellier",
+      "programs": [
+        "licence-informatique-l1",
+        "licence-informatique-l2",
+        "licence-informatique-l3",
+        "master-informatique"
+      ]
+    },
+    {
+      "slug": "dawan-montpellier",
+      "name": "Dawan - centre de Montpellier",
+      "shortName": "Dawan",
+      "kind": "organisme de formation continue / CFA (Pardawan)",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://www.dawan.fr",
+      "region": "montpellier",
+      "researchRef": "montpellier/dawan-montpellier",
+      "programs": [
+        "dawan-cda-java",
+        "tp-cda",
+        "tp-tssr",
+        "tp-ais",
+        "tp-dwwm"
+      ]
+    },
+    {
+      "slug": "diginamic-montpellier",
+      "name": "Diginamic Montpellier",
+      "shortName": "Diginamic Montpellier",
+      "kind": "centre de formation / CFA",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://www.diginamic.fr",
+      "region": "montpellier",
+      "researchRef": "montpellier/diginamic-montpellier",
+      "programs": [
+        "tp-dwwm",
+        "data-engineer"
+      ]
+    },
+    {
+      "slug": "epitech-montpellier",
+      "name": "Epitech Montpellier (IONIS)",
+      "shortName": "Epitech Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://www.epitech.eu/ecole-informatique-montpellier/",
+      "region": "montpellier",
+      "researchRef": "montpellier/epitech-montpellier",
+      "programs": [
+        "epitech-pge",
+        "tp-cda"
+      ]
+    },
+    {
+      "slug": "epsi-montpellier",
+      "name": "EPSI Montpellier",
+      "shortName": "EPSI Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://www.epsi.fr/campus/montpellier/",
+      "region": "montpellier",
+      "researchRef": "montpellier/epsi-montpellier",
+      "programs": [
+        "bts-sio-slam",
+        "bts-sio-sisr",
+        "developpeur-ia"
+      ]
+    },
+    {
+      "slug": "esicad-montpellier",
+      "name": "ESICAD Montpellier (MyDigitalSchool)",
+      "shortName": "ESICAD Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://www.esicad.com/",
+      "region": "montpellier",
+      "researchRef": "montpellier/esicad-montpellier",
+      "programs": [
+        "bts-sio-slam",
+        "bts-sio-sisr",
+        "tp-ais",
+        "data-analyst"
+      ]
+    },
+    {
+      "slug": "h3-campus-montpellier",
+      "name": "H3 Campus (Montpellier) / H3 Campus Online",
+      "shortName": "H3 Campus",
+      "kind": "centre de formation",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://www.h3campus.fr/",
+      "region": "montpellier",
+      "researchRef": "montpellier/h3-campus-montpellier",
+      "programs": [
+        "tp-dwwm",
+        "bts-sio-sisr"
+      ]
+    },
+    {
+      "slug": "ipssi-montpellier",
+      "name": "IPSSI Montpellier",
+      "shortName": "IPSSI Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://diplomeo.com/etablissement-ipssi_montpellier-12936",
+      "region": "montpellier",
+      "researchRef": "montpellier/ipssi-montpellier",
+      "programs": [
+        "bts-sio-slam",
+        "bts-sio-sisr"
+      ]
+    },
+    {
+      "slug": "iris-montpellier",
+      "name": "IRIS Montpellier (MediaSchool)",
+      "shortName": "IRIS Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://iris.education/ (non vérifié) ; page de référence https://lexpress-education.com/ecole/iris/",
+      "region": "montpellier",
+      "researchRef": "montpellier/iris-montpellier",
+      "programs": [
+        "bts-sio-slam",
+        "bts-sio-sisr",
+        "tp-ais"
+      ]
+    },
+    {
+      "slug": "iut-montpellier-sete",
+      "name": "IUT Montpellier-Sète - BUT Informatique (campus Montpellier)",
+      "shortName": "IUT Montpellier-Sète",
+      "kind": "iut",
+      "sector": "public",
+      "city": "Montpellier",
+      "website": "https://iut-montpellier-sete.edu.umontpellier.fr/",
+      "region": "montpellier",
+      "researchRef": "montpellier/iut-montpellier-sete",
+      "programs": [
+        "but-informatique-s1-s2",
+        "but-informatique-parcours-a",
+        "but-informatique-parcours-b",
+        "but-informatique-parcours-c",
+        "but-informatique-parcours-d"
+      ]
+    },
+    {
+      "slug": "jedha-montpellier",
+      "name": "Jedha Bootcamp - campus Montpellier",
+      "shortName": "Jedha Bootcamp",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://www.jedha.co/campus/montpellier",
+      "region": "montpellier",
+      "researchRef": "montpellier/jedha-montpellier",
+      "programs": [
+        "jedha-montpellier-ia-fullstack",
+        "data-analyst"
+      ]
+    },
+    {
+      "slug": "keyce-open-it-perols",
+      "name": "Keyce Academy / Open IT Montpellier (Pérols)",
+      "shortName": "Keyce Academy / Open IT Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Pérols",
+      "website": "https://www.orientation.com/etablissements/keyce-informatique",
+      "region": "montpellier",
+      "researchRef": "montpellier/keyce-open-it-perols",
+      "programs": [
+        "bts-sio-sisr"
+      ]
+    },
+    {
+      "slug": "lycee-champollion-lattes",
+      "name": "Lycée polyvalent Jean-François Champollion",
+      "shortName": "Lycée polyvalent Jean-François Champollion",
+      "kind": "lycée",
+      "sector": "public",
+      "city": "Lattes",
+      "website": "https://jean-francois-champollion-lattes.mon-ent-occitanie.fr/",
+      "region": "montpellier",
+      "researchRef": "montpellier/lycee-champollion-lattes",
+      "programs": [
+        "nsi-premiere",
+        "nsi-terminale"
+      ]
+    },
+    {
+      "slug": "lycee-jean-mermoz-montpellier",
+      "name": "Lycée polyvalent Jean Mermoz",
+      "shortName": "Lycée polyvalent Jean Mermoz",
+      "kind": "lycée",
+      "sector": "public",
+      "city": "Montpellier",
+      "website": "https://jean-mermoz-montpellier.mon-ent-occitanie.fr/l-etablissement/",
+      "region": "montpellier",
+      "researchRef": "montpellier/lycee-jean-mermoz-montpellier",
+      "programs": [
+        "bts-sio-slam",
+        "bts-sio-sisr",
+        "bts-ciel-ir"
+      ]
+    },
+    {
+      "slug": "lycee-joffre-montpellier",
+      "name": "Lycée Joffre",
+      "shortName": "Lycée Joffre",
+      "kind": "lycée",
+      "sector": "public",
+      "city": "Montpellier",
+      "website": "https://lycee-joffre-montpellier.mon-ent-occitanie.fr/",
+      "region": "montpellier",
+      "researchRef": "montpellier/lycee-joffre-montpellier",
+      "programs": [
+        "prepa-mp2i-mpi",
+        "nsi-premiere",
+        "nsi-terminale"
+      ]
+    },
+    {
+      "slug": "lycee-pierre-rouge-montferrier",
+      "name": "Lycée privé Saint-Joseph Pierre Rouge",
+      "shortName": "Lycée privé Saint-Joseph Pierre Rouge",
+      "kind": "lycée",
+      "sector": "privé sous contrat",
+      "city": "Montferrier-sur-Lez",
+      "website": "https://pierrerouge.com/",
+      "region": "montpellier",
+      "researchRef": "montpellier/lycee-pierre-rouge-montferrier",
+      "programs": [
+        "bts-ciel-ir",
+        "bac-pro-ciel",
+        "nsi-premiere",
+        "nsi-terminale"
+      ]
+    },
+    {
+      "slug": "mydigitalschool-montpellier",
+      "name": "MyDigitalSchool Montpellier",
+      "shortName": "MyDigitalSchool Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://www.mydigitalschool.com/ecole-multimedia-montpellier",
+      "region": "montpellier",
+      "researchRef": "montpellier/mydigitalschool-montpellier",
+      "programs": [
+        "tp-cda",
+        "bts-sio-slam",
+        "bts-sio-sisr",
+        "data-analyst"
+      ]
+    },
+    {
+      "slug": "polytech-montpellier",
+      "name": "Polytech Montpellier",
+      "shortName": "Polytech Montpellier",
+      "kind": "école d'ingénieurs",
+      "sector": "public",
+      "city": "Montpellier",
+      "website": "https://www.polytech.umontpellier.fr/",
+      "region": "montpellier",
+      "researchRef": "montpellier/polytech-montpellier",
+      "programs": [
+        "polytech-informatique-do",
+        "polytech-informatique-dams"
+      ]
+    },
+    {
+      "slug": "simplon-montpellier",
+      "name": "Simplon.co - campus Montpellier / Castelnau-le-Lez",
+      "shortName": "Simplon.co",
+      "kind": "bootcamp",
+      "sector": "associatif",
+      "city": "Montpellier",
+      "website": "https://simplon.co/campus/montpellier",
+      "region": "montpellier",
+      "researchRef": "montpellier/simplon-montpellier",
+      "programs": [
+        "tp-cda",
+        "developpeur-ia"
+      ]
+    },
+    {
+      "slug": "studi-en-ligne",
+      "name": "Studi (école 100 % en ligne)",
+      "shortName": "Studi",
+      "kind": "école en ligne",
+      "sector": "privé (groupe Galileo Global Education)",
+      "city": "En ligne (équipes à Montpellier)",
+      "website": "https://www.studi.com/fr",
+      "region": "montpellier",
+      "researchRef": "montpellier/studi-en-ligne",
+      "programs": [
+        "bts-sio-slam",
+        "tp-dwwm",
+        "tp-tssr"
+      ]
+    },
+    {
+      "slug": "um-faculte-economie",
+      "name": "Université de Montpellier - Faculté d'Économie (DU Big Data / Data Analyst)",
+      "shortName": "Université de Montpellier",
+      "kind": "université",
+      "sector": "public",
+      "city": "Montpellier",
+      "website": "https://economie.edu.umontpellier.fr/",
+      "region": "montpellier",
+      "researchRef": "montpellier/um-faculte-economie",
+      "programs": [
+        "data-analyst"
+      ]
+    },
+    {
+      "slug": "um-faculte-sciences-informatique",
+      "name": "Université de Montpellier - Faculté des Sciences, département Informatique",
+      "shortName": "Université de Montpellier",
+      "kind": "université",
+      "sector": "public",
+      "city": "Montpellier",
+      "website": "https://informatique-fds.edu.umontpellier.fr/",
+      "region": "montpellier",
+      "researchRef": "montpellier/um-faculte-sciences-informatique",
+      "programs": [
+        "um-licence-informatique",
+        "licence-informatique-l1",
+        "licence-informatique-l2",
+        "licence-informatique-l3",
+        "nsi-premiere",
+        "nsi-terminale",
+        "snt-seconde"
+      ]
+    },
+    {
+      "slug": "upv-miashs",
+      "name": "Université Paul-Valéry Montpellier 3 - MIASHS / Humanités numériques",
+      "shortName": "Université Paul-Valéry Montpellier 3",
+      "kind": "université",
+      "sector": "public",
+      "city": "Montpellier",
+      "website": "https://www.umpv.fr/",
+      "region": "montpellier",
+      "researchRef": "montpellier/upv-miashs",
+      "programs": []
+    },
+    {
+      "slug": "ynov-campus-montpellier",
+      "name": "Ynov Campus Montpellier",
+      "shortName": "Ynov Campus Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "website": "https://www.ynov.com/campus/montpellier",
+      "region": "montpellier",
+      "researchRef": "montpellier/ynov-campus-montpellier",
+      "programs": [
+        "bts-sio-slam",
+        "bts-sio-sisr",
+        "bts-ciel-ir",
+        "tp-cda"
+      ]
+    }
+  ]
+}
