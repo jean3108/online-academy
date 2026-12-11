@@ -1,0 +1,104 @@
+                            CONTRAT 2025-2029 REGLEMENT DES ETUDES LICENCE
+
+
+
+
+                REGLEMENT DES ETUDES DE LA MENTION
+                          DE LA LICENCE
+ MATHEMATIQUES ET INFORMATIQUE APPLIQUEES AUX SCIENCES HUMAINES ET
+                            SOCIALES
+
+Le règlement des études comprend deux parties. La partie 1 est commune à toutes les mentions de licence
+que l’établissement est accrédité à délivrer. La partie 2 est spécifique à chaque mention. Elle comprend
+1) le tableau de structuration de la mention, 2) les tableaux d’enseignement des parcours, 3) le tableau
+des stages.
+
+Partie 1 : REGLEMENT DES ETUDES COMMUN LICENCE
+
+
+Vu le code de l’éducation, notamment son livre VI ;
+Vu l'arrêté du 22 janvier 2014 fixant le cadre national des formations conduisant à la délivrance des
+   diplômes nationaux de licence, de licence professionnelle et de master ;
+Vu l’arrêté du 30 juillet 2018 relatif au diplôme national de licence ;
+Vu l'arrêté du 22 janvier 2014 fixant la nomenclature des mentions du diplôme national de licence ;
+Vu le règlement général du diplôme national de licence adopté par la CFVU du 15 octobre 2024 ;
+
+
+Lorsque les principes dérogatoires des parcours de la mention ne sont pas spécifiés, le règlement des
+études général s’applique. Les principes dérogatoires énoncés ci-après prévalent.
+
+
+
+
+                                                                                              Page 1 sur 3
+                                               CONTRAT 2025-2029 REGLEMENT DES ETUDES LICENCE
+
+
+Mention de la licence : MATHEMATIQUES ET INFORMATIQUE APPLIQUEES AUX SCIENCES
+HUMAINES ET SOCIALES
+
+Tableau de structuration de la mention
+
+ Intitulé du      Code     Niveau   Parcours Parcours     Parcours Parcours Parcours en   Nom et         Parcours       Condition      Intitulé(s) parcours
+ parcours/étape   ETAPE             diplômant dispensé    à        délocali partenariat   localisation   apprentissage d’accès au      amont(s) ou pré-requis
+                  APOGEE                      en langue   distance sé (hors               du              contrat de    parcours
+                                              étrangère            campus)                partenaire     professionalis
+                                                                                                         ation
+
+
+ L1 MIASHS        L2X101   L1                                                                                          Parcoursup
+                                                                                                                       Candidature/c
+ L1 MIASHS IEP    L2X102   L1                                               x             IEP Paris
+                                                                                                                       onvention
+ L2 MIASHS        L2X201   L2                                                                                          Reinscription L1 MIASHS
+ L2 MISHS IEP     L2X202   L2                                               x             IEP Paris                    Reinscription   L1 MIASHS IEP
+ L3 MIASHS
+                  L3X303   L3       x                                                                                  Reinscription   L2 MIASHS
+ Economie
+ L3 MIASHS                                                                                HEC/ESCP                     Candidature/c
+                  L3X307   L3       x                                       x
+ HEC/ESCP                                                                                 Paris                        onvention
+ L3 MIASHS IEP    L3X302   L3       x                                       x             IEP Paris                    Reinscription L2 MIASHS IEP
+ L3 MIAGE                                                                                                              Candidature/c
+                  L3X305   L3       x                                                                                                L2 MIASHS
+ Classique                                                                                                             onvention
+ L3 MIAGE                                                                                                              Candidature/c
+                  L3X306   L3       x                                                                    x                           L2 MIASHS
+ Apprentissage                                                                                                         onvention
+
+
+
+
+                                                                                                                                                 Page 2 sur 3
+                                               CONTRAT 2025-2029 REGLEMENT DES ETUDES LICENCE
+
+Tableau des stages
+
+
+Intitulé du parcours/étape   Code     Niveau   Modalités     Durée
+                             ETAPE             Stage         minimale du
+                             APOGEE                          stage
+
+
+
+L1 MIASHS                    L2X101   L1       Facultatif
+L1 MIASHS IEP                L2X102   L1       Facultatif
+L2 MIASHS                    L2X201   L2       Facultatif
+L2 MISHS IEP                 L2X202   L2       Facultatif
+                                               Optionnel     1 mois
+L3 MIASHS Economie           L3X303   L3
+                                                             minimum
+L3 MIASHS HEC/ESCP           L3X307   L3       Facultatif
+L3 MIASHS IEP                L3X302   L3       Facultatif
+                                               Obligatoire   2 mois
+L3 MIAGE classique           L3X305   L3
+                                                             minimum
+                                               Obligatoire   2 mois
+L3 MIAGE App                 L3X306   L3
+                                                             minimum
+
+
+
+
+                                                                                                Page 3 sur 3
+

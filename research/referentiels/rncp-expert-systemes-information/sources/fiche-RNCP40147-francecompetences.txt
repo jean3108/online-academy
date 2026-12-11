@@ -1,0 +1,675 @@
+
+Rechercher une certification - France compétences
+Contenu
+Recherche
+Menu
+Pied de page
+ Médiation
+ International
+Rechercher
+certifications
+certifications
+base documentaire
+base documentaire
+articles
+articles
+Rechercher
+ Qui sommes-nous
+Bouton Icône
+Nos missions 
+Financer
+ Financement du système
+ Répartition des contributions
+ Pilotage de la péréquation interbranches
+ Veille sur la soutenabilité du système
+Réguler
+ Régulation du marché
+ Certification professionnelle
+ Niveaux de prise en charge des contrats d’apprentissage
+ Observation des coûts
+ Conseil en évolution professionnelle
+ Qualité de la formation
+ Transition professionnelle
+Améliorer
+ Amélioration de l'écosystème
+ Études et évaluations
+ Grande Bibliothèque
+ Trouver son OPCO
+ Médiation
+Notre organisation
+Stratégie
+ Notre feuille de route stratégique
+Gouvernance
+ Conseil d'administration
+ Président du Conseil d'administration
+ Commissions thématiques
+Organisation interne
+ Nos équipes
+ Directeur général et délégations de signature
+ Nous rejoindre
+Publications institutionnelles
+ Rapports d'activité
+ Comptes annuels
+ Certification professionnelle
+Bouton Icône
+Certification
+professionnelle
+ Trouver une certification professionnelle
+ Enregistrer une certification professionnelle
+ Qu'est-ce que la certification professionnelle
+ Documentation et aide
+ Décisions d'enregistrement
+Les articles les plus récents sur la certification professionnelle
+ Certification professionnelle : le calendrier des séances de la Commission pour 2027
+ Décisions d’enregistrement aux répertoires nationaux – Novembre 2026
+ Métiers en particulière évolution ou en émergence : la liste est actualisée
+ Formation, Apprentissage, Parcours professionnel
+Bouton Icône
+Comprendre
+l'écosystème
+ Qui fait quoi
+ Le rôle de France compétences
+Je suis professionnel 
+du secteur
+Je souhaite
+ Enregistrer une certification professionnelle
+ Trouver une certification professionnelle
+ Déposer mes données comptables et analytiques
+ Télécharger le référentiel des niveaux de prise en charge
+ Trouver mon OPCO
+ Accéder à la Grande Bibliothèque
+ Consulter les études et publications de France compétences
+ Me reporter aux délibérations de France compétences
+ Parcourir l'espace tutoriel de la certification pofessionnelle
+Je suis salarié, demandeur
+d’emploi, apprenti
+Je souhaite
+ Accéder à mon compte formation 
+ Trouver une certification professionnelle
+ Faire un point sur ma carrière
+ Connaitre les dispositifs de la formation 
+ Me renseigner sur l’apprentissage 
+ Engager une médiation (CEP ou PTP) 
+ Consulter les études et publications de France compétences 
+Je suis 
+employeur
+Je souhaite
+ Trouver mon OPCO 
+ Trouver une certification professionnelle
+ Connaitre les niveaux de prise en charge de l'apprentissage 
+ Accompagner mes salariés 
+ Accéder à des études sectorielles 
+ Consulter les études et publications de France compétences
+ Ressources, Publications
+Bouton Icône
+Ressources 
+de la certification professionnelle
+ Guides et Vadémécum 
+ Notices d'aide et Notes d'analyse
+ Calendrier des commissions 
+ Rapport de référencement du cadre français au cadre européen des certifications
+Travaux 
+d’évaluation
+ Toutes les publications 
+ Notes d'études
+ Rapports d'études 
+Rapports
+annuels
+ Rapports d'activité
+ Rapport sur l'usage des fonds 
+ Rapports de la médiation
+ Rapports d'exécution de la feuille de route stratégique
+ Nos dernières publications
+Bouton Icône
+Calendrier des commissions de la certification professionnelle
+Bouton Icône
+Désignation modificative des membres des commissions Audit et Finances, Évaluation et Recommandations
+ Décisions, Textes juridiques 
+Bouton Icône
+Délibérations 
+du Conseil 
+d’administration
+ Délibérations du Conseil d’administration 
+Décisions d’enregistrement
+des certifications professionnelles 
+ Décisions d’enregistrements aux répertoires nationaux 
+Textes légaux
+et réglementaires
+ Textes de lois, décrets et arrêtés
+ Cadre normatif de la certification professionnelle
+Rechercher
+Ouvrir le menu de navigation
+Certification professionnelle
+ Accueil
+ Trouver une certification
+ Répertoire national des certifications professionnelles
+ Expert en systèmes d'information
+Expert en systèmes d'information
+Code de la fiche :
+RNCP40147
+Etat :
+Active
+ Télécharger la fiche
+ Aide en ligne
+Supplément Europass :
+FR
+-
+ EN
+Bouton Icône
+ Veuillez recopier les caractères :
+* Ce champ est obligatoire
+ Valider
+L'essentiel
+Nomenclature
+du niveau de qualification
+ Niveau 7
+Code(s) NSF
+ 326 : 
+ Informatique, traitement de l'information, réseaux de transmission
+Formacode(s)
+ 31008 : 
+ Système information
+Date d’échéance
+de l’enregistrement
+ 31-01-2030
+ Nomenclature
+du niveau de qualification
+Niveau 7
+ Code(s) NSF
+326 : 
+ Informatique, traitement de l'information, réseaux de transmission
+ Formacode(s)
+31008 : 
+ Système information
+ Date d’échéance
+de l’enregistrement
+31-01-2030
+Certificateur(s)
+Résumé de la certification
+Blocs de compétences
+Secteur d’activité et type d’emploi
+Voie d’accès
+Liens avec d’autres certifications professionnelles, certifications ou habilitations
+Base légale
+Pour plus d’informations
+ Certificateur(s)
+ Nom légal
+ Siret
+ Nom commercial
+ Site internet
+ PARTNER FORMATION
+ 45165687000057
+ -
+ https://www.ecole-isitech.com/
+ Résumé de la certification
+ Objectifs et contexte de la certification :
+La certification professionnelle d' "Expert en Systèmes d'Information" vise à former des professionnels hautement qualifiés et spécialisés dans le domaine en constante évolution des systèmes d'information. Elle permet aux candidats d'acquérir des compétences avancées dans les technologies émergentes telles que le cloud computing, le big data et l'intelligence artificielle, tout en développant des compétences transversales en gestion de projet, stratégie informatique et leadership.
+Cette certification répond à la demande croissante des entreprises en matière de professionnels capables de concevoir, mettre en œuvre et gérer des systèmes d'information complexes, tout en restant à jour avec les dernières évolutions technologiques.
+Les objectifs principaux du métier sont de :
+Planifier, organiser, diriger et contrôler les projets informatiques du système d'information.
+Evaluer, superviser et optimiser la stratégie globale du système d'information au sein d'une organisation.
+Concevoir, déployer et sécuriser des infrastructures informatiques, tout en garantissant la protection des données et la disponibilité des services.
+Concevoir, développer et mettre en œuvre des solutions logicielles innovantes, basées sur les domaines du big data et de l'intelligence artificielle.
+ Activités visées :
+Manager, gérer et conduire des projets informatiques  :
+Communication et analyse du modèle financier du projet
+Développement, analyse et pilotage d’un projet informatique
+Conception de processus de gestion des leads dans un projet informatique
+Auditer et Piloter la stratégie du système d'information :
+Audit et gestion du système d’information
+Mise en œuvre et intégration des processus ITIL dans le système d'information
+Mise en œuvre d'un plan stratégique pour le système d'information
+Concevoir et mettre en œuvre un système d’information sécurisé, virtuel et cloud (option) :
+Sécurisation des réseaux, périphériques et environnements cloud.
+Conception de la virtualisation d’une architecture hautement disponible et automatisation des déploiements informatiques.
+Gestion des services et des identités
+Concevoir et développer des solutions logicielles avancées, big data et intelligence artificielle (option) :
+Conception logicielle et développement d'applications.
+Analyse, gestion et traitement des données
+Gestion et optimisation des solutions web
+ Compétences attestées :
+Pour manager, gérer et conduire des projets informatiques  :
+Analyser les tendances technologiques et les données de marché en identifiant les opportunités et les défis du marché ciblé.
+Élaborer un modèle financier complet.
+Présenter le business plan d'un projet en utilisant des techniques de communication adaptées.
+Identifier les étapes clés de formation d'un projet et définir les objectifs et les acteurs impliqués.
+Concevoir les budgets nécessaires à la réalisation du projet et évaluer sa rentabilité financière.
+Évaluer les risques inhérents au projet et choisir une méthodologie de réalisation adaptée.
+Identifier et suivre la méthodologie du modèle de gestion de projet (agile, scrum, cascade, en V).
+Superviser et coordonner les activités opérationnelles liées à la génération, la qualification et le suivi des leads.
+Mettre en œuvre des stratégies visant à planifier et allouer efficacement les ressources informatiques.
+Collecter, analyser et interpréter les données relatives aux leads.
+Établir une communication claire et transparente avec les différents acteurs impliqués.
+Pour auditer et piloter la stratégie du système d'information :
+Réaliser un audit d'un système d'information.
+Mettre en place des processus et des systèmes de contrôle.
+Concevoir des plans détaillés qui spécifient les actions à entreprendre en cas d'incident majeur.
+Améliorer la résilience du Plan de Reprise d'Activité/Plan de Continuité d'Activité (PRA/PCA) en développant des scénarios de simulation exhaustifs.
+Déployer et adapter les processus ITIL pertinents dans le système d'information.
+Appliquer les méthodologies ITIL pour identifier, analyser et résoudre les problèmes récurrents dans le système d'information.
+Mettre en place des processus ITIL pour surveiller et améliorer les niveaux de service offerts par le système d'information.
+Développer une vision stratégique alignée sur les objectifs organisationnels.
+Établir et maintenir des structures de gouvernance efficaces.
+Élaborer des plans stratégiques et opérationnels pour l'allocation des ressources humaines, financières et technologiques.
+Mettre en place des mécanismes de suivi et d'évaluation pour mesurer la performance du système d'information.
+Superviser et coordonner toutes les activités nécessaires à la mise en œuvre de la stratégie du système d'information.
+Pour concevoir et mettre en œuvre un système d’information sécurisé, virtuel et cloud (option) :
+Concevoir les architectures réseaux d'entreprises.
+Concevoir et implémenter la sécurité des données et des périphériques sur le réseau.
+Surveiller et analyser les menaces de cybersécurité.
+Mettre en œuvre et surveiller des solutions de sécurité robustes hébergées sur le cloud.
+Concevoir et déployer des postes de travail virtuels basés sur des systèmes d’exploitation professionnel.
+Concevoir, et mettre en œuvre une architecture virtualisée hautement disponible.
+Automatiser le déploiement et la gestion d'infrastructures informatiques à l'aide d’outils.
+Gérer l'ensemble du cycle de vie des infrastructures informatiques, depuis la configuration et l'administration avancée des systèmes jusqu'à la conception et la mise en œuvre de solutions distribuées.
+Déployer et administrer des services complexes de gestion d’annuaires électronique et de partage de ressources informatique.
+Pour concevoir et développer des solutions logicielles avancées, big data et intelligence artificielle (option) :
+Maîtriser l'application des design patterns
+Mettre en œuvre des techniques avancées de programmation.
+Implémenter un système de Progiciel de Gestion Intégré (PGI).
+Acquérir une expertise sur le développement web.
+Concevoir et créer des simulations virtuelles immersives.
+Maîtriser la conception et l'utilisation avancée d’un ORM.
+Maîtriser l'utilisation d’un langage de programmation pour le Data Mining et l'Intelligence Artificielle.
+Appliquer les concepts avancés de l'intelligence artificielle (IA).
+Analyser les données massives à l'aide des techniques de Data Mining et d'Intelligence Artificielle.
+Concevoir et mettre en œuvre des entrepôts de données.
+Concevoir des solutions d'indexation, de stockage et de recherche de volumes importants de données non structurées.
+Implémenter des techniques avancées d'exploitation de données.
+Implémenter les bonnes pratiques d'ITIL orientées développement.
+Appliquer les principes de la cybersécurité dans le contexte du web.
+Implémenter les principes d'intégration et de déploiement continu dans le cadre d'un projet d'applications web.
+ Modalités d'évaluation :
+Mises en situations professionnelles suivies d'un entretien ; Questionnaire professionnel ; Mémoire de stage complété d'une soutenance orale ; Rapport de projet (présentation orale)
+ Blocs de compétences
+ RNCP40147BC01 - Manager, gérer et conduire des projets informatiques
+ Liste de compétences
+ Modalités d'évaluation
+Analyser les tendances technologiques et les données de marché en identifiant les opportunités et les défis du marché ciblé pour élaborer une stratégie marketing efficace.
+Élaborer un modèle financier complet pour prendre en compte les coûts de développement et les sources de revenus du projet informatique.
+Présenter le business plan en utilisant des techniques de communication adaptées pour convaincre de la viabilité économique du projet aux différents publics, y compris les investisseurs et les partenaires potentiels en tenant compte des personnes en situation de handicap.
+Identifier les étapes clés de formation d'un projet et définir les objectifs et les acteurs impliqués, en utilisant des méthodes adaptées de gestion de projet afin d’organiser et coordonner sa progression efficace.
+Concevoir les budgets nécessaires à la réalisation du projet, évaluer sa rentabilité financière, et prendre en compte les aspects contractuels et juridiques pour garantir sa conformité.
+Évaluer les risques inhérents au projet et choisir une méthodologie de réalisation adaptée, en mettant en place des outils pratiques pour les anticiper et les gérer efficacement.
+Identifier et suivre la méthodologie du modèle de gestion de projet (agile, scrum, cascade, en V), en planifiant avec précision les différentes étapes, en garantissant un suivi minutieux des jalons et en gérant la livraison conforme des livrables prévus afin de maintenir une progression efficace et cohérente du projet.
+Superviser et coordonner les activités opérationnelles liées à la génération, la qualification et le suivi des leads, en tenant compte des personnes en situation de handicap, en assurant une utilisation efficiente des ressources et en favorisant une collaboration efficace entre les membres de l'équipe, dans le but d'atteindre les objectifs stratégiques de l'entreprise.
+Mettre en œuvre des stratégies visant à planifier et allouer efficacement les ressources informatiques pour garantir une gestion optimale des leads, en assurant la disponibilité et la fiabilité des informations nécessaires à leur suivi et leur traitement, conformément aux principes du Site Reliability Engineering (SRE)
+Collecter, analyser et interpréter les données relatives aux leads afin d'identifier les tendances, les opportunités et les défis, en vue de prendre des décisions éclairées pour améliorer la performance et l'efficacité de la gestion des leads.
+Établir une communication claire et transparente avec les différents acteurs impliqués, en tenant compte des personnes en situation de handicap et en favorisant la collaboration et en assurant une compréhension mutuelle des objectifs et des enjeux, afin de garantir la réalisation des objectifs définis par l'entreprise en matière de gestion des leads.
+Mise en situation professionnelle :
+Le contexte : En tant qu'expert en systèmes d’information au sein d'une entreprise de taille moyenne spécialisée dans les services informatiques. La direction de l’entreprise a déposé un nouveau projet stratégique visant à moderniser l'infrastructure informatique de l'entreprise afin de répondre aux demandes croissantes du marché et d'assurer sa compétitivité à long terme. Le candidat est chargé d’élaborer une stratégie marketing efficace en analysant attentivement les tendances technologiques et les données du marché ciblé, d'organiser et piloter la progression du projet et de superviser, coordonner les activités opérationnelles liées à la génération, la qualification et le suivi des leads.
+Le candidat doit : Analyser des tendances technologiques et des données de marché ; Élaborer un modèle financier complet ; Présenter un business plan pour le projet ; Identifier des étapes clés de formation du projet ; Concevoir des budgets et évaluer de la rentabilité financière du projet ; Évaluer et gérer les risques du projet ; Superviser et coordonner les activités opérationnelles liées à la génération, la qualification et le suivi des leads ; Mettre en œuvre des stratégies pour planifier et allouer efficacement les ressources informatiques ; Collecter et analyser des données relatives aux leads ; Communiquer avec les acteurs impliqués.
+ RNCP40147BC02 - Auditer et piloter la stratégie du système d'information
+ Liste de compétences
+ Modalités d'évaluation
+Réaliser un audit du système d'information en utilisant des méthodologies telles que l'analyse des risques, dans le but d'identifier les vulnérabilités et les menaces du système d’information.
+Mettre en place des processus et des systèmes de contrôle afin de garantir le respect des réglementations et des normes à utiliser
+Concevoir des plans détaillés qui spécifient les actions à entreprendre en cas d'incident majeur, en utilisant des procédures en cas de sinistre pour assurer la continuité opérationnelle du système d’information en tenant compte des personnes en situation de handicap
+Améliorer la résilience du Plan de Reprise d'Activité/Plan de Continuité d'Activité (PRA/PCA) en développant des scénarios de simulation exhaustifs pour tester l'efficacité des mesures de réponse aux incidents et en intégrant les enseignements tirés des exercices passés pour garantir une production continue et réagir efficacement aux nouvelles menaces.
+Déployer et adapter les processus ITIL pertinents dans le système d'information pour améliorer la gestion des services informatiques.
+Appliquer les méthodologies ITIL pour identifier, analyser et résoudre les problèmes récurrents dans le système d'information afin d'optimiser la performance et la fiabilité des services informatiques.
+Mettre en place des processus ITIL pour surveiller et améliorer les niveaux de service offerts par le système d'information, en garantissant la satisfaction des utilisateurs et en alignant les services informatiques sur les besoins métier de l'organisation en tenant compte des personnes en situation de handicap.
+Développer une vision stratégique alignée sur les objectifs organisationnels, en identifiant les besoins en matière de système d'information et en définissant des orientations stratégiques pour soutenir la croissance et l'innovation de l'entreprise
+Établir et maintenir des structures de gouvernance efficaces pour garantir l'alignement stratégique, la gestion des risques, la conformité et la création de valeur à travers le système d'information, en assurant une prise de décision transparente et responsable
+Élaborer des plans stratégiques et opérationnels pour l'allocation des ressources humaines, financières et technologiques, en garantissant l'optimisation des investissements et la création de valeur durable pour l'organisation
+Mettre en place des mécanismes de suivi et d'évaluation pour mesurer la performance du système d'information par rapport aux objectifs stratégiques, en identifiant les opportunités d'amélioration continue et en prenant des mesures correctives pour optimiser l'efficacité et l'efficience des processus
+Superviser et coordonner toutes les activités nécessaires à la mise en œuvre de la stratégie du système d'information, en tenant compte des personnes en situation de handicap, en assurant l'alignement avec les objectifs organisationnels, en supervisant les projets et initiatives clés, en coordonnant les ressources et en surveillant les performances pour garantir la réalisation des bénéfices attendus et l'atteinte des objectifs stratégiques.
+Mise en situation professionnelle :
+Le contexte : En tant qu'expert en systèmes d’information au sein d'une entreprise de taille moyenne spécialisée dans les services informatiques. L'entreprise fournit des solutions technologiques variées à ses clients, notamment dans les domaines de la finance, de la santé et du commerce électronique. En raison de la nature critique des services offerts et de la sensibilité des données manipulées, la sécurité et la disponibilité des systèmes informatiques sont d'une importance capitale. Le candidat est chargé de gérer l'ensemble du cycle de vie des infrastructures informatiques, de la conception à la maintenance en passant par la mise en œuvre de solutions avancées et de garantir que les services informatiques répondent aux normes de sécurité les plus strictes, aux réglementations sectorielles en vigueur et aux exigences spécifiques des clients.
+Le candidat doit : Réaliser un audit du système d'information ; Mettre en place des processus et des systèmes de contrôle ; Concevoir des plans détaillés en cas d’un incident majeur ; Améliorer la résilience du Plan de Reprise d'Activité/Plan de Continuité d'Activité (PRA/PCA) ; Déployer et adapter les processus ITIL pertinents ; Appliquer les méthodologies ITIL pour identifier et résoudre les problèmes récurrents ; Mettre en place des processus ITIL pour surveiller et améliorer les niveaux de service ; Développer une vision stratégique alignée sur les objectifs organisationnels ; Établir et maintenir des structures de gouvernance efficaces ; Élaborer des plans stratégiques et opérationnels ; Mettre en place des mécanismes de suivi et d'évaluation ; Superviser et coordonner les activités nécessaires à la mise en œuvre de la stratégie du système d'information.
+ RNCP40147BC03 - (option) Concevoir et mettre en œuvre un système d’information sécurisé, virtuel et cloud
+ Liste de compétences
+ Modalités d'évaluation
+Concevoir les architectures réseaux d'entreprises en utilisant des outils de gestion et de surveillance réseau et en respectant les normes en vigueur dans le but d'assurer leur fonctionnement optimal et garantir la sécurité des communications
+Concevoir et implémenter la sécurité des données et des périphériques sur le réseau afin de garantir leur intégrité en utilisant des dispositifs de protection.
+Surveiller et analyser les menaces de cybersécurité afin de détecter les intrusions en respectant la politiques et les procédures de sécurité de l’entreprise.
+Mettre en œuvre et surveiller des solutions de sécurité robustes hébergées sur le cloud en utilisant des techniques de gestion des identités et des accès (Authentification multifactorielle, gestion des clés et des certificats) pour protéger les données, les applications et les infrastructures de l’entreprise.
+Concevoir et déployer des postes de travail virtuels basés sur des systèmes d’exploitation professionnel, en tenant compte des personnes en situation de handicap, en utilisant des concepts avancés de virtualisation de bureau, afin d'améliorer la flexibilité opérationnelle, renforcer la sécurité des données et simplifier la gestion des ressources informatiques de l'entreprise.
+Concevoir, et mettre en œuvre une architecture virtualisée hautement disponible, en intégrant des politiques de sauvegarde et de restauration appropriées pour garantir la résilience de l'infrastructure informatique face aux incidents et aux pannes.
+Automatiser le déploiement et la gestion d'infrastructures informatiques à l'aide d’outils Infrastructure as Code (IaC), en développant des scripts et des configurations pour orchestrer efficacement les ressources cloud et on-premises, afin d'améliorer l'agilité opérationnelle et la scalabilité des environnements IT.
+Gérer l'ensemble du cycle de vie des infrastructures informatiques, depuis la configuration et l'administration avancée des systèmes jusqu'à la conception et la mise en œuvre de solutions distribuées, en utilisant des technologies basées sur des conteneurs d'applications logiciel afin d'assurer la disponibilité des services déployés sur des environnements complexes et hétérogènes.
+Déployer et administrer des services complexes de gestion d’annuaires électronique et de partage de ressources informatique en les intégrant avec des systèmes d'authentification et des environnements existant pour répondre aux exigences et besoins de l’administration des identités et d’accès du système d’information.
+Mise en situation professionnelle :
+Le contexte : En tant qu'expert en systèmes d’information au sein d'une entreprise de taille moyenne spécialisée dans les services informatiques. L'entreprise cherche à renforcer sa présence sur le marché en améliorant ses infrastructures informatiques pour répondre aux demandes croissantes de ses clients. Le candidat est chargé de créer, déployer et surveiller des solutions solides pour l'architecture réseau, la sécurité des données et des appareils, ainsi que pour la gestion des identités et des accès, en exploitant les technologies de virtualisation et les services cloud disponibles.
+Le candidat doit : Concevoir une architecture réseau d’entreprise ; Concevoir et implémenter la sécurité des données et des périphériques ; Surveiller et analyser les menaces de cybersécurité ; Mettre en œuvre et surveiller des solutions de sécurité robustes hébergées sur le cloud ; Concevoir et déployer des postes de travail virtuels ; Mettre en œuvre une architecture virtualisée de serveurs hautement disponible ; Automatiser le déploiement et la gestion d'infrastructures informatiques ; Configurer, administrer, concevoir et mettre en œuvre des solutions distribuées en utilisant des technologies basées sur des conteneurs ; Déployer et administrer des services complexes de gestion d’annuaires électroniques et de partage de ressources.
+ RNCP40147BC04 - (option) Concevoir et développer des solutions logicielles avancées, big data et intelligence artificielle
+ Liste de compétences
+ Modalités d'évaluation
+Maîtriser l'application des design patterns, en explorant les solutions tels que Singleton, Factory Method, Observer, afin de concevoir des solutions logicielles modulaires, flexibles et maintenables.
+Mettre en œuvre des techniques avancées de programmation, en explorant les concepts de gestion des erreurs, de manipulation avancée de données, de programmation orientée objet et de conception de modules personnalisés, afin de développer des solutions logicielles robustes et efficaces pour des applications avancées
+Implémenter un système de Progiciel de Gestion Intégré (PGI), en analysant les besoins spécifiques de l'entreprise, afin d'optimiser la gestion des relations clients, des processus opérationnels et des données commerciales.
+Acquérir une expertise sur le développement web, en explorant les concepts avancés d’un framework, afin de concevoir et de développer des applications web dynamiques et performantes.
+Concevoir et créer des simulations virtuelles immersives, en explorant les techniques avancées de développement et d'optimisation, afin de mettre en place des expériences de réalité virtuelle interactives en tenant compte des personnes en situation de handicap.
+Maîtriser la conception et l'utilisation avancée d’un ORM, en explorant ses fonctionnalités avancées telles que le mapping objet-relationnel, la gestion des migrations de base de données, et l'optimisation des requêtes, dans le but de développer des applications efficaces et évolutives.
+Maîtriser l'utilisation d’un language de programmation pour le Data Mining et l'Intelligence Artificielle, en explorant les concepts avancés de manipulation de données, de modélisation statistique et d'implémentation d'algorithmes d'apprentissage automatique, afin de développer des solutions efficaces pour l'analyse de données et la création de modèles prédictifs.
+Appliquer les concepts avancés de l'intelligence artificielle (IA), en explorant les algorithmes d'apprentissage automatique, les réseaux neuronaux profonds et les techniques de traitement du langage naturel, afin de concevoir et de développer des solutions innovantes pour résoudre des problèmes complexes dans divers domaines.
+Analyser les données massives à l'aide des techniques de Data Mining et d'Intelligence Artificielle dans le contexte du Big Data, en explorant les méthodes de clustering et de classification, ainsi que les outils de traitement de données distribuées, afin d'extraire des informations précieuses et de prendre des décisions stratégiques basées sur les données.
+Concevoir et mettre en œuvre des entrepôts de données (Datawarehouse) en utilisant des techniques de modélisation dimensionnelle, dans le but de centraliser, organiser et analyser efficacement de grandes quantités de données pour prendre des décisions stratégiques éclairées.
+Concevoir des solutions d'indexation, de stockage et de recherche de volumes importants de données non structurées, dans le but de fournir des résultats de recherche rapides et précis pour les utilisateurs finaux.
+Implémenter des techniques avancées d'exploitation de données, en utilisant des fonctions analytiques, des jointures complexes et des sous-requêtes imbriquées, dans le but d'extraire des informations pertinentes et d'effectuer des analyses approfondies sur de grands ensembles de données.
+Implémenter les bonnes pratiques d'ITIL orientées développement, en analysant les processus et les workflows existants, en concevant des méthodes efficaces de gestion des incidents, des changements et des versions dans le cycle de vie du développement logiciel, dans le but d'optimiser la qualité et la fiabilité des applications déployées.
+Appliquer les principes de la cybersécurité dans le contexte du web, en analysant les vulnérabilités, en mettant en œuvre des mesures de protection avancées, dans le but de sécuriser efficacement les applications et les données en ligne.
+Implémenter les principes d'intégration et de déploiement continu dans le cadre d'un projet d'applications web, en automatisant les étapes de compilation, de test et de déploiement, dans le but d'assurer une livraison rapide, fiable et itérative de nouvelles fonctionnalités aux utilisateurs finaux.
+Mise en situation professionnelle :
+Le contexte : En tant qu'expert en systèmes d’information au sein d'une entreprise de taille moyenne spécialisée dans les services informatiques. L’entreprise a été mandatée par une grande entreprise du secteur financier pour moderniser son infrastructure informatique et développer de nouvelles solutions logicielles afin d'améliorer son efficacité opérationnelle et sa compétitivité sur le marché. Le candidat est chargé de concevoir et de développer une nouvelle solution logicielle, d’analyser et de traiter le volume de donnée et proposer des améliorations et optimisation.
+Le candidat doit : Utiliser les principaux design patterns ; Mettre en œuvre des techniques avancées de programmation ; Implémenter un système de Progiciel de Gestion Intégré ; Développer une solution utilisant les techniques d’un framework ; Créer une simulation de réalité virtuelle ; Utiliser les fonctionnalités d’un ORM ; Développer une solution de Data Mining ou d’Intelligence artificielle ; Analyser un volume de donnée et en extraire des informations ; Concevoir un entrepôt de donnée (Datawarehouse) ; Concevoir une Solution d'Indexation et de Recherche de Données Non Structurées ; Implémenter les Bonnes Pratiques d'ITIL Orientées Développement ; Appliquer les Principes de Cybersécurité dans le Contexte du Web ; Implémenter les Principes d'Intégration et de Déploiement Continu
+ Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance :
+La certification professionnelle est obtenue après validation de 3 blocs de compétences (les 2 blocs commun + 1 bloc optionnel), et validation des épreuves transverses
+ Secteur d’activité et type d’emploi
+ Secteurs d’activités :
+Les experts en systèmes d'information peuvent être présents dans une multitude de secteurs d'activités : Ingénierie R&D ; Les institutions financières (banque, assurance) ; Le domaine de la santé (Hôpitaux, clinique) ; L'industrie ; Consulting et services informatiques
+ Type d'emplois accessibles :
+Les experts en systèmes d'information peuvent exercer plusieurs types d'emplois dans le domaine de l'informatique : Consultant en systèmes d'information ; Responsable des systèmes d’information ; Architecte du Système d'Information ; Ingénieur système et réseau ; Développeur Full Stack ; Ingénieur Big Data et IA.
+ Code(s) ROME :
+M1802 - 
+ Expertise et support en systèmes d''information
+M1803 - 
+ Direction des systèmes d''information
+M1806 - 
+ Conseil et maîtrise d''ouvrage en systèmes d''information
+M1810 - 
+ Production et exploitation de systèmes d''information
+M1801 - 
+ Administration de systèmes d''information
+ Références juridiques des règlementations d’activité :
+Le métier n'est pas réglementé en tant que tel mais ce professionnel exerce ses activités dans le respect des normes et contraintes liées notamment à la sécurité informatique et au respect de l'environnement.
+ Voie d’accès
+ Le cas échant, prérequis à l’entrée en formation :
+Etre titulaire d'un titre de niveau 6 validé. L'intégration est possible après validation d’une 4ième année d'études après le bac (niveau 4), et après étude du dossier de candidature. La sélection se fait sur dossier de candidature avec CV et lettre de motivation,  complété de tests de positionnement et d'un entretien individuel.
+ Le cas échant, prérequis à la validation de la certification :
+Le titre s'obtient par validation de 3 blocs de compétences (2 blocs commun + 1 bloc optionnel) complétée de la validation des épreuves transverses.
+ Pré-requis disctincts pour les blocs de compétences :
+Non
+Validité des composantes acquises
+ Voie d’accès à la certification
+ Oui
+ Non
+ Composition des jurys
+ Date de dernière modification
+ Après un parcours de formation sous statut d’élève ou d’étudiant
+ X
+Le jury est composé de 4 membres dont 50 % des membres du Jury sont extérieurs à l’autorité. Tous les membres sont des professionnels qualifiés.
+ 03-02-2025
+ En contrat d’apprentissage
+ X
+Le jury est composé de 4 membres dont 50 % des membres du Jury sont extérieurs à l’autorité. Tous les membres sont des professionnels qualifiés.
+ 03-02-2025
+ Après un parcours de formation continue
+ X
+Le jury est composé de 4 membres dont 50 % des membres du Jury sont extérieurs à l’autorité. Tous les membres sont des professionnels qualifiés.
+ 03-02-2025
+ En contrat de professionnalisation
+ X
+Le jury est composé de 4 membres dont 50 % des membres du Jury sont extérieurs à l’autorité. Tous les membres sont des professionnels qualifiés.
+ 03-02-2025
+ Par candidature individuelle
+ X
+ -
+ -
+ Par expérience
+ X
+Le jury est composé de 4 membres dont 50 % des membres du Jury sont extérieurs à l’autorité. Tous les membres sont des professionnels qualifiés.
+ 03-02-2025
+Validité des composantes acquises
+ Oui
+ Non
+ Inscrite au cadre de la Nouvelle Calédonie
+ X
+ Inscrite au cadre de la Polynésie française
+ X
+ Liens avec d’autres certifications professionnelles, certifications ou habilitations
+ Certifications professionnelles enregistrées au RNCP en correspondance partielle :
+Certifications professionnelles enregistrées au RNCP en correspondance partielle
+ Bloc(s) de compétences concernés
+ Code et intitulé de la certification professionnelle reconnue en correspondance partielle
+ Bloc(s) de compétences en correspondance partielle
+ RNCP40147BC01 - Manager, gérer et conduire des projets informatiques
+ET
+RNCP40147BC02 - Auditer et piloter la stratégie du système d'information
+ RNCP35078 - Expert informatique et systèmes d'information
+ RNCP35078BC01 - Analyser et définir la stratégie du système d'information
+ET
+RNCP35078BC02 - Maintenir le système d'information en condition opérationnelle
+ET
+RNCP35078BC03 - Gérer un projet informatique
+ RNCP40147BC01 - Manager, gérer et conduire des projets informatiques
+ET
+RNCP40147BC02 - Auditer et piloter la stratégie du système d'information
+ET
+RNCP40147BC03 - (option) Concevoir et mettre en œuvre un système d’information sécurisé, virtuel et cloud
+ RNCP35584 - Expert en informatique et système d'information
+ RNCP35584BC01 - Analyser et définir la stratégie d'un système d'information
+ET
+RNCP35584BC02 - Manager un projet informatique avec agilité en collaboration avec les parties prenantes 
+ET
+RNCP35584BC05 - Concevoir et sécuriser des solutions d’infrastructure virtualisées et cloud
+ Base légale
+ Date de décision
+ 31-01-2025
+ Durée de l'enregistrement en années
+ 5
+ Date d'échéance de l'enregistrement
+ 31-01-2030
+ Date de dernière délivrance possible de la certification
+ 31-01-2034
+ Pour plus d’informations
+ Statistiques :
+Statistiques
+ Année d'obtention de la certification
+ Nombre de certifiés
+ Nombre de certifiés à la suite d’un parcours vae
+ Taux d'insertion global à 6 mois (en %)
+ Taux d'insertion dans le métier visé à 6 mois (en %)
+ Taux d'insertion dans le métier visé à 2 ans (en %)
+ 2023
+ 130
+ 1
+ 82
+ 78
+ -
+ 2022
+ 83
+ 0
+ 98
+ 93
+ 90
+ 2021
+ 92
+ 0
+ 96
+ 91
+ 93
+ Lien internet vers le descriptif de la certification :
+https://www.ecole-isitech.com/formations/mastere-esi/
+ Liste des organismes préparant à la certification :
+ Liste des organismes préparant à la certification
+ Certification(s) antérieure(s) :
+Certification(s) antérieure(s)
+ Code de la fiche
+ Intitulé de la certification remplacée
+RNCP34471
+ Expert en systèmes d'information
+ Référentiel d'activité, de compétences et d'évaluation :
+Référentiel d’activité, de compétences et d’évaluation
+Lettre d'information
+ S'abonner
+ Suivez-nous sur
+les réseaux sociaux
+Autorité nationale de financement et de régulation de la formation professionnelle et de l’apprentissage
+Autorité nationale de financement et de régulation de la formation professionnelle et de l’apprentissage
+ gouvernement.fr
+ ministère du travail 
+ legifrance.gouv.fr
+ service-public.fr
+ data.gouv.fr
+ Offres d'emploi
+ Espace presse
+ Marchés publics
+ Gestion des données personnelles
+ Gestion des cookies
+ Plan du site
+ Accessibilité : partiellement conforme 
+ CGU
+ Mentions légales
+ Contactez-nous
+Bouton Icône
+Rechercher
+Rechercher
+Filtrer la recherche par type de contenu
+certifications
+certifications
+base documentaire
+base documentaire
+articles
+articles
+Bouton Icône
+ Qui sommes-nous
+ Nos missions 
+ Notre organisation
+ Certification professionnelle
+ Certification
+professionnelle
+ Formation, Apprentissage, Parcours professionnel
+ Comprendre
+l'écosystème
+ Je suis professionnel 
+du secteur
+ Je suis salarié, demandeur
+d’emploi, apprenti
+ Je suis 
+employeur
+ Ressources, Publications
+ Ressources 
+de la certification professionnelle
+ Travaux 
+d’évaluation
+ Rapports
+annuels
+ Décisions, Textes juridiques 
+ Délibérations 
+du Conseil 
+d’administration
+ Décisions d’enregistrement
+des certifications professionnelles 
+ Textes légaux
+et réglementaires
+ Médiation
+ International
+Fermer le menu de navigation
+Nos missions 
+Financer
+ Financement du système
+ Répartition des contributions
+ Pilotage de la péréquation interbranches
+ Veille sur la soutenabilité du système
+Réguler
+ Régulation du marché
+ Certification professionnelle
+ Niveaux de prise en charge des contrats d’apprentissage
+ Observation des coûts
+ Conseil en évolution professionnelle
+ Qualité de la formation
+ Transition professionnelle
+Améliorer
+ Amélioration de l'écosystème
+ Études et évaluations
+ Grande Bibliothèque
+ Trouver son OPCO
+ Médiation
+Fermer le menu de navigation
+Notre organisation
+Stratégie
+ Notre feuille de route stratégique
+Gouvernance
+ Conseil d'administration
+ Président du Conseil d'administration
+ Commissions thématiques
+Organisation interne
+ Nos équipes
+ Directeur général et délégations de signature
+ Nous rejoindre
+Publications institutionnelles
+ Rapports d'activité
+ Comptes annuels
+Fermer le menu de navigation
+Certification
+professionnelle
+ Trouver une certification professionnelle
+ Enregistrer une certification professionnelle
+ Qu'est-ce que la certification professionnelle
+ Documentation et aide
+ Décisions d'enregistrement
+Fermer le menu de navigation
+Comprendre
+l'écosystème
+ Qui fait quoi
+ Le rôle de France compétences
+Fermer le menu de navigation
+Je suis professionnel 
+du secteur
+Je souhaite
+ Enregistrer une certification professionnelle
+ Trouver une certification professionnelle
+ Déposer mes données comptables et analytiques
+ Télécharger le référentiel des niveaux de prise en charge
+ Trouver mon OPCO
+ Accéder à la Grande Bibliothèque
+ Consulter les études et publications de France compétences
+ Me reporter aux délibérations de France compétences
+ Parcourir l'espace tutoriel de la certification pofessionnelle
+Fermer le menu de navigation
+Je suis salarié, demandeur
+d’emploi, apprenti
+Je souhaite
+ Accéder à mon compte formation 
+ Trouver une certification professionnelle
+ Faire un point sur ma carrière
+ Connaitre les dispositifs de la formation 
+ Me renseigner sur l’apprentissage 
+ Engager une médiation (CEP ou PTP) 
+ Consulter les études et publications de France compétences 
+Fermer le menu de navigation
+Je suis 
+employeur
+Je souhaite
+ Trouver mon OPCO 
+ Trouver une certification professionnelle
+ Connaitre les niveaux de prise en charge de l'apprentissage 
+ Accompagner mes salariés 
+ Accéder à des études sectorielles 
+ Consulter les études et publications de France compétences
+Fermer le menu de navigation
+Ressources 
+de la certification professionnelle
+ Guides et Vadémécum 
+ Notices d'aide et Notes d'analyse
+ Calendrier des commissions 
+ Rapport de référencement du cadre français au cadre européen des certifications
+Fermer le menu de navigation
+Travaux 
+d’évaluation
+ Toutes les publications 
+ Notes d'études
+ Rapports d'études 
+Fermer le menu de navigation
+Rapports
+annuels
+ Rapports d'activité
+ Rapport sur l'usage des fonds 
+ Rapports de la médiation
+ Rapports d'exécution de la feuille de route stratégique
+Fermer le menu de navigation
+Délibérations 
+du Conseil 
+d’administration
+ Délibérations du Conseil d’administration 
+Fermer le menu de navigation
+Décisions d’enregistrement
+des certifications professionnelles 
+ Décisions d’enregistrements aux répertoires nationaux 
+Fermer le menu de navigation
+Textes légaux
+et réglementaires
+ Textes de lois, décrets et arrêtés
+ Cadre normatif de la certification professionnelle
+ Top

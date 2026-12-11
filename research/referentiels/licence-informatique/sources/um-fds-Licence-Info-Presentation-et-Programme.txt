@@ -1,0 +1,490 @@
+                      Vincent Boudet
+      vincent.boudet@umontpellier.fr
+
+                Université de Montpellier
+
+
+
+
+Faire des études d’informatique
+           à la faculté des sciences
+
+
+
+
+                           10 mai 2021
+                                                            Plan
+
+
+
+
+                                   1 Situation générale     3 Cursus Master Ingénierie (CMI)
+                                                                  Informatique
+V. Boudet — Situation générale
+
+
+
+
+                                   2 Licence Informatique
+                                                              4 Bi-licence
+                                                                  Mathématiques-Informatique
+
+
+
+
+                                                             6%
+                                                                                            Situation générale
+
+                                   Quelle formation à la FDS ?
+
+                                   licence informatique
+                                                 I formation non sélective,
+                                                 I parcoursup : portail informatique.
+                                   bi-licence mathématiques-informatique
+                                                 I parcours sélectif,
+                                                 I commun avec le portail mathématiques et ses applications,
+                                                 I vœu séparé sur parcoursup.
+V. Boudet — Situation générale
+
+
+
+
+                                   CMI informatique
+                                                I parcours sélectif,
+                                                I double diplôme à la sortie,
+                                                I parcoursup : formation en ingéniérie.
+
+
+                                                                          9%
+                                                                              Situation Générale
+
+
+
+
+                                   Portail :
+                                    I première étape d’une licence
+                                   Licence :
+                                     I diplôme de niveau bac+3,
+                                    I préparatoire au master
+V. Boudet — Situation générale
+
+
+
+
+                                      (bac+5)
+                                    I réorientation possible
+
+
+
+
+                                                                       12 %
+                                                                                     Prérequis et attendus
+
+
+
+
+                                   Compétences attendues
+                                    I des compétences de programmation en Python,
+                                    I des compétences algorithmiques,
+                                    I des compétences mathématiques.
+V. Boudet — Situation générale
+
+
+
+
+                                                                         15 %
+                                                                                                  Prérequis et attendus
+
+
+
+                                   Choix de spécialités au lycée
+                                    I en première, les deux spécialités :
+                                         I mathématiques,
+                                         I numérique et sciences informatiques.
+                                    I en terminale, au moins l’une des spécialités :
+                                         I mathématiques (très fortement recommandée pour la bi-licence),
+V. Boudet — Situation générale
+
+
+
+
+                                         I numérique et sciences informatiques.
+                                              I avec maths complémentaires si la spécialité maths n’est pas prise.
+
+
+
+
+                                                                                15 %
+                                                            Plan
+
+
+
+
+                                   1 Situation générale     3 Cursus Master Ingénierie (CMI)
+                                                                    Informatique
+V. Boudet — Licence Informatique
+
+
+
+
+                                   2 Licence Informatique
+                                                              4 Bi-licence
+                                                                    Mathématiques-Informatique
+
+
+
+
+                                                             18 %
+                                                                                                Présentation Générale
+                                   Objectif de la formation :                        Grands thèmes :
+                                    I fournir les connaissances et les                I algorithmique
+                                      compétences fondamentales en                   I programmation
+                                      informatique,                                   I logique
+                                    I apprendre à communiquer et travailler en       I conception de logiciels
+                                      groupe,                                         I architecture des ordinateurs
+                                    I savoir lire, écrire et s’exprimer en anglais,  I réseaux
+                                    I préparer une entrée en Master.                  I systèmes d’exploitation
+V. Boudet — Licence Informatique
+
+
+
+
+                                                                                        I bases de données
+                                                                                        I maths pour l’informatique
+                                                                                        I développement Web
+                                                                                        I informatique graphique
+                                                                                        I modèles théoriques
+                                                                                        I ...
+
+                                                                                21 %
+                                                                                        Répartition des cours
+                                   Sur les 3 années de licence
+                                                                                    Autres :
+                                     Informatique                                    I bio-informatique,
+                                                                                     I électronique,
+                                                                                     I culture générale
+                                                    68 %
+                                                                                     I ...
+V. Boudet — Licence Informatique
+
+
+
+
+                                                               12 %
+                                                              6%         Autres
+                                                         9% 5%
+
+                                                                   Projets
+                                        Mathématiques        Anglais
+
+
+                                                                             24 %
+                                                                                         Remarques générales
+
+
+
+
+                                   Spécialisation plus rapide vers l’informatique
+
+                                    I abandon du tronc commun en L1,
+                                    I création d’une licence informatique dès le L1.
+V. Boudet — Licence Informatique
+
+
+
+
+                                                                           27 %
+                                                                                         Remarques générales
+
+
+
+
+                                   Place des mathématiques en informatique
+
+                                    I mathématiques tout au long de la licence en fonction des besoins,
+                                    I remise à niveau à l’entrée en L1.
+V. Boudet — Licence Informatique
+
+
+
+
+                                                                             27 %
+                                                                                             Remarques générales
+
+
+
+
+                                   Professionnalisant
+                                    I 2 gros projets en L2 et L3,
+                                    I 2 UEs de préprofessionalisation,
+                                    I Ateliers de génie logiciel autour d’outils professionnels,
+V. Boudet — Licence Informatique
+
+
+
+
+                                    I réorientation possible vers L3 pro.
+
+
+
+
+                                                                             27 %
+                                                          La première année de licence informatique
+
+
+
+                                   I majeure (≈400 heures) :
+                                       I ≈280h d’informatique,
+                                       I ≈70h de mathématiques,
+                                       I ≈30h d’anglais,
+                                       I ≈20h de culture générale
+                                   I une mineure (≈150 heures)
+V. Boudet — Licence Informatique
+
+
+
+
+                                       I bio-informatique,
+                                       I électronique,
+                                       I remise à niveau (en informatique et mathématiques).
+
+
+
+
+                                                                           30 %
+                                                                      Licence 1 - Semestre 1
+
+
+                                            Cours commun à tous
+
+
+                                                   Anglais (9h)
+                                              Algorithmique 1 (45h)
+                                       Programmation fonctionnelle (45h)
+V. Boudet — Licence Informatique
+
+
+
+
+                                   Utilisation des Systèmes Informatiques (36h)
+                                    Jouons aux automates déterministes (27h)
+                                         Mathématiques pour l’info (36h)
+
+
+
+                                                         33 %
+                                                                Licence 1 - Semestre 1
+
+                                          Mineure EEA
+                                   Mathématiques pour l’EEA (18h)
+                                        Électronique 1 (36h)
+                                        Électronique 2 (18h)
+                                          Mineure SNV
+                                      Bio-informatique 1 (36h)
+V. Boudet — Licence Informatique
+
+
+
+
+                                        Électronique 1 (36h)
+                                   Mineure Remise à Niveau
+                                         Python (36h)
+                                        Mathématiques (36h)
+
+
+                                                  36 %
+                                                                     Licence 1 - Semestre 2
+
+
+                                        Cours commun à tous
+
+
+                                              Anglais (18h)
+                                          Algorithmique 2 (45h)
+                                      Programmation Web 1 (36h)
+V. Boudet — Licence Informatique
+
+
+
+
+                                         Programmation C (45h)
+                                          Culture générale (18h)
+                                   Mathématiques du choix social (36h)
+
+
+
+                                                     39 %
+                                                                Licence 1 - Semestre 2
+
+
+                                            Mineure EEA
+
+                                          Probas/Stats (36h)
+                                   Architectures des ordinateurs (36h)
+
+
+                                            Mineure SNV
+V. Boudet — Licence Informatique
+
+
+
+
+                                        Bio-informatique 2 (36h)
+                                             Bio-stats (36h)
+
+
+
+
+                                                    42 %
+                                                    L2 et L3 de la licence informatique
+
+
+
+                                   I parcours commun (≈1100 heures) :
+                                       I ≈830h d’informatique,
+                                       I ≈70h de mathématiques,
+                                       I ≈54h d’anglais,
+                                       I ≈90h de projets en groupe,
+                                       I ≈40h de préprofessionalisation.
+                                   I Répartition des heures :
+V. Boudet — Licence Informatique
+
+
+
+
+                                       I 30 % de cours magistral,
+                                       I 30 % de travaux dirigés,
+                                       I 40 % de travaux pratiques.
+
+
+
+
+                                                         45 %
+                                                                 Licence 2 - Semestre 1
+
+
+                                     Parcours commun à tous
+
+
+                                              Anglais (18h)
+                                   Modélisation et Prog. Objet 1 (45h)
+                                     Systèmes d’Info. & BD 1 (45h)
+V. Boudet — Licence Informatique
+
+
+
+
+                                             Systèmes (45h)
+                                     Logique propositionnelle (45h)
+                                      Programmation web 2 (36h)
+                                           Arithmétique (36h)
+
+
+                                                    48 %
+                                                                     Licence 2 - Semestre 2
+
+
+                                        Parcours commun à tous
+
+
+                                                 Anglais (18h)
+                                     Modélisation et Prog. Objet 2 (45h)
+                                            Algorithmique 3 (45h)
+V. Boudet — Licence Informatique
+
+
+
+
+                                           Modèles de calcul (45h)
+                                   IP, protocoles et communications (36h)
+                                       Projet de programmation (45h)
+                                   Algèbre linéaire & calcul matriciel (36h)
+
+
+                                                        52 %
+                                                                       Licence 3 - Semestre 1
+
+                                         Parcours commun à tous
+
+
+                                                   Anglais (18h)
+                                          Ateliers de génie logiciel (45h)
+                                         Systèmes d’Info. & BD 2 (45h)
+                                              Algorithmique 4 (45h)
+V. Boudet — Licence Informatique
+
+
+
+
+                                         Logique du premier ordre (45h)
+                                        Calcul formel et scientifique (36h)
+                                   Préprofessionalisation en informatique (18h)
+                                                  Exposés (18h)
+
+                                                          55 %
+                                                                         Licence 3 - Semestre 2
+
+
+                                          Parcours commun à tous
+
+
+                                                 Compilation (45h)
+                                   Complexité, calculabilité, décidabilité (45h)
+                                                 Vérification (45h)
+V. Boudet — Licence Informatique
+
+
+
+
+                                        Programmation multitâches (45h)
+                                            Données multimédia (45h)
+                                         Projet de programmation (45h)
+
+
+
+                                                           58 %
+                                                                                            Et après la licence ?
+
+
+                                   Poursuite d’études et réorientation
+                                    I Après la L2 :
+                                        I orientation possible vers une L3 professionelle
+                                    I Après la L3 :
+                                        I poursuite en Master localement :
+                                             I Master informatique,
+V. Boudet — Licence Informatique
+
+
+
+
+                                             I Master bio-informatique.
+                                        I Master MEEF : préparation aux concours de l’enseignement secondaire,
+                                        I candidature en Master sur toute la France.
+
+
+
+
+                                                                             61 %
+                                                                                   Contacts Licence
+
+
+                                                Vincent BOUDET
+                                                Responsable Licence et L1
+                                                vincent.boudet@umontpellier.fr
+
+
+                                   Clémentine NEBUT
+                                   Responsable L2
+                                   clementine.nebut@umontpellier.fr
+V. Boudet — Licence Informatique
+
+
+
+
+                                                Pascal GIORGI
+                                                Responsable L3
+                                                pascal.giorgi@umontpellier.fr
+
+
+                                                                            64 %
+

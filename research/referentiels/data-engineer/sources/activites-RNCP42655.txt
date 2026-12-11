@@ -1,0 +1,654 @@
+                                                                                   REFERENTIELS
+
+
+Article L6113-1 En savoir plus sur cet article... Créé par LOI n°2018-771 du 5 septembre 2018 - art. 31 (V)
+
+« Les certifications professionnelles enregistrées au répertoire national des certifications professionnelles permettent une validation des compétences et des connaissances
+acquises nécessaires à l'exercice d'activités professionnelles. Elles sont définies notamment par un référentiel d'activités qui décrit les situations de travail et les activités
+exercées, les métiers ou emplois visés, un référentiel de compétences qui identifie les compétences et les connaissances, y compris transversales, qui en découlent et un
+référentiel d'évaluation qui définit les critères et les modalités d'évaluation des acquis. »
+
+
+Etudier en situation de handicap
+
+Au sein de l’Ecole, des efforts sont fournis en permanence pour améliorer la qualité de l’accueil des apprenants en situation de handicap.
+En effet, dans le cadre de la démarche sociale et environnementale, l’égalité des chances et l’éducation pour tous sont des droits essentiels que l’Ecole
+souhaite défendre pour tous ses apprenant(e)s.
+La volonté de l’Ecole (et du groupe OMNES Education dont dépend l’Ecole) est non seulement de faciliter l’accès des apprenant(e)s en situation de handicap aux études supérieures, mais
+également de leur offrir un confort de travail au quotidien leur permettant de se consacrer en toute quiétudes à leurs études et à l’obtention de la certification.
+Les apprenants en situation de handicap doivent entrer en contact avec le référent handicap de l’Ecole.
+Le référent handicap de l’Ecole est l’interlocuteur privilégié qui permettra la mise en place d’un dispositif d’accompagnement personnalisé pour
+l’apprenant(e) et obtenir ainsi, la certification visée.
+Le programme d’accompagnement développé et mis en place par le référent handicap de l’Ecole repose sur une volonté permanente d’adapter le cadre des études, compte tenu de la
+typologie du handicap et de ses contraintes tant matérielles qu’humaines.
+
+Dans le cadre de l’obtention de la certification, le référent handicap en accord avec la direction des programmes et de l’Ecole, peut être amené à :
+   ▪ Aménager le parcours d’admission et d’intégration
+   ▪ Aménager les modalités de suivi des enseignements (pratiques et théoriques en centre de formation ou en entreprise) en lien avec les intervenants et les tuteurs
+         entreprises
+   ▪ Aménager les modalités d’évaluation ;
+   ▪ Obtenir une assistance d’une tierce personne lors de l’évaluation ;
+   ▪ Adapter les supports et le matériel nécessaires à la réalisation des évaluations.
+
+****************************************************
+    DATA ENGINEER -
+    DATASCIENTEST
+GROUPE OMNES EDUCATION
+BLOC 1 : Concevoir un projet d’architecture technique de gestion de données
+
+
+                                                                                                                                                        REFERENTIEL D’EVALUATION
+              REFERENTIEL D’ACTIVITES                               REFERENTIEL DE COMPETENCES
+                                                                                                                   MODALITÉS D’ÉVALUATION                                 CRITÈRES D’ÉVALUATION
+
+
+A1                                                          C1                                                   E1                                  C1 - Le candidat doit rédiger un rapport préliminaire intégrant :
+Analyse des besoins métier                                  Identifier les besoins en architecture de gestion    Mise en situation
+                                                            de données en analysant la problématique             professionnelle (C1 à C6) : Dans    ● L’analyse exploratoire des flux de données proposée. Elle permet
+L'analyse du contexte métier est le socle du travail du     métier, le fonctionnement de l’organisation et       le cadre d’un projet sur la base      d’identifier comment l’information se transmet et se transforme. Les
+Data Engineer. Elle concerne la compréhension des           l’ensemble de ses flux de données afin de valider    d’un dossier documentaire, le         données et leurs interactions sont schématisées
+spécificités, des besoins et des enjeux de l'entreprise     l’opportunité de développement d’un projet           candidat devra identifier les       ● La problématique métier identifiée est argumentée au regard des flux
+ou du secteur pour lequel il travaille. Cette               d’architecture.                                      besoins en architecture, élaborer     de données existants et des services souhaités
+compréhension aide à aligner les projets d’architecture                                                          un système de veille en lien avec   ● La synthèse de l’existant reprend les éléments essentiels et permet
+sur la stratégie globale de l'entreprise.                                                                        le projet, formaliser son             d’identifier l’opportunité de développement d’un projet d’architecture
+                                                                                                                 périmètre et émettre des
+Le Data Engineer identifie les flux de données. Dans                                                             recommandations d’architecture.
+certains contextes, il peut même être nécessaire de
+cartographier ou de déchiffrer les processus métier                                                              ● Livrable écrit :
+pour déterminer comment les données sont générées                                                                  - Rapport préliminaire (C1)
+et utilisées. Cela offre une vision claire des points                                                              - Système de veille, rapport
+d'intégration, des silos de données et des zones                                                                     d’analyse (C2, C3)
+d'amélioration. En ce sens, le Data Engineer travaille                                                             - Cahier des charges (C4)
+avec les directions et les opérationnels des services                                                              - Rapport explicitant les
+impliqués dans l’entreprise pour identifier les besoins                                                              recommandations (C5, C6)
+métiers. Le Data Engineer peut ainsi appréhender les
+besoins en données, les problèmes existants et les
+opportunités potentielles.
+
+A2                                                          C2                                                                                       C2 - Le candidat doit rédiger un rapport de veille :
+Conception et exploitation d’un processus de veille         Élaborer et exercer un système de veille
+technologique et réglementaire                              technologique et réglementaire dédié au                                                  ● La stratégie de veille est argumentée au regard des informations
+                                                            domaine du numérique en recensant des sources                                              recherchées
+Au-delà de l'entreprise elle-même, il analyse et maîtrise                                                                                            ● Les sources sont vérifiées et actualisées
+                                                            vérifiées et en menant une analyse des
+le secteur d'activité dans son ensemble et ses                                                                                                       ● Divers canaux sont exploités (alertes, réseaux sociaux professionnels,
+                                                            informations récoltées en vue d’identifier les cas
+évolutions. Cela implique de se tenir informé des                                                                                                      flux RSS, moteurs de recherche)
+                                                            d’usages et les évolutions technologiques et
+tendances du marché, des réglementations, de la                                                                                                      ● Les résultats de la veille sont triés et permettent d’identifier les cas
+                                                            réglementaires à intégrer dans son activité
+concurrence et des défis propres au secteur (dont                                                                                                      d’usages, tendances, outils et méthodologies du domaine
+                                                            professionnelle.
+l’impact environnemental).                                                                                                                           ● Le cadre réglementaire impactant le projet est explicité : (CRA, NIS 2,
+                                                                                                                                                       RGAA, RGPD, RSE)
+                                                               C3
+Sur la base de sa veille continue, le Data Engineer            Exploiter la veille, au sein de son organisation, en   C3 - Le candidat doit rédiger un rapport de veille intégrant :
+pourra définir, anticiper et adapter ses actions et            remettant en cause ses pratiques à l'aune des
+émettre des recommandations répondant aux                      évolutions et en diffusant les informations aux        ● La synthèse permet de prendre en compte dans le projet
+objectifs de l’entreprise.                                     interlocuteurs adéquats dans le but d’informer, de     ● La synthèse est structurée et permet ainsi d’identifier les informations
+                                                               sensibiliser et de faire adhérer ses collaborateurs      clés
+                                                               et sa hiérarchie aux bonnes pratiques et au            ● Le candidat démontre la prise en compte du cadre réglementaire en
+                                                               respect des normes réglementaires.                       vigueur (CRA, NIS 2, RGPD, RGAA, des enjeux écologiques et
+                                                                                                                        d’inclusion des personnes en situation de handicap).
+A3                                                             C4                                                     C4 - Le candidat doit rédiger un cahier des charges comprenant :
+Cadrage de la solution                                         Définir le périmètre du projet de gestion des
+                                                               données en formalisant les besoins, les objectifs,      ●    Les objectifs du projet
+Avec une idée claire des besoins et des données à              les contraintes et les risques ainsi qu’en              ●    Les besoins en architecture
+disposition, le Data Engineer détermine alors les              identifiant les sources de données, les                 ●    Les sources de données retenues pour le projet
+spécifications techniques et fonctionnelles de la              spécifications techniques et fonctionnelles, et les     ●    Les contraintes (volume de données à analyser en un temps donné,
+solution. Ces spécifications détaillent l'architecture à       enjeux        d’accessibilité,    réglementaires,            délai de réalisation du projet, disponibilité des données…) : Les
+mettre en place, les outils à utiliser, les technologies à     écologiques et éthiques impliqués afin d’assurer             éventuelles difficultés sont anticipées
+privilégier et la méthodologie à suivre.                       son inclusivité, limiter son impact écologique et       ●    Les spécifications techniques et fonctionnelles générales de la
+                                                               préparer sa mise en œuvre.                                   solution
+Dans cette phase, il évalue également les opportunités                                                                 ●    Le candidat démontre le respect du cadre réglementaire (CRA, NIS
+offertes par l’intelligence artificielle générative, en                                                                     2, RGPD, RGAA)
+identifiant les cas d’usage pertinents et les bénéfices                                                                ●    Les propositions prennent en compte les enjeux écologiques et
+potentiels pour le projet. Si l’intégration d’une telle                                                                     limitent autant que possible les impacts sur l’environnement dans
+approche s’avère pertinente, il sélectionne alors les                                                                       une logique de sobriété du numérique :
+outils, modèles et méthodes adaptés (frameworks,                                                                              - L’impact écologique de la solution est estimé
+APIs, plateformes spécialisées, etc.) afin d’optimiser la      C5                                                             - Le cycle de vie des ressources numériques du projet est
+performance, la valeur ajoutée et la durabilité de la          Exploiter l’intelligence artificielle générative en              déterminé (création/retrait/archivage)
+solution.                                                      identifiant l’opportunité de l’intégrer dans le         ●    Le cadre réglementaire relatif aux personnes en situation de
+                                                               projet en gestion de données puis, le cas échéant            handicap est pris en compte lors du cadrage en intégrant les
+Au-delà des aspects purement techniques, il doit               en sélectionnant les outils et méthodes adaptés              principes de conception universelle1 et d’accessibilité pour :
+également naviguer dans un environnement                       afin d’optimiser la solution.                                   ○ Les utilisateurs de la solution
+réglementaire et éthique complexe. Il prend ainsi en                                                                           ○ Les parties prenantes du projet
+compte les réglementations en vigueur, comme le
+                                                               C6
+RGPD pour la protection des données. Le Data Engineer                                                                 C5 - Le candidat doit rédiger un rapport incluant ses recommandations :
+                                                               Émettre des recommandations et être force de
+s'assure que la solution proposée respecte                                                                             ● L’intérêt ou la non-pertinence de recourir à l’IA générative est
+                                                               propositions auprès de sa hiérarchie et d’une
+l'environnement, dans une démarche d’éco-                                                                                   démontrée au regard des objectifs, des données et du contexte du
+                                                               équipe pluridisciplinaire, en présentant les axes
+conception et d’accessibilité à tous, y compris aux                                                                         projet
+                                                               de développement de la solution, en
+personnes en situation de handicap (RGAA).                                                                             Le cas échéant :
+                                                               argumentant ses propositions et en adaptant sa
+                                                                                                                       ● Le candidat identifie et compare plusieurs outils ou API d’IA
+                                                               communication à ses interlocuteurs afin que les
+Finalement, avec toutes ces informations en main, le                                                                        générative (modèles de langage, services cloud, frameworks open
+                                                               propositions soient compréhensibles par
+Data Engineer formule des recommandations                                                                                   source, etc.) en fonction des besoins techniques du projet.
+                                                               l’ensemble des équipes et qu’elles puissent ainsi
+concrètes à sa hiérarchie.                                                                                             ● Il choisit les méthodes ou architectures d’intégration les plus
+                                                               contribuer au projet.
+Il les conseille sur la direction à suivre, les ressources à                                                                adaptées (prompt engineering, API embedding, fine-tuning,
+mobiliser, le budget à prévoir et les délais à respecter,                                                                   workflow d’orchestration, etc.).
+s'assurant ainsi que la solution data proposée est non
+seulement techniquement adaptée, mais aussi alignée                                                                   C6 - Le candidat doit faire un rapport incluant ses recommandations :
+sur les aspirations et contraintes de l'entreprise.                                                                    ● Les axes de développement de la solution sont présentés et
+                                                                                                                            argumentés au regard de la problématique métier
+                                                                                                                                                 ●    L’argumentaire est structuré
+                                                                                                                                                 ●    Les propos du candidat sont synthétisés
+                                                                                                                                                 ●    Le candidat utilise un vocabulaire adapté à son interlocuteur.
+                                                                                                                                                 ●    La prise de parole en public est fluide
+
+
+
+
+1
+  On entend par « conception universelle » la conception de produits, d’équipements, de programmes et de services qui puissent être utilisés par tous, dans toute la mesure possible, sans nécessiter ni
+adaptation ni conception spéciale. La conception universelle n'exclut pas les appareils et accessoires fonctionnels pour des catégories particulières de personnes handicapées là où ils sont nécessaires.
+(Convention relative aux droits des personnes handicapées du 30 mars 2007).
+BLOC 2 : Elaborer une architecture technique de gestion de données
+
+
+                                                                                                                                                  REFERENTIEL D’EVALUATION
+               REFERENTIEL D’ACTIVITES                         REFERENTIEL DE COMPETENCES
+
+                                                                                                            MODALITÉS D’ÉVALUATION                                  CRITÈRES D’ÉVALUATION
+
+A4                                                       C7                                              E2                                    C7 - Le candidat doit fournir un rapport intégrant :
+Formalisation du processus d’extraction, de traitement Concevoir les procédures d’extraction, de         Etude de cas (C7 à C13)
+et de stockage des données                               traitement et de stockage des données de        A partir d’un dossier documentaire,   ● Chaque étape du processus est argumentée au regard des objectifs
+                                                         l’architecture en schématisant les données de   le candidat devra élaborer une          poursuivis par le projet d’architecture :
+La formalisation du processus d'extraction, de référence et les interactions attendues entre             architecture technique de gestion         - Un schéma des données impliquées dans l’architecture est proposé
+                                                                                                         de données dans le respect de la            et permet d’identifier les données de référence, les relations entre
+traitement et de stockage des données est au cœur du elles puis en définissant chaque étape
+                                                                                                         réglementation et des exigences en          elles et les flux d’information attendus
+métier et vise à garantir que les données sont traitées d’extraction, de transformation et de
+                                                                                                         termes de sécurité tout en limitant       - Les procédures de nettoyage, de normalisation, d’agrégation
+de manière efficace, sécurisée et conforme aux diverses chargement tout en assurant l’application de                                                 permettent de garantir la qualité des données
+                                                                                                         l’impact écologique de la solution.
+exigences.                                               protocoles garantissant la sécurité des                                                   - Une solution de stockage des données est proposée et la procédure
+                                                         données, des réseaux et des systèmes et         ● Livrable écrit :                          associée adaptée aux besoins du projet est présentée
+Le Data Engineer commence par identifier les données limitant l’impact écologique de la solution.          - Explicitation des procédures          - Le choix de la méthode de chargement des données est argumenté,
+de référence de l'architecture. Ces données de                                                               d’extraction, de traitement et          la procédure associée est détaillée
+référence servent de fondement à l'ensemble du                                                               de stockage (C7)                      - Les procédures de contrôle proposées permettent la vérification de la
+système et sont essentielles pour assurer la cohérence                                                     - Base de données implémentée             qualité des données et de l’opérationnalité de la solution
+et la fiabilité des informations traitées.                                                                   (C8, C9, C10)                         - Le processus proposé permet de garantir la sécurité des données, des
+Une fois ces fondations établies, le Data Engineer                                                         - Modélisation des                        réseaux et des systèmes
+planifie les différentes étapes du processus. Cela                                                           données (C11)                         - Le choix des technologies et outils est argumenté pour chaque étape
+commence généralement par l'extraction des données                                                         - ETL et rapport détaillant la            du processus proposé (Airflow, Jenkins, Hadoop, Spark, Kafka, Hbase,
+depuis diverses sources, qu'il s'agisse de bases de                                                          configuration et les résultats          Cassandra, langages de programmation Python, Scala, Java, librairies
+données, de flux en temps réel ou d'autres systèmes.                                                         (C12)                                   de web scrapping etc.)
+                                                                                                           - Présentation et justification         - La réglementation applicable en matière de protection des données
+Ensuite, ces données passent par des étapes de
+                                                                                                             des algorithmes                         est explicitée
+traitement où elles peuvent être nettoyées,
+                                                                                                             d’intelligence artificielle       ● La prise en compte des enjeux écologiques est démontrée :
+transformées ou enrichies pour répondre aux besoins                                                                                                - Des mesures permettant de limiter l’empreinte environnementale de
+                                                                                                             intégrés à l’architecture
+spécifiques du projet. Enfin, les données sont stockées,                                                     (C13)                                   la solution sont proposées (cycle de vie des ressources numériques,
+que ce soit dans des data warehouses, des data lakes ou                                                                                              énergies renouvelables, lutte contre l’obsolescence etc.)
+d'autres structures de stockage adaptées.                                                                                                          - L’impact écologique des procédures proposées est mesuré
+
+Le Data Engineer doit choisir parmi une multitude
+d'outils disponibles sur le marché, en fonction de leurs
+spécificités, de leur performance, de leur coût et de leur
+adaptabilité aux besoins du projet.
+Le Data Engineer doit également veiller à ce que le
+processus respecte le cadre réglementaire en vigueur.
+Dans un monde de plus en plus conscient des enjeux
+environnementaux, le Data Engineer doit aussi
+considérer les implications écologiques de ses choix.
+Cela peut concerner la consommation énergétique des
+centres de données, le choix de technologies plus vertes
+ou même la réduction des redondances pour minimiser
+l'utilisation des ressources.
+
+A5                                                          C8                                               C8 - Le candidat doit fournir la base de données implémentée :
+Collecte de données structurées et non structurées          Collecter les données structurées et non
+                                                            structurées de diverses sources utilisables      ● Les scripts programmés permettent de collecter les données structurées
+La collecte de données structurées et non structurées       pour le projet d’architecture via la               et non structurées nécessaires pour le projet (Python, librairies
+est une activité nécessairement exercée par le Data         programmation de scripts et dans le respect        Beautifulsoup, Selenium, GoogleSearch…)
+Engineer. Cela englobe la récupération, l'organisation et                                                    ● Les données sont collectées dans le respect du RGPD
+                                                            du cadre réglementaire et des procédures
+le stockage d'informations provenant de diverses            garantissant la sécurité des données, des
+sources en vue de leur exploitation ultérieure.             réseaux et des systèmes afin de préparer les
+Qu'elles soient structurées, organisées dans des formats    étapes de transformation et de stockage des
+classiques comme les tableaux, ou non structurées           données.
+comme les textes, les images ou les vidéos, le Data                                                          C9 - Le candidat doit fournir la base de données implémentée et les scripts
+Engineer doit pouvoir les récupérer et arbitrer sur les     C9                                               associés :
+modalités de la collecte. Pour cela, des langages de        Élaborer des solutions de stockage en créant
+programmation et des librairies spécifiques comme           et structurant les bases de données              ● Les tables SQL sont structurées, la programmation est fonctionnelle
+Python, Beautiful Soup ou Scrapy Python sont exploités.     relationnelles et/ou non- relationnelles (SQL,     (Python)
+De plus, les API, ou Interfaces de Programmation            noSQL) le tout, dans le respect des procédures   ● Une architecture distribuée NoSQL est implémentée à la base de
+d'Applications, sont souvent sollicitées pour collecter     garantissant la sécurité des données, des          données (Hadoop, MongoDB, Neo4j etc.)
+des données depuis des services ou des plateformes          réseaux et des systèmes afin de consolider le    ● Les protocoles appliqués garantissent la sécurité des données, des
+                                                            processus de stockage des données de la            réseaux et des systèmes.
+extérieurs.
+                                                                                                             ● La base de données est chargée
+Une fois ces données extraites, elles doivent être          solution.
+                                                                                                             ● La base de données est requêtée selon des instructions répondant aux
+organisées et stockées efficacement. Les bases de                                                              besoins du projet
+données relationnelles, généralement gérées par des
+systèmes comme SQL, sont une solution courante pour
+le stockage de données structurées. Elles offrent la
+possibilité d'organiser les informations en tables
+interconnectées, assurant ainsi une intégrité et une
+cohérence de l'ensemble.
+
+Face à la quantité toujours croissante de données, les
+bases de données traditionnelles peuvent parfois être
+insuffisantes. Les technologies NoSQL, sont en ce sens
+adaptées au stockage de données non structurées ou
+semi-structurées, offrant une flexibilité en matière de
+schéma et une capacité à gérer d'importants volumes de
+données. De plus, des systèmes sont conçus pour traiter
+et stocker de vastes ensembles de données sur des
+clusters de machines, garantissant ainsi une grande
+capacité d'évolutivité et de résilience (Hadoop, HDFS).
+A6                                                             C10                                               C10 - Le candidat doit fournir la base de données implémentée :
+Transformation et analyse de données                           Transformer les données en un format
+                                                               approprié pour l’analyse en nettoyant les jeux    ● Les transformations nécessaires sont appliquées aux données de façon à
+L'analyse de données menée par le Data Engineer                de données et en y appliquant des                   les rendre exploitables pour la solution (Python, Java, Scala...)
+                                                               modifications à l’aide d’outils dédiés afin de        - formatage
+consiste non seulement à préparer les données pour                                                                   - jointures
+l'analyse, mais également à les exploiter pour en tirer        rendre les données disponibles et exploitables
+                                                                                                                     - déduplication
+des informations pertinentes.                                  dans leur forme et leur contenu.                      - etc.
+                                                                                                                 ● Les requêtes mises en place permettent de vérifier l’intégrité et la qualité
+                                                               C11                                                 des données en lien avec les transformations implémentées
+Lorsqu'il s'agit de transformer les données, le Data
+                                                               Analyser les données en s’appuyant sur des
+Engineer utilise des langages de programmation                 méthodes et outils d’analyse statistique et de    C11 - Le candidat doit fournir une modélisation des données :
+(Python, Java, Scala). Cette transformation implique           visualisation de données afin d'évaluer
+plusieurs étapes. La première est le nettoyage des             l’intégrité et la qualité des données et de       ● Un outil de visualisation des données est exploité (Power Bi, Looker
+données, ensuite, il peut être nécessaire de combiner          présenter les résultats issus de l’analyse aux      Studio, Tableau), son rendu permet d’évaluer la qualité et l’intégrité des
+des données provenant de sources internes et externes          parties prenantes du projet et aux utilisateurs     données et de valider ou d’identifier les écarts à corriger quant aux
+                                                               finaux de la solution.                              transformations implémentées
+pour obtenir un ensemble de données complet et
+cohérent. Le formatage est également une étape                                                                   ● Le choix de l’outil de visualisation est justifié en lien avec
+                                                                                                                   la/les typologie(s) des données.
+essentielle, car il assure que les données sont                                                                  ● La visualisation de données proposée est lisible et compréhensible au
+présentées de manière uniforme, facilitant ainsi les                                                               grand public (RGAA).
+analyses ultérieures.
+
+Après avoir préparé les données, le Data Engineer les
+exploite pour en extraire des informations significatives.
+Cela nécessite souvent l'utilisation de méthodes et
+d'outils d'analyse statistique. De plus, la visualisation de
+données est un aspect fondamental de cette activité.
+Elle permet de présenter les résultats d'une manière
+facilement compréhensible, offrant des insights visuels
+sur les tendances, les modèles et les relations au sein
+des données. (Python, Matplotlib, Bokeh, Power Bi,
+Looker Studio,Tableau).
+A7                                                            C12                                              C12 - Le candidat doit fournir un ETL et un rapport détaillant la
+Création de circuits de flux de données                       Automatiser les circuits de collecte, de         configuration et les résultats :
+                                                              traitement et de stockage des données en
+                                                              s’appuyant sur l’architecture élaborée, en       ● Les circuits de flux de données sont configurés et permettent
+L'automatisation des flux de données est primordiale
+                                                              exploitant des outils dédiés, et en testant le     d'automatiser la collecte, la transformation et le chargement des données
+pour garantir l'efficacité et la régularité des opérations.   processus d’automatisation en vue d’assurer        structurées et non structurées vers les environnements de stockage
+Le Data Engineer met ainsi en place un processus ETL          l’opérationnalité de la solution technique.      ● Les tests réalisés permettent de valider l’opérationnalité de
+automatisant le processus (ETL : Extraction,                                                                     l’automatisation des flux de données
+Transformation et Chargement)                                                                                  ● Les protocoles appliqués garantissent la sécurité des données, des
+Le processus commence par la collecte de données                                                                 réseaux et des systèmes.
+depuis leurs sources originales, qu'elles soient internes                                                      ● Une documentation détaillée sur les circuits automatisés, (étapes,
+                                                                                                                 paramétrages, tests, gestion des erreurs) est fournie
+ou externes. Une fois collectées, ces données sont
+transformées et chargées vers les environnements de
+stockage appropriés, qu'il s'agisse de bases de données
+relationnelles, de lacs de données ou d'autres systèmes
+de stockage.
+
+Les tests unitaires sont une autre composante de cette
+activité. Ils garantissent que chaque partie du flux de
+données fonctionne comme prévu. En examinant
+chaque unité ou composant individuellement, le Data
+Engineer peut s'assurer que les données sont
+correctement collectées, transformées et chargées. Si
+un test unitaire détecte un problème, il peut être résolu
+avant que le flux de données ne soit mis en production.
+Cela contribue à prévenir les erreurs potentielles, les
+incohérences ou les problèmes de qualité des données.
+A8                                                            C13                                                                                      C13 - Le candidat doit présenter un algorithme d’intelligence artificielle :
+Développement d’algorithmes d’intelligence                    Développer un algorithme d’intelligence
+artificielle                                                  artificielle en s’appuyant sur les expertises                                            ● Le choix du type de modèle est argumenté au regard du besoin métier
+                                                              métier nécessaires, en utilisant des méthodes                                              (supervisé, non supervisé, renforcement)
+Le développement d'algorithmes d'intelligence                 et outils d’apprentissage supervisé et/ou non                                            ● Le langage de programmation approprié est exploité, le code fournit
+artificielle est l'une des missions avancées du Data          supervisé dans le respect des principes                                                    démontre sa maîtrise (Python, Scala, Java, Shell, VBA, C++, Perl, Ruby)
+Engineer. Cela implique de concevoir, développer des          éthiques et de frugalité2 en vue d’intégrer des                                          ● Les frameworks appropriés sont exploités (TensorFlow, Scikit-Learn)
+modèles pour traiter et interpréter d'importants              composants d’intelligence artificielle à la                                              ● L’algorithme est optimisé en termes de ressources tout en restant
+ensembles de données afin d'obtenir des insights ou           solution technique de gestion de données.                                                  opérationnel
+d'automatiser des décisions.                                                                                                                           ● La performance du modèle est démontrée via la réalisation de tests, la
+                                                                                                                                                         pertinence des résultats au regard de la problématique métier est
+Le Data Engineer entame un processus détaillé qui                                                                                                        justifiée
+débute par le choix du type de modèle le plus adapté au                                                                                                ● Des mesures d’optimisation du modèle sont proposées et argumentées
+                                                                                                                                                         au regard de ses performances et des besoins de l’architecture
+problème en question, qu'il s'agisse d'apprentissage
+supervisé, non supervisé ou par renforcement en
+fonction de la nature des données et des objectifs du
+projet. Il s’appuie, pour cela, sur les expertises métier
+nécessaires, afin d’assurer la pertinence des approches
+mises en œuvre au regard du contexte opérationnel.
+
+Ensuite, il définit clairement les objectifs de
+l'algorithme, c'est-à-dire ce qu'il espère accomplir avec
+ce modèle, et établit les critères qui seront utilisés pour
+évaluer l'efficacité du modèle. Cela pourrait concerner,
+par exemple, la précision de la prédiction ou la qualité
+du regroupement des données.
+
+Le choix des outils et des frameworks est une étape
+essentielle. Avec une variété d'outils disponibles,
+(TensorFlow, PyTorch, …). Le Data Engineer sélectionne
+celui qui correspond le mieux aux besoins du projet.
+
+Enfin, après avoir développé le modèle, il est essentiel
+de mesurer ses performances en conditions réelles. Cela
+implique de tester le modèle sur des données pour
+s'assurer qu'il fonctionne comme prévu et d'apporter
+les ajustements nécessaires.
+
+
+
+    2 une IA durable, respectueuse de l’environnement cf.https://www.healthandtech.eu/fr/tour/news/16181/ia-recommandations-cour-comptes-ameliorer-positionnement-france.html
+BLOC 3 : Déployer une solution d’analyse de données massives intégrant l’intelligence artificielle
+
+
+                                                                                                                                                          REFERENTIEL D’EVALUATION
+          REFERENTIEL D’ACTIVITES                             REFERENTIEL DE COMPETENCES
+
+                                                                                                                MODALITÉS D’ÉVALUATION                                      CRITÈRES D’ÉVALUATION
+
+A9                                                       C14                                                    E3                                      C14 - Le candidat doit fournir la solution configurée et un rapport :
+Mise en production de la solution pour l’ensemble des Concevoir une interface de programmation                  Etude de cas (C14 à C19) :
+utilisateurs                                             entre les composants de la solution, en utilisant      A partir d’un cas réel ou fictif, le    ● Les configurations de l’interface de programmation sont explicitées et
+                                                         les API appropriées dans le respect des                candidat devra déployer une               permettent le bon déploiement de la solution
+La mise en production implique de traduire les travaux exigences de sécurité afin de préparer le                solution d’analyse de données           ● Le choix des API et de leur architecture est justifié au regard des
+préliminaires et les prototypes en applications déploiement de la solution d'analyse de                         massives intégrant l’intelligence         caractéristiques de la solution et de la mise en production à effectuer
+                                                                                                                artificielle. Le candidat devra         ● L’interface de programmation est paramétrée dans le respect des
+fonctionnelles, fiables et sécurisées accessibles à tous données intégrant l'intelligence artificielle.
+                                                                                                                ensuite orchestrer les services de la     exigences de sécurité
+les utilisateurs cibles.
+                                                                                                                solution, contrôler la mise en
+                                                                                                                production et automatiser le
+La première étape est la conception d'une interface de                                                          déploiement de nouvelles versions.
+programmation, qui sert de point d'entrée pour que
+d'autres systèmes ou applications interagissent avec la
+solution.
+                                                                                                                ● Livrable écrit : Présentation
+                                                                                                                de chaque étape, justifiant les
+Ensuite vient la sélection et l'exploitation des API, qui
+                                                                                                                choix, technique et le respect
+sont des ensembles de protocoles et d'outils                                                                    du cadre réglementaire :
+permettant à différentes applications de communiquer                                                              - Présentation de la
+entre elles.                                                                                                        configuration de
+                                                                                                                    l’interface de
+                                                                                                                    programmation (C14)                 C15 - Le candidat doit fournir une virtualisation descomposants de
+Pour assurer un déploiement flexible et évolutif des                                                                                                    l’architecture :
+                                                            C15                                                   - Image du conteneur par
+modèles, le Data Engineer peut opter pour une solution
+                                                            Conteneuriser les composants de l'architecture          composant (C15)
+de virtualisation comme les containers. L'utilisation de    en créant des images (virtualisation) pour            - Scripts de déploiement et           ● Les images fonctionnelles sont créées pour chaque composant
+technologies comme Docker permet de créer des               chacun d’eux, en configurant les conteneurs en          d’orchestration (C16, C17)            (Docker)
+environnements isolés, reproduisibles et légers pour                                                                                                    ● Les conteneurs sont opérationnels
+                                                            prévoyant des mécanismes de gestion d'erreur          - Scripts / configuration
+                                                                                                                                                        ● Les conteneurs sont connectés au stockage distant
+exécuter les applications, garantissant ainsi qu'elles      et les mesures de sécurité appropriées pour             d’automatisation (CI/CD)
+                                                                                                                                                        ● Les mesures de sécurité protégeant les conteneurs contre les
+fonctionnent de manière cohérente, quelle que soit la       protéger les conteneurs contre les vulnérabilités       (C19)
+                                                                                                                                                          vulnérabilités et les accès non autorisés sont appliquées
+machine hôte.                                               et les accès non autorisés.                           - Script des tests unitaires
+                                                                                                                    (C18)
+                                                                                                                  - Solution configurée (C15 à C19)
+Une fois le modèle prêt pour la mise en production, il
+est implanté dans un environnement dédié, où il sera
+exécuté en conditions réelles, répondant aux demandes
+des utilisateurs et interagissant avec d'autres systèmes.
+L'exploitation de librairies spécifiques, telles que Fast
+API ou Flask, facilite la création et la gestion d'interfaces   C16
+web pour les solutions. Ces outils offrent des moyens           Déployer le modèle dans un environnement de         C16 - Le candidat doit fournir la solution configurée et le script de
+rapides et efficaces de créer des points d'accès pour les       production en implémentant le modèle dans le        déploiement :
+utilisateurs ou d'autres services.                              système via des librairies dédiées dans l’optique
+                                                                de le rendre opérationnel dans le respect des       ● Le modèle est implémenté dans l’environnement de production (cloud,
+                                                                spécifications fonctionnelles et des bonnes           serveur ou infrastructure de calcul distribué) sans dégradation des
+Enfin, un aspect crucial est la sécurisation de l'interface
+                                                                pratiques du domaine.                                 performances du systèmes ou des temps d’arrêts excessifs (Docker,
+de la solution. Avec les préoccupations croissantes                                                                   Kubernetes)
+concernant la confidentialité des données et les                                                                    ● Le modèle s’exécute avec les bonnes versions de dépendance
+menaces cyber, il est essentiel de s'assurer que la                                                                   (bibliothèques, packages, modules) sans générer d’erreur (pip Python,
+solution est robuste face aux intrusions, aux fuites de                                                               npm : Node.js, Maven : Java)
+données ou à toute autre forme de menace.                                                                           ● Le modèle est déployé de manière à utiliser efficacement les ressources
+                                                                                                                      : ressources CPU, mémoire et GPU (Prometheus, Grafana)
+                                                                                                                    ● Les données sensibles sont correctement cryptées
+                                                                                                                    ● L’accès au modèle est restreint aux utilisateurs autorisés
+
+A10                                                             C17                                                 C17 - Le candidat doit fournir la solution configurée et le script
+Orchestration des différents services pour une solution         Orchestrer les services de la solution en           d’orchestration :
+complètement opérationnelle                                     implémentant un processus de gestion et de
+                                                                coordination des composants du système afin         ● Les différents services sont intégrés et interagissent correctement
+L'orchestration des différents services par le Data             de garantir l’exécution fluide et efficace de         (Kubernetes)
+                                                                l’ensemble de l’architecture et de créer une        ● Les microservices sont coordonnés de façon à exécuter des flux de
+Engineer est une tâche essentielle pour garantir qu'une
+                                                                solution évolutive, capable de résoudre des           données complexes en produisant des résultats cohérents
+solution soit fluide, performante et résiliente. Cela
+                                                                problèmes complexes et de fournir des résultats     ● Le système adapte les ressources en temps réel en fonction de la charge
+revient à coordonner et gérer l'interaction entre               fiables.                                            ● Les éventuelles erreurs sont identifiées, les logs fournissent des
+différents composants ou services pour assurer le bon                                                                 informations pertinentes pour le dépannage
+fonctionnement d'une application ou d'un système.                                                                   ● L'ajout de nouveaux services ou fonctionnalités ne nécessite pas de
+                                                                                                                      modifications majeures du système
+Dans les architectures modernes, au lieu d'avoir une
+application monolithique, on décompose les
+fonctionnalités en services plus petits et indépendants,
+appelés microservices. Ces services doivent
+communiquer entre eux de manière efficace pour
+réaliser une tâche ou fournir une fonctionnalité. Le Data
+Engineer s'assure que ces liaisons sont non seulement
+établies mais aussi optimisées pour des performances
+maximales.
+Ensuite, la gestion de la charge et la mise à l'échelle sont
+vitales, surtout dans les environnements où le volume
+des données ou le nombre de requêtes peut varier
+considérablement. Le Data Engineer doit s'assurer que
+le système peut s'adapter dynamiquement à ces
+variations. Cela peut signifier l'ajout de ressources lors
+de pics de demandes ou leur réduction pendant les
+périodes creuses pour optimiser les coûts et les
+performances.
+
+En vue d’assurer la fiabilité et la tolérance aux pannes,
+le rôle du Data Engineer est d'anticiper ces scénarios et
+de mettre en place des mécanismes pour que le système
+puisse récupérer rapidement de ces pannes, minimisant
+ainsi les interruptions et garantissant une disponibilité
+continue.
+A11                                                            C18
+                                                                                                                 C18 - Le candidat doit fournir la solution configurée et le rapport de
+Validation et automatisation de la mise en production          Contrôler la mise en production de la solution
+                                                                                                                 tests :
+                                                               grâce à des tests unitaires afin d’assurer         ● Les tests unitaires sont créés et déployés pour l’ensemble des
+La validation et l'automatisation de la mise en
+                                                               l’opérationnalité de la solution et vérifier sa      fonctionnalités de l’API
+production sont des étapes clés du travail du Data
+Engineer pour assurer que les solutions déployées
+                                                               conformité quant aux spécifications établies       ● L’opérationnalité de la solution est évaluée, les éventuels
+                                                               lors de la constitution du cahier des charges.     ● Les manquements sont identifiés et caractérisés
+soient fiables, performantes et conformes aux
+                                                                                                                  ● En cas d’anomalie, des actions correctives sont proposées et explicitées
+exigences.
+                                                               C19
+                                                                                                                  C19 - Le candidat doit fournir la solution configurée et les scripts
+Les tests unitaires se concentrent sur des parties isolées     Automatiser le déploiement de nouvelles            associés
+(ou "unités") de la solution, vérifiant que chaque             versions de la solution et son monitoring          ● Les scripts proposés permettent d’automatiser la création et la
+composant fonctionne comme prévu.                              notamment concernant l'évolution de ses              configuration de serveurs (Jenkins, Gitlab, CI/CD)
+                                                               données à l'aide d’un outil de continuous          ● L’automatisation du déploiement de l’infrastructure est fonctionnelle
+                                                               Integration (CI/CD) permettant de surveiller         (Ansible, Terraform), les données restent cohérentes et utilisables
+                                                               efficacement l'ensemble du processus, de             après chaque mise à jour
+                                                                                                                  ● Les métriques de performance et de disponibilité sont collectées et
+                                                               prévenir toute dégradation des performances
+L'étape suivante est la mise en place d'un pipeline                                                                 surveillées en temps réel (Prometheus, Grafana)
+                                                               et d’assurer la durabilité de la solution.         ● Les versions précédentes, les modifications et les mises à jour sont
+CI/CD, qui signifie "intégration continue" et
+"déploiement continu". Dans un tel système, dès qu'une                                                              enregistrée (Git)
+modification est apportée à la solution, celle-ci est
+automatiquement testée (intégration continue) pour
+s'assurer qu'elle n'entraîne pas d'erreurs ou de
+dysfonctionnements. Si ces tests sont réussis, la solution
+est     alors   automatiquement        déployée      dans
+l'environnement de production, assurant ainsi que les
+utilisateurs bénéficient toujours de la version la plus
+récente et la plus fiable (déploiement continu).
+
+En combinant des tests unitaires rigoureux avec un
+pipeline CI/CD efficace, le Data Engineer s'assure que les
+solutions mises en production sont non seulement
+conformes aux attentes initiales, mais qu'elles sont
+également constamment mises à jour et améliorées de
+manière fluide, sans interrompre l'expérience des
+utilisateurs finaux. Ce processus renforce la confiance
+dans la solution, minimise les risques associés aux
+déploiements manuels et augmente la réactivité face
+aux besoins changeants
+BLOC 4 : Piloter un projet d’architecture technique de gestion de données
+
+
+                                                                                                                                                                REFERENTIEL D’EVALUATION
+
+           REFERENTIEL D’ACTIVITES                                REFERENTIEL DE COMPETENCES
+                                                                                                                                 MODALITÉS
+                                                                                                                                D’ÉVALUATION                                     CRITÈRES D’ÉVALUATION
+
+
+A12                                                            C20                                                     E4                                    C20 - Le candidat doit fournir un rapport détaillant le plan de projet :
+Détermination de l’organisation du projet                      Définir la structure organisationnelle du projet        Mise en situation professionnelle
+                                                               d'architecture technique de gestion de données          (C20, C21, C23, C24, C25): Sur la     ● Les différentes étapes sont décrites, listées, priorisées, et leurs durées
+Cette étape vise à structurer et à planifier l'ensemble du     en planifiant les différentes étapes du projet et en    base d’un projet d’architecture de      estimées
+projet pour assurer son bon déroulement, depuis son            identifiant les parties prenantes à intégrer, ceci en   données, le candidat devra définir    ● Les parties prenantes à intégrer sont présentées et leurs rôles et tâches
+lancement jusqu'à sa finalisation.                             prenant en compte les situations de handicap afin       la structure organisationnelle du       déterminés au vu des objectifs poursuivis par le projet
+                                                               que le projet bénéficie d’un mode de gouvernance        projet. Le candidat coordonnera       ● Les objectifs répondent aux critères des objectifs SMART (spécifique,
+Le Data Engineer cartographie l'ensemble des activités
+                                                               rationalisé et d’un outil de pilotage répondant aux     ses actions avec les autres             Mesurable, Acceptable Réaliste, Temporellement défini.)
+nécessaires pour mener le projet à bien. Cela implique         exigences du cahier des charges.                        membres de son équipe en vue de       ● Le cadre réglementaire relatif aux personnes en situation de handicap
+de décomposer le projet en différentes phases ou                                                                       définir les modalités                   est pris en compte
+étapes, allant de la collecte des besoins initiaux à la mise                                                           d’organisation.
+en production finale de la solution.
+Une fois ces étapes définies, le Data Engineer procède à                                                               Le candidat devra soumettre
+                                                                                                                       les éléments suivants :
+l'évaluation de la durée estimée de chaque tâche. Il
+                                                                                                                       ● Livrable écrit :
+s'agit d'anticiper le temps nécessaire pour chaque                                                                          - Un rapport détaillant les
+activité afin d'établir un calendrier réaliste en fonction                                                                    modalités de mise en
+des contraintes et des ressources disponibles.                                                                                œuvre et d’optimisation
+                                                                                                                              du projet (C20, C21, C24)
+L'identification des parties prenantes à intégrer à                                                                         - Un plan
+l'équipe projet est également essentielle. Un projet de                                                                       d’accompagnement
+                                                                                                                              (C25)
+data engineering peut nécessiter des compétences
+variées : du développement à l'analyse de données, en                                                                  ● Présentation orale dudit projet
+passant par la gestion de projet ou même des experts                                                                     via la simulation d’un reporting,
+métier. Il est donc important d'identifier qui, au sein de                                                               et auprès de sa hiérarchie (C21,
+l'organisation ou en externe, doit être intégré à l'équipe                                                               C23, C25)
+pour apporter son expertise.
+La prise en compte des parties prenantes en situation de                                                             E5
+handicap est un élément important pour assurer une                                                                   Etude de cas (C22) : Sur la
+inclusion totale. Cela signifie non seulement de veiller à                                                           base de données d’un
+                                                                                                                     projet, le candidat
+ce que ces personnes puissent participer pleinement au
+                                                                                                                     devra mener une analyse des
+projet, mais aussi d'adapter, si nécessaire, les outils, les                                                         données en vue d’identifier les
+méthodes ou l'environnement de travail pour répondre                                                                 écarts budgétaires entre les
+à leurs besoins spécifiques.                                                                                         dépenses réelles et le budget
+                                                                                                                     prévisionnel, en évaluant les
+A13                                                            C21                                                   raisons possibles de ces écarts.   C21 - Le candidat doit fournir un rapport détaillant les modalités de mise
+Supervision du projet                                          Encadrer le développement du projet                   Le candidat devra identifier et    en œuvre du projet :
+                                                               d’architecture de données via des méthodes de         argumenter des mesures
+                                                               gestion d’équipe et de projet agiles, en prenant en   correctives permettant de          ● Les méthodes agiles exploitées sont explicitées, leur choix est
+La supervision du projet est une dimension essentielle                                                               réduire les écarts constatés.
+                                                               considération les situations de handicap afin de                                           argumenté au regard du contexte du projet et des acteurs impliqués
+de l'activité du Data Engineer, surtout lorsqu'il occupe       fédérer les acteurs du projet, d’assurer son                                               (Scrum, Kanban), outils de suivi de tâches (Jira, Trello)
+un rôle de lead ou de responsable d'équipe. Elle               inclusivité et de monitorer les avancées.             Livrable écrit :                   ● Une matrice RACI est proposée et justifiée en lien avec les objectifs et
+concerne la coordination, le suivi et l'évaluation de                                                                     -    Analyse financière         les acteurs du projet
+l'ensemble des aspects du projet pour assurer son bon                                                                     -    Mesures                  ● Des mesures sont proposées en vue de favoriser l’inclusion des
+                                                                                                                               correctives                personnes en situation de handicap. La maîtrise de la réglementation
+déroulement et sa réussite.
+                                                                                                                               proposées                  en la matière est démontrée (accessibilité universelle, dispositifs d’aide
+                                                                                                                                                          accueil en milieu ordinaire etc.)
+Dans les méthodologies agiles, l'accent est mis sur la         C22
+flexibilité, la collaboration et la capacité à s'adapter       Gérer le budget du projet en contrôlant                                                  C22 - Le candidat doit fournir une analyse financière et des propositions
+rapidement aux changements. Le Data Engineer, en tant          régulièrement les dépenses afin d’identifier les                                         d’actions correctives
+que superviseur, doit donc s'assurer que l'équipe suit         écarts avec le budget prévisionnel et, le cas
+bien les principes et pratiques agiles, comme les sprints,     échéant, de prendre des mesures correctives                                              ● Les écarts budgétaires entre le budget prévisionnel et les charges
+                                                               permettant de respecter les contraintes                                                    réelles sont identifiés et caractérisés
+les stand-ups quotidiens ou les revues de sprint. Il veille
+                                                               financières du projet.                                                                   ● Les mesures correctives proposées et argumentées permettent
+également à ce que l'équipe reste focalisée sur les                                                                                                       d’optimiser le budget sans remettre en cause la viabilité du projet
+objectifs, tout en conservant une dynamique de travail         C23
+collaborative et réactive.                                     Réaliser des reportings auprès des parties                                               C23 – Le candidat doit effectuer un reporting :
+                                                               prenantes et de sa hiérarchie en communiquant
+La gestion budgétaire du projet est prise en compte par        régulièrement les avancements et les résultats rs                                        ● Chaque étape du projet est explicitée, l’argumentaire est structuré
+                                                               afin de diffuser l’information permettant la prise                                       ● Les propos du candidat sont synthétisés
+le Data Engineer. Tout projet comporte des contraintes
+                                                               de décision et l’implication de l’ensemble des                                           ● Le candidat utilise un vocabulaire adapté à son interlocuteur.
+financières, qu'il s'agisse des coûts liés aux ressources                                                                                               ● La prise de parole en public est fluide
+                                                               équipes.
+humaines, aux outils, à l'infrastructure ou à d'autres
+dépenses. Il doit donc surveiller de près le budget alloué
+au projet, s'assurer que les dépenses restent dans les
+limites définies et, si nécessaire, procéder à des
+ajustements pour éviter tout dépassement.
+Le reporting de l’avancement et des résultats du projet
+va de pair avec cette activité de supervision. Il s'agit de
+fournir des mises à jour aux parties prenantes sur l'état
+d'avancement du projet, les réalisations, les défis
+rencontrés et les perspectives futures. Cela permet non
+seulement de garantir une transparence totale, mais
+également de s'assurer que toutes les parties
+impliquées sont informées et alignées sur les objectifs
+et les résultats attendus.
+
+A14                                                         C24                                                   C24 – Le candidat doit fournir un rapport détaillant les modalités de mise
+Amélioration continue                                       Evaluer la performance du projet de Data              en œuvre et d’optimisation du projet intégrant :
+                                                            Engineering via des métriques adaptées au             ● Des métriques quantifiables sont déterminées et permettent d’évaluer
+                                                            contexte et des outils d’analyse afin d’identifier      l’avancement et l’efficacité du projet (KPI)
+A travers le pilotage de l'amélioration continue, le Data
+                                                            des axes d’amélioration basés sur l’analyse des       ● La mesure de l’impact environnemental de la solution est pris en compte
+Engineer veille à la pertinence et à l’efficacité des       KPI, des retours d’expériences utilisateurs et de     ● Le niveau de performance du projet est mesuré en lien avec les objectifs
+solutions sur le long terme.                                garantir ainsi une optimisation continue du projet.     initiaux et chaque KPI
+                                                                                                                  ● Le niveau de performance et les axes d’amélioration proposés prennent
+La première étape de ce processus est la détermination                                                              en compte les feedbacks utilisateurs
+                                                                                                                  ● Les axes d’améliorations proposés sont argumentés en lien avec les
+des indicateurs clés de performance, ou KPI. Ces
+                                                                                                                    objectifs métiers poursuivis par le projet SMART (spécifiques,
+indicateurs permettent au Data Engineer de mesurer                                                                  Mesurables, Acceptables, Réalistes, Temporellement définis.)
+précisément l'efficacité et la pertinence d'une solution
+ou d'un projet.                                                                                                   C25 – Le candidat doit fournir un plan d’accompagnement :
+Une fois les KPI définis, il convient d'évaluer             C25                                                   ● Le plan prend en compte des différentes typologies d'utilisateurs et de
+régulièrement les performances. Cela se fait en suivant     Former les utilisateurs finaux de la solution en        leurs niveaux de compétence.
+                                                            concevant       et      déployant      un    plan     ● L’ensemble des aspects nécessaires pour la prise en main de la
+ces KPI, mais aussi en prenant en compte les retours des
+                                                            d’accompagnement anticipant les chantiers de            solution sont intégrés au plan
+utilisateurs. Ces retours peuvent révéler des problèmes     transformation dans le but d'assurer la transition    ● Le plan est structuré (par exemple, séquencement logique, répartition
+non détectés par les KPI ou donner des indications sur      l’adoption et l’utilisation de la solution dans le      équilibrée des sujets).
+des besoins non satisfaits ou de nouvelles                  respect des règles établies par tous les
+                                                            utilisateurs concernés.
+fonctionnalités souhaitées.
+Avec ces informations en main, le Data Engineer peut
+identifier des axes d'amélioration.
+
+
+Pour assurer l'adoption et le bon usage de la solution
+par les utilisateurs finaux, le Data Engineer met
+souvent en place un plan d'accompagnement. Celui-ci
+est conçu pour répondre aux besoins des utilisateurs et
+leur faciliter la prise en main de la solution. En
+formalisant ce plan d'accompagnement, le Data
+Engineer s'assure que les utilisateurs sont non
+seulement équipés pour utiliser la solution mais qu'ils
+la comprennent et peuvent l'intégrer efficacement
+dans leurs routines de travail.
+

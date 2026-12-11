@@ -1,0 +1,337 @@
+{
+ "title": "Licence MIASHS (Mathématiques et informatique appliquées aux sciences humaines et sociales) et parcours MIAGE en L3",
+ "level": "Bac+3 (niveau 6, 180 ECTS)",
+ "authority": "MESR ; diplôme national (RNCP 24516 ancienne fiche nationale)",
+ "rncp": "RNCP24516 (ancienne fiche ; la fiche nationale actuelle citée par les sources est RNCP40806, non téléchargée)",
+ "slug": "licence-miashs",
+ "officialUrls": [
+  "https://www.francecompetences.fr/recherche/rncp/40806 (fiche nationale MIASHS, la fiche 24516 étant l'ancienne)",
+  "https://certifpro.francecompetences.fr/api/fiches/downloadAncFormat/16254",
+  "https://www.pantheonsorbonne.fr/sites/default/files/2023-10/rcc_-_licence_miashs.pdf",
+  "https://www.pantheonsorbonne.fr/sites/default/files/2025-10/re_-_licence_-_mention_miashs.pdf",
+  "https://www.enseignementsup-recherche.gouv.fr/fr/les-referentiels-de-competences-des-mentions-de-licence-45888"
+ ],
+ "savedFiles": [
+  "research/referentiels/licence-miashs/sources/ps-rcc-licence-miashs.pdf",
+  "research/referentiels/licence-miashs/sources/ps-re-licence-miashs.pdf",
+  "research/referentiels/licence-miashs/sources/rncp-miashs-24516.pdf"
+ ],
+ "dataQuality": "Compétences nationales : officielles (fiche RNCP 24516 téléchargée). UE : maquette réelle Paris 1 Panthéon-Sorbonne (RCC 15/10/2023) donnant intitulés, volumes, ECTS mais PAS de contenus détaillés des UE d'informatique. La licence MIAGE n'existe pas comme mention : c'est un parcours L3 (L3X305/306) dans cette mention. Volet informatique de la mention MIASHS pauvre en détail : données à compléter par une autre maquette.",
+ "structure": [
+  {
+   "group": "Référentiel national (fiche RNCP 24516) – compétences",
+   "units": [
+    {
+     "name": "Compétences disciplinaires MIASHS",
+     "description": "Blocs 6 à 8 de la fiche 24516",
+     "topics": [
+      "Mettre en œuvre des outils mathématiques et informatiques pour des applications SHS, droit, économie, gestion",
+      "Résolution de problèmes par décompositions/approximations successives ; conception d'applications et algorithmes à partir d'un cahier des charges partiel",
+      "Techniques algorithmiques et programmation impérative et objet, au moins un langage",
+      "Traitement informatisé de données, images, textes",
+      "Choix des structures de données et algorithmes",
+      "Analyse des résultats d'exécution ; documentation d'une solution",
+      "Conception, implémentation, exploitation de bases de données",
+      "Traduire un problème simple en langage mathématique",
+      "Raisonnement probabiliste et démarche statistique",
+      "Démonstration mathématique rigoureuse",
+      "Résolution d'équations exacte et par méthodes numériques",
+      "Sécurité des systèmes informatiques pendant développement et utilisation"
+     ]
+    },
+    {
+     "name": "Compétences transversales (blocs 1 à 5)",
+     "description": "",
+     "topics": [
+      "Usages numériques et sécurité",
+      "Exploitation de données et argumentation",
+      "Expression écrite et orale, langue étrangère",
+      "Positionnement professionnel",
+      "Action en responsabilité dans une organisation"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Paris 1 Panthéon-Sorbonne – L1 MIASHS (RCC 2023)",
+   "units": [
+    {
+     "name": "Informatique S1",
+     "description": "",
+     "topics": [
+      "intitulé seul dans le RCC"
+     ],
+     "hours": "12h CM + 24h TD",
+     "ects": 4
+    },
+    {
+     "name": "Informatique S2",
+     "description": "",
+     "topics": [
+      "intitulé seul dans le RCC"
+     ],
+     "hours": "12h CM + 24h TD",
+     "ects": 4
+    },
+    {
+     "name": "Culture et compétences numériques (C2i)",
+     "description": "",
+     "topics": [
+      "compétences numériques"
+     ],
+     "hours": "6h CM + 9h TD",
+     "ects": 2
+    },
+    {
+     "name": "Fondements des mathématiques / Techniques de calcul / Analyse réelle 1 / Algèbre linéaire 1 / Probabilités 1",
+     "description": "",
+     "topics": [
+      "volets mathématiques du S1-S2"
+     ],
+     "ects": 32
+    }
+   ]
+  },
+  {
+   "group": "Paris 1 Panthéon-Sorbonne – L2 MIASHS",
+   "units": [
+    {
+     "name": "Informatique S3",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "12h CM + 24h TD",
+     "ects": 4
+    },
+    {
+     "name": "Informatique S4",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "12h CM + 24h TD",
+     "ects": 4
+    },
+    {
+     "name": "Introduction au développement d'application web",
+     "description": "",
+     "topics": [
+      "option Renforcement Informatique S3"
+     ],
+     "hours": "18h + 18h",
+     "ects": 4
+    },
+    {
+     "name": "Programmation orientée objet – Niveau 1",
+     "description": "",
+     "topics": [
+      "option Renforcement Informatique S3"
+     ],
+     "hours": "18h + 18h",
+     "ects": 4
+    },
+    {
+     "name": "Développement web avec la technique des pages serveurs",
+     "description": "",
+     "topics": [
+      "option Renforcement Informatique S4"
+     ],
+     "hours": "18h + 18h",
+     "ects": 4
+    },
+    {
+     "name": "Introduction à la programmation système par des objets connectés",
+     "description": "",
+     "topics": [
+      "option Renforcement Informatique S4"
+     ],
+     "hours": "18h + 18h",
+     "ects": 4
+    },
+    {
+     "name": "Analyse réelle 2 / Statistiques 1 / Analyse dans Rn / Algèbre linéaire 2 / Méthodes numériques",
+     "description": "",
+     "topics": [
+      "volets mathématiques et statistiques"
+     ],
+     "ects": 30
+    }
+   ]
+  },
+  {
+   "group": "Paris 1 Panthéon-Sorbonne – L3 MIASHS Économie / HEC-ESCP",
+   "units": [
+    {
+     "name": "Informatique S5",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "12h CM + 24h TD",
+     "ects": 4
+    },
+    {
+     "name": "Informatique S6 (option)",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "18h + 18h",
+     "ects": 4
+    },
+    {
+     "name": "Intégration et probabilité / Analyse S5 / Statistiques 2 / Optimisation",
+     "description": "",
+     "topics": [
+      "volets mathématiques"
+     ],
+     "ects": 32
+    }
+   ]
+  },
+  {
+   "group": "Paris 1 Panthéon-Sorbonne – L3 parcours MIAGE (formation initiale ou apprentissage) – S5",
+   "units": [
+    {
+     "name": "L3-INF1 Fondements de l'algorithmique",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h CM + 15h TD",
+     "ects": 3.5
+    },
+    {
+     "name": "L3-INF2 Programmation orientée objet (POO)",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3.5
+    },
+    {
+     "name": "L3-INF3 Architecture des systèmes informatiques",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3.5
+    },
+    {
+     "name": "L3-INF4 Réseaux",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3.5
+    },
+    {
+     "name": "L3-ISI1 Méthodes d'ingénierie des SI : fondamentaux",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3
+    },
+    {
+     "name": "L3-ISI2 Ingénierie de développement d'IHM",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3
+    },
+    {
+     "name": "L3-ISI6 Techniques de test et validation du logiciel",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3
+    },
+    {
+     "name": "L3-GO1 Comptabilité et comptabilité analytique",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3
+    },
+    {
+     "name": "UE Professionnalisation S5 : techniques de communication, anglais, atelier outils de développement",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 4
+    }
+   ]
+  },
+  {
+   "group": "Paris 1 Panthéon-Sorbonne – L3 parcours MIAGE – S6",
+   "units": [
+    {
+     "name": "L3-INF6 Algorithmique avancée",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 21h",
+     "ects": 4
+    },
+    {
+     "name": "L3-INF8 Technologie du Web : niveau avancé",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 21h",
+     "ects": 4
+    },
+    {
+     "name": "L3-ISI4 Gestion de projets : fondamentaux",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3
+    },
+    {
+     "name": "L3-ISI5 Architecture orientée objet",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3
+    },
+    {
+     "name": "UE Personnalisation (2 sur 3) : L3-MM2 Bases de la RO et optimisation / L3-GO2 RH & Marketing / L3-INF9 Programmation des BD relationnelles",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h chacun",
+     "ects": 7
+    },
+    {
+     "name": "UE Professionnalisation S6 : communication, anglais, projet commun ou concours, atelier outils de développement mobiles, créativité, positionnement projet professionnel, mission d'analyse et de développement (2 mois minimum)",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 9
+    }
+   ]
+  }
+ ]
+}

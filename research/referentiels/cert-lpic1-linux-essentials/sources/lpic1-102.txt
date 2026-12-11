@@ -1,0 +1,237 @@
+
+ Linux Professional Institute (LPI)
+ English
+ Português
+ Français
+ Deutsch
+ Italiano
+ 日本語
+ Español
+ Tiếng Việt
+ 繁體中文
+ 한국어
+Search
+My Account
+Membership
+Find Partners
+Learning Materials
+Find Training
+Get Certified
+ Certifications
+ Essentials
+ Linux Essentials
+ Security Essentials
+ Web Development Essentials
+ Open Source Essentials
+ Linux Professionals
+ LPIC-1
+ LPIC-2
+ LPIC-3 Mixed Environments
+ LPIC-3 Security
+ LPIC-3 Virtualization and Containerization
+ LPIC-3 High Availability and Storage Clusters
+ Open Technology
+ DevOps Tools Engineer
+ BSD Specialist
+ View Summary of Certifications >
+Partners
+ Our Partner Programs
+ Academic Partner
+ Training Partner
+ Solution Provider
+ Publishing Partner
+ Meet Our Partners
+ Find Partners
+ Alliances
+ Partner Area
+ Partner Portal Login
+ Partner Resources
+ Become a Partner >
+Discover
+ Begin
+ Getting Started
+ New to Linux
+ Linux Careers
+ Exam Pricing
+ Verify
+ Exam Preparation
+ Schedule Your Exam
+ Learning Materials
+ Online Testing
+ Purchase Vouchers
+ Community
+ Membership
+ Become an Approved Trainer
+ Contribute to Learning Materials
+ Community & Volunteer Programs
+ Digital Badges
+ Organizations
+ Why Certified Employees
+ Why Offer LPI Training
+ Switch to Open Source
+ Find Linux Solution Providers
+ Get Certified >
+Connect
+ Stay Informed
+ News
+ Blog
+ Subscribe
+ Discussion Board
+ Exam Development Mailing List
+ Events
+ Event Calendar
+ Event Collaboration
+ Event Support
+ Webinars
+ Social
+ LinkedIn
+ Facebook
+ Twitter
+ Instagram
+ Mastodon
+ Contact Us >
+About LPI
+ Our Institute
+ Our Purpose
+ History
+ Board Elections
+ Board of Directors
+ Hall of Fellows
+ Committees
+ More
+ Code of Conduct
+ Governance
+ By-laws
+ Policies
+ Certification Development Standards
+ LPI Wiki
+ Help
+ FAQ
+ Member FAQ
+ Account Instructions
+ Certification Renewal
+ Contact Us >
+ English
+ Português
+ Français
+ Deutsch
+ Italiano
+ 日本語
+ Español
+ Tiếng Việt
+ 繁體中文
+ 한국어
+Search
+My Account
+Membership
+Find Partners
+Learning Materials
+Find Training
+Get Certified
+ Start with Linux.
+Go anywhere.
+ Become a certified professional
+ Find out how to start and advance your career in open source.
+ Learn more
+ Become a partner
+ Discover how to benefit from LPI partnership
+ Learn more
+ Get your free Learning Materials!
+Our Learning Materials prepare you for our exams and are continuously expanded and updated.
+ Discover learning.lpi.org
+ "See these resources not only as instruments for professional development, but as key knowledge in a world increasingly permeated by technology."
+ - Luciano Siqueira, Brazil
+ Author and Teacher in the field of IT Training and part of the LPI’s Learning Portal Team
+ Read his story
+ "Thanks to the localization process I got to learn a lot more about command line tools and I’ve even incorporated some of this new knowledge to my other jobs."
+ - Julia Vidile, France
+ Ghostwriter and Copywriter, Learning Materials Author and Translator
+ Read her story
+ "Your learning is the best investment that you can ever make in your career."
+ - Andrew Mallett, United Kingdom
+ Founder of The Urban Penguin, Pluralsight Author, Learning Tree International Freelancer and part of the LPI’s Learning Portal Team
+ Read his story
+ How to advance your open source career
+Linux Professional Institute (LPI) is the global certification standard and career support organization for open source professionals. With more than 350,000 certification holders, it’s the world’s first and largest vendor-neutral Linux and open source certification body. LPI has certified professionals in over 180 countries, delivers exams in multiple languages, and has hundreds of training partners.
+ IT certifications and what they can do for you.
+ Learn more
+ Find out which certification is right for you.
+ Learn more
+ Check out our study and exam resources.
+ Learn more
+ Get involved. Join the LPI community.
+ Events
+ LPI at Bett UK 2027: Promoting Linux and Open Source Skills in Education
+Linux Professional Institute (LPI) is excited to participate in Bett UK 2027, the 42nd edition of the British Educational Technology Show and one of the world’s leading education events. Bett brings together the global education community to discover new technologies, ... Read more
+ News
+ Lenovo, LPI Join Forces to Promote FOSS in Brazil
+Toronto, 2026-12-08 — Lenovo Tecnologia (Brasil) Limitada and Linux Professional Institute (LPI) have signed a Memorandum of Understanding (MoU) to collaborate on developing specialized talent and strengthening the Linux and free and open source software (FOSS) ecosystem in Brazil. The ... Read more
+ Blog
+ Linux Essentials 2.0: Why Hire People with Linux Skills?
+I started learning Linux 30 years ago, while I was at university. Back then, I could only talk about it with classmates in the computer science department. Hardly any professionals used it, and spending time on Linux seemed like something ... Read more
+ Regional Support and Offices
+ LPI works with organizations around the world to ensure the growth and adoption of Linux, open source and Free Software. Learn more
+ Learn more
+ Preparing for Your Exam
+ Here you can find everything needed to prepare you for LPI certification.
+ Learn more
+ Success Stories
+ Read the success stories of our certification holders and partners and learn what they have gained from Linux Professional Institute (LPI) certifications.
+ Learn more
+ Get news, event invites, and updates.
+ Get the latest news, tips, certification updates, event information and special community offers and surveys, delivered straight to your inbox from the Linux Professional Institute.
+ "*" indicates required fields
+ Phone
+This field is for validation purposes and should be left unchanged.
+Full name*
+Email*
+I am a ...*I am a ...StudentProfessionalTeacher or InstructorTraining PartnerHiring ManagerCTO/CIOOther
+Consent* I agree that the information submitted to the Linux Professional Institute is subject to the Privacy Policy.*Privacy Policy.' class='gform_hidden' />
+ Sign me up 
+ The most interesting projects in the world run on Linux.
+Join the community of Linux professionals who are making incredible things happen with Linux and open source around the world.
+ Linux runs everywhere at SpaceX
+ SpaceX as a company strongly believes in making humans into multi-planetary species. A mars colony is the goal, but in order to get there you need rockets and spaceships” – Robert Rose, Lead for the avionics flight software team at SpaceX
+ U.S. Air Traffic Control relies on Linux
+ Because Linux is the most reliable when unreliability isn’t an option.
+ The Internet Archive runs on Linux
+ The Internet Archive uses hundreds of x86 servers to catalogue the internet, with all of them running Linux.
+ International space station ditches Windows for Linux
+ “We migrated key functions from Windows to Linux because we needed an operating system that was stable and reliable” – Keith Chuvala, United Space Alliance
+ NASA’s Curiosity Rover is remotely controlled with a Linux computer
+ Linux is preferred amongst scientists on earth, so it’s not surprising it’s preferred on Mars.
+ Hollywood runs on Linux
+ It’s hard to find a large studio that doesn’t rely on Linux as its primary animation and special effects OS
+ Thanks to our Mission Supporters for all their support.
+Would you like to become a sponsor? Contact us
+ Linux Professional Institute is a non profit organization.
+Linux Professional Institute (LPI) is the global certification standard and career support organization for open source professionals. With more than 350,000 certification holders, it’s the world’s first and largest vendor-neutral Linux and open source certification body. LPI has certified professionals in over 180 countries, delivers exams in multiple languages, and has hundreds of training partners.
+Our mission is to promote the use of open source by supporting the people who work with it.
+ Contact us
+Privacy and Cookie Policy
+Diversity, Equity, and Inclusion Policy
+Exam Vouchers and Return Policy
+Community Code of Conduct
+Impressum
+ In case of a content discrepancy between English and the translation, the English version is canonical.
+Spot a mistake or want to help improve this translation? Please let us know.
+© Copyright 1999-2026 Linux Professional Institute Inc. All rights reserved.
+Linux is a registered trademark of Linus Torvalds. Linux Professional Institute and corresponding “L” logo are registered trademarks.
+ You are currently viewing a placeholder content from Vimeo. To access the actual content, click the button below. Please note that doing so will share data with third-party providers.
+ More Information 
+ Unblock content Accept required service and unblock content 
+ You are currently viewing a placeholder content from YouTube. To access the actual content, click the button below. Please note that doing so will share data with third-party providers.
+ More Information 
+ Unblock content Accept required service and unblock content 
+ You need to load content from reCAPTCHA to submit the form. Please note that doing so will share data with third-party providers.
+ More Information 
+ Unblock content Accept required service and unblock content 
+ You need to load content from reCAPTCHA to submit the form. Please note that doing so will share data with third-party providers.
+ More Information 
+ Unblock content Accept required service and unblock content 
+ More information about the blocked content. You are currently viewing a placeholder content from Tidio. To access the actual content, click the button below. Please note that doing so will share data with third-party providers.
+ Unblock content Accept required service and unblock content 
+ More Information 
+ You are currently viewing a placeholder content from reCAPTCHA. To access the actual content, click the button below. Please note that doing so will share data with third-party providers.
+ More Information 
+ Unblock content Accept required service and unblock content 

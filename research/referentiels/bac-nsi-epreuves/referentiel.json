@@ -1,0 +1,63 @@
+{
+ "title": "Baccalauréat général - épreuve terminale de spécialité NSI (écrit + pratique)",
+ "level": "Baccalauréat général (niveau 4)",
+ "authority": "Ministère de l’Éducation nationale - note de service n° 2020-030 du 11-2-2020, version consolidée août 2024 (session 2024 et suivantes)",
+ "officialUrls": [
+  "https://eduscol.education.fr/document/52908/download",
+  "https://eduscol.education.gouv.fr/5823/programmes-et-ressources-en-numerique-et-sciences-informatiques-voie-g"
+ ],
+ "savedFiles": [
+  "sources/note_service_nsi_session2024.pdf",
+  "sources/note_service_nsi_session2024.txt"
+ ],
+ "dataQuality": "Complet pour la note de service consolidée lue en intégralité (version août 2024). Les sujets zéro et annales ne sont pas inclus. Vérifier l’éventuelle mise à jour pour la session 2027.",
+ "slug": "bac-nsi-epreuves",
+ "structure": [
+  {
+   "group": "Épreuve terminale de spécialité NSI",
+   "units": [
+    {
+     "name": "Partie écrite",
+     "description": "",
+     "topics": [
+      "Durée 3 h 30 ; note sur 20, coefficient 0,75 dans l’épreuve",
+      "Trois exercices indépendants évaluant connaissances et compétences",
+      "Porte sur le programme de terminale en vigueur ; notions de première non approfondies mobilisables mais jamais ressort essentiel du sujet"
+     ],
+     "competencies": [
+      "Mobiliser connaissances du programme de terminale NSI (structures de données, bases de données/SQL, réseaux et systèmes, récursivité, algorithmique sur arbres et graphes, etc.)"
+     ],
+     "evaluation": "Écrit 3 h 30, sur 20"
+    },
+    {
+     "name": "Partie pratique",
+     "description": "",
+     "topics": [
+      "Durée 1 h ; note sur 20, coefficient 0,25 ; deux exercices sur ordinateur notés chacun sur 10",
+      "Exercice 1 : programmer un algorithme figurant explicitement au programme, avec spécification, sans difficulté particulière ; jeu de test éventuellement fourni",
+      "Exercice 2 : programme fourni à compléter (à trous), documenter, ajouter des assertions, etc.",
+      "Dialogue avec un professeur-examinateur (max. 4 élèves par examinateur, qui ne doit pas avoir eu l’élève en classe) ; se déroule au 2e trimestre pendant la période de l’écrit",
+      "Dispenses : candidats individuels et hors contrat (note = écrit rapporté sur 20) ; CNED non dispensé ; pas d’épreuve de remplacement"
+     ],
+     "competencies": [
+      "Programmer et compléter un programme selon une spécification"
+     ],
+     "evaluation": "Pratique 1 h, sur 20"
+    },
+    {
+     "name": "Épreuve orale de contrôle",
+     "description": "",
+     "topics": [
+      "Durée 20 min, préparation 20 min",
+      "Au moins deux questions sur des parties différentes du programme ; même programme que l’écrit",
+      "Notes de préparation utilisables pendant l’entretien"
+     ],
+     "competencies": [
+      "Maîtriser les attendus du programme à l’oral"
+     ],
+     "evaluation": "Oral de contrôle, 20 min"
+    }
+   ]
+  }
+ ]
+}

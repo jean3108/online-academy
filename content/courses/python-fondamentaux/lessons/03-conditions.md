@@ -125,6 +125,12 @@ parite = "pair" if 8 % 2 == 0 else "impair"   # expression conditionnelle
 print(parite)
 ```
 
+## Simplifier ses conditions
+
+Une condition qui renvoie déjà un booléen n'a pas besoin d'être comparée à `True`. Écrivez `if est_majeur:` plutôt que `if est_majeur == True:`, et `if not liste:` pour tester une liste vide. De même, évitez les `if` qui ne font que renvoyer `True` ou `False` : `return age >= 18` remplace avantageusement `if age >= 18: return True else: return False`.
+
+Quand plusieurs conditions imbriquées s'accumulent (`if a:` puis, à l'intérieur, `if b:` puis `if c:`), cherchez à les combiner avec `and`, ou à sortir plus tôt d'une fonction avec `return`. Un code plat se relit bien mieux qu'une pyramide d'indentations.
+
 ## Pratiquons
 
 ```exercise

@@ -127,6 +127,12 @@ print(f"{nom!r}")                        # représentation « technique »
 `"Bonjour " + nom + ", vous avez " + str(age) + " ans"` est pénible à écrire et à relire. `f"Bonjour {nom}, vous avez {age} ans"` fait la conversion toute seule et se lit comme la phrase finale.
 :::
 
+## Quelques cas concrets
+
+Les chaînes servent à valider et nettoyer des données. Pour vérifier qu'un identifiant est correct, on combine souvent `strip()`, `lower()` et un test de contenu : `identifiant.strip().lower()` donne une forme normalisée, comparable quelle que soit la façon dont l'utilisateur a tapé. Pour extraire l'extension d'un nom de fichier, `nom.split(".")[-1]` suffit (l'élément d'indice `-1` est le dernier). Pour mettre en forme un titre, `"le chat noir".title()` renvoie `'Le Chat Noir'`.
+
+Gardez en tête que comparer deux textes avec `==` distingue majuscules et minuscules et espaces : `"Oui" == "oui"` est faux. Normalisez toujours avant de comparer, c'est la source numéro un de bugs dans les programmes qui interrogent l'utilisateur.
+
 ## Pratiquons
 
 ```exercise

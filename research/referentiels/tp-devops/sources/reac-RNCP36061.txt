@@ -1,0 +1,1956 @@
+REFERENTIEL EMPLOI ACTIVITES COMPETENCES
+
+                   DU TITRE PROFESSIONNEL
+
+
+                 Administrateur système DevOps
+
+
+
+                                            Niveau 6
+
+
+
+
+                                    Site : http://travail-emploi.gouv.fr
+
+
+
+
+ SIGLE   Type de document   Code titre     Millésime    Date de Validation   Date de mise à jour   Page
+  ASD         REAC          TP-01414           01          15/11/2021            15/11/2021        1/44
+                                                              SOMMAIRE
+
+
+
+                                                                                                                                       Pages
+
+
+Présentation de l’évolution du titre professionnel ............................................................................5
+
+Contexte de l’examen du titre professionnel ...................................................................................5
+
+Liste des activités ............................................................................................................................ 5
+
+Vue synoptique de l’emploi-type......................................................................................................6
+
+Fiche emploi type ............................................................................................................................ 7
+
+Fiches activités types de l’emploi ..................................................................................................11
+
+Fiches compétences professionnelles de l’emploi ........................................................................17
+
+Fiche compétences transversales de l’emploi...............................................................................39
+
+Glossaire technique.......................................................................................................................40
+
+Glossaire du REAC .......................................................................................................................41
+
+
+
+
+     SIGLE        Type de document        Code titre       Millésime        Date de Validation         Date de mise à jour           Page
+      ASD              REAC               TP-01414             01              15/11/2021                  15/11/2021                3/44
+                                                Introduction
+
+
+
+Présentation de l’évolution du titre professionnel
+
+Sans objet.
+
+
+Contexte de l’examen du titre professionnel
+
+L’infrastructure des entreprises se déploie de plus en plus dans le cloud. 32% des entreprises en 2018
+contre 97 % en 2021 ont déployé une partie de leur infrastructure en cloud public.
+Selon l’étude annuelle de Flexera « state of the cloud report » en 2021, 80% des entreprises gère leur
+infrastructure en cloud hybride, intégrant cloud public et cloud privé. Cette évolution oblige les équipes
+systèmes, qui doivent automatiser les tâches de déploiement, à acquérir de nouvelles compétences.
+Parallèlement, les équipes de développeurs ont mis en place la méthode Agile, qui leur permet de produire
+très régulièrement des nouvelles versions de leurs applications.
+La mise en production des applications nécessitait auparavant le respect d’une procédure longue suivie
+par les équipes systèmes, appelées Ops (comme opérations en anglais).
+Il était nécessaire que le temps de mise en production soit raccourci comme l’a été celui du
+développement des nouvelles versions.
+La démarche DevOps qui vise à faciliter la collaboration entre les « Dev » (développeurs) et les « Ops »
+poursuit cet objectif.
+80% des entreprises ont adopté la démarche DevOps en 2021, pour 41% en 2017. [source : statistiques
+IDC EMEA Cloud and infrastructures Services, février 2021]
+
+Les administrateurs système DevOps interviennent sur le déploiement des infrastructures en cloud et sur
+la mise en production des applications et ils sont très recherchés sur le marché de l’emploi.
+Cet emploi nécessite une bonne connaissance des systèmes d’exploitation, de la virtualisation et du
+développement de scripts d’automatisation ainsi que la maitrise de nombreux outils spécifiques.
+L’emploi fait appel à un ensemble particulier de compétences et de connaissances qui relèvent à la fois du
+développement de scripts, de l‘utilisation de différentes plateformes, de l’administration de systèmes, de
+méthodologie de tests et de collaboration avec d’autres équipes de techniciens.
+
+Le titre professionnel « Administrateur système DevOps » (niveau 6) réunit les compétences nécessaires
+pour l’emploi.
+Il est structuré en trois blocs de compétences :
+      Automatiser le déploiement d’une infrastructure dans le cloud
+      Déployer une application en continu
+      Superviser les services déployés
+Il permet de répondre aux besoins des entreprises et favorise l’évolution professionnelle des
+administrateurs système en poste souhaitant développer de nouvelles compétences.
+.
+
+
+Liste des activités
+
+Nouveau TP : Administrateur système DevOps
+Activités :
+- Automatiser le déploiement d’une infrastructure dans le cloud
+- Déployer en continu une application
+- Superviser les services déployés
+
+
+
+
+   SIGLE      Type de document   Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+    ASD            REAC          TP-01414         01         15/11/2021            15/11/2021        5/44
+                                       Vue synoptique de l’emploi-type
+
+ N°                       Activités types                          N°                   Compétences professionnelles
+Fiche                                                             Fiche
+ AT                                                                CP
+
+
+                                                                   1       Automatiser la création de serveurs à l’aide de scripts
+
+
+                                                                   2       Automatiser le déploiement d'une infrastructure
+        Automatiser le déploiement d’une infrastructure dans le
+ 1
+        cloud
+                                                                   3       Sécuriser l’infrastructure
+
+
+                                                                   4       Mettre l’infrastructure en production dans le cloud
+
+
+                                                                   5       Préparer un environnement de test
+
+
+                                                                   6       Gérer le stockage des données
+ 2      Déployer en continu une application
+                                                                   7       Gérer des containers
+
+                                                                           Automatiser la mise en production d’une application
+                                                                   8
+                                                                           avec une plateforme
+
+
+                                                                   9       Définir et mettre en place des statistiques de services
+
+ 3      Superviser les services déployés                           10      Exploiter une solution de supervision
+
+                                                                           Echanger    sur     des        réseaux    professionnels
+                                                                   11
+                                                                           éventuellement en anglais
+
+
+
+
+     SIGLE      Type de document     Code titre     Millésime      Date de Validation       Date de mise à jour        Page
+      ASD            REAC            TP-01414           01            15/11/2021                15/11/2021             6/44
+                                              FICHE EMPLOI TYPE
+
+                                  Administrateur système DevOps
+
+Définition de l’emploi type et des conditions d’exercice
+
+L’administrateur système DevOps automatise le déploiement des infrastructures sur un cloud privé, public
+ou hybride.
+
+Lorsqu’il travaille chez un éditeur de logiciel ou dans une DSI en relation avec les équipes de
+développeurs, l’administrateur système DevOps déploie en continu les applications.
+
+Il supervise les services déployés et traite les alertes remontées.
+
+Afin d’automatiser le déploiement des infrastructures sur le cloud, l’administrateur système DevOps
+automatise la création de serveurs à l’aide de scripts, il les configure et les connecte entre eux, puis il
+utilise une plateforme de type Ansible pour configurer le déploiement et contrôler celui-ci.
+
+Lorsqu’il est chargé de déployer une application en continu, en relations avec les équipes de
+développeurs, il prépare des environnements de tests et de pré-production.
+Il prépare les différents serveurs de données et le stockage associé, ainsi que les containers destinés à
+recevoir l’application.
+Ensuite il migre les données et déploie l’application dans l’environnement de pré-production.
+Il échange en permanence avec l’équipe des développeurs pour corriger les dysfonctionnements
+découverts lors des différentes phases de tests.
+A l’aide d’une plateforme de type Kubernetes, il déploie l’application et ses mises à jour successives sur
+l’environnement de production.
+
+L’administrateur système DevOps supervise les infrastructures et applications qu’il a déployées, pour ce
+faire, il définit les indicateurs à surveiller et installe et configure une solution de supervision.
+Lorsqu’il constate une anomalie ou qu’une alerte est remontée, il corrige ou fait corriger le problème.
+
+Afin de résoudre un problème de configuration, comprendre la cause d’un dysfonctionnement ou installer
+un nouvel outil, il échange sur les forums des communautés professionnelles, éventuellement en anglais.
+
+La plupart des documentations techniques sont rédigées en anglais, l’administrateur système DevOps doit
+être capable de les lire pour y retrouver l’information qu’il recherche et interpréter correctement les conseils
+qui y sont donnés. Cela correspond au niveau B2 du cadre européen pour la compréhension écrite.
+
+Il devra parfois poser des questions ou apporter une réponse sur des forums d’utilisateurs en langue
+anglaise, le niveau B1 du cadre européen pour l'expression écrite est suffisant.
+
+
+Il utilise une démarche logique pour diagnostiquer la cause d’un dysfonctionnement et y remédier, il
+effectue une veille active pour maintenir à jour ses compétences.
+
+Cet emploi nécessite la maitrise de nombreux outils et langages ainsi que la compréhension de concepts
+abstraits.
+
+L’administrateur système DevOps est en contact avec les équipes de développeurs, son responsable
+technique, les équipes réseau et sécurité, les fournisseurs des solutions d’hébergement, les communautés
+professionnelles des outils qu’il utilise.
+L’administrateur système DevOps travaille dans une entreprise de services du numérique (ESN), chez un
+opérateur Cloud, chez un éditeur de logiciel ou dans la DSI d’une grande entreprise.
+Il travaille en équipe sous la responsabilité du responsable technique ou du directeur des systèmes
+d’information de son entreprise.
+Dans certains cas, cette activité se réalise entièrement à distance.
+
+
+
+    SIGLE     Type de document   Code titre    Millésime   Date de Validation   Date de mise à jour    Page
+     ASD           REAC          TP-01414          01         15/11/2021            15/11/2021         7/44
+Secteurs d’activité et types d’emplois accessibles par le détenteur du titre
+
+Les différents secteurs d’activités concernés sont principalement :
+- une entreprise de services du numérique (ESN),
+- une ESN spécialisée qui offre des prestations d’hébergement Cloud (Cloud Provider) ;
+- un éditeur de logiciel ;
+- la DSI d'une entreprise qui possède un service dédié aux développements informatiques.
+
+Les types d’emplois accessibles sont les suivants :
+- ingénieur DEVOPS
+- SysOPS DEVOPS
+- ingénieur système DEVOPS
+- ingénieur Cloud
+- développeur Cloud
+
+
+Réglementation d’activités (le cas échéant)
+
+Néant
+
+
+Equivalences avec d’autres certifications (le cas échéant)
+
+sans objet
+
+
+Liste des activités types et des compétences professionnelles
+
+1. Automatiser le déploiement d’une infrastructure dans le cloud
+Automatiser la création de serveurs à l’aide de scripts
+Automatiser le déploiement d'une infrastructure
+Sécuriser l’infrastructure
+Mettre l’infrastructure en production dans le cloud
+
+2. Déployer en continu une application
+Préparer un environnement de test
+Gérer le stockage des données
+Gérer des containers
+Automatiser la mise en production d’une application avec une plateforme
+
+3. Superviser les services déployés
+Définir et mettre en place des statistiques de services
+Exploiter une solution de supervision
+Echanger sur des réseaux professionnels éventuellement en anglais
+
+
+Compétences transversales de l’emploi
+
+Mettre en oeuvre une démarche de résolution de problème
+Apprendre en continu
+
+
+Niveau et/ou domaine d’activité
+
+Niveau 6 (Cadre national des certifications 2019)
+Convention(s) :
+Code(s) NSF :
+326--Informatique, traitement de l'information, réseaux de transmission (niv100)
+
+
+
+   SIGLE     Type de document   Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+    ASD           REAC          TP-01414         01         15/11/2021            15/11/2021        8/44
+Fiche(s) Rome de rattachement
+
+M1802 Conseil et maîtrise d'ouvrage en systèmes d'information
+M1801 Administration de systèmes d'information
+
+
+
+
+   SIGLE     Type de document   Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+    ASD           REAC          TP-01414         01         15/11/2021            15/11/2021        9/44
+                                              FICHE ACTIVITÉ TYPE N° 1
+
+              Automatiser le déploiement d’une infrastructure dans le cloud
+
+
+
+Définition, description de l’activité type et conditions d’exercice
+
+L’administrateur système DevOps automatise le déploiement des infrastructures sur un cloud privé, public
+ou hybride.
+
+Il automatise la création et la configuration de serveurs virtuels à l’aide de scripts, puis à l'aide d'un outil de
+gestion des configurations de type Ansible ou Terraform, il automatise le déploiement de l’infrastructure.
+A chaque étape de son travail, il met en place toutes les mesures de sécurité.
+En fonction de l’infrastructure à déployer, il prépare un environnement de test et de pré-production afin de
+tester les mises à jour avant leur mise en production.
+Il configure l’offre cloud sur laquelle il déploiera l’infrastructure.
+A l’aide d’un outil de gestion de configuration de type Ansible, il déploie l’infrastructure sur un cloud privé,
+public ou hybride et vérifie ensuite que tous les services sont accessibles par les utilisateurs finaux.
+
+L’administrateur système DevOps est en contact avec son responsable technique, les équipes réseau et
+sécurité, les fournisseurs des solutions d’hébergement, les communautés professionnelles des outils qu’il
+utilise.
+
+L’administrateur système DevOps travaille dans une entreprise de services du numérique (ESN), chez un
+opérateur Cloud, chez un éditeur de logiciel ou dans la DSI d’une grande entreprise.
+Il travaille en équipe sous la responsabilité du responsable technique ou du directeur des systèmes
+d’information de son entreprise.
+Dans certains cas, cette activité se réalise entièrement à distance.
+
+
+Réglementation d’activités (le cas échéant)
+
+
+
+Liste des compétences professionnelles de l’activité type
+
+Automatiser la création de serveurs à l’aide de scripts
+Automatiser le déploiement d'une infrastructure
+Sécuriser l’infrastructure
+Mettre l’infrastructure en production dans le cloud
+
+
+Compétences transversales de l’activité type
+
+Mettre en oeuvre une démarche de résolution de problème
+Apprendre en continu
+
+
+
+
+    SIGLE     Type de document   Code titre      Millésime   Date de Validation   Date de mise à jour    Page
+     ASD           REAC          TP-01414            01         15/11/2021            15/11/2021         11/44
+                                              FICHE ACTIVITÉ TYPE N° 2
+
+                                 Déployer en continu une application
+
+
+
+Définition, description de l’activité type et conditions d’exercice
+
+Lorsqu’il travaille chez un éditeur de logiciel ou dans une DSI en relation avec les équipes de
+développeurs, l’administrateur système DevOps déploie en continu les applications.
+
+Il récupère les codes de l’application à déployer, puis prépare un environnement de test et y déploie
+l’application avant sa mise en production.
+Il effectue les premiers tests et fait remonter les dysfonctionnements aux développeurs.
+
+Dans chacun des environnements de test, de pré-production et de production, il prépare les différents
+serveurs de données et le stockage associé, puis il crée et gère les containers destinés à recevoir
+l’application.
+Il migre les données et déploie l’application dans l’environnement de pré-production.
+Il échange en permanence avec l’équipe des développeurs pour corriger les dysfonctionnements
+découverts lors des différentes phases de tests.
+A l’aide d’une plateforme de type Kubernetes, il déploie l’application et ses mises à jour successives sur
+l’environnement de production.
+
+L’administrateur système DevOps est en contact avec les équipes de développeurs, son responsable
+technique, les fournisseurs des solutions d’hébergement, les communautés professionnelles des outils
+qu’il utilise.
+
+L’administrateur système DevOps travaille dans une entreprise de services du numérique (ESN), chez un
+éditeur de logiciel ou dans la DSI d’une grande entreprise.
+Il travaille en équipe sous la responsabilité du responsable technique ou du directeur des systèmes
+d’information de son entreprise.
+Dans certains cas, cette activité se réalise entièrement à distance.
+
+
+Réglementation d’activités (le cas échéant)
+
+
+
+Liste des compétences professionnelles de l’activité type
+
+Préparer un environnement de test
+Gérer le stockage des données
+Gérer des containers
+Automatiser la mise en production d’une application avec une plateforme
+
+
+Compétences transversales de l’activité type
+
+Mettre en oeuvre une démarche de résolution de problème
+Apprendre en continu
+
+
+
+
+   SIGLE      Type de document   Code titre      Millésime   Date de Validation   Date de mise à jour   Page
+    ASD            REAC          TP-01414            01         15/11/2021            15/11/2021        13/44
+                                              FICHE ACTIVITÉ TYPE N° 3
+
+                                  Superviser les services déployés
+
+
+
+Définition, description de l’activité type et conditions d’exercice
+
+L’administrateur système DevOps supervise les infrastructures et les applications qu’il a déployées.
+
+Il définit les indicateurs à surveiller et met en place les outils pour le faire, puis installe et configure une
+solution de supervision.
+Lorsqu’il constate une anomalie, il corrige ou fait corriger le problème.
+
+Afin de résoudre un problème de configuration, comprendre la cause d’un dysfonctionnement ou installer
+un nouvel outil, il échange sur les forums des communautés professionnelles éventuellement en anglais.
+
+L’administrateur système DevOps est en contact avec les équipes de développeurs, son responsable
+technique, les équipes réseau et sécurité, les fournisseurs des solutions d’hébergement, les communautés
+professionnelles des outils qu’il utilise.
+
+L’administrateur système DevOps travaille dans une entreprise de services du numérique (ESN), chez un
+opérateur Cloud, chez un éditeur de logiciel ou dans la DSI d’une grande entreprise.
+Il travaille en équipe sous la responsabilité du responsable technique ou du directeur des systèmes
+d’information de son entreprise.
+Dans certains cas, cette activité se réalise entièrement à distance.
+
+
+Réglementation d’activités (le cas échéant)
+
+
+
+Liste des compétences professionnelles de l’activité type
+
+Définir et mettre en place des statistiques de services
+Exploiter une solution de supervision
+Echanger sur des réseaux professionnels éventuellement en anglais
+
+
+Compétences transversales de l’activité type
+
+Mettre en oeuvre une démarche de résolution de problème
+Apprendre en continu
+
+
+
+
+    SIGLE     Type de document   Code titre      Millésime   Date de Validation   Date de mise à jour   Page
+     ASD           REAC          TP-01414            01         15/11/2021            15/11/2021        15/44
+                                 FICHE COMPÉTENCE PROFESSIONNELLE N° 1
+
+                   Automatiser la création de serveurs à l’aide de scripts
+
+
+Description de la compétence – processus de mise en œuvre
+
+A la demande d’un client ou de son responsable, concevoir et écrire des scripts pour créer un serveur
+virtuel.
+En tenant compte d’un cahier des charges, automatiser la configuration du serveur.
+Le mettre en service, tester son bon fonctionnement et documenter son travail.
+
+
+Contexte(s) professionnel(s) de mise en œuvre
+
+Ce travail s’effectue seul, en relation avec les équipes en charge du réseau et de la sécurité.
+
+
+Critères de performance
+
+Le serveur est fonctionnel
+La configuration est conforme au cahier des charges
+Les documentations sont mises à jour
+
+
+Savoir-faire techniques, savoir-faire organisationnels, savoir-faire relationnels, savoirs
+
+Créer un script d’automatisation pour linux (bash)
+Créer un script d’automatisation pour Windows (powershell)
+Créer un script d’automatisation avec un langage générique (python)
+Créer une machine virtuelle de serveur manuellement ou automatiquement
+Automatiser la configuration du serveur
+Vérifier le bon fonctionnement du système installé et sa conformité au cahier des charges
+
+Documenter le système installé
+Diagnostiquer un dysfonctionnement et le corriger
+
+Consulter de la documentation technique rédigée en anglais
+
+Connaissance des principes de la virtualisation
+Connaissance des principes du réseau IP
+Connaissance des principaux systèmes d’exploitation Linux et Windows
+
+
+
+
+   SIGLE      Type de document     Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+    ASD            REAC            TP-01414         01         15/11/2021            15/11/2021        17/44
+                                FICHE COMPÉTENCE PROFESSIONNELLE N° 2
+
+                       Automatiser le déploiement d'une infrastructure
+
+
+Description de la compétence – processus de mise en œuvre
+
+A la demande d’un client ou de son responsable, automatiser le déploiement d’une infrastructure système
+complète conformément à un cahier des charges.
+La tester et documenter les scripts.
+
+
+Contexte(s) professionnel(s) de mise en œuvre
+
+L’infrastructure peut être déployée en cloud public, privé ou hybride.
+Ce travail se fait en utilisant une plateforme de type Ansible ou Terraform.
+Le déploiement peut se faire en deux temps : d’abord dans un environnement de pré-production puis dans
+un environnement de production.
+
+
+Critères de performance
+
+Les serveurs déployés sont fonctionnels
+L’architecture est conforme au cahier des charges
+Les scripts sont documentés
+
+
+Savoir-faire techniques, savoir-faire organisationnels, savoir-faire relationnels, savoirs
+
+Définir l’architecture système à déployer
+Décrire la configuration des serveurs à déployer
+Concevoir les scripts nécessaires
+Ecrire et tester les scripts nécessaires pour chaque serveur
+Lancer le déploiement
+
+Mettre à jour la documentation technique
+Diagnostiquer un dysfonctionnement et le corriger
+
+Dialoguer avec les fournisseurs de service
+Consulter de la documentation technique rédigée en anglais
+Effectuer une veille technologique
+
+Connaissance d’un outil d’automatisation de déploiement d’infrastructure de type Ansible ou Terraform
+Connaissance des principes de la virtualisation
+Connaissance des principes du réseau IP
+Connaissance des principaux systèmes d’exploitation Linux et Windows
+
+
+
+
+   SIGLE     Type de document     Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+    ASD           REAC            TP-01414         01         15/11/2021            15/11/2021        19/44
+                                FICHE COMPÉTENCE PROFESSIONNELLE N° 3
+
+                                          Sécuriser l’infrastructure
+
+
+Description de la compétence – processus de mise en œuvre
+
+En tenant compte d’un cahier des charges et des risques liés aux systèmes déployés, intégrer les règles
+de sécurité dans les serveurs à déployer.
+Utiliser un environnement de test et de pré-production afin de tester les mises à jour.
+
+
+Contexte(s) professionnel(s) de mise en œuvre
+
+Cette compétence est une bonne pratique. Elle est exercée même sans demande formelle du
+responsable.
+
+
+Critères de performance
+
+Les mises à jour sont testées avant le déploiement
+
+Les accès aux serveurs sont sécurisés
+
+
+Savoir-faire techniques, savoir-faire organisationnels, savoir-faire relationnels, savoirs
+
+Appliquer les recommandations de configuration d’un système GNU/Linux de l’ANSSI
+Mettre en place une méthode d’authentification sécurisée
+Configurer le pare-feu du système
+Déployer des certificats
+Mettre en place des environnements de test et de pré-production.
+Tester les mises à jour de sécurité avant le déploiement
+
+Mettre à jour la documentation technique
+Diagnostiquer un dysfonctionnement et le corriger
+
+Consulter de la documentation technique rédigée en anglais
+Effectuer une veille technologique
+
+Connaissance des certificats
+Connaissance des règles d’authentification
+Connaissance des risques
+Connaissances des pare-feu du système et des pare-feu du réseau
+Connaissance des règles de sécurisation des accès (ssh)
+
+
+
+
+   SIGLE     Type de document     Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+    ASD           REAC            TP-01414         01         15/11/2021            15/11/2021        21/44
+                                 FICHE COMPÉTENCE PROFESSIONNELLE N° 4
+
+                      Mettre l’infrastructure en production dans le cloud
+
+
+Description de la compétence – processus de mise en œuvre
+
+A la demande de son responsable, configurer une offre cloud afin de pouvoir héberger l’infrastructure
+La déployer à l’aide d’un outil de gestion des configurations et vérifier que chaque serveur fonctionne et
+que tous les services sont accessibles par les utilisateurs finaux
+Documenter le déploiement
+
+
+Contexte(s) professionnel(s) de mise en œuvre
+
+Dans certains cas, l’ASD peut choisir lui-même l’offre cloud la plus adaptée et la proposer à son
+responsable.
+
+
+Critères de performance
+
+Les serveurs déployés sont fonctionnels
+Les serveurs sont accessibles par les utilisateurs finaux
+L’architecture déployée est documentée
+
+
+Savoir-faire techniques, savoir-faire organisationnels, savoir-faire relationnels, savoirs
+
+Prendre en compte l’offre de services d’un fournisseur de services cloud
+Paramétrer les services cloud retenus
+Utiliser un outil de gestion des configurations de type Ansible ou Terraform
+Automatiser le déploiement de l’infrastructure avec l’outil de gestion des configurations
+
+Documenter le déploiement
+Diagnostiquer un dysfonctionnement et le corriger
+
+Dialoguer avec le fournisseur de services cloud
+Consulter de la documentation technique rédigée en anglais
+Effectuer une veille technologique
+
+Connaissance des offres cloud (IaaS, PaaS et SaaS)
+Connaissance des principes de la réversibilité
+Connaissance de l’architecture d’un réseau cloud
+Connaissance des recommandations de sécurité de l’ANSSI
+
+
+
+
+   SIGLE      Type de document     Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+    ASD            REAC            TP-01414         01         15/11/2021            15/11/2021        23/44
+                                 FICHE COMPÉTENCE PROFESSIONNELLE N° 5
+
+                                   Préparer un environnement de test
+
+
+Description de la compétence – processus de mise en œuvre
+
+A la demande de son responsable ou d’un chef de projet, récupérer les codes d’une application pour
+produire une version de test à destination des utilisateurs.
+Créer un environnement de test en tenant compte du cahier des charges.
+Effectuer les premiers tests et faire remonter à l’équipe de développement les dysfonctionnements
+constatés afin qu’elle réalise les correctifs nécessaires.
+
+
+Contexte(s) professionnel(s) de mise en œuvre
+
+Parfois, préparer un environnement de développement et le mettre à disposition des développeurs.
+
+
+Critères de performance
+
+L’environnement de tests est conforme au cahier des charges
+Une version de test de l’application est produite
+Les tests sont effectués
+Les dysfonctionnements sont remontés aux développeurs
+
+
+Savoir-faire techniques, savoir-faire organisationnels, savoir-faire relationnels, savoirs
+
+Utiliser un outil de gestion des versions de code (de type Github)
+Créer une infrastructure de test adaptée au projet
+Récupérer les codes de l’application à mettre en production
+Déployer l’application dans l’environnement de test
+Effectuer les premiers tests
+
+Anticiper les changements nécessaires sur l’infrastructure pour la nouvelle version
+Faire un retour aux développeurs sur les dysfonctionnements constatés sur la version en test
+
+Diagnostiquer un dysfonctionnement lié à l’infrastructure et le corriger
+
+
+Echanger avec les développeurs
+Consulter de la documentation technique rédigée en anglais
+Effectuer une veille technologique
+
+Connaissance des outils de gestion de version de code
+Connaissance de la démarche DevOps
+Comprendre l’organisation des équipes de développement
+Comprendre la méthode Agile
+Connaissance de la démarche CI/CD
+
+
+
+
+    SIGLE     Type de document     Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+     ASD           REAC            TP-01414         01         15/11/2021            15/11/2021        25/44
+                                FICHE COMPÉTENCE PROFESSIONNELLE N° 6
+
+                                     Gérer le stockage des données
+
+
+Description de la compétence – processus de mise en œuvre
+
+En tenant compte des consignes des développeurs et à l’aide des scripts qu’ils fournissent, mettre en
+service le ou les serveurs de données nécessaires à l’application.
+Programmer la sauvegarde des données et mettre en place les droits d’accès, conformément à un cahier
+des charges.
+
+
+Contexte(s) professionnel(s) de mise en œuvre
+
+Les bases de données à mettre en service peuvent être de type SQL ou noSql
+
+
+Critères de performance
+
+Les serveurs de données sont opérationnels
+Les droits d’accès sont conformes au cahier des charges
+Les données sont sauvegardées
+
+
+Savoir-faire techniques, savoir-faire organisationnels, savoir-faire relationnels, savoirs
+
+Préparer et configurer le serveur de données
+Définir et préparer le stockage des données et le protocole associé
+Sauvegarder les données
+Configurer la réplication
+
+Diagnostiquer un dysfonctionnement et le corriger
+
+Echanger avec les développeurs
+Consulter de la documentation technique rédigée en anglais
+Effectuer une veille technologique
+
+Connaissance des différents types de stockage
+Connaissance des architectures de données SQL et NoSQL
+Connaissance des règles de sécurité (droits d’accès)
+
+
+
+
+   SIGLE     Type de document     Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+    ASD           REAC            TP-01414         01         15/11/2021            15/11/2021        27/44
+                                FICHE COMPÉTENCE PROFESSIONNELLE N° 7
+
+                                               Gérer des containers
+
+
+Description de la compétence – processus de mise en œuvre
+
+En tenant compte de l’architecture applicative, créer des containers pour préparer le déploiement de
+l’application et les connecter au réseau et au stockage distant.
+Afin de mettre en ligne une nouvelle version d’application, utiliser un outil de type docker pour gérer la
+mise à jour des containers concernés
+
+
+Contexte(s) professionnel(s) de mise en œuvre
+
+Cette compétence s’exerce lors de la préparation de la mise en production d’une nouvelle application ou
+de sa mise à jour.
+
+
+Critères de performance
+
+Les containers sont opérationnels
+Les containers sont connectés au réseau
+Les containers sont connectés au stockage distant
+Les containers sont mis à jour
+
+
+Savoir-faire techniques, savoir-faire organisationnels, savoir-faire relationnels, savoirs
+
+Utiliser des images pour créer des containers
+Définir pour chaque container les ressources nécessaires (CPU, mémoire, l’espace disque)
+Connecter le container au système hôte (réseau et stockage)
+Automatiser la création des containers avec un outil de type docker
+Utiliser les containers pour gérer les mises à jour applicatives
+
+
+Echanger avec les développeurs
+Consulter de la documentation technique rédigée en anglais
+Effectuer une veille technologique
+
+Connaissance de la notion de containers
+Connaissance de l’architecture applicative de microservices
+
+
+
+
+   SIGLE     Type de document     Code titre     Millésime   Date de Validation   Date de mise à jour   Page
+    ASD           REAC            TP-01414           01         15/11/2021            15/11/2021        29/44
+                                 FICHE COMPÉTENCE PROFESSIONNELLE N° 8
+
+      Automatiser la mise en production d’une application avec une plateforme
+
+
+Description de la compétence – processus de mise en œuvre
+
+Lorsque les premiers tests de l’application à déployer sont satisfaisants, préparer un environnement de
+pré-production afin de tester l’application en situation réelle.
+Y déployer l’application, la tester et faire remonter aux développeurs les dysfonctionnements constatés.
+Lorsque les tests sont satisfaisants, déployer l’application sur l’environnement réel de production.
+
+
+Contexte(s) professionnel(s) de mise en œuvre
+
+Ces opérations concernent la mise en production d’une nouvelle application mais également la mise en
+production de ses évolutions successives.
+Cette compétence s’appuie sur l’utilisation d’une plateforme (orchestrateur) de type Kubernetes.
+
+
+Critères de performance
+
+L’environnement de pré-production est conforme à l’environnement de production
+Les dysfonctionnements sont remontés aux développeurs
+Les containers sont décrits sur la plateforme
+L’application ou sa mise à jour est disponible pour les utilisateurs
+
+
+Savoir-faire techniques, savoir-faire organisationnels, savoir-faire relationnels, savoirs
+
+Utiliser une plateforme de type Kubernetes
+Préparer un environnement de pré-production
+Déployer l’application dans l’environnement de pré-production
+Tester et faire remonter les erreurs aux développeurs
+Définir à l’aide de la plateforme les caractéristiques de chaque container nécessaire à l’application
+Lancer le déploiement à l’aide de la plateforme sur l’environnement de production
+Déployer une mise à jour de l’application à l’aide de la plateforme
+
+
+Echanger avec les développeurs
+Consulter de la documentation technique rédigée en anglais
+Effectuer une veille technologique
+
+Connaissance du processus de mise en production
+Connaissance des démarches Agile et Scrum
+
+
+
+
+   SIGLE      Type de document     Code titre   Millésime   Date de Validation   Date de mise à jour    Page
+    ASD            REAC            TP-01414         01         15/11/2021            15/11/2021         31/44
+                                FICHE COMPÉTENCE PROFESSIONNELLE N° 9
+
+                   Définir et mettre en place des statistiques de services
+
+
+Description de la compétence – processus de mise en œuvre
+
+Afin de détecter au plus tôt les dysfonctionnements, les problèmes de performance ou de saturation du
+stockage, définir pour chaque service les indicateurs qu’il est pertinent de surveiller en prenant en compte
+les caractéristiques techniques des systèmes déployés, mais aussi les niveaux de service attendus pour
+chaque client (SLA).
+
+
+Contexte(s) professionnel(s) de mise en œuvre
+
+Cette compétence nécessite un dialogue avec les autres équipes et les responsables techniques.
+
+
+Critères de performance
+
+Les indicateurs choisis sont pertinents
+Les indicateurs tiennent compte des SLA
+Les indicateurs sont exhaustifs
+
+
+Savoir-faire techniques, savoir-faire organisationnels, savoir-faire relationnels, savoirs
+
+Définir les indicateurs liés à l’utilisation des ressources des systèmes (CPU, stockage, réseau)
+Définir les indicateurs liés à la sécurité (accès, intrusion)
+Définir les indicateurs liés aux performances des applications (temps de réponse, nombre de connexions
+simultanées, …)
+
+Consulter de la documentation technique rédigée en anglais
+Effectuer une veille technologique
+
+
+Connaissance des contrats de niveaux de service (SLA)
+Connaissance des principaux risques liés à la mise en ligne d’une application
+Connaissance des principes de la supervision
+
+
+
+
+   SIGLE     Type de document     Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+    ASD           REAC            TP-01414         01         15/11/2021            15/11/2021        33/44
+                            FICHE COMPÉTENCE PROFESSIONNELLE N° 10
+
+                                Exploiter une solution de supervision
+
+
+Description de la compétence – processus de mise en œuvre
+
+En utilisant un système de supervision, qui comprend un serveur, des agents de collecte et une console de
+supervision, déployer les agents afin de collecter les indicateurs précédemment définis.
+S’assurer que les transactions entre les agents et le serveur sont sécurisées.
+Lorsque la console fait apparaitre un défaut sur un indicateur, déterminer l’origine du problème et quelle
+équipe sera en mesure d’apporter les mesures correctives.
+Régulièrement, rapporter aux développeurs les statistiques de performance de leurs applications en
+production.
+
+
+Contexte(s) professionnel(s) de mise en œuvre
+
+Cette compétence nécessite un dialogue avec les autres équipes : réseau, sécurité, stockage, lorsqu’elles
+existent.
+
+
+Critères de performance
+
+Les indicateurs définis sont pertinents
+Les alertes sont correctement interprétées
+Les échanges avec les développeurs sont réguliers
+
+
+Savoir-faire techniques, savoir-faire organisationnels, savoir-faire relationnels, savoirs
+
+Choisir et installer un outil de supervision
+Installer et configurer une console de supervision
+Déployer des agents de collecte de données sur tous les nœuds de l’infrastructure (container ou serveur)
+S’assurer que les transactions sont sécurisées
+Surveiller la remontée des indicateurs
+Identifier les problèmes et déterminer les équipes concernées
+Faire prendre les mesures correctives
+Rapporter aux développeurs les analyses statistiques concernant une application en production.
+Diagnostiquer un dysfonctionnement et le corriger
+
+Consulter de la documentation technique rédigée en anglais
+Effectuer une veille technologique
+
+Dialoguer avec les développeurs
+Dialoguer avec les autres techniciens
+Dialoguer avec les fournisseurs de service cloud
+
+
+Connaissance de SNMP
+Connaissance de syslog
+
+
+
+
+   SIGLE     Type de document    Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+    ASD           REAC           TP-01414         01         15/11/2021            15/11/2021        35/44
+                              FICHE COMPÉTENCE PROFESSIONNELLE N° 11
+
+            Echanger sur des réseaux professionnels éventuellement en anglais
+
+
+Description de la compétence – processus de mise en œuvre
+
+Afin de résoudre un problème de configuration, comprendre la cause d’un dysfonctionnement ou installer
+un nouvel outil, consulter les forums des communautés professionnelles.
+Lorsqu’un problème est résolu, publier sur les forums des utilisateurs afin d’apporter sa contribution à
+l’œuvre collective.
+
+
+Contexte(s) professionnel(s) de mise en œuvre
+
+Les documentations des logiciels OpenSource sont souvent succinctes et ne suivent pas les mises à jour
+fréquentes de ces outils.
+Le technicien doit donc chercher l’information sur les forums mis en ligne par les communautés
+professionnelles.
+La communication dans ces forums se fait souvent en anglais et en respectant une déontologie.
+Pour être reconnu par les professionnels, l’administrateur système DEVOPS doit s’efforcer de contribuer
+lui aussi à ces communautés.
+
+
+Critères de performance
+
+Les articles trouvés sont correctement interprétés
+Les articles publiés en français ou en anglais sont clairs et pertinents
+Les communautés professionnelles identifiées sont pertinentes
+
+
+Savoir-faire techniques, savoir-faire organisationnels, savoir-faire relationnels, savoirs
+
+Identifier les communautés professionnelles pertinentes
+Rechercher une information sur les forums professionnels
+Tester et valider les informations obtenues
+Publier sur les forums
+
+Exploiter une documentation technique en anglais
+
+Utiliser un langage adapté lors de la publication d'informations
+
+Connaissance de la philosophie des logiciels OpenSource
+Connaissance de la déontologie des forums professionnels
+
+
+
+
+    SIGLE      Type de document   Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+     ASD            REAC          TP-01414         01         15/11/2021            15/11/2021        37/44
+                 FICHE DES COMPÉTENCES TRANSVERSALES DE L’EMPLOI TYPE
+
+
+
+
+Mettre en oeuvre une démarche de résolution de problème
+
+Description de la compétence – processus de mise en œuvre
+
+En présence d’un problème de dysfonctionnement d’un service, appliquer une démarche structurée de
+diagnostic afin d’en comprendre l'origine.
+Réaliser les tests dans un ordre logique.
+Rétablir la situation et vérifier le bon fonctionnement du service.
+
+Critères de performance
+
+Le service est fonctionnel
+Les tests sont réalisés de manière logique
+
+
+
+Apprendre en continu
+
+Description de la compétence – processus de mise en œuvre
+
+Pour maintenir ses compétences et sa capacité opérationnelle dans l’emploi, assurer sa veille
+technologique en tenant compte des évolutions technologiques, des problématiques de cybersécurité et de
+l’évolution des offres des différents fournisseurs.
+Dans le cadre de sa veille technologique, rechercher des informations en anglais sur Internet
+
+Critères de performance
+
+Les principales évolutions technologiques en lien avec le métier sont connues
+Les principales sources d’information sont identifiées
+Les publications en anglais sont comprises
+
+
+
+
+   SIGLE     Type de document   Code titre   Millésime   Date de Validation   Date de mise à jour   Page
+    ASD           REAC          TP-01414         01         15/11/2021            15/11/2021        39/44
+                                            Glossaire technique
+
+
+
+Cloud
+                 Terme générique désignant l’accès à des ressources informatiques via le réseau
+                 internet.
+
+
+Container
+                 Est une technologie qui a le même objectif que les machines virtuelles, à savoir faire
+                 tourner plusieurs systèmes sur un même serveur. La différence réside dans le fait qu’un
+                 container utilise le noyau du système d’exploitation hôte. Les containers tournant sur un
+                 même serveur sont isolés les uns des autres, c’est l’objectif principal.
+
+
+DSI
+                 Direction des systèmes d’information, service rassemblant tous les informaticiens au
+                 sein d’une entreprise.
+
+
+ESN
+                 Entreprise de service du numérique.
+
+
+Infrastructure
+                 Une infrastructure désigne l’ensemble des serveurs et services devant interagir (pour
+                 faire fonctionner une application par exemple).
+
+
+Microservices
+                 Une application est découpée en microservices, indépendants les uns des autres,
+                 communiquant par des interfaces de programmation (API), ce qui présente l’avantage
+                 de pouvoir les faire s’exécuter sur des containers différents.
+
+
+SLA
+                 Service level agreement ou accord de niveau de service. Ce sont des niveaux
+                 d’indicateurs fixés contractuellement entre une entreprise et son prestataire
+                 informatique. (Exemples d’indicateurs dans un SLA : temps de réponse d’une
+                 application, temps moyen entre deux pannes, …).
+
+
+
+
+   SIGLE    Type de document   Code titre     Millésime   Date de Validation   Date de mise à jour   Page
+    ASD          REAC          TP-01414           01         15/11/2021            15/11/2021        40/44
+                                            Glossaire du REAC
+
+
+
+
+Activité type
+                Une activité type est un bloc de compétences qui résulte de l’agrégation de tâches (ce
+                qu’il y a à faire dans l’emploi) dont les missions et finalités sont suffisamment proches
+                pour être regroupées. Elle renvoie au certificat de compétences professionnelles (CCP).
+
+
+Activité type d'extension
+                Une activité type d’extension est un bloc de compétences qui résulte de l’agrégation de
+                tâches qui constituent un domaine d’action ou d’intervention élargi de l’emploi type. On
+                la rencontre seulement dans certaines déclinaisons de l’emploi type. Cette activité n’est
+                pas dans tous les TP. Quand elle est présente, elle est attachée à un ou des TP. Elle
+                renvoie au certificat complémentaire de spécialisation (CCS).
+
+
+Compétence professionnelle
+                La compétence professionnelle se traduit par une capacité à combiner un ensemble de
+                savoirs, savoir-faire, comportements, conduites, procédures, type de raisonnement, en
+                vue de réaliser une tâche ou une activité. Elle a toujours une finalité professionnelle. Le
+                résultat de sa mise en œuvre est évaluable.
+
+
+Compétence transversale
+                La compétence transversale désigne une compétence générique commune aux
+                diverses situations professionnelles de l’emploi type. Parmi les compétences
+                transversales, on peut recenser les compétences correspondant :
+                     à des savoirs de base,
+                     à des attitudes comportementales et/ou organisationnelles.
+
+Critère de performance
+                Un critère de performance sert à porter un jugement d’appréciation sur un objet en
+                termes de résultat(s) attendu(s) : il revêt des aspects qualitatifs et/ou quantitatifs.
+
+
+Emploi type
+                L’emploi type est un modèle d’emploi représentatif d’un ensemble d’emplois réels
+                suffisamment proches, en termes de mission, de contenu et d’activités effectuées, pour
+                être regroupées : il s’agit donc d’une modélisation, résultante d’une agrégation critique
+                des emplois.
+
+
+Référentiel d’Emploi, Activités et Compétences (REAC)
+                Le REAC est un document public à caractère règlementaire (visé par l’arrêté du titre
+                professionnel) qui s’applique aux titres professionnels du ministère chargé de l’emploi. Il
+                décrit les repères pour une représentation concrète du métier et des compétences qui
+                sont regroupées en activités dans un but de certification.
+
+
+Savoir
+                Un savoir est une connaissance mobilisée dans la mise en œuvre de la compétence
+                professionnelle ainsi qu’un processus cognitif impliqué dans la mise en œuvre de ce
+                savoir.
+
+
+   SIGLE    Type de document   Code titre    Millésime   Date de Validation   Date de mise à jour   Page
+    ASD          REAC          TP-01414          01         15/11/2021            15/11/2021        41/44
+Savoir-faire organisationnel
+                C’est un savoir et un savoir-faire de l’organisation et du contexte impliqués dans la mise
+                en œuvre de l’activité professionnelle pour une ou plusieurs personnes.
+
+
+Savoir-faire relationnel
+                C’est un savoir comportemental et relationnel qui identifie toutes les interactions
+                socioprofessionnelles réalisées dans la mise en œuvre de la compétence
+                professionnelle pour une personne. Il s’agit d’identifier si la relation s’exerce : à côté de
+                (sous la forme d’échange d’informations) ou en face de (sous la forme de négociation)
+                ou avec (sous la forme de travail en équipe ou en partenariat, etc.).
+
+
+Savoir-faire technique
+                Le savoir-faire technique est le savoir procéder, savoir opérer à mobiliser en utilisant
+                une technique dans la mise en œuvre de la compétence professionnelle ainsi que les
+                processus cognitifs impliqués dans la mise en œuvre de ce savoir-faire.
+
+
+Titre professionnel
+                La certification professionnelle délivrée par le ministre chargé de l'emploi est appelée «
+                titre professionnel ». Ce titre atteste que son titulaire maîtrise les compétences,
+                aptitudes et connaissances permettant l'exercice d'activités professionnelles qualifiées.
+                (Article R338-1 et suivants du Code de l’Education).
+
+
+
+
+   SIGLE    Type de document   Code titre   Millésime   Date de Validation   Date de mise à jour    Page
+    ASD          REAC          TP-01414         01         15/11/2021            15/11/2021         42/44
+                                  Reproduction interdite
+                   Article L 122-4 du code de la propriété intellectuelle
+"Toute représentation ou reproduction intégrale ou partielle faite sans le consentement
+ de l'auteur ou de ses ayants droit ou ayants cause est illicite. Il en est de même pour
+la traduction, l'adaptation ou la transformation, l'arrangement ou la reproduction par un
+                              art ou un procédé quelconque."
+Réalisé par l’AFPA pour le compte de l’Etat
+        REFERENTIEL D’EVALUATION
+
+        DU TITRE PROFESSIONNEL
+
+                 Administrateur système DevOps
+
+                                         Niveau 6
+
+                                Site : http://travail-emploi.gouv.fr/
+
+
+
+
+SIGLE    Type de document   Code titre        Millésime       Date dernier JO   Date de mise à jour   Page
+ ASD            RE          TP-01414              01            05/11/2021          15/11/2021        1/34
+1. Références de la spécialité
+Intitulé du titre professionnel : Administrateur système DevOps
+Sigle du titre professionnel : ASD
+Niveau : 6 (Cadre national des certifications 2019)
+Code(s) NSF : 326 - Informatique, traitement de l'information, réseaux de transmission (niv100)
+Code(s) ROME : M1802, M1801
+Formacode : 31034, 31021, 31011, 30854, 30812
+Date de l’arrêté : 27/10/2021
+Date de parution au JO de l’arrêté : 05/11/2021
+Date d’effet de l’arrêté : 01/12/2021
+
+
+
+2. Modalités d’évaluation du titre professionnel
+(Arrêté du 22 décembre 2015 relatif aux conditions de délivrance du titre professionnel du ministère chargé de l’emploi)
+
+2.1. Les compétences des candidats par VAE ou issus d’un parcours continu de formation pour l’accès au titre professionnel sont évaluées
+     par un jury au vu :
+
+   a) D’une mise en situation professionnelle ou d’une présentation d’un projet réalisé en amont de la session, éventuellement complétée par d’autres
+      modalités d’évaluation : entretien technique, questionnaire professionnel, questionnement à partir de production(s).
+
+   b) Du dossier professionnel et de ses annexes éventuelles.
+
+   c) Des résultats des évaluations passées en cours de formation pour les candidats issus d’un parcours de formation.
+
+   d) D’un entretien avec le jury destiné à vérifier le niveau de maîtrise par le candidat des compétences requises pour l’exercice des activités
+      composant le titre visé.
+
+
+
+
+                             SIGLE      Type de document   Code titre    Millésime    Date dernier JO   Date de mise à jour   Page
+                              ASD              RE          TP-01414          01         05/11/2021          15/11/2021        3/34
+2.2. Les compétences des candidats issus d’un parcours d’accès par capitalisation de certificats de compétences professionnelles (CCP)
+     pour l’accès au titre professionnel sont évaluées par un jury au vu :
+
+   a) Du livret de certification au cours d’un entretien avec le jury destiné à vérifier le niveau de maîtrise par le candidat des compétences requises
+      pour l’exercice des activités composant le titre visé. Cet entretien se déroule en fin de session du dernier CCP.
+
+2.3. Les compétences des candidats pour l’accès aux CCP sont évaluées par un jury au vu :
+
+   a) D’une mise en situation professionnelle ou d’une présentation d’un projet réalisé en amont de la session, éventuellement complétée par d’autres
+      modalités d’évaluation : entretien technique, questionnaire professionnel, questionnement à partir de production(s).
+
+   b) Du dossier professionnel et de ses annexes éventuelles.
+
+   c) Des résultats des évaluations passées en cours de formation pour les candidats issus d’un parcours de formation.
+
+2.4. Les compétences des candidats issus d’un parcours continu de formation ou justifiant d’un an d’expérience dans le métier visé pour
+l’accès aux certificats complémentaires de spécialisation (CCS) sont évaluées par un jury au vu :
+
+   a) Du titre professionnel obtenu.
+
+   b) D’une mise en situation professionnelle ou d’une présentation d’un projet réalisé en amont de la session, éventuellement complétée par d’autres
+      modalités d’évaluation : entretien technique, questionnaire professionnel, questionnement à partir de production(s).
+
+   c) Du dossier professionnel et de ses annexes éventuelles.
+
+   d) Des résultats des évaluations passées en cours de formation pour les candidats issus d’un parcours de formation.
+
+   e) D’un entretien avec le jury destiné à vérifier le niveau de maîtrise par le candidat des compétences requises pour l’exercice de l’activité du CCS
+      visé.
+
+Chaque modalité d’évaluation, identifiée dans le RE comme partie de la session du titre, du CCP ou du CCS, est décrite dans le dossier technique
+d’évaluation. Celui-ci précise les modalités et les moyens de mise en œuvre de l'épreuve pour le candidat, le jury, et le centre organisateur.
+
+
+
+
+                             SIGLE     Type de document   Code titre    Millésime    Date dernier JO   Date de mise à jour   Page
+                              ASD             RE          TP-01414          01         05/11/2021          15/11/2021        4/34
+    3 Dispositif d’évaluation pour la session du titre professionnel ASD
+    3.1. Modalités d’évaluation des compétences et organisation de l’épreuve
+
+         Modalités                                            Compétences évaluées                                 Durée                            Détail de l’organisation de l’épreuve
+Présentation d'un projet      Automatiser la création de serveurs à l’aide de scripts                           00 h 45 min      En amont de la session, le candidat réalise un projet conformément à un
+réalisé en amont de la        Automatiser le déploiement d'une infrastructure                                                    cahier des charges et prépare un dossier de projet ainsi qu’un support de
+session                       Sécuriser l’infrastructure                                                                         présentation de type diaporama.
+                              Mettre l’infrastructure en production dans le cloud                                                Lors de l’examen, il remet au jury le dossier de projet.
+                              Préparer un environnement de test                                                                  Les détails relatifs à la structure et du contenu de ce dossier figurent ci-
+                              Gérer le stockage des données                                                                      dessous dans la rubrique « Informations complémentaires concernant la
+                              Gérer des containers                                                                               présentation d'un projet réalisé en amont de la session ».
+                              Automatiser la mise en production d’une application avec une plateforme                            Le jury dispose de 15 minutes pour prendre connaissance du dossier de
+                              Définir et mettre en place des statistiques de services                                            projet, pendant ce temps-là le candidat prépare sa présentation dans une
+                              Exploiter une solution de supervision                                                              autre salle.
+                                                                                                                                 Le candidat présente ensuite son projet au jury à l’aide d’une
+                                                                                                                                 présentation de type diaporama. La présentation dure 30 minutes.
+
+Autres modalités d’évaluation le cas échéant :
+
+   Entretien technique       Automatiser le déploiement d'une infrastructure                                   00 h 30 min      Le jury questionne le candidat sur la base de son dossier de projet et de
+                              Sécuriser l’infrastructure                                                                         sa présentation, afin de s’assurer de la maîtrise des compétences
+                              Mettre l’infrastructure en production dans le cloud                                                couvertes par le projet.
+                              Préparer un environnement de test                                                                  Un questionnement complémentaire lui permet d’évaluer les
+                              Gérer le stockage des données                                                                      compétences qui ne sont pas couvertes par le projet.
+                              Gérer des containers
+                              Automatiser la mise en production d’une application avec une plateforme
+                              Définir et mettre en place des statistiques de services
+                              Exploiter une solution de supervision
+   Questionnaire             Echanger sur des réseaux professionnels éventuellement en anglais                 00 h 30 min      Le candidat étudie un document technique rédigé en anglais et répond en
+    professionnel                                                                                                                anglais par écrit à une série de questions ouvertes.
+   Questionnement à          Sans objet                                                                                         Sans objet
+    partir de production(s)
+
+                                                                                                                                 Y compris le temps d’échange avec le candidat sur le dossier
+Entretien final                                                                                                 00 h 20 min
+                                                                                                                                 professionnel.
+
+
+
+                                           SIGLE       Type de document       Code titre          Millésime   Date dernier JO   Date de mise à jour        Page
+                                            ASD               RE              TP-01414                01        05/11/2021          15/11/2021             5/34
+   Modalités                                       Compétences évaluées                           Durée                             Détail de l’organisation de l’épreuve
+                    Durée totale de l’épreuve pour le candidat :                              02 h 05 min
+
+
+Informations complémentaires concernant la présentation d'un projet réalisé en amont de la session :
+Le projet peut être réalisé en entreprise ou en centre de formation.
+Lorsqu’il se réalise en entreprise, celle-ci fournit au candidat le cahier des charges du projet. Le candidat s’assure au moyen des référentiels d'emploi
+et d’évaluation que le projet répond aux attendus concernant la mise en œuvre des compétences d’au moins une des activités types.
+Lorsqu’il est réalisé en centre de formation, le projet doit également comporter un cahier des charges conçu par le candidat et permettre la mise en
+œuvre des compétences d’au moins une des activités types.
+Le projet couvre obligatoirement les compétences suivantes :
+     Automatiser le déploiement d'une infrastructure
+     Gérer des containers
+     Exploiter une solution de supervision
+
+Les compétences non couvertes par le projet présenté feront l’objet d’un questionnement lors de l’entretien technique.
+Dans le cas où un seul projet ne permet pas au candidat de faire valoir l’ensemble des compétences devant être couvertes obligatoirement, il peut
+présenter plusieurs projets. Dans ce cas, il veille à limiter le nombre de projets présentés et fournit des éléments de contexte correspondant à chacun
+des projets.
+
+Le projet donne lieu à deux productions :
+    un dossier de projet à remettre au jury ;
+    un support de présentation de type diaporama.
+
+Le dossier de projet respecte ce plan type :
+    liste des compétences du référentiel qui sont couvertes par le projet ;
+    cahier des charges ;
+    spécifications techniques du projet, élaborées par le candidat, comprenant de préférence un schéma de l’infrastructure à déployer et/ou de
+       l’application à mettre en production ;
+    description de la démarche et des outils utilisés ainsi que des collaborations éventuelles avec les autres équipes ;
+    réalisations du candidat comportant les scripts et les configurations les plus significatifs et en les argumentant ;
+    description d’une situation de travail ayant nécessité une recherche effectuée par le candidat durant le projet.
+
+
+                                SIGLE         Type de document     Code titre   Millésime   Date dernier JO   Date de mise à jour          Page
+                                 ASD                 RE            TP-01414         01        05/11/2021          15/11/2021               6/34
+Le candidat présente son projet à l’aide d’un support de présentation de type diaporama réalisé en amont de l’épreuve, et selon ce canevas :
+    présentation de l’entreprise et/ou du service ;
+    contexte du projet (cahier des charges, contraintes, livrables attendus) ;
+    présentation de l’infrastructure à déployer et/ou de l’application à mettre en production ;
+    présentation d’un exemple significatif du travail réalisé par le candidat ;
+    présentation d’un exemple de recherche effectuée ;
+    synthèse et conclusion (satisfactions et difficultés rencontrées).
+
+
+
+Informations complémentaires concernant l’entretien technique :
+L'entretien technique se déroule obligatoirement à l'issue de la présentation du projet réalisé en amont de la session.
+
+
+
+
+                             SIGLE      Type de document   Code titre    Millésime    Date dernier JO   Date de mise à jour   Page
+                              ASD              RE          TP-01414          01         05/11/2021          15/11/2021        7/34
+3.2. Critères d’évaluation des compétences professionnelles
+
+                                                                                                                                                                                 Autres modalités d’évaluation
+                                                                                                                                            Présentation
+
+
+
+
+                                                                                                                                                                  Entretien technique
+
+
+
+
+                                                                                                                                                                                                          Questionnement à
+                                                                                                                                             d'un projet
+
+
+
+
+                                                                                                                                                                                          Questionnaire
+                                                                                                                                                                                          professionnel
+
+
+
+
+                                                                                                                                                                                                            production(s)
+             Compétences professionnelles                                             Critères d’évaluation                                  réalisé en
+
+
+
+
+                                                                                                                                                                                                              partir de
+                                                                                                                                            amont de la
+                                                                                                                                              session
+
+
+Automatiser le déploiement d’une infrastructure dans le cloud
+                                                           Le serveur est fonctionnel
+Automatiser la création de serveurs à l’aide de scripts    La configuration est conforme au cahier des charges                                                                                              
+                                                           Les documentations sont mises à jour
+                                                           Les serveurs déployés sont fonctionnels
+Automatiser le déploiement d'une infrastructure            L’architecture est conforme au cahier des charges                                                                                                
+                                                           Les scripts sont documentés
+                                                           Les mises à jour sont testées avant le déploiementLes accès aux serveurs
+Sécuriser l’infrastructure                                                                                                                                                                                  
+                                                           sont sécurisés
+                                                           Les serveurs déployés sont fonctionnels
+Mettre l’infrastructure en production dans le cloud        Les serveurs sont accessibles par les utilisateurs finaux                                                                                        
+                                                           L’architecture déployée est documentée
+Déployer en continu une application
+                                                           L’environnement de tests est conforme au cahier des charges
+                                                           Une version de test de l’application est produite
+Préparer un environnement de test                                                                                                                                                                           
+                                                           Les tests sont effectués
+                                                           Les dysfonctionnements sont remontés aux développeurs
+                                                           Les serveurs de données sont opérationnels
+Gérer le stockage des données                              Les droits d’accès sont conformes au cahier des charges                                                                                          
+                                                           Les données sont sauvegardées
+                                                           Les containers sont opérationnels
+                                                           Les containers sont connectés au réseau
+Gérer des containers                                                                                                                                                                                        
+                                                           Les containers sont connectés au stockage distant
+                                                           Les containers sont mis à jour
+
+
+
+
+                                    SIGLE         Type de document      Code titre          Millésime         Date dernier JO   Date de mise à jour        Page
+                                     ASD                 RE             TP-01414                01              05/11/2021          15/11/2021             8/34
+                                                                                                                                                                                       Autres modalités d’évaluation
+                                                                                                                                                  Présentation
+
+
+
+
+                                                                                                                                                                        Entretien technique
+
+
+
+
+                                                                                                                                                                                                                Questionnement à
+                                                                                                                                                   d'un projet
+
+
+
+
+                                                                                                                                                                                                Questionnaire
+                                                                                                                                                                                                professionnel
+
+
+
+
+                                                                                                                                                                                                                  production(s)
+              Compétences professionnelles                                                 Critères d’évaluation                                   réalisé en
+
+
+
+
+                                                                                                                                                                                                                    partir de
+                                                                                                                                                  amont de la
+                                                                                                                                                    session
+
+
+                                                               L’environnement de pré-production est conforme à l’environnement de
+                                                               production
+Automatiser la mise en production d’une application avec
+                                                               Les dysfonctionnements sont remontés aux développeurs                                                                                              
+une plateforme
+                                                               Les containers sont décrits sur la plateforme
+                                                               L’application ou sa mise à jour est disponible pour les utilisateurs
+Superviser les services déployés
+                                                               Les indicateurs choisis sont pertinents
+Définir et mettre en place des statistiques de services        Les indicateurs tiennent compte des SLA                                                                                                            
+                                                               Les indicateurs sont exhaustifs
+                                                               Les indicateurs définis sont pertinents
+Exploiter une solution de supervision                          Les alertes sont correctement interprétées                                                                                                         
+                                                               Les échanges avec les développeurs sont réguliers
+                                                               Les articles trouvés sont correctement interprétés
+Echanger sur des réseaux professionnels éventuellement en
+                                                               Les articles publiés en français ou en anglais sont clairs et pertinents                                                                           
+anglais
+                                                               Les communautés professionnelles identifiées sont pertinentes
+Obligations règlementaires le cas échéant :
+sans objet.
+
+
+
+
+                                        SIGLE         Type de document      Code titre           Millésime         Date dernier JO    Date de mise à jour        Page
+                                         ASD                 RE             TP-01414                 01              05/11/2021           15/11/2021             9/34
+3.3. Évaluation des compétences transversales
+
+Les compétences transversales sont évaluées au travers des compétences professionnelles.
+
+
+                                Compétences transversales                                                      Compétences professionnelles concernées
+
+ Mettre en oeuvre une démarche de résolution de problème                             Automatiser la création de serveurs à l’aide de scripts
+                                                                                     Automatiser la mise en production d’une application avec une plateforme
+                                                                                     Automatiser le déploiement d'une infrastructure
+                                                                                     Exploiter une solution de supervision
+                                                                                     Gérer des containers
+                                                                                     Gérer le stockage des données
+                                                                                     Mettre l’infrastructure en production dans le cloud
+                                                                                     Sécuriser l’infrastructure
+ Apprendre en continu                                                                Automatiser la mise en production d’une application avec une plateforme
+                                                                                     Automatiser le déploiement d'une infrastructure
+                                                                                     Définir et mettre en place des statistiques de services
+                                                                                     Exploiter une solution de supervision
+                                                                                     Gérer des containers
+                                                                                     Gérer le stockage des données
+                                                                                     Mettre l’infrastructure en production dans le cloud
+                                                                                     Préparer un environnement de test
+                                                                                     Sécuriser l’infrastructure
+
+
+4. Conditions de présence et d’intervention du jury propre au titre ASD
+4.1. Durée totale de présence du jury pendant l’épreuve du candidat : 01 h 35 min
+
+4.2. Protocole d'intervention du jury :
+     Le responsable de session doit prévoir un temps supplémentaire d’intervention du jury pour la prise de connaissance de l’épreuve et des dossiers
+candidats ainsi que la prise en compte des temps de correction et de délibération.
+
+4.3. Conditions particulières de composition du jury :
+     Sans objet
+
+
+                                   SIGLE         Type de document   Code titre   Millésime       Date dernier JO   Date de mise à jour       Page
+                                    ASD                 RE          TP-01414         01            05/11/2021          15/11/2021            10/34
+5. Conditions de surveillance et de confidentialité au cours de la session titre
+   Le questionnaire professionnel se déroule dans une salle surveillée sans accès à internet.
+
+
+
+
+                           SIGLE      Type de document   Code titre   Millésime    Date dernier JO   Date de mise à jour   Page
+                            ASD              RE          TP-01414         01         05/11/2021          15/11/2021        11/34
+          REFERENTIEL D’EVALUATION
+
+                        DES CERTIFICATS
+
+DE COMPETENCES PROFESSIONNELLES
+
+                   Administrateur système DevOps
+
+
+
+
+  SIGLE    Type de document   Code titre   Millésime   Date dernier JO   Date de mise à jour   Page
+   ASD            RE          TP-01414         01        05/11/2021          15/11/2021        13/34
+                                                                                         CCP
+
+                                         Automatiser le déploiement d’une infrastructure dans le cloud
+
+Modalités d’évaluation des compétences et organisation de l’épreuve
+
+          Modalités                                             Compétences évaluées                                Durée                    Détail de l’organisation de l’épreuve
+ Présentation d'un projet                                                                                         00 h 30 min    En amont de la session, le candidat réalise un projet
+ réalisé en amont de la        Automatiser la création de serveurs à l’aide de scripts                                           conformément à un cahier des charges et prépare un
+ session                       Automatiser le déploiement d'une infrastructure                                                   dossier de projet ainsi qu’un support de présentation de
+                               Sécuriser l’infrastructure                                                                        type diaporama.
+                               Mettre l’infrastructure en production dans le cloud                                               Lors de l’examen, il remet au jury le dossier de projet.
+                                                                                                                                 Les détails relatifs à la structure et du contenu de ce dossier
+                                                                                                                                 figurent ci-dessous dans la rubrique « Informations
+                                                                                                                                 complémentaires concernant la présentation d'un projet
+                                                                                                                                 réalisé en amont de la session ».
+                                                                                                                                 Le jury dispose de 10 minutes pour prendre connaissance
+                                                                                                                                 du dossier de projet, pendant ce temps-là le candidat
+                                                                                                                                 prépare sa présentation dans une autre salle.
+                                                                                                                                 Le candidat présente ensuite son projet au jury à l’aide
+                                                                                                                                 d’une présentation de type diaporama. La présentation dure
+                                                                                                                                 20 minutes.
+
+ Autres modalités d’évaluation le cas échéant :
+
+    Entretien technique       Automatiser la création de serveurs à l’aide de scripts                            00 h 20 min    Le jury questionne le candidat sur la base de son dossier de
+                               Automatiser le déploiement d'une infrastructure                                                   projet et de sa présentation, afin de s’assurer de la maîtrise
+                               Sécuriser l’infrastructure                                                                        des compétences couvertes par le projet.
+                               Mettre l’infrastructure en production dans le cloud                                               Un questionnement complémentaire lui permet d’évaluer les
+                                                                                                                                 compétences qui ne sont pas couvertes par le projet.
+    Questionnaire             Sans objet                                                                                        Sans objet
+     professionnel
+    Questionnement à partir   Sans objet                                                                                        Sans objet
+     de production(s)
+
+                               Durée totale de l’épreuve pour le candidat :                                       00 h 50 min
+
+
+                                    SIGLE         Type de document         Code titre    Millésime   Date dernier JO   Date de mise à jour        Page
+                                     ASD                 RE                TP-01414          01        05/11/2021          15/11/2021             15/34
+Informations complémentaires concernant la présentation du projet réalisé en amont de la session :
+
+Le projet peut être réalisé en entreprise ou en centre de formation.
+Lorsqu’il se réalise en entreprise, celle-ci fournit au candidat le cahier des charges du projet. Le candidat s’assure au moyen des référentiels d'emploi et
+d’évaluation que le projet répond aux attendus concernant la mise en œuvre des compétences de l’activité «Automatiser le déploiement d’une
+infrastructure dans le cloud » .
+Lorsqu’il est réalisé en centre de formation, le projet doit également comporter un cahier des charges conçu par le candidat et permettre la mise en
+œuvre des compétences d’au moins une des activités types.
+Les compétences non couvertes par le projet présenté feront l’objet d’un questionnement lors de l’entretien technique.
+
+Le projet donne lieu à deux productions :
+    un dossier de projet à remettre au jury ;
+    un support de présentation de type diaporama.
+
+
+Le dossier de projet respecte ce plan type :
+    liste des compétences du référentiel qui sont couvertes par le projet ;
+    cahier des charges ;
+    spécifications techniques du projet, élaborées par le candidat, comprenant de préférence un schéma de l’infrastructure à déployer ;
+    description de la démarche et des outils utilisés ainsi que des collaborations éventuelles avec les autres équipes ;
+    réalisations du candidat comportant les scripts et les configurations les plus significatifs et en les argumentant ;
+    description d’une situation de travail ayant nécessité une recherche effectuée par le candidat durant le projet.
+
+
+Le candidat présente son projet à l’aide d’un support de présentation de type diaporama réalisé en amont de l’épreuve, et selon ce canevas :
+    présentation de l’entreprise et/ou du service ;
+    contexte du projet (cahier des charges, contraintes, livrables attendus) ;
+    présentation de l’infrastructure à déployer ;
+    présentation d’un exemple significatif du travail réalisé par le candidat ;
+    présentation d’un exemple de recherche effectuée ;
+    synthèse et conclusion (satisfactions et difficultés rencontrées).
+
+
+
+                              SIGLE      Type de document   Code titre     Millésime    Date dernier JO   Date de mise à jour   Page
+                               ASD              RE          TP-01414           01         05/11/2021          15/11/2021        16/34
+Informations complémentaires concernant l'entretien technique :
+ L'entretien technique se déroule obligatoirement à l'issue de la présentation du projet réalisé en amont de la session.
+
+
+
+
+                              SIGLE      Type de document   Code titre    Millésime    Date dernier JO   Date de mise à jour   Page
+                               ASD              RE          TP-01414          01         05/11/2021          15/11/2021        17/34
+Conditions de présence et d’intervention du jury propre au CCP Automatiser le déploiement d’une infrastructure dans le cloud
+
+Durée totale de présence du jury pendant l’épreuve du candidat : 00 h 50 min
+
+Protocole d'intervention du jury :
+Le responsable de session doit prévoir un temps supplémentaire d’intervention du jury pour la prise de connaissance de l’épreuve et des dossiers
+candidats ainsi que la prise en compte des temps de correction et de délibération.
+
+Conditions particulières de composition du jury :
+Sans objet
+
+
+Conditions de surveillance et de confidentialité au cours de la session CCP
+Sans objet
+
+
+
+
+                              SIGLE      Type de document   Code titre   Millésime   Date dernier JO   Date de mise à jour   Page
+                               ASD              RE          TP-01414         01        05/11/2021          15/11/2021        18/34
+                                                                                            CCP
+
+                                                                 Déployer en continu une application
+
+Modalités d’évaluation des compétences et organisation de l’épreuve
+
+          Modalités                                             Compétences évaluées                                    Durée                    Détail de l’organisation de l’épreuve
+ Présentation d'un projet                                                                                             00 h 30 min    En amont de la session, le candidat réalise un projet
+ réalisé en amont de la        Préparer un environnement de test                                                                     conformément à un cahier des charges et prépare un
+ session                       Gérer des containers                                                                                  dossier de projet ainsi qu’un support de présentation de
+                               Gérer le stockage des données                                                                         type diaporama.
+                               Automatiser la mise en production d’une application avec une plateforme                               Lors de l’examen, il remet au jury le dossier de projet.
+                                                                                                                                     Les détails relatifs à la structure et du contenu de ce dossier
+                                                                                                                                     figurent ci-dessous dans la rubrique « Informations
+                                                                                                                                     complémentaires concernant la présentation d'un projet
+                                                                                                                                     réalisé en amont de la session ».
+                                                                                                                                     Le jury dispose de 10 minutes pour prendre connaissance
+                                                                                                                                     du dossier de projet, pendant ce temps-là le candidat
+                                                                                                                                     prépare sa présentation dans une autre salle.
+                                                                                                                                     Le candidat présente ensuite son projet au jury à l’aide
+                                                                                                                                     d’une présentation de type diaporama. La présentation dure
+                                                                                                                                     20 minutes.
+
+ Autres modalités d’évaluation le cas échéant :
+
+    Entretien technique       Préparer un environnement de test                                                      00 h 20 min    Le jury questionne le candidat sur la base de son dossier de
+                               Gérer des containers                                                                                  projet et de sa présentation, afin de s’assurer de la maîtrise
+                               Gérer le stockage des données                                                                         des compétences couvertes par le projet.
+                               Automatiser la mise en production d’une application avec une plateforme                               Un questionnement complémentaire lui permet d’évaluer les
+                                                                                                                                     compétences qui ne sont pas couvertes par le projet.
+    Questionnaire             Sans objet                                                                                            Sans objet
+     professionnel
+    Questionnement à partir   Sans objet                                                                                            Sans objet
+     de production(s)
+
+                               Durée totale de l’épreuve pour le candidat :                                           00 h 50 min
+
+
+                                    SIGLE         Type de document        Code titre        Millésime    Date dernier JO   Date de mise à jour        Page
+                                     ASD                 RE               TP-01414              01         05/11/2021          15/11/2021             19/34
+Informations complémentaires concernant la présentation du projet réalisé en amont de la session :
+ Le projet peut être réalisé en entreprise ou en centre de formation.
+Lorsqu’il se réalise en entreprise, celle-ci fournit au candidat le cahier des charges du projet. Le candidat s’assure au moyen des référentiels d'emploi et
+d’évaluation que le projet répond aux attendus concernant la mise en œuvre des compétences de l'activité "déployer en continu une application".
+Lorsqu’il est réalisé en centre de formation, le projet doit également comporter un cahier des charges conçu par le candidat et permettre la mise en
+œuvre des compétences de l'activité type.
+
+Les compétences non couvertes par le projet présenté feront l’objet d’un questionnement plus approfondi lors de l’entretien technique.
+
+Le projet donne lieu à deux productions :
+    Un dossier de projet à remettre au jury
+    Un support de présentation de type diaporama
+
+Le dossier de projet respecte ce plan type :
+    liste des compétences du référentiel qui sont couvertes par le projet ;
+    cahier des charges ;
+    spécifications techniques du projet, élaborées par le candidat, comprenant de préférence un schéma de l’application à mettre en production ;
+    description de la démarche et des outils utilisés ainsi que des collaborations éventuelles avec les autres équipes ;
+    réalisations du candidat comportant les scripts et les configurations les plus significatifs et en les argumentant ;
+    description d’une situation de travail ayant nécessité une recherche effectuée par le candidat durant le projet.
+
+Le candidat présente son projet à l’aide d’un support de présentation de type diaporama réalisé en amont de l’épreuve, et selon ce canevas :
+    présentation de l’entreprise et/ou du service ;
+    contexte du projet (cahier des charges, contraintes, livrables attendus) ;
+    présentation de l’application à mettre en production ;
+    présentation d’un exemple significatif du travail réalisé par le candidat ;
+    présentation d’un exemple de recherche effectuée ;
+    synthèse et conclusion (satisfactions et difficultés rencontrées).
+
+
+
+Informations complémentaires concernant l'entretien technique :
+ L'entretien technique se déroule obligatoirement à l'issue de la présentation du projet réalisé en amont de la session.
+
+                              SIGLE      Type de document   Code titre     Millésime    Date dernier JO   Date de mise à jour   Page
+                               ASD              RE          TP-01414           01         05/11/2021          15/11/2021        20/34
+SIGLE   Type de document   Code titre   Millésime   Date dernier JO   Date de mise à jour   Page
+ ASD           RE          TP-01414         01        05/11/2021          15/11/2021        21/34
+Conditions de présence et d’intervention du jury propre au CCP Déployer en continu une application
+
+Durée totale de présence du jury pendant l’épreuve du candidat : 00 h 50 min
+
+Protocole d'intervention du jury :
+Le responsable de session doit prévoir un temps supplémentaire d’intervention du jury pour la prise de connaissance de l’épreuve et des dossiers
+candidats ainsi que la prise en compte des temps de correction et de délibération.
+
+Conditions particulières de composition du jury :
+Sans objet
+
+
+Conditions de surveillance et de confidentialité au cours de la session CCP
+Sans objet
+
+
+
+
+                              SIGLE      Type de document   Code titre   Millésime   Date dernier JO   Date de mise à jour   Page
+                               ASD              RE          TP-01414         01        05/11/2021          15/11/2021        22/34
+                                                                                           CCP
+
+                                                                     Superviser les services déployés
+
+Modalités d’évaluation des compétences et organisation de l’épreuve
+
+          Modalités                                             Compétences évaluées                                  Durée                    Détail de l’organisation de l’épreuve
+ Présentation d'un projet                                                                                           00 h 25 min    En amont de la session, le candidat a exploité une solution
+ réalisé en amont de la        Définir et mettre en place des statistiques de services                                             de supervision. Il prépare un dossier décrivant la solution
+ session                       Exploiter une solution de supervision                                                               mise en place ainsi qu’un support de présentation de type
+                                                                                                                                   diaporama.
+                                                                                                                                   Lors de l’examen, il remet au jury le dossier écrit.
+                                                                                                                                   Les détails relatifs à la structure et du contenu de ce dossier
+                                                                                                                                   figurent ci-dessous dans la rubrique « Informations
+                                                                                                                                   complémentaires concernant la présentation d'un projet
+                                                                                                                                   réalisé en amont de la session ».
+                                                                                                                                   Le jury dispose de 10 minutes pour prendre connaissance
+                                                                                                                                   du dossier de projet, pendant ce temps-là le candidat
+                                                                                                                                   prépare sa présentation dans une autre salle.
+                                                                                                                                   Le candidat présente ensuite son projet au jury à l’aide
+                                                                                                                                   d’une présentation de type diaporama. La présentation dure
+                                                                                                                                   15 minutes.
+
+ Autres modalités d’évaluation le cas échéant :
+
+    Entretien technique       Définir et mettre en place des statistiques de services                              00 h 20 min    Le jury questionne le candidat sur les compétences non
+                               Exploiter une solution de supervision                                                               couvertes par la présentation à l'aide d'un guide de
+                                                                                                                                   questionnement.
+    Questionnaire             Définir et mettre en place des statistiques de services                              00 h 45 min    Le candidat étudie un document technique rédigé en
+     professionnel             Echanger sur des réseaux professionnels éventuellement en anglais                                   anglais et répond en anglais par écrit à une série de
+                                                                                                                                   questions ouvertes.
+                                                                                                                                   Il répond ensuite à des questions ouvertes concernant la
+                                                                                                                                   compétence "Définir et mettre en place des statistiques de
+                                                                                                                                   services".
+    Questionnement à partir   Sans objet                                                                                          Sans objet
+     de production(s)
+
+
+                                    SIGLE         Type de document         Code titre      Millésime   Date dernier JO   Date de mise à jour        Page
+                                     ASD                 RE                TP-01414            01        05/11/2021          15/11/2021             23/34
+        Modalités                                          Compétences évaluées                                 Durée                   Détail de l’organisation de l’épreuve
+                          Durée totale de l’épreuve pour le candidat :                                     01 h 30 min
+
+
+Informations complémentaires concernant la présentation du projet réalisé en amont de la session :
+ Lorsqu’il se réalise en centre de formation, le projet doit comporter des services réellement déployés, pour lesquels l'outil de supervision sera en
+mesure de remonter effectivement des alertes.
+Il ne peut consister en la seule installation de la solution.
+
+Le projet donne lieu à deux productions :
+    Un dossier de projet à remettre au jury
+    Un support de présentation de type diaporama
+
+Le dossier de projet respecte ce plan type :
+    spécifications techniques du projet, élaborées par le candidat, comprenant de préférence un schéma de l’infrastructure et/ou de l’application à
+       surveiller ;
+    description de la démarche et des outils utilisés ainsi que des collaborations éventuelles avec les autres équipes ;
+    exemples d'indicateurs mis en place et d'alertes remontées.
+
+Le candidat présente son projet à l’aide d’un support de présentation de type diaporama réalisé en amont de l’épreuve, et selon ce canevas :
+    présentation de l’entreprise et/ou du service ;
+    contexte du projet (cahier des charges, contraintes, livrables attendus) ;
+    présentation de l’infrastructureet/ou de l’application à surveiller ;
+    présentation d’un exemple significatif du travail réalisé par le candidat.
+
+
+
+Informations complémentaires concernant l'entretien technique :
+ L'entretien technique se déroule obligatoirement à l'issue de la présentation du projet réalisé en amont de la session.
+
+
+
+
+                              SIGLE          Type de document        Code titre   Millésime   Date dernier JO     Date de mise à jour        Page
+                               ASD                  RE               TP-01414         01        05/11/2021            15/11/2021             24/34
+Conditions de présence et d’intervention du jury propre au CCP Superviser les services déployés
+
+Durée totale de présence du jury pendant l’épreuve du candidat : 00 h 45 min
+
+Protocole d'intervention du jury :
+Le responsable de session doit prévoir un temps supplémentaire d’intervention du jury pour la prise de connaissance de l’épreuve et des dossiers
+candidats ainsi que la prise en compte des temps de correction et de délibération.
+
+Conditions particulières de composition du jury :
+Sans objet
+
+
+Conditions de surveillance et de confidentialité au cours de la session CCP
+Le questionnaire professionnel se déroule dans une salle surveillée sans accès à internet.
+
+
+
+
+                              SIGLE      Type de document   Code titre   Millésime   Date dernier JO   Date de mise à jour   Page
+                               ASD              RE          TP-01414         01        05/11/2021          15/11/2021        25/34
+                                                                                              Annexe 1
+
+                                                                          Plateau technique d’évaluation
+
+                                                                         Administrateur système DevOps
+Locaux
+
+         Modalité d’évaluation                                              Désignation et description des locaux                                                             Observations
+Présentation d’un projet réalisé en amont     Une salle équipée d'un système de vidéo-projection, d'une table et trois chaises.                            Sans objet
+de la session
+Entretien technique                           Une salle avec une table et trois chaises.                                                                   Sans objet
+
+Questionnaire professionnel                   Une salle avec un poste de travail pour chaque candidat, une imprimante et un accès à internet bloqué.       Sans objet
+
+Entretien final                               Un local fermé équipé au minimum d'une table et trois chaises.                                               Ce local doit garantir la qualité et la confidentialité
+                                                                                                                                                           des échanges.
+
+
+
+
+                                      SIGLE           Type de document        Code titre          Millésime        Date dernier JO   Date de mise à jour         Page
+                                       ASD                   RE               TP-01414                01             05/11/2021          15/11/2021              27/34
+Ressources (pour un candidat)
+Certaines ressources peuvent être partagées par plusieurs candidats.
+Leur nombre est indiqué dans la colonne « Nombre maximal de candidats pouvant partager la ressource en simultané pendant l’épreuve »
+
+                                                                                                                                  Nombre maximal de
+                                                                                                                                  candidats pouvant
+                                                                                                                                      partager la
+   Désignation       Nombre                                                Description                                                                                  Observations
+                                                                                                                                     ressource en
+                                                                                                                                  simultané pendant
+                                                                                                                                       l’épreuve
+ Postes de travail     1      Un poste de travail par candidat pour le questionnaire professionnel                                             1           Sans objet
+                       1      Un poste de travail avec un logiciel de présentation.                                                            4           Un poste par jury. Un jury peut
+                                                                                                                                                           recevoir quatre candidats en une
+                                                                                                                                                           journée.
+ Équipements           1      Un écran ou vidéo-projecteur                                                                                     4           Sans objet
+
+
+
+
+                                 SIGLE         Type de document         Code titre         Millésime   Date dernier JO   Date de mise à jour       Page
+                                  ASD                 RE                TP-01414               01        05/11/2021          15/11/2021            28/34
+                                                     ANNEXE 2
+
+                                        CORRESPONDANCES DU TP
+
+Sans objet
+
+
+
+
+             SIGLE   Type de document   Code titre     Millésime   Date dernier JO   Date de mise à jour   Page
+              ASD           RE          TP-01414           01        05/11/2021          15/11/2021        29/34
+                                                                        Annexe 3
+
+                                                   Glossaire des modalités d’évaluation
+                                                         du référentiel d’évaluation (RE)
+
+Mise en situation professionnelle
+   Il s’agit d’une reconstitution qui s’inspire d’une situation professionnelle représentative de l’emploi visé par le titre. Elle s’appuie sur le plateau
+   technique d’évaluation défini dans l’annexe 1 du référentiel d’évaluation.
+Présentation d’un projet réalisé en amont de la session
+   Lorsqu’une mise en situation professionnelle est impossible à réaliser, il peut y avoir présentation d’un projet réalisé dans le centre de formation
+   ou en entreprise. Dans cette hypothèse, le candidat prépare ce projet en amont de la session. Dans ce cas, la rubrique « Informations
+   complémentaires concernant la présentation du projet réalisé en amont de la session » mentionne en quoi consiste ce projet.
+Entretien technique
+   L’entretien technique peut être prévu par le référentiel d’évaluation. Sa durée et son périmètre de compétences sont précisés. Il permet si
+   nécessaire d’analyser la mise en situation professionnelle et/ou d’évaluer une (des) compétence(s) particulière(s).
+Questionnaire professionnel
+  Il s’agit d’un questionnaire écrit passé sous surveillance. Cette modalité est nécessaire pour certains métiers lorsque la mise en situation ne
+  permet pas d’évaluer certaines compétences ou connaissances, telles des normes de sécurité. Les questions peuvent être de type questionnaire
+  à choix multiples (QCM), semi-ouvertes ou ouvertes.
+Questionnement à partir de production(s)
+  Il s’agit d’une réalisation particulière (dossier, objet…) élaborée en amont de la session par le candidat, pour évaluer certaines des compétences
+  non évaluables par la mise en situation professionnelle. Elle donne lieu à des questions spécifiques posées par le jury. Dans ce cas, la rubrique
+  « Informations complémentaires concernant le questionnement à partir de production(s) » mentionne en quoi consiste/nt cette/ces production(s).
+Entretien final
+   Il permet au jury de s’assurer, que le candidat possède :
+   La compréhension et la vision globale du métier quel qu'en soit le contexte d'exercice ;
+   La connaissance et l’appropriation de la culture professionnelle et des représentations du métier.
+   Lors de l’entretien final, le jury dispose de l’ensemble du dossier du candidat, dont son dossier professionnel.
+
+                                                                         **********
+
+                           SIGLE      Type de document     Code titre     Millésime   Date dernier JO   Date de mise à jour   Page
+                            ASD              RE            TP-01414           01        05/11/2021          15/11/2021        31/34
+                                  Reproduction interdite
+                   Article L 122-4 du code de la propriété intellectuelle
+"Toute représentation ou reproduction intégrale ou partielle faite sans le consentement
+ de l'auteur ou de ses ayants droit ou ayants cause est illicite. Il en est de même pour
+la traduction, l'adaptation ou la transformation, l'arrangement ou la reproduction par un
+                              art ou un procédé quelconque."
+Réalisé par l’AFPA pour le compte de l’Etat
+

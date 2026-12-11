@@ -1,0 +1,208 @@
+{
+ "slug": "prepa-itc-commune",
+ "title": "Classes préparatoires : programme d'informatique commune (ITC) MPSI/PCSI/PTSI/MP/PC/PSI/PT",
+ "level": "Bac+1 à Bac+2 (CPGE scientifique)",
+ "authority": "Ministère de l'Enseignement supérieur et de la Recherche : programme d'informatique commune, BO spécial n°1 du 11 février 2021",
+ "officialUrls": [
+  "https://groupe-reussite.fr/ressources/wp-content/uploads/2026/07/programme-informatique-spe.pdf (copie du PDF ministériel, mention © Ministère, 2021)",
+  "https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special1/ESRS2035774A.htm",
+  "https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special1/ESRS2035775A.htm"
+ ],
+ "savedFiles": [
+  "sources/itc_groupe_reussite.pdf"
+ ],
+ "structure": [
+  {
+   "group": "Semestre 1",
+   "units": [
+    {
+     "code": "S1",
+     "name": "Programmation Python de base et premiers algorithmes",
+     "description": "Consolidation de la programmation Python du lycée ; thèmes à ordre libre, exemples d'activités non exigibles.",
+     "topics": [
+      "Objectifs : environnement de travail, discipline de programmation (spécification, annotations, jeux de tests), premiers éléments de complexité (asymptotique pire cas), variants et invariants",
+      "Recherche séquentielle dans un tableau 1D : recherche d'élément, maximum, second maximum, comptage avec dictionnaire (boîte noire) ; coût constant, linéaire",
+      "Boucles imbriquées : recherche de facteur, valeurs les plus proches, tri à bulles ; complexité quadratique ; validation de correction",
+      "Modules et bibliothèques : lecture de fichier, statistiques, représentations graphiques",
+      "Algorithmes dichotomiques : recherche dichotomique dans un tableau trié, exponentiation rapide ; complexité logarithmique",
+      "Fonctions récursives : dichotomie récursive, figures par print, fractales, énumération de sous-listes/permutations, dépassement de pile",
+      "Algorithmes gloutons : rendu de monnaie, allocation de salles, sélection d'activité ; non-optimalité possible",
+      "Matrices de pixels et images : rotation, réduction/agrandissement, convolution (flou, contours) ; tableaux 2D",
+      "Tris : insertion, sélection, partition-fusion, rapide, comptage ; stable, en place, comparatif"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ],
+     "evaluation": "Aucune connaissance de module n'est exigible."
+    }
+   ]
+  },
+  {
+   "group": "Semestre 2",
+   "units": [
+    {
+     "code": "2.1",
+     "name": "Méthodes de programmation et analyse des algorithmes",
+     "description": "",
+     "topics": [
+      "Instruction vs expression, effet de bord",
+      "Spécification des entrées/sorties, signatures toujours précisées",
+      "Précondition, postcondition, invariant en commentaires",
+      "Assertions (assert ; définition/rattrapage d'exceptions hors programme)",
+      "Justification des choix de conception ; choix éclairé de la collection (liste ou dictionnaire)",
+      "Terminaison, correction partielle/totale, variant, invariant de boucle",
+      "Jeu de tests écrit à la main, partitionnement des entrées, tests aux limites",
+      "Complexité temporelle pire cas en ordre de grandeur ; complexité en espace évoquée"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "2.2",
+     "name": "Représentation des nombres",
+     "description": "",
+     "topics": [
+      "Entiers positifs sur mots de taille fixe ; signés (complément à deux)",
+      "Entiers multi-précision de Python, difficulté d'évaluer la complexité",
+      "Réels, décimaux, flottants : nombres non représentables",
+      "Flottants : mantisse, exposant, représentation de 0 (IEEE-754, dénormalisés, infinis, NaN hors programme)",
+      "Précision des calculs flottants, comparaisons ; modes d'arrondi hors programme"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "2.3",
+     "name": "Bases des graphes, plus courts chemins",
+     "description": "",
+     "topics": [
+      "Graphe orienté/non orienté, sommet, arc, arête, boucle, degrés d, d+, d-, chemin, cycle, connexité (non orienté) ; G=(S,A)",
+      "Listes d'adjacence (liste ou dictionnaire) et matrice d'adjacence",
+      "Pondération, étiquettes",
+      "Parcours de graphe (largeur/profondeur), piles et files, collections.deque, détection de cycle et de connexité",
+      "Plus court chemin à poids positifs : Dijkstra (file de priorité naïve), A* comme variante, notion d'heuristique"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Semestre 3",
+   "units": [
+    {
+     "code": "3.1",
+     "name": "Bases de données (SQL)",
+     "description": "Description applicative en SQL ; ni algèbre ni calcul relationnels.",
+     "topics": [
+      "Tables/relations, attributs, domaine, schéma, enregistrements ; NULL, dates, collations hors programme",
+      "Clé primaire (index hors programme)",
+      "Entités-associations 1-1, 1-*, *-*, clé étrangère",
+      "SELECT ... WHERE, projection, AS ; opérateurs + - * / = <> < <= > >= AND OR NOT",
+      "DISTINCT, LIMIT, OFFSET, ORDER BY",
+      "UNION, INTERSECT, EXCEPT, produit cartésien",
+      "Jointures internes JOIN ... ON (équi-jointures), autojointure",
+      "MIN MAX SUM AVG COUNT, GROUP BY, HAVING, requêtes imbriquées (SQL99)",
+      "Hors programme : création/suppression de tables, DDL/TCL/ACL, NoSQL, transactions, optimisation"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "3.2",
+     "name": "Dictionnaires et programmation dynamique",
+     "description": "",
+     "topics": [
+      "Dictionnaires clés/valeurs, principes du hachage et limites sur les clés",
+      "Syntaxe et parcours de dictionnaires en Python",
+      "Programmation dynamique : sous-structure optimale, chevauchement de sous-problèmes, bas en haut ou mémoïsation (dictionnaire), reconstruction de solution",
+      "Exemples : partition équilibrée, ordonnancement pondéré, plus longue sous-suite commune, distance d'édition (Levenshtein), Floyd-Warshall",
+      "Comparaison avec le glouton de 1re année"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "3.3",
+     "name": "Algorithmique pour l'intelligence artificielle et l'étude des jeux",
+     "description": "",
+     "topics": [
+      "k plus proches voisins (distance euclidienne), matrice de confusion, apprentissage supervisé",
+      "k-moyennes, apprentissage non supervisé, minima locaux",
+      "Jeux d'accessibilité à deux joueurs sur graphe biparti : stratégie, stratégie gagnante, position gagnante, attracteurs, stratégies sans mémoire",
+      "Heuristique, min-max avec heuristique (alpha-beta hors programme)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Annexe : langage Python",
+   "units": [
+    {
+     "code": "A",
+     "name": "Éléments du langage Python exigibles (liste limitative)",
+     "description": "Python 3 ; aucun module particulier exigible.",
+     "topics": [
+      "Traits : typage dynamique, indentation, portée lexicale, appel par valeur",
+      "int (+ - * // ** % opérandes positifs), float (+ - * / **), bool (not or and, paresseux), comparaisons",
+      "Chaînes/tuples : len, indice positif, +, *, tranches ; listes : compréhension, [e]*n, append, len, indice, +, tranches, copie (superficielle), pop dernière position ; dictionnaires : création, accès, insertion, in, len, copy",
+      "Affectation, dépaquetage de tuples, if/elif/else, while (sans else), break, return, for sur range(a,b), chaîne, tuple, liste, dictionnaire (keys, items), def",
+      "Commentaires #, print simple, import (module, as, from), fichiers texte (open, read, readline, readlines, split, write, close), assert"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": "PDF obtenu sur un site tiers (copie intégrale du document ministériel) car le site du ministère est protégé par Cloudflare. Le titre indique MPSI, PCSI, PTSI, MP, PC, PSI, PT mais le pied de page 'Filières MP, PC, PSI, PT'. Langages : Python, SQL. Option informatique MPSI/MP (2013) supprimée en 2021 : non couverte."
+}

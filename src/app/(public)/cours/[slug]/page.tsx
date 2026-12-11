@@ -1,3 +1,4 @@
+import { Markdown } from "@/components/markdown";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -143,7 +144,7 @@ export default async function CoursePage({ params, searchParams }: Props) {
               <h2 id="presentation" className="mb-3 font-display text-2xl font-bold">
                 Présentation
               </h2>
-              <p className="whitespace-pre-line text-muted">{course.description}</p>
+              <Markdown className="text-muted">{course.description}</Markdown>
             </section>
           ) : null}
 
@@ -258,7 +259,15 @@ export default async function CoursePage({ params, searchParams }: Props) {
       </div>
 
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-surface/95 p-3 shadow-lg backdrop-blur lg:hidden">
-        <div className="mx-auto max-w-md">{cta}</div>
+        <div className="mx-auto max-w-md">
+          {enrollment ? (
+            cta
+          ) : (
+            <EnrollButton action={enroll} size="lg" className="w-full">
+              S&apos;inscrire gratuitement
+            </EnrollButton>
+          )}
+        </div>
       </div>
     </>
   );

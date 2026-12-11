@@ -117,6 +117,12 @@ print(all(n >= 10 for n in notes))          # toutes les notes sont-elles au moi
 print(any([]), all([]))                     # cas de la collection vide
 ```
 
+## Lire une compréhension complexe
+
+Face à une compréhension qui vous semble obscure, décomposez-la. `[(x, y) for x in range(3) for y in range(2)]` contient deux boucles `for` : la première est la boucle **externe**, la seconde la boucle **interne**, exactement dans le même ordre que si vous les écriviez sur plusieurs lignes. Le résultat est la liste de tous les couples possibles.
+
+Une règle simple pour rester lisible : une compréhension ne devrait pas contenir plus d'une boucle et d'une condition. Au-delà, nommez des étapes intermédiaires ou revenez à une boucle classique. Un code que l'on ne comprend pas au premier regard n'est pas « intelligent », il est simplement fragile.
+
 ## Pratiquons
 
 ```exercise

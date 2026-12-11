@@ -1,0 +1,328 @@
+{
+ "slug": "data-analyst",
+ "title": "Data analyst (Simplon.co, niveau 6)",
+ "level": "Niveau 6",
+ "authority": "Simplon.co",
+ "rncp": "RNCP42652",
+ "officialUrls": [
+  "https://www.francecompetences.fr/recherche/rncp/42652/",
+  "https://www.francecompetences.fr/wp-json/api/v1/activity/export/30549/658669 (référentiel)",
+  "https://www.francecompetences.fr/recherche/rncp/37429/ (ancienne fiche inactive)"
+ ],
+ "savedFiles": [
+  "research/referentiels/data-analyst/sources/activites-RNCP42652.pdf",
+  "research/referentiels/data-analyst/sources/activites-RNCP42652.txt",
+  "research/referentiels/data-analyst/sources/fiche-RNCP42652-francecompetences.html"
+ ],
+ "durationHours": null,
+ "rncpStatus": "Fiche active (consultée le 11/12/2026) ; dates relevées sur la fiche (début des parcours / échéance d'enregistrement / etc.) : 17-07-2029, 17-07-2026",
+ "certifier": "SIMPLON.CO",
+ "jobs": "Data analyst - Analyst BI (Business Intelligence) - Business analyst",
+ "rome": [
+  "M1805 -",
+  "M1403 -"
+ ],
+ "structure": [
+  {
+   "group": "RNCP42652BC01 — Piloter la réalisation d’un produit data",
+   "evaluation": "Mise en situation professionnelle : dans un contexte de produit data réel ou fictif d’une organisation et des éléments de preuves de la réalisation du projet, elle a pour but de confronter le candidat à un besoin data rencontré par une équipe métier auquel il devra répondre dans son intégralité. Simulation devant jury “lancement du produit data” : le candidat documente et anime l'introduction d’une réunion de lancement d’un produit data réel ou fictif. Le jeu de rôle a pour but de mettre le candidat dans une posture de conduite de projet, lors d’une étape clé de cette activité. Cette simulation permettra au candidat de présenter les documents ressources pour la coordination de projet, leurs usages, ainsi que de montrer au jury la mise en œuvre du travail de collaboration et de communication (interne et externe).",
+   "units": [
+    {
+     "code": "C1",
+     "name": "Étudier un besoin d’analyse de données avec les métiers concernés en les questionnant à l’aide de techniques d’interview adaptées et en recensant les sources de données e",
+     "description": "Étudier un besoin d’analyse de données avec les métiers concernés en les questionnant à l’aide de techniques d’interview adaptées et en recensant les sources de données existantes afin de définir une liste d’indicateurs et des modalités de restitution d’un produit data.",
+     "topics": [
+      "Étudier un besoin d’analyse de données avec les métiers concernés en les questionnant",
+      "de techniques d’interview adaptées et",
+      "recensant les sources de données existantes"
+     ],
+     "competencies": [
+      "Étudier un besoin d’analyse de données avec les métiers concernés en les questionnant à l’aide de techniques d’interview adaptées et en recensant les sources de données existantes afin de définir une liste d’indicateurs et des modalités de restitution d’un produit data."
+     ],
+     "objective": "afin de définir une liste d’indicateurs et des modalités de restitution d’un produit data"
+    },
+    {
+     "code": "C2",
+     "name": "Concevoir un produit data à partir d’une étude de besoin en qualifiant les données nécessaires au calcul des indicateurs et en spécifiant un cadre technique et fonctionne",
+     "description": "Concevoir un produit data à partir d’une étude de besoin en qualifiant les données nécessaires au calcul des indicateurs et en spécifiant un cadre technique et fonctionnel afin de valider la solution envisagée.",
+     "topics": [
+      "Concevoir un produit data",
+      "d’une étude de besoin",
+      "qualifiant les données nécessaires au calcul des indicateurs et",
+      "spécifiant un cadre technique et fonctionnel"
+     ],
+     "competencies": [
+      "Concevoir un produit data à partir d’une étude de besoin en qualifiant les données nécessaires au calcul des indicateurs et en spécifiant un cadre technique et fonctionnel afin de valider la solution envisagée."
+     ],
+     "objective": "afin de valider la solution envisagée"
+    },
+    {
+     "code": "C3",
+     "name": "Réaliser une veille technique et réglementaire en sélectionnant des sources et en collectant et traitant les informations collectées",
+     "description": "Réaliser une veille technique et réglementaire en sélectionnant des sources et en collectant et traitant les informations collectées afin de formuler des recommandations pour le produit data toujours en phase avec l’état de l’art.",
+     "topics": [
+      "Réaliser une veille technique et réglementaire",
+      "sélectionnant des sources et",
+      "collectant et traitant les informations collectées"
+     ],
+     "competencies": [
+      "Réaliser une veille technique et réglementaire en sélectionnant des sources et en collectant et traitant les informations collectées afin de formuler des recommandations pour le produit data toujours en phase avec l’état de l’art."
+     ],
+     "objective": "afin de formuler des recommandations pour le produit data toujours en phase avec l’état de l’art"
+    },
+    {
+     "code": "C4",
+     "name": "Planifier la réalisation d’un produit data en définissant les étapes de production et les méthodes de suivi du projet",
+     "description": "Planifier la réalisation d’un produit data en définissant les étapes de production et les méthodes de suivi du projet afin d’en organiser la mise en œuvre.",
+     "topics": [
+      "Planifier la réalisation d’un produit data",
+      "définissant les étapes de production et les méthodes de suivi du projet"
+     ],
+     "competencies": [
+      "Planifier la réalisation d’un produit data en définissant les étapes de production et les méthodes de suivi du projet afin d’en organiser la mise en œuvre."
+     ],
+     "objective": "afin d’en organiser la mise en œuvre"
+    },
+    {
+     "code": "C5",
+     "name": "Coordonner la réalisation technique d’un produit data en organisant, de manière agile, le travail et la collaboration des parties prenantes",
+     "description": "Coordonner la réalisation technique d’un produit data en organisant, de manière agile, le travail et la collaboration des parties prenantes dans le but d’atteindre les objectifs de production et de qualité.",
+     "topics": [
+      "Coordonner la réalisation technique d’un produit data",
+      "organisant, de manière agile, le travail et la collaboration des parties prenantes"
+     ],
+     "competencies": [
+      "Coordonner la réalisation technique d’un produit data en organisant, de manière agile, le travail et la collaboration des parties prenantes dans le but d’atteindre les objectifs de production et de qualité."
+     ],
+     "objective": "dans le but d’atteindre les objectifs de production et de qualité"
+    }
+   ]
+  },
+  {
+   "group": "RNCP42652BC02 — Réaliser la collecte, le nettoyage et le stockage des données d’un produit data",
+   "evaluation": "Mise en situation professionnelle dans un contexte réel ou fictif de réalisation d’une zone de données intermédiaire d’un produit data, à partir du cadrage pour la réalisation d’un produit data (spécifications fonctionnelles et techniques par exemple) et de la plateforme des données. Le projet évalué a pour but d’extraire, structurer et de pérenniser les données, utiles et nécessaires à la réalisation du produit data.",
+   "units": [
+    {
+     "code": "C1",
+     "name": "Extraire des données depuis une source structurée de manière sécurisée en programmant un script adapté",
+     "description": "Extraire des données depuis une source structurée de manière sécurisée en programmant un script adapté en vue de les stocker dans la plateforme de données du produit data.",
+     "topics": [
+      "Extraire des données depuis une source structurée de manière sécurisée",
+      "programmant un script adapté"
+     ],
+     "competencies": [
+      "Extraire des données depuis une source structurée de manière sécurisée en programmant un script adapté en vue de les stocker dans la plateforme de données du produit data."
+     ],
+     "objective": "en vue de les stocker dans la plateforme de données du produit data"
+    },
+    {
+     "code": "C2",
+     "name": "Extraire des données depuis une source non structurée, dans le respect de la réglementation en vigueur, en programmant un script adapté",
+     "description": "Extraire des données depuis une source non structurée, dans le respect de la réglementation en vigueur, en programmant un script adapté en vue de les stocker dans la plateforme de données du produit data.",
+     "topics": [
+      "Extraire des données depuis une source non structurée",
+      "de la réglementation en vigueur",
+      "programmant un script adapté"
+     ],
+     "competencies": [
+      "Extraire des données depuis une source non structurée, dans le respect de la réglementation en vigueur, en programmant un script adapté en vue de les stocker dans la plateforme de données du produit data."
+     ],
+     "objective": "en vue de les stocker dans la plateforme de données du produit data"
+    },
+    {
+     "code": "C3",
+     "name": "Développer des règles de nettoyage de données de la plateforme de données d’un produit data en programmant, sous forme de script, la suppression des entrées non conformes",
+     "description": "Développer des règles de nettoyage de données de la plateforme de données d’un produit data en programmant, sous forme de script, la suppression des entrées non conformes et l’uniformisation des formats en vue de leur analyse.",
+     "topics": [
+      "Développer des règles de nettoyage de données de la plateforme de données d’un produit data",
+      "programmant",
+      "script, la suppression des entrées non conformes et l’uniformisation des formats"
+     ],
+     "competencies": [
+      "Développer des règles de nettoyage de données de la plateforme de données d’un produit data en programmant, sous forme de script, la suppression des entrées non conformes et l’uniformisation des formats en vue de leur analyse."
+     ],
+     "objective": "en vue de leur analyse"
+    },
+    {
+     "code": "C4",
+     "name": "Structurer une zone de données intermédiaire, dans le respect de la réglementation en vigueur, en élaborant les modèles conceptuels et physiques des données",
+     "description": "Structurer une zone de données intermédiaire, dans le respect de la réglementation en vigueur, en élaborant les modèles conceptuels et physiques des données afin de disposer des données nécessaires au travail d’analyse.",
+     "topics": [
+      "Structurer une zone de données intermédiaire",
+      "de la réglementation en vigueur",
+      "élaborant les modèles conceptuels et physiques des données"
+     ],
+     "competencies": [
+      "Structurer une zone de données intermédiaire, dans le respect de la réglementation en vigueur, en élaborant les modèles conceptuels et physiques des données afin de disposer des données nécessaires au travail d’analyse."
+     ],
+     "objective": "afin de disposer des données nécessaires au travail d’analyse"
+    }
+   ]
+  },
+  {
+   "group": "RNCP42652BC03 — Réaliser l'ingénierie et l’analyse de données d’un produit data",
+   "evaluation": "Mise en situation professionnelle dans un contexte réel ou fictif de réalisation de l’infrastructure de traitement des données et leur analyse. Le projet évalué a pour but d’automatiser la transformation des tables transactionnelles en tables analytiques, de pérenniser ces données et de les analyser. Cas pratique à partir d’une chaîne de traitement des données existante présentant au moins une erreur technique, en contexte réel ou fictif. Le cas pratique évalué a pour but la mise en place du monitorage applicatif et de la résolution d’un incident technique dans la chaîne de traitement des données.",
+   "units": [
+    {
+     "code": "C1",
+     "name": "Concevoir des modèles des données analytiques dans le respect des logiques métiers, en dénormalisant les modèles transactionnels de la zone intermédiaire",
+     "description": "Concevoir des modèles des données analytiques dans le respect des logiques métiers, en dénormalisant les modèles transactionnels de la zone intermédiaire afin de mettre à disposition des données rapides à analyser dans le produit data.",
+     "topics": [
+      "Concevoir des modèles des données analytiques",
+      "des logiques métiers",
+      "dénormalisant les modèles transactionnels de la zone intermédiaire"
+     ],
+     "competencies": [
+      "Concevoir des modèles des données analytiques dans le respect des logiques métiers, en dénormalisant les modèles transactionnels de la zone intermédiaire afin de mettre à disposition des données rapides à analyser dans le produit data."
+     ],
+     "objective": "afin de mettre à disposition des données rapides à analyser dans le produit data"
+    },
+    {
+     "code": "C2",
+     "name": "Orchestrer la chaîne de traitement des données d’un produit data en définissant et en appliquant des étapes de transformation et de test",
+     "description": "Orchestrer la chaîne de traitement des données d’un produit data en définissant et en appliquant des étapes de transformation et de test afin de disposer, de manière automatique, des données à analyser.",
+     "topics": [
+      "Orchestrer la chaîne de traitement des données d’un produit data",
+      "définissant et",
+      "appliquant des étapes de transformation et de test"
+     ],
+     "competencies": [
+      "Orchestrer la chaîne de traitement des données d’un produit data en définissant et en appliquant des étapes de transformation et de test afin de disposer, de manière automatique, des données à analyser."
+     ],
+     "objective": "afin de disposer, de manière automatique, des données à analyser"
+    },
+    {
+     "code": "C3",
+     "name": "Développer des requêtes de type SQL, dans le langage de requête propre à la base de données d’un produit data, en implémentant des sélecteurs, des filtres et des fonction",
+     "description": "Développer des requêtes de type SQL, dans le langage de requête propre à la base de données d’un produit data, en implémentant des sélecteurs, des filtres et des fonctions afin de calculer les indicateurs préalablement définis avec les métiers.",
+     "topics": [
+      "Développer des requêtes de type SQL, dans le langage de requête propre à la base de données d’un produit data",
+      "implémentant des sélecteurs, des filtres et des fonctions"
+     ],
+     "competencies": [
+      "Développer des requêtes de type SQL, dans le langage de requête propre à la base de données d’un produit data, en implémentant des sélecteurs, des filtres et des fonctions afin de calculer les indicateurs préalablement définis avec les métiers."
+     ],
+     "objective": "afin de calculer les indicateurs préalablement définis avec les métiers"
+    },
+    {
+     "code": "C4",
+     "name": "Réaliser une analyse statistique du jeu de données d’un produit data en interprétant, dans le respect du contexte d’origine des données, les résultats des calculs effectu",
+     "description": "Réaliser une analyse statistique du jeu de données d’un produit data en interprétant, dans le respect du contexte d’origine des données, les résultats des calculs effectués et en écartant les valeurs aberrantes afin d’en formaliser, les distributions, les relations et les tendances.",
+     "topics": [
+      "Réaliser une analyse statistique du jeu de données d’un produit data",
+      "interprétant",
+      "du contexte d’origine des données, les résultats des calculs effectués et",
+      "écartant les valeurs aberrantes"
+     ],
+     "competencies": [
+      "Réaliser une analyse statistique du jeu de données d’un produit data en interprétant, dans le respect du contexte d’origine des données, les résultats des calculs effectués et en écartant les valeurs aberrantes afin d’en formaliser, les distributions, les relations et les tendances."
+     ],
+     "objective": "afin d’en formaliser, les distributions, les relations et les tendances"
+    },
+    {
+     "code": "C5",
+     "name": "Superviser la chaîne de traitement des données d’un produit data, à l’aide d’un outil de monitorage, en définissant des indicateurs et des seuils d’alerte et en intégrant",
+     "description": "Superviser la chaîne de traitement des données d’un produit data, à l’aide d’un outil de monitorage, en définissant des indicateurs et des seuils d’alerte et en intégrant la journalisation afin de permettre la détection automatique d’incidents.",
+     "topics": [
+      "Superviser la chaîne de traitement des données d’un produit data",
+      "d’un outil de monitorage",
+      "définissant des indicateurs et des seuils d’alerte et",
+      "intégrant la journalisation"
+     ],
+     "competencies": [
+      "Superviser la chaîne de traitement des données d’un produit data, à l’aide d’un outil de monitorage, en définissant des indicateurs et des seuils d’alerte et en intégrant la journalisation afin de permettre la détection automatique d’incidents."
+     ],
+     "objective": "afin de permettre la détection automatique d’incidents"
+    },
+    {
+     "code": "C6",
+     "name": "Gérer les incidents techniques en effectuant et en documentant les modifications nécessaires à la chaîne d’automatisation de traitement des données d’un produit data",
+     "description": "Gérer les incidents techniques en effectuant et en documentant les modifications nécessaires à la chaîne d’automatisation de traitement des données d’un produit data pour en garantir le fonctionnement opérationnel.",
+     "topics": [
+      "Gérer les incidents techniques",
+      "effectuant et",
+      "documentant les modifications nécessaires à la chaîne d’automatisation de traitement des données d’un produit data"
+     ],
+     "competencies": [
+      "Gérer les incidents techniques en effectuant et en documentant les modifications nécessaires à la chaîne d’automatisation de traitement des données d’un produit data pour en garantir le fonctionnement opérationnel."
+     ],
+     "objective": "pour en garantir le fonctionnement opérationnel"
+    }
+   ]
+  },
+  {
+   "group": "RNCP42652BC04 — Formaliser et interpréter les résultats d’un produit data",
+   "evaluation": "Mise en situation professionnelle dans un contexte réel ou fictif de réalisation d’un tableau de bord, à partir du cadrage pour la réalisation d’un produit data (spécifications fonctionnelles et techniques par exemple) et tables analytiques. Le projet évalué a pour but de mettre en forme les données de tables analytiques. Mise en situation professionnelle dans le cadre d’une situation professionnelle réelle ou fictive, à partir d’un tableau de bord d’un produit data. Le candidat rédige un rapport de synthèse sur les résultats de l’analyse et les conclusions associées et simule la présentation du produit data réel ou fictif aux équipes métiers.",
+   "units": [
+    {
+     "code": "C1",
+     "name": "Définir les représentations graphiques d’un produit data, en choisissant une ou plusieurs visualisations de données adaptées à la nature des données et aux objectifs d’an",
+     "description": "Définir les représentations graphiques d’un produit data, en choisissant une ou plusieurs visualisations de données adaptées à la nature des données et aux objectifs d’analyse, afin de mettre en évidence les résultats obtenus.",
+     "topics": [
+      "Définir les représentations graphiques d’un produit data",
+      "choisissant une ou plusieurs visualisations de données adaptées à la nature des données et aux objectifs d’analyse"
+     ],
+     "competencies": [
+      "Définir les représentations graphiques d’un produit data, en choisissant une ou plusieurs visualisations de données adaptées à la nature des données et aux objectifs d’analyse, afin de mettre en évidence les résultats obtenus."
+     ],
+     "objective": "afin de mettre en évidence les résultats obtenus"
+    },
+    {
+     "code": "C2",
+     "name": "Réaliser le tableau de bord d’un produit data à partir d’outils de Business Intelligence, en construisant les interfaces et les parcours utilisateur et en intégrant les v",
+     "description": "Réaliser le tableau de bord d’un produit data à partir d’outils de Business Intelligence, en construisant les interfaces et les parcours utilisateur et en intégrant les visualisations de données afin de permettre la manipulation des résultats de l’analyse statistique réalisée.",
+     "topics": [
+      "Réaliser le tableau de bord d’un produit data",
+      "d’outils de Business Intelligence",
+      "construisant les interfaces et les parcours utilisateur et",
+      "intégrant les visualisations de données"
+     ],
+     "competencies": [
+      "Réaliser le tableau de bord d’un produit data à partir d’outils de Business Intelligence, en construisant les interfaces et les parcours utilisateur et en intégrant les visualisations de données afin de permettre la manipulation des résultats de l’analyse statistique réalisée."
+     ],
+     "objective": "afin de permettre la manipulation des résultats de l’analyse statistique réalisée"
+    },
+    {
+     "code": "C3",
+     "name": "Synthétiser les résultats de l’analyse des données d’un produit data en formalisant un livrable structuré et argumenté",
+     "description": "Synthétiser les résultats de l’analyse des données d’un produit data en formalisant un livrable structuré et argumenté en vue de les restituer aux métiers concernés.",
+     "topics": [
+      "Synthétiser les résultats de l’analyse des données d’un produit data",
+      "formalisant un livrable structuré et argumenté"
+     ],
+     "competencies": [
+      "Synthétiser les résultats de l’analyse des données d’un produit data en formalisant un livrable structuré et argumenté en vue de les restituer aux métiers concernés."
+     ],
+     "objective": "en vue de les restituer aux métiers concernés"
+    },
+    {
+     "code": "C4",
+     "name": "Restituer à l’oral les constats, les tendances et les conclusions de l’analyse des données d’un produit data, à l’aide d’un support de présentation structuré",
+     "description": "Restituer à l’oral les constats, les tendances et les conclusions de l’analyse des données d’un produit data, à l’aide d’un support de présentation structuré afin de soutenir la prise de décision des métiers concernés.",
+     "topics": [
+      "Restituer à l’oral les constats, les tendances et les conclusions de l’analyse des données d’un produit data",
+      "d’un support de présentation structuré"
+     ],
+     "competencies": [
+      "Restituer à l’oral les constats, les tendances et les conclusions de l’analyse des données d’un produit data, à l’aide d’un support de présentation structuré afin de soutenir la prise de décision des métiers concernés."
+     ],
+     "objective": "afin de soutenir la prise de décision des métiers concernés"
+    }
+   ]
+  }
+ ],
+ "summary": "Le métier s’inscrit dans un contexte de développement des usages de la donnée au sein des organisations, et constitue un levier essentiel de pilotage, de performance et d’aide à la décision. Cette évolution s’accompagne d’une augmentation des volumes de données, d’une diversification des sources et d’une structuration progressive des environnements techniques permettant leur exploitation. Dans ce cadre, le Data analyst occupe une position centrale à l’interface entre les données, les outils et les besoins métiers. Il intervient pour collecter, structurer, analyser et valoriser des données, afin de produire des indicateurs et des analyses directement mobilisables par les décideurs. Son activité s’inscrit dans la conception et la mise à disposition de produits data, de dispositifs analytiques structurés, maintenus dans le temps et adaptés aux usages des métiers. Ces activités s'inscrivent dans les évolutions technologiques du secteur et notamment dans la diffusion des data platforms et l’intégration d’outils d’intelligence artificielle. La certification vise à valider les compétences de professionnels capables de mettre en œuvre l’ensemble du cycle de traitement de la donnée, depuis l’analyse du besoin jusqu’à la restitution des résultats, en garantissant la fiabilité, la lisibilité et l’exploitabilité des analyses produites, ainsi que leur adéquation aux besoins des organisations.",
+ "activitesVisees": [
+  "Cadrage du produit data",
+  "Conduite de projet",
+  "Constitution d’un jeu de données",
+  "Mise à disposition d’un jeu de données exploitable",
+  "Développement de l’infrastructure d’analyse des données",
+  "Analyse des données",
+  "Maintenance en condition opérationnelle d’une chaîne d’automatisation de traitements de données",
+  "Réalisation de visualisations des analyses",
+  "Communication des résultats d’analyse"
+ ],
+ "dataQuality": "Moyenne : compétences et modalités d’évaluation issues de la fiche France compétences et du référentiel du certificateur ; pas de liste de savoirs détaillée (\"topics\" dérivés des clauses de chaque compétence).",
+ "durationNote": "La durée de formation n'est pas fixée par le REAC / la fiche RNCP consultés (elle dépend de l'organisme de formation) ; non renseignée."
+}

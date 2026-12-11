@@ -3,7 +3,7 @@
  * Actions serveur de l'étudiant : inscription, complétion, favoris, temps passé, notes, avis, classes.
  * Chaque action : authentifie, autorise (inscription / propriété), valide (zod), revalide.
  */
-import { and, avg, count, eq, inArray, sql } from "drizzle-orm";
+import { and, avg, count, eq, inArray } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { db } from "@/db";

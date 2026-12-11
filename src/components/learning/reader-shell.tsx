@@ -5,7 +5,7 @@
  */
 import * as React from "react";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { useRouter } from "next/navigation";
 import { ArrowLeft, Check, CircleDot, ClipboardCheck, Code2, Menu, PanelLeftClose, PanelLeftOpen, PlayCircle, X } from "lucide-react";
 import { ThemeToggle } from "@/components/layout/theme-toggle";
 import { Button } from "@/components/ui/button";
@@ -47,7 +47,6 @@ export interface ReaderShellProps {
 
 export function ReaderShell({ courseSlug, courseTitle, modules, currentLessonId, progressPct, tracking, prevHref, nextHref, sidebarFooter, children }: ReaderShellProps) {
   const router = useRouter();
-  const pathname = usePathname();
   const [open, setOpen] = React.useState(true);
   const [mobile, setMobile] = React.useState(false);
   const asideId = React.useId();
@@ -62,11 +61,6 @@ export function ReaderShell({ courseSlug, courseTitle, modules, currentLessonId,
     mq.addEventListener("change", apply);
     return () => mq.removeEventListener("change", apply);
   }, []);
-
-  // Ferme le plan sur mobile après une navigation.
-  React.useEffect(() => {
-    if (window.matchMedia("(max-width: 1023px)").matches) setOpen(false);
-  }, [pathname]);
 
   const toggle = () =>
     setOpen((o) => {
@@ -122,7 +116,7 @@ export function ReaderShell({ courseSlug, courseTitle, modules, currentLessonId,
         {tracking ? (
           <div className="hidden w-40 items-center gap-2 md:flex">
             <Progress value={progressPct} size="sm" label="Progression dans le cours" />
-            <span className="text-xs tabular-nums text-muted">{progressPct} %</span>
+            <span className="shrink-0 whitespace-nowrap text-xs tabular-nums text-muted">{progressPct} %</span>
           </div>
         ) : null}
         <ThemeToggle />
@@ -155,6 +149,7 @@ export function ReaderShell({ courseSlug, courseTitle, modules, currentLessonId,
                         <li key={l.id}>
                           <Link
                             href={`/apprendre/${courseSlug}/${l.slug}`}
+                            onClick={() => mobile && setOpen(false)}
                             aria-current={current ? "page" : undefined}
                             className={cn("flex items-start gap-2 rounded-md px-2 py-2 text-sm focus-visible:outline-2 focus-visible:outline-ring", current ? "bg-primary-soft font-medium" : "hover:bg-subtle")}
                           >

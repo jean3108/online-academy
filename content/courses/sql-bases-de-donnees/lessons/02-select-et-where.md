@@ -576,7 +576,7 @@ setup: |-
 starter: |-
   SELECT titre, annee
   FROM livres
-  WHERE ;
+  WHERE ;
 solution: |-
   SELECT titre, annee
   FROM livres
@@ -686,7 +686,7 @@ setup: |-
 starter: |-
   SELECT nom, ville
   FROM clients
-  WHERE ;
+  WHERE ;
 solution: |-
   SELECT nom, ville
   FROM clients

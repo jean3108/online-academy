@@ -1,0 +1,710 @@
+
+Rechercher une certification - France compétences
+Contenu
+Recherche
+Menu
+Pied de page
+ Médiation
+ International
+Rechercher
+certifications
+certifications
+base documentaire
+base documentaire
+articles
+articles
+Rechercher
+ Qui sommes-nous
+Bouton Icône
+Nos missions 
+Financer
+ Financement du système
+ Répartition des contributions
+ Pilotage de la péréquation interbranches
+ Veille sur la soutenabilité du système
+Réguler
+ Régulation du marché
+ Certification professionnelle
+ Niveaux de prise en charge des contrats d’apprentissage
+ Observation des coûts
+ Conseil en évolution professionnelle
+ Qualité de la formation
+ Transition professionnelle
+Améliorer
+ Amélioration de l'écosystème
+ Études et évaluations
+ Grande Bibliothèque
+ Trouver son OPCO
+ Médiation
+Notre organisation
+Stratégie
+ Notre feuille de route stratégique
+Gouvernance
+ Conseil d'administration
+ Président du Conseil d'administration
+ Commissions thématiques
+Organisation interne
+ Nos équipes
+ Directeur général et délégations de signature
+ Nous rejoindre
+Publications institutionnelles
+ Rapports d'activité
+ Comptes annuels
+ Certification professionnelle
+Bouton Icône
+Certification
+professionnelle
+ Trouver une certification professionnelle
+ Enregistrer une certification professionnelle
+ Qu'est-ce que la certification professionnelle
+ Documentation et aide
+ Décisions d'enregistrement
+Les articles les plus récents sur la certification professionnelle
+ Certification professionnelle : le calendrier des séances de la Commission pour 2027
+ Décisions d’enregistrement aux répertoires nationaux – Novembre 2026
+ Métiers en particulière évolution ou en émergence : la liste est actualisée
+ Formation, Apprentissage, Parcours professionnel
+Bouton Icône
+Comprendre
+l'écosystème
+ Qui fait quoi
+ Le rôle de France compétences
+Je suis professionnel 
+du secteur
+Je souhaite
+ Enregistrer une certification professionnelle
+ Trouver une certification professionnelle
+ Déposer mes données comptables et analytiques
+ Télécharger le référentiel des niveaux de prise en charge
+ Trouver mon OPCO
+ Accéder à la Grande Bibliothèque
+ Consulter les études et publications de France compétences
+ Me reporter aux délibérations de France compétences
+ Parcourir l'espace tutoriel de la certification pofessionnelle
+Je suis salarié, demandeur
+d’emploi, apprenti
+Je souhaite
+ Accéder à mon compte formation 
+ Trouver une certification professionnelle
+ Faire un point sur ma carrière
+ Connaitre les dispositifs de la formation 
+ Me renseigner sur l’apprentissage 
+ Engager une médiation (CEP ou PTP) 
+ Consulter les études et publications de France compétences 
+Je suis 
+employeur
+Je souhaite
+ Trouver mon OPCO 
+ Trouver une certification professionnelle
+ Connaitre les niveaux de prise en charge de l'apprentissage 
+ Accompagner mes salariés 
+ Accéder à des études sectorielles 
+ Consulter les études et publications de France compétences
+ Ressources, Publications
+Bouton Icône
+Ressources 
+de la certification professionnelle
+ Guides et Vadémécum 
+ Notices d'aide et Notes d'analyse
+ Calendrier des commissions 
+ Rapport de référencement du cadre français au cadre européen des certifications
+Travaux 
+d’évaluation
+ Toutes les publications 
+ Notes d'études
+ Rapports d'études 
+Rapports
+annuels
+ Rapports d'activité
+ Rapport sur l'usage des fonds 
+ Rapports de la médiation
+ Rapports d'exécution de la feuille de route stratégique
+ Nos dernières publications
+Bouton Icône
+Calendrier des commissions de la certification professionnelle
+Bouton Icône
+Désignation modificative des membres des commissions Audit et Finances, Évaluation et Recommandations
+ Décisions, Textes juridiques 
+Bouton Icône
+Délibérations 
+du Conseil 
+d’administration
+ Délibérations du Conseil d’administration 
+Décisions d’enregistrement
+des certifications professionnelles 
+ Décisions d’enregistrements aux répertoires nationaux 
+Textes légaux
+et réglementaires
+ Textes de lois, décrets et arrêtés
+ Cadre normatif de la certification professionnelle
+Rechercher
+Ouvrir le menu de navigation
+Certification professionnelle
+ Accueil
+ Trouver une certification
+ Répertoire national des certifications professionnelles
+ Administrateur systèmes, réseaux et bases de données
+Administrateur systèmes, réseaux et bases de données
+Code de la fiche :
+RNCP41996
+Etat :
+Active
+ Télécharger la fiche
+ Aide en ligne
+Supplément Europass :
+FR
+-
+ EN
+Bouton Icône
+ Veuillez recopier les caractères :
+* Ce champ est obligatoire
+ Valider
+L'essentiel
+Nomenclature
+du niveau de qualification
+ Niveau 6
+Code(s) NSF
+ 326 : 
+ Informatique, traitement de l'information, réseaux de transmission
+Formacode(s)
+ 31034 : 
+ Administration système
+Date d’échéance
+de l’enregistrement
+ 27-02-2031
+ Nomenclature
+du niveau de qualification
+Niveau 6
+ Code(s) NSF
+326 : 
+ Informatique, traitement de l'information, réseaux de transmission
+ Formacode(s)
+31034 : 
+ Administration système
+ Date d’échéance
+de l’enregistrement
+27-02-2031
+Certificateur(s)
+Résumé de la certification
+Blocs de compétences
+Secteur d’activité et type d’emploi
+Voie d’accès
+Liens avec d’autres certifications professionnelles, certifications ou habilitations
+Base légale
+Pour plus d’informations
+ Certificateur(s)
+ Nom légal
+ Siret
+ Nom commercial
+ Site internet
+ INSTITUT DE GESTION SOCIALE (IGS)
+ 31249509600157
+ IPI
+ https://www.ipi-ecoles.com
+ Résumé de la certification
+ Objectifs et contexte de la certification :
+Avec le développement des communications et de l’informatique, l’administrateur systèmes et réseaux et bases de données a acquis un rôle majeur au sein de l’entreprise. Il est le garant du bon fonctionnement du système d’information. Son périmètre d’intervention peut s’étendre sur tout ou partie du S.I. de l’entreprise. Il recense les besoins puis prescrit des solutions logicielles ou d’infrastructure. Il conseille la direction. Il supervise et pilote les projets qui lui sont confiés. Il assure la mise en œuvre des mesures d'accompagnement du changement en matière d'organisation du travail et de la formation des utilisateurs. Il assure le plus souvent l'encadrement hiérarchique d’une équipe. Son métier évolue avec la montée en puissance du cloud, de la cybersécurité et de l’automatisation des processus IT et de l’Intelligence artificielle. Il doit s’adapter aux innovations technologiques et intégrer les enjeux de durabilité en assurant le recyclage et la gestion responsable des équipements numériques, en cohérence avec la politique RSE des entreprises.
+ Activités visées :
+Administrer le système d’information :
+Mise en œuvre d’une architecture réseaux.
+Administration de l’infrastructure informatique en mode hybride.
+Administration des solutions de gouvernance et de gestion des données structurées ou non de l’entreprise et des volumes massifs de données (Big Data).
+Automatisation des processus informatiques.
+Gérer le système d’information :
+Recensement et propositions de solutions tant techniques qu’organisationnelles susceptibles de faire évoluer le Système d’Information en lien avec les besoins métiers.
+Conception d’un plan d’évolution des équipements informatique.
+Supervision et contrôle de la performance du Système d’information.
+Gestion de l’urbanisation du Système d’Information guidée par les principes de l’agilité.
+Gestion de l’assistance utilisateurs.
+Conception d’un service numérique responsable.
+Définir la politique de sécurisation du système d’information :
+Définition de la politique de sécurité informatique de l’entreprise.
+Identification et applications des mesures correctives aux failles de sécurité de l’infrastructure informatique.
+Prévention, détection et traitement des risques informatiques liés à : l’accès aux locaux et aux machines, l’accès aux données de l’entreprise, l’accès des et aux terminaux mobiles, l’activité des utilisateurs.
+Élaboration d’un plan de continuité d’activité en cas de crise.
+Élaboration d’un plan de reprise d’activité après sinistre.
+Communiquer avec tous les acteurs internes ou externes au service informatique :
+Communication avec les acteurs internes au Service Informatique.
+Encadrement et animation d’une équipe de techniciens.
+Communication avec les acteurs externes au Service Informatique.
+Sensibilisation de l’ensemble des collaborateurs et des dirigeants à la protection des données informatique et à la prévention des risques liés aux cyberattaques.
+Gestion des négociations auprès des fournisseurs.
+ Compétences attestées :
+Configurer les équipements réseaux (routeurs, commutateurs, …) des sites de l’entreprise selon les recommandations du responsable du systèmes d’information, ou des constructeurs, pour garantir la fluidité, la sécurité et la continuité des échanges de données en veillant à l’efficacité énergétique des équipements.
+Installer et configurer des serveurs physiques ou virtuels (Cloud) et leurs systèmes d’exploitation afin de garantir la disponibilité, la stabilité, la performance des services numériques de l’entreprise (ERP) en respectant les besoins métiers exprimés et les politiques de sécurité, tout en optimisant la consommation énergétique (Green IT).
+Concevoir et optimiser l’infrastructure de plateformes virtuelles en mutualisant les ressources (stockage, CPU, RAM, …) des machines physiques dans un environnement centralisé (hyperviseurs), afin d’améliorer la flexibilité du système d’information et simplifier sa gestion.
+Mettre en place une gestion unique et commune des terminaux mobiles (MDM) afin d’assurer une administration centralisée, cohérente et sécurisée de l’ensemble de l’infrastructure informatique.
+Maintenir en conditions opérationnelles l’infrastructure de l’entreprise en utilisant des logiciels de gestion de haute disponibilité (clustering, load balancing, réplication, mises à jour), pour réduire les interruptions de services en appliquant les règles de santé et sécurité au travail lors des interventions.
+Diagnostiquer les défaillances système ou réseau en analysant les logs, les symptômes et les dépendances entre services, afin d’assurer l’exploitation du Système d’Information, réduire les interruptions de service et limiter l’impact sur les utilisateurs.
+Administrer les bases de données avec méthode en respectant les configurations requises (instances, paramètres système, schémas, droits d’accès, stockages, …) et en appliquant les bonnes pratiques d’exploitation, afin d’assurer la disponibilité, l’intégrité et la performance des données en privilégiant les solutions économes en énergie.
+Analyser les performances des bases de données installées sur la base des rapports d’usage collectés, afin d’accélérer les temps de traitement des requêtes.
+Améliorer les performances des bases de données en optimisant l’emplacement des fichiers de stockage (données, journaux, index) sur les supports les plus adaptés pour garantir la réactivité des applications.
+Automatiser les tâches d’exploitation courante (sauvegarde, mises à jour, déploiement) afin de fiabiliser les processus et gagner en productivité, en développant des scripts (Bash, PowerShell…) ou en utilisant des outils d’orchestration (Ansible, Python, IA, etc.), pour éviter les erreurs humaines et optimiser le temps d’administration.
+Analyser les besoins techniques et métiers en identifiant les contraintes et opportunités, pour garantir la cohérence entre les choix techniques et les objectifs métiers, en intégrant les aspects d’accessibilité numérique pour tous les profils utilisateurs.
+Gérer les évolutions des infrastructures Informatiques en appliquant les principes et les limites par la norme IT Service Management ISO/CEI 20000 pour garantir une évolution conforme aux standards de gestion des services informatiques et assurer leur alignement avec les besoins métiers et les exigences de qualité de service, dans le respect des standards environnementaux et de sobriété numérique.
+Assurer l’évolution des équipements en tenant compte des technologies émergentes en anticipant les besoins futurs, pour garantir la pérennité des infrastructures, optimiser les investissements et accompagner les évolutions stratégiques de l’organisation.
+Élaborer des propositions de renouvellement d’infrastructures, en analysant leurs performances et leur compatibilité, tout en tenant compte des contraintes budgétaires, en privilégiant des solutions à faible consommation énergétique, afin d’effectuer des choix d’investissement éclairés, durables et cohérents avec la stratégie de l’entreprise.
+Élaborer un plan d’évolution des équipements informatique en identifiant les ressources, les étapes et les risques, pour garantir le bon déroulement du plan dans le respect des délais et des budgets afin de piloter la mise en œuvre des évolutions du Système d’Information.
+Maquetter les solutions de déploiements dans un environnement de test (virtualisation, conteneurisation, sandbox, …) pour détecter les incompatibilités et valider les choix techniques retenus avant leur mise en production, en s’assurant de l’accessibilité des interfaces testées pour les publics en situation de handicap.
+Ordonnancer le plan de déploiement afin de coordonner efficacement les étapes d’installation ou de mise en production en tenant compte des disponibilités des différents acteurs concernés (équipes techniques, métiers, prestataires).
+Attribuer les ressources informatiques nécessaires au bon déroulement du plan en tenant compte du budget alloué, des priorités opérationnelles, de la consommation énergétique et de la disponibilité des moyens (humains, matériels, logiciels), afin d’assurer la faisabilité technique et organisationnelle.
+Suivre l’avancement des tâches et assurer la coordination avec les parties prenantes afin de maintenir la dynamique du projet, pour faciliter la réussite et la communication interservices.
+Configurer les outils de supervision selon les indicateurs clés (taux de disponibilité, statuts du service, taux de perte de paquets, consommation énergétique, …) en paramétrant des alertes adaptées, afin d’anticiper les dysfonctionnements.
+Superviser l’infrastructure informatique et le patrimoine applicatif en utilisant les outils de supervision installés (supervision réseau, analyse de logs, alertes automatisées) afin d’améliorer les performances globales du système d’information.
+Cartographier les composants du Système d’information (processus métiers, applications, fonctions, données, infrastructures…) pour faciliter la compréhension globale du SI, appuyer les prises de décision techniques et garantir la cohérence des évolutions à venir.
+Organiser l’infrastructure en modélisant l’environnement technique (conteneurs, environnements de test, gestion des dépendances) pour accélérer les cycles de mise à jour, garantir la stabilité des services et soutenir l’agilité des équipes de développement et d’exploitation.
+Accompagner les évolutions des applications métiers en adoptant une logique modulaire ou de composants (micro-services, APIs, …) dans l’objectif de limiter les failles de sécurité, d’assurer la traçabilité des changements et de maintenir la continuité des services métiers, tout en veillant à la compatibilité avec les normes d’accessibilité numérique (RGAA).
+Migrer une architecture système ou réseau dans le respect des principes d’urbanisation du SI en planifiant les interventions, en optimisant les opérations techniques et en identifiant les risques associés pour les anticiper afin de garantir la continuité de service, de limiter les interruptions et de sécuriser l’évolution du système d’information.
+Maintenir un inventaire à jour des équipements et logiciels en intégrant les contraintes de maintenance, de licence, de durabilité, de recyclabilité et de sécurité pour optimiser les coûts et la performance du SI en cohérence avec la stratégie d’entreprise.
+Centraliser le traitement des incidents en un point unique d’accès (ITSM, helpdesk) permettant de qualifier, affecter et historiser les incidents, pour mieux prioriser les interventions, optimiser la productivité des équipes support et améliorer la qualité du service rendu aux utilisateurs y compris ceux en situation de handicap.
+Résoudre les tickets de niveau 3 & 4 à l’aide d’outils de prise en main à distance ou en intervenant sur place, pour limiter l’impact des incidents complexes sur l’activité de l’organisation et améliorer la satisfaction des utilisateurs.
+Elaborer un tableau de bord sur la résolution des tickets d’incidents par niveau de support par la collecte et l’analyse des indicateurs clés (temps de réponse, taux de résolution, escalades, …) afin d’identifier les points de blocage, d’améliorer l’efficacité de la résolution des incidents et de piloter la qualité du support utilisateur.
+Concevoir un service numérique responsable en intégrant dès la phase de conception des principes d’écoconception (optimisation des ressources, sobriété énergétique, choix d’infrastructures durables) et en tenant compte des usages et contraintes du contexte professionnel, pour associer efficacement transition écologique et transition numérique, tout en répondant aux exigences fonctionnelles de l’organisation.
+Gérer le parc informatique en identifiant les métriques (consommation énergétique, taux d’usage, recyclabilité, accessibilité numérique) adaptées aux activités de l’organisation, pour favoriser une gestion responsable du système d’information et orienter les choix techniques vers des pratiques durables et inclusives (RSE).
+Rédiger ou mettre à jour la Politique de Sécurisation du Système d’Information (PSSI) en intégrant les recommandations internes (RSSI) et réglementaires (RGPD, ANSSI, ISO 27001 …) pour formaliser les règles de sécurité, cadrer les pratiques et garantir un socle de protection cohérent.
+Identifier les menaces et vulnérabilités du système d'information en réalisant une analyse de risques structurée (EBIOS, ISO 27005…) pour limiter l’exposition aux cyberattaques et renforcer la résilience du SI.
+Déployer des solutions automatisées de mise à jour et de correctifs en configurant des outils de gestion centralisée des correctifs (WSUS, Ansible, scripts de déploiement, solutions EDR, IA) et en planifiant leur diffusion de manière contrôlée, pour limiter les surfaces d’attaque, assurer la conformité aux politiques de sécurité.
+Évaluer les perturbations de services en exploitant les alertes émises par les sondes de supervision (réseau, système, base de données), en croisant les données collectées (logs, métriques, seuils) et en analysant l’impact sur la qualité de service pour identifier les correctifs à déployer rapidement.
+Appliquer les procédures de sécurité liées aux accès physiques de l’entreprise en s’appuyant sur une stratégie d’identification (badges, registres d’accès, vidéosurveillance, droits d’entrée différenciés) afin de limiter les intrusions non autorisées dans les zones sensibles, en respectant les règles d’accessibilité aux bâtiments pour tous les utilisateurs (PMR, …).
+Configurer les dispositifs de sécurité (pare-feu, VPN, MFA, antivirus, etc.) pour garantir l’intégrité, la confidentialité et la disponibilité des données de l’entreprise et protéger les infrastructures contre les intrusions ou les fuites de données.
+Gérer les comptes utilisateurs et les groupes dans un service d’annuaire en appliquant les politiques internes (mot de passe, rotation, GPO, …) et en respectant les habilitations définies pour chaque utilisateur afin de permettre et tracer l’accès aux données de l’entreprise, tout en s’assurant que les procédures d’authentification restent accessibles.
+Mettre en place une journalisation et un suivi d’activité en exploitant les outils de supervision de sécurité (SIEM, log, …), pour assurer une réactivité en cas de comportements suspects ou d’incident et de conserver une traçabilité complète.
+Identifier les éléments et applications critiques de l’entreprise en vue d’assurer la continuité opérationnelle en prévoyant un site de repli ou une infrastructure de secours adaptée pour maintenir les services essentiels en cas de sinistre, en prenant en compte les besoins spécifiques des utilisateurs en situation de handicap.
+Déployer des moyens de protections matériels et logiciels pour assurer la disponibilité des données et des applicatifs conformément au plan de continuité établi par la direction de l’entreprise, en privilégiant des solutions à faible consommation énergétique et éco-conçues.
+Identifier la criticité de l’interruption d’activité en fonction des métiers de l’entreprise en analysant l’impact d’éventuels dysfonctionnements pour préconiser des mesures de redondance et garantir une bonne reprise d’activités.
+Prioriser les besoins de continuité en évaluant les impacts potentiels d’interruption et en classant la reprise selon la criticité de l’activité, en intégrant les contraintes de santé au travail des équipes mobilisées lors des reprises (horaires, stress, charge).
+Crypter les canaux de transmissions des sauvegardes émises via le réseau pour éviter une perte de données.
+Mettre en place un plan périodique de restauration permettant de vérifier l’intégrité des données.
+Collecter des informations auprès de spécialistes techniques en analysant et synthétisant les problèmes décrits afin d’envisager des solutions, en veillant à inclure les besoins spécifiques des utilisateurs en situation de handicap.
+Alimenter la base de connaissances interne en documentant les incidents et les solutions apportées afin de faciliter la résolution des incidents similaires avec des contenus clairs, structurés et accessibles à tous les profils d’utilisateurs.
+Concevoir la documentation technique, en français et en anglais, pour répondre aux besoins d’information des techniciens et faciliter l’usage des logiciels de support déployés dans l’entreprise.
+Identifier les compétences techniques et relationnelles attendues et le degré intégrabilité des futurs collaborateurs au sein de l’équipe en analysant les besoins opérationnels du service afin d’élaborer une fiche de poste précise en vue de conduire un entretien d’embauche, en intégrant des critères favorisant l’inclusion.
+Conduire un entretien annuel en contrôlant l’atteinte des objectifs fixés et des besoins du collaborateur afin de proposer une montée des compétences, en prenant en compte les besoins spécifiques liés à la santé ou au handicap du collaborateur.
+Former l’équipe de techniciens en élaborant un plan de formation pour garantir l’autonomie des équipes, standardiser les pratiques et sécuriser les interventions dans le respect des procédures de l’entreprise et des conditions de travail adaptées (rythme, fatigue cognitive, stress, ergonomie, etc…).
+Coordonner l’activité de son équipe en mettant en place des outils collaboratifs pour fluidifier le partage des instructions en vue d’améliorer l’efficacité, les résultats et la montée en compétence des techniciens.
+Déléguer les tâches de niveau 1 & 2 à réaliser de façon équitable, en hiérarchisant les priorités afin de mobiliser efficacement son équipe, tout en préservant la santé mentale et physique des collaborateurs.
+Définir les rôles en planifiant les interventions et missions de chacun pour la meilleure atteinte des objectifs afin de garantir une organisation opérationnelle et efficace, dans le respect des obligations de santé au travail.
+Arbitrer les divergences ou les rivalités au sein de l’équipe par la pratique d’une écoute active pour éviter les tensions contre-productives et préserver un climat de travail serein, propice à l’inclusion de profils divers et à la prévention des RPS (risques psychosociaux).
+Diffuser les informations préparatoires nécessaires à la bonne tenue d’une réunion pour favoriser les prises de décisions en adaptant sa communication orale et écrite, en veillant à l’accessibilité des supports pour tous les profils d’interlocuteurs tant en français qu’en anglais.
+Produire des supports documentaires à destination des utilisateurs en utilisant un langage accessible pour formaliser les procédures et garantir leur applicabilité.
+Diffuser les informations liées à l’exploitation de l’environnement numériques de travail aux utilisateurs des différents services de l’entreprise afin de permettre l’engagement de tous les acteurs à une meilleure productivité de l’entreprise, en utilisant des formats inclusifs et compréhensibles.
+Former les utilisateurs aux nouvelles procédures en fonction des enjeux et besoins métiers pour favoriser leur adhésion et limiter les résistances aux changements, en tenant compte des personnes en situation de handicap.
+Informer les collaborateurs aux menaces courantes telles que les ransomware, le phishing, la compromission des e-mails professionnels (BEC) à l’aide de supports adaptés (volet sécurité de la charte informatique, campagnes de sensibilisation, newsletters sécurités, webinaires, …) afin qu’ils aient les bonnes pratiques pour protéger les données de l’entreprise dans l’environnement de travail.
+Renforcer les mesures de protection contre les erreurs humaines et opérationnelles en sensibilisant les utilisateurs aux mesures techniques de sécurité (authentification forte, sauvegarde, gestion des accès, usage des équipements, …) afin de réduire les risques liés aux usages non maîtrisés du système d’information.
+Favoriser l’adhésion des décideurs à la protection de l’entreprise aux dangers de la cybercriminalité en communiquant de manière pédagogique sur les risques, les enjeux réglementaires et les impacts économiques d’une cyberattaque afin de mobiliser les moyens humains, techniques, financiers et organisationnels nécessaires à la sécurité du système d’information.
+Faire respecter les ententes de niveau de service (contrat de services) par une bonne connaissance des bonnes pratiques (ITIL) et des aspects commerciaux et juridiques d’un contrat (de location, de maintenance, de service, etc…) afin de maintenir des bonnes relations avec les fournisseurs et prestataires, et protéger les intérêts de l’entreprise.
+Mesurer les rapports qualité/prix du marché et inciter à fournir des services de qualité adaptés en s’appuyant sur une étude d’opportunité et de faisabilité pour faire des choix pertinents et maîtriser les coûts, en tenant compte de la durabilité des solutions proposées (recyclabilité, maintenance responsable, …).
+Négocier avec les fournisseurs en mobilisant les techniques et les leviers de discussion pour obtenir de meilleures offres et contribuer à la performance économique du service informatique.
+ Modalités d'évaluation :
+Rédaction d'un dossier et soutenance orale.
+ Blocs de compétences
+ RNCP41996BC01 - Administrer le système d’information
+ Liste de compétences
+ Modalités d'évaluation
+Configurer les équipements réseaux (routeurs, commutateurs, …) des sites de l’entreprise selon les recommandations du responsable du systèmes d’information, ou des constructeurs, pour garantir la fluidité, la sécurité et la continuité des échanges de données en veillant à l’efficacité énergétique des équipements.
+Installer et configurer des serveurs physiques ou virtuels (Cloud) et leurs systèmes d’exploitation afin de garantir la disponibilité, la stabilité, la performance des services numériques de l’entreprise (ERP) en respectant les besoins métiers exprimés et les politiques de sécurité, tout en optimisant la consommation énergétique (Green IT).
+Concevoir et optimiser l’infrastructure de plateformes virtuelles en mutualisant les ressources (stockage, CPU, RAM, …) des machines physiques dans un environnement centralisé (hyperviseurs), afin d’améliorer la flexibilité du système d’information et simplifier sa gestion.
+Mettre en place une gestion unique et commune des terminaux mobiles (MDM) afin d’assurer une administration centralisée, cohérente et sécurisée de l’ensemble de l’infrastructure informatique.
+Maintenir en conditions opérationnelles l’infrastructure de l’entreprise en utilisant des logiciels de gestion de haute disponibilité (clustering, load balancing, réplication, mises à jour), pour réduire les interruptions de services en appliquant les règles de santé et sécurité au travail lors des interventions.
+Diagnostiquer les défaillances système ou réseau en analysant les logs, les symptômes et les dépendances entre services, afin d’assurer l’exploitation du Système d’Information, réduire les interruptions de service et limiter l’impact sur les utilisateurs.
+Administrer les bases de données avec méthode en respectant les configurations requises (instances, paramètres système, schémas, droits d’accès, stockages, …) et en appliquant les bonnes pratiques d’exploitation, afin d’assurer la disponibilité, l’intégrité et la performance des données en privilégiant les solutions économes en énergie.
+Analyser les performances des bases de données installées sur la base des rapports d’usage collectés, afin d’accélérer les temps de traitement des requêtes.
+Améliorer les performances des bases de données en optimisant l’emplacement des fichiers de stockage (données, journaux, index) sur les supports les plus adaptés pour garantir la réactivité des applications.
+Automatiser les tâches d’exploitation courante (sauvegarde, mises à jour, déploiement) afin de fiabiliser les processus et gagner en productivité, en développant des scripts (Bash, PowerShell…) ou en utilisant des outils d’orchestration (Ansible, Python, IA, etc.), pour éviter les erreurs humaines et optimiser le temps d’administration.
+Rédaction d'un dossier et soutenance orale.
+ RNCP41996BC02 - Gérer le système d’information
+ Liste de compétences
+ Modalités d'évaluation
+Analyser les besoins techniques et métiers en identifiant les contraintes et opportunités, pour garantir la cohérence entre les choix techniques et les objectifs métiers, en intégrant les aspects d’accessibilité numérique pour tous les profils utilisateurs.
+Gérer les évolutions des infrastructures Informatiques en appliquant les principes et les limites par la norme IT Service Management ISO/CEI 20000 pour garantir une évolution conforme aux standards de gestion des services informatiques et assurer leur alignement avec les besoins métiers et les exigences de qualité de service, dans le respect des standards environnementaux et de sobriété numérique.
+Assurer l’évolution des équipements en tenant compte des technologies émergentes en anticipant les besoins futurs, pour garantir la pérennité des infrastructures, optimiser les investissements et accompagner les évolutions stratégiques de l’organisation.
+Élaborer des propositions de renouvellement d’infrastructures, en analysant leurs performances et leur compatibilité, tout en tenant compte des contraintes budgétaires, en privilégiant des solutions à faible consommation énergétique, afin d’effectuer des choix d’investissement éclairés, durables et cohérents avec la stratégie de l’entreprise.
+Élaborer un plan d’évolution des équipements informatique en identifiant les ressources, les étapes et les risques, pour garantir le bon déroulement du plan dans le respect des délais et des budgets afin de piloter la mise en œuvre des évolutions du Système d’Information.
+Maquetter les solutions de déploiements dans un environnement de test (virtualisation, conteneurisation, sandbox, …) pour détecter les incompatibilités et valider les choix techniques retenus avant leur mise en production, en s’assurant de l’accessibilité des interfaces testées pour les publics en situation de handicap.
+Ordonnancer le plan de déploiement afin de coordonner efficacement les étapes d’installation ou de mise en production en tenant compte des disponibilités des différents acteurs concernés (équipes techniques, métiers, prestataires).
+Attribuer les ressources informatiques nécessaires au bon déroulement du plan en tenant compte du budget alloué, des priorités opérationnelles, de la consommation énergétique et de la disponibilité des moyens (humains, matériels, logiciels), afin d’assurer la faisabilité technique et organisationnelle.
+Suivre l’avancement des tâches et assurer la coordination avec les parties prenantes afin de maintenir la dynamique du projet, pour faciliter la réussite et la communication interservices.
+Configurer les outils de supervision selon les indicateurs clés (taux de disponibilité, statuts du service, taux de perte de paquets, consommation énergétique, …) en paramétrant des alertes adaptées, afin d’anticiper les dysfonctionnements.
+Superviser l’infrastructure informatique et le patrimoine applicatif en utilisant les outils de supervision installés (supervision réseau, analyse de logs, alertes automatisées) afin d’améliorer les performances globales du système d’information.
+Cartographier les composants du Système d’information (processus métiers, applications, fonctions, données, infrastructures…) pour faciliter la compréhension globale du SI, appuyer les prises de décision techniques et garantir la cohérence des évolutions à venir.
+Organiser l’infrastructure en modélisant l’environnement technique (conteneurs, environnements de test, gestion des dépendances) pour accélérer les cycles de mise à jour, garantir la stabilité des services et soutenir l’agilité des équipes de développement et d’exploitation.
+Accompagner les évolutions des applications métiers en adoptant une logique modulaire ou de composants (micro-services, APIs, …) dans l’objectif de limiter les failles de sécurité, d’assurer la traçabilité des changements et de maintenir la continuité des services métiers, tout en veillant à la compatibilité avec les normes d’accessibilité numérique (RGAA).
+Migrer une architecture système ou réseau dans le respect des principes d’urbanisation du SI en planifiant les interventions, en optimisant les opérations techniques et en identifiant les risques associés pour les anticiper afin de garantir la continuité de service, de limiter les interruptions et de sécuriser l’évolution du système d’information.
+Maintenir un inventaire à jour des équipements et logiciels en intégrant les contraintes de maintenance, de licence, de durabilité, de recyclabilité et de sécurité pour optimiser les coûts et la performance du SI en cohérence avec la stratégie d’entreprise.
+Centraliser le traitement des incidents en un point unique d’accès (ITSM, helpdesk) permettant de qualifier, affecter et historiser les incidents, pour mieux prioriser les interventions, optimiser la productivité des équipes support et améliorer la qualité du service rendu aux utilisateurs y compris ceux en situation de handicap.
+Résoudre les tickets de niveau 3 & 4 à l’aide d’outils de prise en main à distance ou en intervenant sur place, pour limiter l’impact des incidents complexes sur l’activité de l’organisation et améliorer la satisfaction des utilisateurs.
+Elaborer un tableau de bord sur la résolution des tickets d’incidents par niveau de support par la collecte et l’analyse des indicateurs clés (temps de réponse, taux de résolution, escalades, …) afin d’identifier les points de blocage, d’améliorer l’efficacité de la résolution des incidents et de piloter la qualité du support utilisateur.
+Concevoir un service numérique responsable en intégrant dès la phase de conception des principes d’écoconception (optimisation des ressources, sobriété énergétique, choix d’infrastructures durables) et en tenant compte des usages et contraintes du contexte professionnel, pour associer efficacement transition écologique et transition numérique, tout en répondant aux exigences fonctionnelles de l’organisation.
+Gérer le parc informatique en identifiant les métriques (consommation énergétique, taux d’usage, recyclabilité, accessibilité numérique) adaptées aux activités de l’organisation, pour favoriser une gestion responsable du système d’information et orienter les choix techniques vers des pratiques durables et inclusives (RSE).
+Rédaction d'un dossier et soutenance orale.
+ RNCP41996BC03 - Définir la politique de sécurisation du système d’information
+ Liste de compétences
+ Modalités d'évaluation
+Rédiger ou mettre à jour la Politique de Sécurisation du Système d’Information (PSSI) en intégrant les recommandations internes (RSSI) et réglementaires (RGPD, ANSSI, ISO 27001 …) pour formaliser les règles de sécurité, cadrer les pratiques et garantir un socle de protection cohérent.
+Identifier les menaces et vulnérabilités du système d'information en réalisant une analyse de risques structurée (EBIOS, ISO 27005…) pour limiter l’exposition aux cyberattaques et renforcer la résilience du SI.
+Déployer des solutions automatisées de mise à jour et de correctifs en configurant des outils de gestion centralisée des correctifs (WSUS, Ansible, scripts de déploiement, solutions EDR, IA) et en planifiant leur diffusion de manière contrôlée, pour limiter les surfaces d’attaque, assurer la conformité aux politiques de sécurité.
+Évaluer les perturbations de services en exploitant les alertes émises par les sondes de supervision (réseau, système, base de données), en croisant les données collectées (logs, métriques, seuils) et en analysant l’impact sur la qualité de service pour identifier les correctifs à déployer rapidement.
+Appliquer les procédures de sécurité liées aux accès physiques de l’entreprise en s’appuyant sur une stratégie d’identification (badges, registres d’accès, vidéosurveillance, droits d’entrée différenciés) afin de limiter les intrusions non autorisées dans les zones sensibles, en respectant les règles d’accessibilité aux bâtiments pour tous les utilisateurs (PMR, …).
+Configurer les dispositifs de sécurité (pare-feu, VPN, MFA, antivirus, etc.) pour garantir l’intégrité, la confidentialité et la disponibilité des données de l’entreprise et protéger les infrastructures contre les intrusions ou les fuites de données.
+Gérer les comptes utilisateurs et les groupes dans un service d’annuaire en appliquant les politiques internes (mot de passe, rotation, GPO, …) et en respectant les habilitations définies pour chaque utilisateur afin de permettre et tracer l’accès aux données de l’entreprise, tout en s’assurant que les procédures d’authentification restent accessibles.
+Mettre en place une journalisation et un suivi d’activité en exploitant les outils de supervision de sécurité (SIEM, log, …), pour assurer une réactivité en cas de comportements suspects ou d’incident et de conserver une traçabilité complète.
+Identifier les éléments et applications critiques de l’entreprise en vue d’assurer la continuité opérationnelle en prévoyant un site de repli ou une infrastructure de secours adaptée pour maintenir les services essentiels en cas de sinistre, en prenant en compte les besoins spécifiques des utilisateurs en situation de handicap.
+Déployer des moyens de protections matériels et logiciels pour assurer la disponibilité des données et des applicatifs conformément au plan de continuité établi par la direction de l’entreprise, en privilégiant des solutions à faible consommation énergétique et éco-conçues.
+Identifier la criticité de l’interruption d’activité en fonction des métiers de l’entreprise en analysant l’impact d’éventuels dysfonctionnements pour préconiser des mesures de redondance et garantir une bonne reprise d’activités.
+Prioriser les besoins de continuité en évaluant les impacts potentiels d’interruption et en classant la reprise selon la criticité de l’activité, en intégrant les contraintes de santé au travail des équipes mobilisées lors des reprises (horaires, stress, charge).
+Crypter les canaux de transmissions des sauvegardes émises via le réseau pour éviter une perte de données.
+Mettre en place un plan périodique de restauration permettant de vérifier l’intégrité des données.
+Rédaction d'un dossier et soutenance orale.
+ RNCP41996BC04 - Communiquer avec tous les acteurs internes ou externes au service informatique
+ Liste de compétences
+ Modalités d'évaluation
+Collecter des informations auprès de spécialistes techniques en analysant et synthétisant les problèmes décrits afin d’envisager des solutions, en veillant à inclure les besoins spécifiques des utilisateurs en situation de handicap.
+Alimenter la base de connaissances interne en documentant les incidents et les solutions apportées afin de faciliter la résolution des incidents similaires avec des contenus clairs, structurés et accessibles à tous les profils d’utilisateurs.
+Concevoir la documentation technique, en français et en anglais, pour répondre aux besoins d’information des techniciens et faciliter l’usage des logiciels de support déployés dans l’entreprise.
+Identifier les compétences techniques et relationnelles attendues et le degré intégrabilité des futurs collaborateurs au sein de l’équipe en analysant les besoins opérationnels du service afin d’élaborer une fiche de poste précise en vue de conduire un entretien d’embauche, en intégrant des critères favorisant l’inclusion.
+Conduire un entretien annuel en contrôlant l’atteinte des objectifs fixés et des besoins du collaborateur afin de proposer une montée des compétences, en prenant en compte les besoins spécifiques liés à la santé ou au handicap du collaborateur.
+Former l’équipe de techniciens en élaborant un plan de formation pour garantir l’autonomie des équipes, standardiser les pratiques et sécuriser les interventions dans le respect des procédures de l’entreprise et des conditions de travail adaptées (rythme, fatigue cognitive, stress, ergonomie, etc…).
+Coordonner l’activité de son équipe en mettant en place des outils collaboratifs pour fluidifier le partage des instructions en vue d’améliorer l’efficacité, les résultats et la montée en compétence des techniciens.
+Déléguer les tâches de niveau 1 & 2 à réaliser de façon équitable, en hiérarchisant les priorités afin de mobiliser efficacement son équipe, tout en préservant la santé mentale et physique des collaborateurs.
+Définir les rôles en planifiant les interventions et missions de chacun pour la meilleure atteinte des objectifs afin de garantir une organisation opérationnelle et efficace, dans le respect des obligations de santé au travail.
+Arbitrer les divergences ou les rivalités au sein de l’équipe par la pratique d’une écoute active pour éviter les tensions contre-productives et préserver un climat de travail serein, propice à l’inclusion de profils divers et à la prévention des RPS (risques psychosociaux).
+Diffuser les informations préparatoires nécessaires à la bonne tenue d’une réunion pour favoriser les prises de décisions en adaptant sa communication orale et écrite, en veillant à l’accessibilité des supports pour tous les profils d’interlocuteurs tant en français qu’en anglais.
+Produire des supports documentaires à destination des utilisateurs en utilisant un langage accessible pour formaliser les procédures et garantir leur applicabilité.
+Diffuser les informations liées à l’exploitation de l’environnement numériques de travail aux utilisateurs des différents services de l’entreprise afin de permettre l’engagement de tous les acteurs à une meilleure productivité de l’entreprise, en utilisant des formats inclusifs et compréhensibles.
+Former les utilisateurs aux nouvelles procédures en fonction des enjeux et besoins métiers pour favoriser leur adhésion et limiter les résistances aux changements, en tenant compte des personnes en situation de handicap.
+Informer les collaborateurs aux menaces courantes telles que les ransomware, le phishing, la compromission des e-mails professionnels (BEC) à l’aide de supports adaptés (volet sécurité de la charte informatique, campagnes de sensibilisation, newsletters sécurités, webinaires, …) afin qu’ils aient les bonnes pratiques pour protéger les données de l’entreprise dans l’environnement de travail.
+Renforcer les mesures de protection contre les erreurs humaines et opérationnelles en sensibilisant les utilisateurs aux mesures techniques de sécurité (authentification forte, sauvegarde, gestion des accès, usage des équipements, …) afin de réduire les risques liés aux usages non maîtrisés du système d’information.
+Favoriser l’adhésion des décideurs à la protection de l’entreprise aux dangers de la cybercriminalité en communiquant de manière pédagogique sur les risques, les enjeux réglementaires et les impacts économiques d’une cyberattaque afin de mobiliser les moyens humains, techniques, financiers et organisationnels nécessaires à la sécurité du système d’information.
+Faire respecter les ententes de niveau de service (contrat de services) par une bonne connaissance des bonnes pratiques (ITIL) et des aspects commerciaux et juridiques d’un contrat (de location, de maintenance, de service, etc…) afin de maintenir des bonnes relations avec les fournisseurs et prestataires, et protéger les intérêts de l’entreprise.
+Mesurer les rapports qualité/prix du marché et inciter à fournir des services de qualité adaptés en s’appuyant sur une étude d’opportunité et de faisabilité pour faire des choix pertinents et maîtriser les coûts, en tenant compte de la durabilité des solutions proposées (recyclabilité, maintenance responsable, …).
+Négocier avec les fournisseurs en mobilisant les techniques et les leviers de discussion pour obtenir de meilleures offres et contribuer à la performance économique du service informatique.
+Rédaction d'un dossier et soutenance orale.
+ Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance :
+La certification s'acquiert par la validation de l’ensemble des blocs de compétences de compétences.
+ Secteur d’activité et type d’emploi
+ Secteurs d’activités :
+L’Administrateur systèmes réseaux et bases de données exerce son activité :
+au sein d’entreprises et organisations privées de tout secteur d’activité et de taille diversifiée (PME/PMI ou ETI et grands groupes nationaux ou internationaux)
+au sein d’organisations et administrations publiques et collectivités territoriales
+au sein d’ESN
+en Freelance
+ Type d'emplois accessibles :
+Administrateur systèmes et réseaux (et sécurité)
+Administrateur systèmes (et sécurité)
+Administrateur réseaux (et sécurité)
+Administrateur d'infrastructures
+Administrateur Cloud
+Administrateur des systèmes d’informations
+Superviseur infrastructure et réseaux
+Responsable infrastructure systèmes et réseaux 
+Administrateur sécurité informatique
+Administrateur de bases de données
+Gestionnaire de systèmes informatiques et réseaux
+Gestionnaire de réseau
+Responsable réseaux et télécoms
+Gestionnaire de Parc
+Responsable Informatique
+Administrateur datacenter
+Administrateur informatique
+Administrateur système Linux
+Administrateur système Microsoft
+Ingénieur systèmes et réseaux
+Gestionnaire d’infrastructure
+ Code(s) ROME :
+M1801 - 
+ Administration de systèmes d''information
+ Références juridiques des règlementations d’activité :
+Le métier en lui-même n’est pas réglementé mais s’exerce dans un contexte règlementaire :
+la loi n° 78-17 du 6 janvier 1978 (LIL, Loi Informatique et Liberté) portant sur l’informatique, les fichiers et les libertés qui régit ce domaine. Elle réglemente le traitement de données personnelles ainsi que les droits et obligations des personnes qui prennent en charge ce processus et a donné naissance à la CNIL ;
+l’ordonnance du 12 décembre 2018 destinée à prendre en compte le RGPD et à simplifier l’architecture globale du texte.
+ Voie d’accès
+ Le cas échant, prérequis à l’entrée en formation :
+Pour un parcours en 3 ans, les candidats doivent être  titulaires d’une certification de niveau 4  prioritairement scientifique ou informatique
+Pour un parcours en 1 ou 2 ans (selon le profil du candidat ), les candidats doivent être titulaires d'une certification de niveau 5  (ou  avoir validé deux années de formation post bac) dans le domaine de l'informatique
+L'accès à la formation est également recevable pour les candidats titulaires d'un niveau 4 et pouvant justifier d'un expérience de 3 ans minimum récente dans le domaine de l'informatique
+ Le cas échant, prérequis à la validation de la certification :
+-
+ Pré-requis disctincts pour les blocs de compétences :
+Non
+Validité des composantes acquises
+ Voie d’accès à la certification
+ Oui
+ Non
+ Composition des jurys
+ Date de dernière modification
+ Après un parcours de formation sous statut d’élève ou d’étudiant
+ X
+Le jury est composé de trois membres : 2 professionnels du secteur informatique, externes à l'organisme certificateur et 1 représentant de l’organisme certificateur.
+ 02-03-2026
+ En contrat d’apprentissage
+ X
+Le jury est composé de trois membres : 2 professionnels du secteur informatique, externes à l'organisme certificateur et 1 représentant de l’organisme certificateur.
+ 02-03-2026
+ Après un parcours de formation continue
+ X
+Le jury est composé de trois membres : 2 professionnels du secteur informatique, externes à l'organisme certificateur et 1 représentant de l’organisme certificateur.
+ 02-03-2026
+ En contrat de professionnalisation
+ X
+Le jury est composé de trois membres : 2 professionnels du secteur informatique, externes à l'organisme certificateur et 1 représentant de l’organisme certificateur.
+ 02-03-2026
+ Par candidature individuelle
+ X
+ -
+ -
+ Par expérience
+ X
+Le jury est composé de trois membres : 2 professionnels du secteur informatique, externes à l'organisme certificateur et 1 représentant de l’organisme certificateur.
+ 02-03-2026
+Validité des composantes acquises
+ Oui
+ Non
+ Inscrite au cadre de la Nouvelle Calédonie
+ X
+ Inscrite au cadre de la Polynésie française
+ X
+ Liens avec d’autres certifications professionnelles, certifications ou habilitations
+ Aucune correspondance
+ Base légale
+ Référence au(x) texte(s) règlementaire(s) instaurant la certification :
+Référence au(x) texte(s) règlementaire(s) instaurant la certification
+ Date du JO/BO
+ Référence au JO/BO
+ 18/11/2005
+Arrêté du 17 octobre 2005 publié au Journal Officiel du 18 novembre 2005 portant enregistrement au répertoire national des certifications professionnelles. Enregistrement pour cinq ans, avec effet au 18 novembre 2005, jusqu'au 18 novembre 2010.
+Référence au(x) texte(s) règlementaire(s) instaurant la certification
+ Date de décision
+ 27-02-2026
+ Durée de l'enregistrement en années
+ 5
+ Date d'échéance de l'enregistrement
+ 27-02-2031
+ Date de dernière délivrance possible de la certification
+ 27-02-2035
+ Pour plus d’informations
+ Statistiques :
+Statistiques
+ Année d'obtention de la certification
+ Nombre de certifiés
+ Nombre de certifiés à la suite d’un parcours vae
+ Taux d'insertion global à 6 mois (en %)
+ Taux d'insertion dans le métier visé à 6 mois (en %)
+ Taux d'insertion dans le métier visé à 2 ans (en %)
+ 2024
+ 440
+ 1
+ 78
+ 73
+ 78
+ 2023
+ 437
+ 3
+ 70
+ 66
+ 82
+ 2022
+ 354
+ 0
+ 73
+ 66
+ 87
+ 2021
+ 361
+ 1
+ 91
+ 76
+ 92
+ Lien internet vers le descriptif de la certification :
+https://www.ipi-ecoles.com/administrateur-systemes-reseaux-securite/
+ Liste des organismes préparant à la certification :
+ Liste des organismes préparant à la certification
+ Certification(s) antérieure(s) :
+Certification(s) antérieure(s)
+ Code de la fiche
+ Intitulé de la certification remplacée
+RNCP35594
+ Administrateur systèmes, réseaux et bases de données 
+ Référentiel d'activité, de compétences et d'évaluation :
+Référentiel d’activité, de compétences et d’évaluation
+Lettre d'information
+ S'abonner
+ Suivez-nous sur
+les réseaux sociaux
+Autorité nationale de financement et de régulation de la formation professionnelle et de l’apprentissage
+Autorité nationale de financement et de régulation de la formation professionnelle et de l’apprentissage
+ gouvernement.fr
+ ministère du travail 
+ legifrance.gouv.fr
+ service-public.fr
+ data.gouv.fr
+ Offres d'emploi
+ Espace presse
+ Marchés publics
+ Gestion des données personnelles
+ Gestion des cookies
+ Plan du site
+ Accessibilité : partiellement conforme 
+ CGU
+ Mentions légales
+ Contactez-nous
+Bouton Icône
+Rechercher
+Rechercher
+Filtrer la recherche par type de contenu
+certifications
+certifications
+base documentaire
+base documentaire
+articles
+articles
+Bouton Icône
+ Qui sommes-nous
+ Nos missions 
+ Notre organisation
+ Certification professionnelle
+ Certification
+professionnelle
+ Formation, Apprentissage, Parcours professionnel
+ Comprendre
+l'écosystème
+ Je suis professionnel 
+du secteur
+ Je suis salarié, demandeur
+d’emploi, apprenti
+ Je suis 
+employeur
+ Ressources, Publications
+ Ressources 
+de la certification professionnelle
+ Travaux 
+d’évaluation
+ Rapports
+annuels
+ Décisions, Textes juridiques 
+ Délibérations 
+du Conseil 
+d’administration
+ Décisions d’enregistrement
+des certifications professionnelles 
+ Textes légaux
+et réglementaires
+ Médiation
+ International
+Fermer le menu de navigation
+Nos missions 
+Financer
+ Financement du système
+ Répartition des contributions
+ Pilotage de la péréquation interbranches
+ Veille sur la soutenabilité du système
+Réguler
+ Régulation du marché
+ Certification professionnelle
+ Niveaux de prise en charge des contrats d’apprentissage
+ Observation des coûts
+ Conseil en évolution professionnelle
+ Qualité de la formation
+ Transition professionnelle
+Améliorer
+ Amélioration de l'écosystème
+ Études et évaluations
+ Grande Bibliothèque
+ Trouver son OPCO
+ Médiation
+Fermer le menu de navigation
+Notre organisation
+Stratégie
+ Notre feuille de route stratégique
+Gouvernance
+ Conseil d'administration
+ Président du Conseil d'administration
+ Commissions thématiques
+Organisation interne
+ Nos équipes
+ Directeur général et délégations de signature
+ Nous rejoindre
+Publications institutionnelles
+ Rapports d'activité
+ Comptes annuels
+Fermer le menu de navigation
+Certification
+professionnelle
+ Trouver une certification professionnelle
+ Enregistrer une certification professionnelle
+ Qu'est-ce que la certification professionnelle
+ Documentation et aide
+ Décisions d'enregistrement
+Fermer le menu de navigation
+Comprendre
+l'écosystème
+ Qui fait quoi
+ Le rôle de France compétences
+Fermer le menu de navigation
+Je suis professionnel 
+du secteur
+Je souhaite
+ Enregistrer une certification professionnelle
+ Trouver une certification professionnelle
+ Déposer mes données comptables et analytiques
+ Télécharger le référentiel des niveaux de prise en charge
+ Trouver mon OPCO
+ Accéder à la Grande Bibliothèque
+ Consulter les études et publications de France compétences
+ Me reporter aux délibérations de France compétences
+ Parcourir l'espace tutoriel de la certification pofessionnelle
+Fermer le menu de navigation
+Je suis salarié, demandeur
+d’emploi, apprenti
+Je souhaite
+ Accéder à mon compte formation 
+ Trouver une certification professionnelle
+ Faire un point sur ma carrière
+ Connaitre les dispositifs de la formation 
+ Me renseigner sur l’apprentissage 
+ Engager une médiation (CEP ou PTP) 
+ Consulter les études et publications de France compétences 
+Fermer le menu de navigation
+Je suis 
+employeur
+Je souhaite
+ Trouver mon OPCO 
+ Trouver une certification professionnelle
+ Connaitre les niveaux de prise en charge de l'apprentissage 
+ Accompagner mes salariés 
+ Accéder à des études sectorielles 
+ Consulter les études et publications de France compétences
+Fermer le menu de navigation
+Ressources 
+de la certification professionnelle
+ Guides et Vadémécum 
+ Notices d'aide et Notes d'analyse
+ Calendrier des commissions 
+ Rapport de référencement du cadre français au cadre européen des certifications
+Fermer le menu de navigation
+Travaux 
+d’évaluation
+ Toutes les publications 
+ Notes d'études
+ Rapports d'études 
+Fermer le menu de navigation
+Rapports
+annuels
+ Rapports d'activité
+ Rapport sur l'usage des fonds 
+ Rapports de la médiation
+ Rapports d'exécution de la feuille de route stratégique
+Fermer le menu de navigation
+Délibérations 
+du Conseil 
+d’administration
+ Délibérations du Conseil d’administration 
+Fermer le menu de navigation
+Décisions d’enregistrement
+des certifications professionnelles 
+ Décisions d’enregistrements aux répertoires nationaux 
+Fermer le menu de navigation
+Textes légaux
+et réglementaires
+ Textes de lois, décrets et arrêtés
+ Cadre normatif de la certification professionnelle
+ Top

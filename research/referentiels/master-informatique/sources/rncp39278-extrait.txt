@@ -1,0 +1,286 @@
+Objectifs et contexte de la certification :
+Le master est un diplôme national de l'enseignement supérieur conférant à son titulaire le grade universitaire de master. Il confère les mêmes droits à tous ses titulaires, quel que soit l'établissement qui l'a délivré.
+Le master atteste l'acquisition d'un socle de connaissances et de compétences majoritairement adossées à la recherche dans un champ disciplinaire ou pluridisciplinaire. Le master prépare à la poursuite d'études en doctorat comme à l'insertion professionnelle immédiate après son obtention, et est organisé pour favoriser la formation tout au long de la vie.
+Les parcours de formation en master tiennent compte de la diversité et des spécificités des publics accueillis en formation initiale et en formation continue.
+ Activités visées :
+- Ingénierie des infrastructures logicielles et matérielles de traitement de données numériques et de télécommunication pouvant impliquer plusieurs aspects dont : analyse, définition, conception, développement, vérification, intégration, déploiement, exploitation et maintenance.
+- Développement de systèmes informatiques pour la collecte, l’interprétation, le traitement et la visualisation de données de différentes natures.
+- Analyse et conception de systèmes d’information.
+- Négociation et prescription de solutions en matière de solutions logiciels, d’intelligence artificielle, de sécurité, de réseau et de bonnes pratiques écologiques des applications ou services dans les domaines administratif, industriel, scientifique et technique : organisation, mise en place, validation et suivi.
+- Organisation et conduite d'une activité de recherche et de veille dans le domaine de l’informatique et de leurs interactions : définition du problème, bibliographie, modélisation et développement, valorisation.
+- Support aux utilisateurs et réalisation d’actions de formation dans le domaine de l’informatique et de ses interactions.
+ Compétences attestées :
+Compétences transversales 
+- Identifier les usages numériques et les impacts de leur évolution sur le ou les domaines concernés par la mention
+- Se servir de façon autonome des outils numériques avancés pour un ou plusieurs métiers ou secteurs de recherche du domaine
+- Mobiliser des savoirs hautement spécialisés, dont certains sont à l’avant-garde du savoir dans un domaine de travail ou d’études, comme base d’une pensée originale
+- Développer une conscience critique des savoirs dans un domaine et/ou à l’interface de plusieurs domaines
+- Résoudre des problèmes pour développer de nouveaux savoirs et de nouvelles procédures et intégrer les savoirs de différents domaines
+- Apporter des contributions novatrices dans le cadre d’échanges de haut niveau, et dans des contextes internationaux
+- Conduire une analyse réflexive et distanciée prenant en compte les enjeux, les problématiques et la complexité d’une demande ou d’une situation afin de proposer des solutions adaptées et/ou innovantes en respect des évolutions de la règlementation
+- Identifier, sélectionner et analyser avec esprit critique diverses ressources spécialisées pour documenter un sujet et synthétiser ces données en vue de leur exploitation
+- Communiquer à des fins de formation ou de transfert de connaissances, par oral et par écrit, en français et dans au moins une langue étrangère
+- Gérer des contextes professionnels ou d’études complexes, imprévisibles et qui nécessitent des approches stratégiques nouvelles
+- Prendre des responsabilités pour contribuer aux savoirs et aux pratiques professionnelles et/ou pour réviser la performance stratégique d'une équipe
+- Conduire un projet (conception, pilotage, coordination d’équipe, mise en œuvre et gestion, évaluation, diffusion) pouvant mobiliser des compétences pluridisciplinaires dans un cadre collaboratif
+- Analyser ses actions en situation professionnelle, s’autoévaluer pour améliorer sa pratique dans le cadre d'une démarche qualité
+- Respecter les principes d’éthique, de déontologie et de responsabilité sociale et environnementale
+- Prendre en compte la problématique du handicap et de l'accessibilité dans chacune de ses actions professionnelles
+Compétences spécifiques de la mention
+- Analyser et modéliser du point de vue informatique un problème dans toute son étendue et dans des champs d’applications variés en lien avec les usagers
+- Evaluer et maîtriser la complexité du développement d’un logiciel en relation avec un domaine d’application
+- Mettre en relation une catégorie de problèmes avec les algorithmes de résolution adaptés et en évaluer la pertinence : limites d’utilisation et efficacité
+- Proposer une architecture matérielle et logicielle permettant d’intégrer les données du problème et de le résoudre
+- Maîtriser plusieurs paradigmes de modélisation et de programmation et être capable de s’adapter à de nouveaux langages
+- Identifier un problème pouvant être parallélisé ou réparti, choisir et mettre en œuvre le modèle de calcul adapté pour le résoudre
+- Maîtriser les grands enjeux de la sécurité des systèmes informatiques et de la protection des données
+- Analyser un système du point de vue de la sécurité
+- Connaître et mettre en œuvre les principes de gestion des bases de données structurées ou non et la construction d’interfaces homme-machine.
+- Développer des applications informatiques sur des infrastructures variées (machines parallèles, environnement distribué, programmation Web…).
+- Maîtriser le développement d’un logiciel complexe, le déploiement, les phases de test et les évolutions
+- Maîtriser les principes de la compilation et de l’optimisation afin de produire un code efficace
+- Mettre en œuvre des solutions sécurisées et sûres.
+- Analyser les résultats d’une solution proposée en relation avec un domaine d’application et du point de vue étudié (performance, scalabilité, sécurité, consommation d’énergie, …).
+- Analyser, interpréter et synthétiser les résultats issus de systèmes informatiques complexes.
+- Caractériser les résultats obtenus en sortie des systèmes informatiques complexes mis en place.
+- Valider le fonctionnement d’un système informatique complexe par des tests et par l’analyse des résultats produits.
+- Veiller à l’évolution dans le temps des systèmes mis en place.
+Dans certains établissements, d'autres compétences spécifiques peuvent permettre de décliner, préciser ou compléter celles proposées dans le cadre de la mention au niveau national. Pour en savoir plus se reporter au site de l'établissement.
+ Modalités d'évaluation :
+Les modalités du contrôle permettent de vérifier l'acquisition de l'ensemble des aptitudes, connaissances, compétences et blocs de compétences constitutifs du diplôme. Ces éléments sont appréciés soit par un contrôle continu et régulier, soit par un examen terminal, soit par ces deux modes de contrôle combinés.
+Chaque ensemble d'enseignements à une valeur définie en crédits européens (ECTS). Pour l’obtention du grade de Master, une référence commune est fixée correspondant à l'acquisition de 120 crédits ECTS au-delà du grade de licence.
+ Blocs de compétences
+ RNCP39278BC01 - Mettre en œuvre les usages avancés et spécialisés des outils numériques
+ Liste de compétences
+ Modalités d'évaluation
+- Identifier les usages numériques et les impacts de leur évolution sur le ou les domaines concernés par la mention
+- Se servir de façon autonome des outils numériques avancés pour un ou plusieurs métiers ou secteurs de recherche du domaine
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc.
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39278BC02 - Mobiliser et produire des savoirs hautement spécialisés
+ Liste de compétences
+ Modalités d'évaluation
+- Mobiliser des savoirs hautement spécialisés, dont certains sont à l’avant-garde du savoir dans un domaine de travail ou d’études, comme base d’une pensée originale
+- Développer une conscience critique des savoirs dans un domaine et/ou à l’interface de plusieurs domaines
+- Résoudre des problèmes pour développer de nouveaux savoirs et de nouvelles procédures et intégrer les savoirs de différents domaines
+- Apporter des contributions novatrices dans le cadre d’échanges de haut niveau, et dans des contextes internationaux
+- Conduire une analyse réflexive et distanciée prenant en compte les enjeux, les problématiques et la complexité d’une demande ou d’une situation afin de proposer des solutions adaptées et/ou innovantes en respect des évolutions de la réglementation
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc.
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39278BC03 - Mettre en œuvre une communication spécialisée pour le transfert de connaissances 
+ Liste de compétences
+ Modalités d'évaluation
+- Identifier, sélectionner et analyser avec esprit critique diverses ressources spécialisées pour documenter un sujet et synthétiser ces données en vue de leur exploitation
+- Communiquer à des fins de formation ou de transfert de connaissances, par oral et par écrit, en français et dans au moins une langue étrangère
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc.
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39278BC04 - Contribuer à la transformation en contexte professionnel
+ Liste de compétences
+ Modalités d'évaluation
+- Gérer des contextes professionnels ou d’études complexes, imprévisibles et qui nécessitent des approches stratégiques nouvelles
+- Prendre des responsabilités pour contribuer aux savoirs et aux pratiques professionnelles et/ou pour réviser la performance stratégique d'une équipe
+- Conduire un projet (conception, pilotage, coordination d’équipe, mise en œuvre et gestion, évaluation, diffusion) pouvant mobiliser des compétences pluridisciplinaires dans un cadre collaboratif
+- Analyser ses actions en situation professionnelle, s’autoévaluer pour améliorer sa pratique dans le cadre d'une démarche qualité
+- Respecter les principes d’éthique, de déontologie et de responsabilité sociale et environnementale
+- Prendre en compte la problématique du handicap et de l'accessibilité dans chacune de ses actions professionnelles
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc.
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39278BC05 - Résoudre des problèmes complexes en mobilisant les concepts fondamentaux et avancés de l’informatique
+ Liste de compétences
+ Modalités d'évaluation
+- Analyser et modéliser du point de vue informatique un problème dans toute son étendue et dans des champs d’applications variés en lien avec les usagers
+- Evaluer et maîtriser la complexité du développement d’un logiciel en relation avec un domaine d’application.
+- Mettre en relation une catégorie de problèmes avec les algorithmes de résolution adaptés et en évaluer la pertinence : limites d’utilisation et efficacité.
+- Proposer une architecture matérielle et logicielle permettant d’intégrer les données du problème et de le résoudre.
+- Maîtriser plusieurs paradigmes de modélisation et de programmation et être capable de s’adapter à de nouveaux langages.
+- Identifier un problème pouvant être parallélisé ou réparti, choisir et mettre en œuvre le modèle de calcul adapté pour le résoudre.
+- Maîtriser les grands enjeux de la sécurité des systèmes informatiques et de la protection des données.
+- Analyser un système du point de vue de la sécurité.
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc.
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39278BC06 - Concevoir des systèmes complexes et conduire des projets collaboratifs avancés
+ Liste de compétences
+ Modalités d'évaluation
+- Connaître et mettre en œuvre les principes de gestion des bases de données structurées ou non et la construction d’interfaces homme-machine.
+- Développer des applications informatiques sur des infrastructures variées (machines parallèles, environnement distribué, programmation Web…)
+- Maîtriser le développement d’un logiciel complexe, le déploiement, les phases de test et les évolutions
+- Maîtriser les principes de la compilation et de l’optimisation afin de produire un code efficace
+- Mettre en œuvre des solutions sécurisées et sûres
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc.
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39278BC07 - Analyser, valider et vérifier des résultats complexes
+ Liste de compétences
+ Modalités d'évaluation
+- Analyser les résultats d’une solution proposée en relation avec un domaine d’application et du point de vue étudié (performance, scalabilité, sécurité, consommation d’énergie…).
+- Analyser, interpréter et synthétiser les résultats issus de systèmes informatiques complexes.
+- Caractériser les résultats obtenus en sortie des systèmes informatiques complexes mis en place.
+- Valider le fonctionnement d’un système informatique complexe par des tests et par l’analyse des résultats produits.
+- Veiller à l’évolution dans le temps des systèmes mis en place.
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc.
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance :
+Les modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance sont définies par chaque certificateur qui met en œuvre les dispositifs qu’il juge adaptés : rendu de travaux, mise en situation, évaluation de projet, etc. Ces modalités peuvent être modulées en fonction de la voie d’accès à la certification.
+ Secteur d’activité et type d’emploi
+ Secteurs d’activités :
+- M : Activités spécialisées, scientifiques et techniques
+- J : Information et communication 
+ Type d'emplois accessibles :
+- Ingénieur systèmes et réseaux
+- Ingénieur informaticien
+- Ingénieur en ingénierie logicielle
+- Ingénieur méthodes et processus, qualité et avant-vente
+- Architecte Système et réseaux
+- Architecte logiciel
+- Architecte/urbaniste des systèmes d’information/systèmes d’information décisionnel
+- Consultant en système d’information et système d’information décisionnel
+- Administrateur de bases de données
+- Administrateur réseaux et systèmes
+- Intégrateur d’applications informatiques
+- Auditeur de systèmes d’information
+- Responsable assistance-support
+- Webmaster
+- Ingénieur sécurité web, responsable de la sécurité des systèmes d’information
+- Ingénieur de développement d’applications informatiques
+- Data scientist
+- Formateur dans les sciences et technologies du numérique
+ Code(s) ROME :
+M1801 - 
+ Administration de systèmes d''information
+M1803 - 
+ Direction des systèmes d''information
+M1806 - 
+ Conseil et maîtrise d''ouvrage en systèmes d''information
+M1805 - 
+ Études et développement informatique
+M1802 - 
+ Expertise et support en systèmes d''information
+ Références juridiques des règlementations d’activité :
+ Voie d’accès
+ Le cas échant, prérequis à l’entrée en formation :
+ Le cas échant, prérequis à la validation de la certification :
+ Pré-requis disctincts pour les blocs de compétences :
+Non
+Validité des composantes acquises
+ Voie d’accès à la certification
+ Oui
+ Non
+ Composition des jurys
+ Date de dernière modification
+ Après un parcours de formation sous statut d’élève ou d’étudiant
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ En contrat d’apprentissage
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ Après un parcours de formation continue
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ En contrat de professionnalisation
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ Par candidature individuelle
+ X
+ -
+ -
+ Par expérience
+ X
+Articles L6411-1 à L6423-3 du Code du travail
+ -
+Validité des composantes acquises
+ Oui
+ Non
+ Inscrite au cadre de la Nouvelle Calédonie
+ X
+ Inscrite au cadre de la Polynésie française
+ X
+ Liens avec d’autres certifications professionnelles, certifications ou habilitations
+ Aucune correspondance
+ Base légale
+ Référence au(x) texte(s) règlementaire(s) instaurant la certification :
+Référence au(x) texte(s) règlementaire(s) instaurant la certification
+ Date du JO/BO
+ Référence au JO/BO
+ -
+Code de l'éducation et notamment les articles L611-1 à L612-1-1, L612-5 à L612-6-1, D612-33 à D612-36-4, L613-1, D613-1, D613-6 et D613-7
+Arrêté du 22 janvier 2014 fixant les modalités d'accréditation des établissements d'enseignement supérieur
+Arrêté du 22 janvier 2014 fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master modifié
+Arrêté du 25 avril 2002 relatif au diplôme national de master modifié
+Arrêté du 4 février 2014 fixant la nomenclature des mentions du diplôme national de master modifié
+ Référence des arrêtés et décisions publiés au Journal Officiel ou au Bulletin Officiel (enregistrement au RNCP, création diplôme, accréditation…) :
+Référence des arrêtés et décisions publiés au Journal Officiel ou au Bulletin Officiel (enregistrement au RNCP, création diplôme, accréditation…)
+ Date du JO/BO
+ Référence au JO/BO
+ -
+CENTRALESUPÉLEC, arrêté du : 07/07/2022
+ -
+UNIVERSITÉ LUMIÈRE LYON 2, arrêté du : 20/07/2022
+ -
+ÉCOLE NORMALE SUPÉRIEURE RENNES, arrêté du : 07/07/2022
+ -
+ECOLE CENTRALE DE MARSEILLE (CENTRALE MARSEILLE), arrêté du : 02/07/2021
+ -
+UNIVERSITÉ TOULOUSE III - PAUL SABATIER , arrêté du : 31/08/2021
+ -
+UNIVERSITÉ DIJON - BOURGOGNE, arrêté du : 26/06/2024
+ -
+UNIVERSITÉ D'ORLÉANS, arrêté du : 07/07/2021
+ -
+LA ROCHELLE UNIVERSITÉ, arrêté du : 08/07/2022
+ -
+UNIVERSITÉ DE LILLE, arrêté du : 20/07/2023
+ -
+UNIVERSITÉ BREST BRETAGNE OCCIDENTALE, arrêté du : 30/06/2022
+ -
+UNIVERSITÉ DU LITTORAL CÔTE D'OPALE, arrêté du : 20/07/2020
+ -
+UNIVERSITÉ DE RENNES, arrêté du : 06/07/2022
+ -
+ECOLE NORMALE SUPÉRIEURE DE LYON, arrêté du : 05/07/2022
+ -
+UNIVERSITÉ DE LA RÉUNION, arrêté du : 04/07/2023
+ -
+UNIVERSITE DE GUYANE, Arrêté du : 17/04/2026
+ -
+INSTITUT POLYTECHNIQUE DE PARIS, arrêté du : 27/07/2020
+ -
+UNIVERSITÉ POLYTECHNIQUE HAUTS-DE-FRANCE, arrêté du : 20/07/2020
+ -
+INSTITUT NATIONAL DES SCIENCES APPLIQUÉES DE TOULOUSE, arrêté du : 25/06/2021
+ -
+UNIVERSITÉ PARIS-SACLAY, arrêté du : 12/07/2021
+ -
+UNIVERSITÉ PARIS SCIENCES ET LETTRES, arrêté du : 05/07/2021
+ -
+UNIVERSITÉ DE TECHNOLOGIE BELFORT-MONTBÉLIARD, arrêté du : 11/04/2024
+ -
+UNIVERSITÉ DE LIMOGES, arrêté du : 19/07/2022
+ -
+EURECOM, accréditation conjointe INSTITUT MINES-TÉLÉCOM, arrêté du : 3/07/2024
+ -
+UNIVERSITÉ DE PAU ET DES PAYS DE L'ADOUR, arrêté du : 29/06/2022
+ -
+UNIVERSITÉ GUSTAVE EIFFEL, arrêté du : 07/07/2021
+ -
+UNIVERSITÉ DE MONTPELLIER, arrêté du : 13/07/2021
+ -
+INSTITUT MINES-TÉLÉCOM, arrêté du : 13/07/2022
+ -
+INSTITUT POLYTECHNIQUE DE GRENOBLE, arrêté du : 27/05/2021
+ -
+INSTITUT NATIONAL POLYTECHNIQUE DE TOULOUSE, arr

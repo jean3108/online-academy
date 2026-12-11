@@ -1,0 +1,370 @@
+{
+  "slug": "tp-devops",
+  "title": "Titre professionnel Administrateur système DevOps",
+  "level": "Niveau 6 (bac+3/4)",
+  "authority": "Ministère chargé de l'emploi (titre professionnel)",
+  "rncp": "RNCP42532 (active, échéance 31-03-2027) ; ancienne fiche RNCP36061 (inactive, échéance 30-11-2026)",
+  "officialUrls": [
+    "https://www.francecompetences.fr/recherche/rncp/42532/",
+    "https://certifpro.francecompetences.fr/api/fiches/refActivity/21901/311106",
+    "https://www.francecompetences.fr/recherche/rncp/36061/"
+  ],
+  "savedFiles": [
+    "research/referentiels/tp-devops/sources/fiche-RNCP36061-francecompetences.html",
+    "research/referentiels/tp-devops/sources/fiche-RNCP42532-francecompetences.html",
+    "research/referentiels/tp-devops/sources/reac-RNCP36061.pdf",
+    "research/referentiels/tp-devops/sources/reac-RNCP36061.txt"
+  ],
+  "durationHours": null,
+  "note": "Détail issu du REAC 2021 (TP-01414). La fiche active RNCP42532 reprend exactement les mêmes 3 blocs et 11 compétences ; un arrêté du 23 juin 2026 (NOR TRSD2614757A, d'après Certif Info) existe mais son REAC n'a pas été obtenu.",
+  "ficheRncp": {
+    "etat": "Active",
+    "echeance": "31-03-2027",
+    "debutParcours": "01-12-2026",
+    "objectifs": "L'administrateur système DevOps automatise le déploiement des infrastructures sur un cloud privé, public ou hybride.",
+    "activitesVisees": "Lorsqu'il travaille chez un éditeur de logiciel ou dans une DSI en relation avec les équipes de développeurs, l'administrateur système DevOps déploie en continu les applications.\nIl supervise les services déployés et traite les alertes remontées. Afin d'automatiser le déploiement des infrastructures sur le cloud, l'administrateur système DevOps automatise la création de serveurs à l'aide de scripts, il les configure et les connecte entre eux, puis il utilise une plateforme de type Ansible pour configurer le déploiement et contrôler celui-ci.\nLorsqu'il est chargé de déployer une application en continu, en relations avec les équipes de développeurs, il prépare des environnements de tests et de pré-production.\nIl prépare les différents serveurs de données et le stockage associé, ainsi que les containers destinés à recevoir l'application. Ensuite il migre les données et déploie l'application dans l'environnement de pré-production.\nIl échange en permanence avec l'équipe des développeurs pour corriger les dysfonctionnements découverts lors des différentes phases de tests.\nA l'aide d'une plateforme de type Kubernetes, il déploie l'application et ses mises à jour successives sur l'environnement de production.\nL'administrateur système DevOps supervise les infrastructures et applications qu'il a déployées, pour ce faire, il définit les indicateurs à surveiller et installe et configure une solution de supervision.\nLorsqu'il constate une anomalie ou qu'une alerte est remontée, il corrige ou fait corriger le problème.\nAfin de résoudre un problème de configuration, comprendre la cause d'un dysfonctionnement ou installer un nouvel outil, il échange sur les forums des communautés professionnelles, éventuellement en anglais.\nLa plupart des documentations techniques sont rédigées en anglais, l'administrateur système DevOps doit être capable de les lire pour y retrouver l'information qu'il recherche et interpréter correctement les conseils qui y sont donnés. Cela correspond au niveau B2 du cadre européen pour la compréhension écrite.\nIl devra parfois poser des questions ou apporter une réponse sur des forums d'utilisateurs en langue anglaise, le niveau B1 du cadre européen pour l'expression écrite est suffisant.\nIl utilise une démarche logique pour diagnostiquer la cause d'un dysfonctionnement et y remédier, il effectue une veille active pour maintenir à jour ses compétences.\nCet emploi nécessite la maitrise de nombreux outils et langages ainsi que la compréhension de concepts abstraits.\nL'administrateur système DevOps est en contact avec les équipes de développeurs, son responsable technique, les équipes réseau et sécurité, les fournisseurs des solutions d'hébergement, les communautés professionnelles des outils qu'il utilise.\nL'administrateur système DevOps travaille dans une entreprise de services du numérique (ESN), chez un opérateur Cloud, chez un éditeur de logiciel ou dans la DSI d'une grande entreprise.\nIl travaille en équipe sous la responsabilité du responsable technique ou du directeur des systèmes d'information de son entreprise.\nDans certains cas, cette activité se réalise entièrement à distance.",
+    "secteursEmplois": "Secteurs d’activités :\n- une entreprise de services du numérique (ESN) - une ESN spécialisée qui offre des prestations d'hébergement Cloud (Cloud Provider) - un éditeur de logiciel - la DSI d'une entreprise qui possède un service dédié aux développements informatiques\nType d'emplois accessibles :\n- ingénieur DEVOPS - SysOPS DEVOPS - ingénieur système DEVOPS - ingénieur Cloud - développeur Cloud\nCode(s) ROME :\nM1802 -\nExpertise et support en systèmes d''information\nM1801 -\nAdministration de systèmes d''information\nRéférences juridiques des règlementations d’activité :\nSans objet"
+  },
+  "structure": [
+    {
+      "group": "Activité-type 1 / bloc de compétences : Automatiser le déploiement d'une infrastructure dans le cloud",
+      "description": "L’administrateur système DevOps automatise le déploiement des infrastructures sur un cloud privé, public ou hybride. Il automatise la création et la configuration de serveurs virtuels à l’aide de scripts, puis à l'aide d'un outil de gestion des configurations de type Ansible ou Terraform, il automatise le déploiement de l’infrastructure. A chaque étape de son travail, il met en place toutes les mesures de sécurité. En fonction de l’infrastructure à déployer, il prépare un environnement de test et de pré-production afin de tester les mises à jour avant leur mise en production. Il configure l’offre cloud sur laquelle il déploiera l’infrastructure. A l’aide d’un outil de gestion de configuration de type Ansible, il déploie l’infrastructure sur un cloud privé, public ou hybride et vérifie ensuite que tous les services sont accessibles par les utilisateurs finaux. L’administrateur système DevOps est en contact avec son responsable technique, les équipes réseau et sécurité, les fournisseurs des solutions d’hébergement, les communautés professionnelles des outils qu’il utilise. L’administrateur système DevOps travaille dans une entreprise de services du numérique (ESN), chez un opérateur Cloud, chez un éditeur de logiciel ou dans la DSI d’une grande entreprise. Il travaille en équipe sous la responsabilité du responsable technique ou du directeur des systèmes d’information de son entreprise. Dans certains cas, cette activité se réalise entièrement à distance. Réglementation d’activités (le cas échéant) Liste des compétences professionnelles de l’activité type Automatiser la création de serveurs à l’aide de scripts Automatiser le déploiement d'une infrastructure Sécuriser l’infrastructure Mettre l’infrastructure en production dans le cloud Compétences transversales de l’activit",
+      "evaluation": "Présentation d'un projet réalisé en amont de la session :  00 h 30 min En amont de la session, le candidat réalise un projet conformément à un cahier des charges et prépare un dossier de projet ainsi qu’un support de présentation de type diaporama. Lors de l’examen, il remet au jury le dossier de projet. Les détails relatifs à la structure et du contenu de ce dossier figurent ci-dessous dans la rubrique « Informations complémentaires concernant la présentation d'un projet réalisé en amont de la session ». Le jury dispose de 10 minutes pour prendre connaissance du dossier de projet, pendant ce temps-là le candidat prépare sa présentation dans une autre salle. Le candidat présente ensuite son projet au jury à l’aide d’une présentation de type diaporama. La présentation dure 20 minutes. Entretien technique : 00 h 20 min Le jury questionne le candidat sur la base de son dossier de projet et de sa présentation, afin de s’assurer de la maîtrise des compétences couvertes par le projet. Un questionnement complémentaire lui permet d’évaluer les compétences qui ne sont pas couvertes par le projet. Durée totale de l’épreuve pour le candidat : 00 h 50 min",
+      "units": [
+        {
+          "code": "CP1",
+          "name": "Automatiser la création de serveurs à l’aide de scripts",
+          "description": "A la demande d’un client ou de son responsable, concevoir et écrire des scripts pour créer un serveur virtuel. En tenant compte d’un cahier des charges, automatiser la configuration du serveur. Le mettre en service, tester son bon fonctionnement et documenter son travail.",
+          "context": "Ce travail s’effectue seul, en relation avec les équipes en charge du réseau et de la sécurité.",
+          "topics": [
+            "Créer un script d’automatisation pour linux (bash)",
+            "Créer un script d’automatisation pour Windows (powershell)",
+            "Créer un script d’automatisation avec un langage générique (python)",
+            "Créer une machine virtuelle de serveur manuellement ou automatiquement",
+            "Automatiser la configuration du serveur",
+            "Vérifier le bon fonctionnement du système installé et sa conformité au cahier des charges",
+            "Documenter le système installé",
+            "Diagnostiquer un dysfonctionnement et le corriger",
+            "Consulter de la documentation technique rédigée en anglais",
+            "Connaissance des principes de la virtualisation",
+            "Connaissance des principes du réseau IP",
+            "Connaissance des principaux systèmes d’exploitation Linux et Windows"
+          ],
+          "competencies": [
+            "Le serveur est fonctionnel",
+            "La configuration est conforme au cahier des charges",
+            "Les documentations sont mises à jour"
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP2",
+          "name": "Automatiser le déploiement d'une infrastructure",
+          "description": "A la demande d’un client ou de son responsable, automatiser le déploiement d’une infrastructure système complète conformément à un cahier des charges. La tester et documenter les scripts.",
+          "context": "L’infrastructure peut être déployée en cloud public, privé ou hybride. Ce travail se fait en utilisant une plateforme de type Ansible ou Terraform. Le déploiement peut se faire en deux temps : d’abord dans un environnement de pré-production puis dans un environnement de production.",
+          "topics": [
+            "Définir l’architecture système à déployer",
+            "Décrire la configuration des serveurs à déployer",
+            "Concevoir les scripts nécessaires",
+            "Ecrire et tester les scripts nécessaires pour chaque serveur",
+            "Lancer le déploiement",
+            "Mettre à jour la documentation technique",
+            "Diagnostiquer un dysfonctionnement et le corriger",
+            "Dialoguer avec les fournisseurs de service",
+            "Consulter de la documentation technique rédigée en anglais",
+            "Effectuer une veille technologique",
+            "Connaissance d’un outil d’automatisation de déploiement d’infrastructure de type Ansible ou Terraform",
+            "Connaissance des principes de la virtualisation",
+            "Connaissance des principes du réseau IP",
+            "Connaissance des principaux systèmes d’exploitation Linux et Windows"
+          ],
+          "competencies": [
+            "Les serveurs déployés sont fonctionnels",
+            "L’architecture est conforme au cahier des charges",
+            "Les scripts sont documentés"
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP3",
+          "name": "Sécuriser l’infrastructure",
+          "description": "En tenant compte d’un cahier des charges et des risques liés aux systèmes déployés, intégrer les règles de sécurité dans les serveurs à déployer. Utiliser un environnement de test et de pré-production afin de tester les mises à jour.",
+          "context": "Cette compétence est une bonne pratique. Elle est exercée même sans demande formelle du responsable.",
+          "topics": [
+            "Appliquer les recommandations de configuration d’un système GNU/Linux de l’ANSSI",
+            "Mettre en place une méthode d’authentification sécurisée",
+            "Configurer le pare-feu du système",
+            "Déployer des certificats",
+            "Mettre en place des environnements de test et de pré-production.",
+            "Tester les mises à jour de sécurité avant le déploiement",
+            "Mettre à jour la documentation technique",
+            "Diagnostiquer un dysfonctionnement et le corriger",
+            "Consulter de la documentation technique rédigée en anglais",
+            "Effectuer une veille technologique",
+            "Connaissance des certificats",
+            "Connaissance des règles d’authentification",
+            "Connaissance des risques",
+            "Connaissances des pare-feu du système et des pare-feu du réseau",
+            "Connaissance des règles de sécurisation des accès (ssh)"
+          ],
+          "competencies": [
+            "Les mises à jour sont testées avant le déploiement",
+            "Les accès aux serveurs sont sécurisés"
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP4",
+          "name": "Mettre l’infrastructure en production dans le cloud",
+          "description": "A la demande de son responsable, configurer une offre cloud afin de pouvoir héberger l’infrastructure La déployer à l’aide d’un outil de gestion des configurations et vérifier que chaque serveur fonctionne et que tous les services sont accessibles par les utilisateurs finaux Documenter le déploiement",
+          "context": "Dans certains cas, l’ASD peut choisir lui-même l’offre cloud la plus adaptée et la proposer à son responsable.",
+          "topics": [
+            "Prendre en compte l’offre de services d’un fournisseur de services cloud",
+            "Paramétrer les services cloud retenus",
+            "Utiliser un outil de gestion des configurations de type Ansible ou Terraform",
+            "Automatiser le déploiement de l’infrastructure avec l’outil de gestion des configurations",
+            "Documenter le déploiement",
+            "Diagnostiquer un dysfonctionnement et le corriger",
+            "Dialoguer avec le fournisseur de services cloud",
+            "Consulter de la documentation technique rédigée en anglais",
+            "Effectuer une veille technologique",
+            "Connaissance des offres cloud (IaaS, PaaS et SaaS)",
+            "Connaissance des principes de la réversibilité",
+            "Connaissance de l’architecture d’un réseau cloud",
+            "Connaissance des recommandations de sécurité de l’ANSSI"
+          ],
+          "competencies": [
+            "Les serveurs déployés sont fonctionnels",
+            "Les serveurs sont accessibles par les utilisateurs finaux",
+            "L’architecture déployée est documentée"
+          ],
+          "evaluation": ""
+        }
+      ]
+    },
+    {
+      "group": "Activité-type 2 / bloc de compétences : Déployer en continu une application",
+      "description": "Lorsqu’il travaille chez un éditeur de logiciel ou dans une DSI en relation avec les équipes de développeurs, l’administrateur système DevOps déploie en continu les applications. Il récupère les codes de l’application à déployer, puis prépare un environnement de test et y déploie l’application avant sa mise en production. Il effectue les premiers tests et fait remonter les dysfonctionnements aux développeurs. Dans chacun des environnements de test, de pré-production et de production, il prépare les différents serveurs de données et le stockage associé, puis il crée et gère les containers destinés à recevoir l’application. Il migre les données et déploie l’application dans l’environnement de pré-production. Il échange en permanence avec l’équipe des développeurs pour corriger les dysfonctionnements découverts lors des différentes phases de tests. A l’aide d’une plateforme de type Kubernetes, il déploie l’application et ses mises à jour successives sur l’environnement de production. L’administrateur système DevOps est en contact avec les équipes de développeurs, son responsable technique, les fournisseurs des solutions d’hébergement, les communautés professionnelles des outils qu’il utilise. L’administrateur système DevOps travaille dans une entreprise de services du numérique (ESN), chez un éditeur de logiciel ou dans la DSI d’une grande entreprise. Il travaille en équipe sous la responsabilité du responsable technique ou du directeur des systèmes d’information de son entreprise. Dans certains cas, cette activité se réalise entièrement à distance. Réglementation d’activités (le cas échéant) Liste des compétences professionnelles de l’activité type Préparer un environnement de test Gérer le stockage des données Gérer des containers Automatiser la mise en production d’une ",
+      "evaluation": "Présentation d'un projet réalisé en amont de la session : 00 h 30 min En amont de la session, le candidat réalise un projet conformément à un cahier des charges et prépare un dossier de projet ainsi qu’un support de présentation de type diaporama. Lors de l’examen, il remet au jury le dossier de projet. Les détails relatifs à la structure et du contenu de ce dossier figurent ci-dessous dans la rubrique « Informations complémentaires concernant la présentation d'un projet réalisé en amont de la session ». Le jury dispose de 10 minutes pour prendre connaissance du dossier de projet, pendant ce temps-là le candidat prépare sa présentation dans une autre salle. Le candidat présente ensuite son projet au jury à l’aide d’une présentation de type diaporama. La présentation dure 20 minutes. Entretien technique : 00 h 20 min Le jury questionne le candidat sur la base de son dossier de projet et de sa présentation, afin de s’assurer de la maîtrise des compétences couvertes par le projet. Un questionnement complémentaire lui permet d’évaluer les compétences qui ne sont pas couvertes par le projet. Durée totale de l’épreuve pour le candidat : 00 h 50 min",
+      "units": [
+        {
+          "code": "CP5",
+          "name": "Préparer un environnement de test",
+          "description": "A la demande de son responsable ou d’un chef de projet, récupérer les codes d’une application pour produire une version de test à destination des utilisateurs. Créer un environnement de test en tenant compte du cahier des charges. Effectuer les premiers tests et faire remonter à l’équipe de développement les dysfonctionnements constatés afin qu’elle réalise les correctifs nécessaires.",
+          "context": "Parfois, préparer un environnement de développement et le mettre à disposition des développeurs.",
+          "topics": [
+            "Utiliser un outil de gestion des versions de code (de type Github)",
+            "Créer une infrastructure de test adaptée au projet",
+            "Récupérer les codes de l’application à mettre en production",
+            "Déployer l’application dans l’environnement de test",
+            "Effectuer les premiers tests",
+            "Anticiper les changements nécessaires sur l’infrastructure pour la nouvelle version",
+            "Faire un retour aux développeurs sur les dysfonctionnements constatés sur la version en test",
+            "Diagnostiquer un dysfonctionnement lié à l’infrastructure et le corriger",
+            "Echanger avec les développeurs",
+            "Consulter de la documentation technique rédigée en anglais",
+            "Effectuer une veille technologique",
+            "Connaissance des outils de gestion de version de code",
+            "Connaissance de la démarche DevOps",
+            "Comprendre l’organisation des équipes de développement",
+            "Comprendre la méthode Agile",
+            "Connaissance de la démarche CI/CD"
+          ],
+          "competencies": [
+            "L’environnement de tests est conforme au cahier des charges",
+            "Une version de test de l’application est produite",
+            "Les tests sont effectués",
+            "Les dysfonctionnements sont remontés aux développeurs"
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP6",
+          "name": "Gérer le stockage des données",
+          "description": "En tenant compte des consignes des développeurs et à l’aide des scripts qu’ils fournissent, mettre en service le ou les serveurs de données nécessaires à l’application. Programmer la sauvegarde des données et mettre en place les droits d’accès, conformément à un cahier des charges.",
+          "context": "Les bases de données à mettre en service peuvent être de type SQL ou noSql",
+          "topics": [
+            "Préparer et configurer le serveur de données",
+            "Définir et préparer le stockage des données et le protocole associé",
+            "Sauvegarder les données",
+            "Configurer la réplication",
+            "Diagnostiquer un dysfonctionnement et le corriger",
+            "Echanger avec les développeurs",
+            "Consulter de la documentation technique rédigée en anglais",
+            "Effectuer une veille technologique",
+            "Connaissance des différents types de stockage",
+            "Connaissance des architectures de données SQL et NoSQL",
+            "Connaissance des règles de sécurité (droits d’accès)"
+          ],
+          "competencies": [
+            "Les serveurs de données sont opérationnels",
+            "Les droits d’accès sont conformes au cahier des charges",
+            "Les données sont sauvegardées"
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP7",
+          "name": "Gérer des containers",
+          "description": "En tenant compte de l’architecture applicative, créer des containers pour préparer le déploiement de l’application et les connecter au réseau et au stockage distant. Afin de mettre en ligne une nouvelle version d’application, utiliser un outil de type docker pour gérer la mise à jour des containers concernés",
+          "context": "Cette compétence s’exerce lors de la préparation de la mise en production d’une nouvelle application ou de sa mise à jour.",
+          "topics": [
+            "Utiliser des images pour créer des containers",
+            "Définir pour chaque container les ressources nécessaires (CPU, mémoire, l’espace disque)",
+            "Connecter le container au système hôte (réseau et stockage)",
+            "Automatiser la création des containers avec un outil de type docker",
+            "Utiliser les containers pour gérer les mises à jour applicatives",
+            "Echanger avec les développeurs",
+            "Consulter de la documentation technique rédigée en anglais",
+            "Effectuer une veille technologique",
+            "Connaissance de la notion de containers",
+            "Connaissance de l’architecture applicative de microservices"
+          ],
+          "competencies": [
+            "Les containers sont opérationnels",
+            "Les containers sont connectés au réseau",
+            "Les containers sont connectés au stockage distant",
+            "Les containers sont mis à jour"
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP8",
+          "name": "Automatiser la mise en production d’une application avec une plateforme",
+          "description": "Lorsque les premiers tests de l’application à déployer sont satisfaisants, préparer un environnement de pré-production afin de tester l’application en situation réelle. Y déployer l’application, la tester et faire remonter aux développeurs les dysfonctionnements constatés. Lorsque les tests sont satisfaisants, déployer l’application sur l’environnement réel de production.",
+          "context": "Ces opérations concernent la mise en production d’une nouvelle application mais également la mise en production de ses évolutions successives. Cette compétence s’appuie sur l’utilisation d’une plateforme (orchestrateur) de type Kubernetes.",
+          "topics": [
+            "Utiliser une plateforme de type Kubernetes",
+            "Préparer un environnement de pré-production",
+            "Déployer l’application dans l’environnement de pré-production",
+            "Tester et faire remonter les erreurs aux développeurs",
+            "Définir à l’aide de la plateforme les caractéristiques de chaque container nécessaire à l’application",
+            "Lancer le déploiement à l’aide de la plateforme sur l’environnement de production",
+            "Déployer une mise à jour de l’application à l’aide de la plateforme",
+            "Echanger avec les développeurs",
+            "Consulter de la documentation technique rédigée en anglais",
+            "Effectuer une veille technologique",
+            "Connaissance du processus de mise en production",
+            "Connaissance des démarches Agile et Scrum"
+          ],
+          "competencies": [
+            "L’environnement de pré-production est conforme à l’environnement de production",
+            "Les dysfonctionnements sont remontés aux développeurs",
+            "Les containers sont décrits sur la plateforme",
+            "L’application ou sa mise à jour est disponible pour les utilisateurs"
+          ],
+          "evaluation": ""
+        }
+      ]
+    },
+    {
+      "group": "Activité-type 3 / bloc de compétences : Superviser les services déployés",
+      "description": "L’administrateur système DevOps supervise les infrastructures et les applications qu’il a déployées. Il définit les indicateurs à surveiller et met en place les outils pour le faire, puis installe et configure une solution de supervision. Lorsqu’il constate une anomalie, il corrige ou fait corriger le problème. Afin de résoudre un problème de configuration, comprendre la cause d’un dysfonctionnement ou installer un nouvel outil, il échange sur les forums des communautés professionnelles éventuellement en anglais. L’administrateur système DevOps est en contact avec les équipes de développeurs, son responsable technique, les équipes réseau et sécurité, les fournisseurs des solutions d’hébergement, les communautés professionnelles des outils qu’il utilise. L’administrateur système DevOps travaille dans une entreprise de services du numérique (ESN), chez un opérateur Cloud, chez un éditeur de logiciel ou dans la DSI d’une grande entreprise. Il travaille en équipe sous la responsabilité du responsable technique ou du directeur des systèmes d’information de son entreprise. Dans certains cas, cette activité se réalise entièrement à distance. Réglementation d’activités (le cas échéant) Liste des compétences professionnelles de l’activité type Définir et mettre en place des statistiques de services Exploiter une solution de supervision Echanger sur des réseaux professionnels éventuellement en anglais Compétences transversales de l’activité type Mettre en oeuvre une démarche de résolution de problème Apprendre en continu",
+      "evaluation": "Présentation d'un projet réalisé en amont de la session : 00 h 25 min En amont de la session, le candidat a exploité une solution de supervision. Il prépare un dossier décrivant la solution mise en place ainsi qu’un support de présentation de type diaporama. Lors de l’examen, il remet au jury le dossier écrit. Les détails relatifs à la structure et du contenu de ce dossier figurent ci-dessous dans la rubrique « Informations complémentaires concernant la présentation d'un projet réalisé en amont de la session ». Le jury dispose de 10 minutes pour prendre connaissance du dossier de projet, pendant ce temps-là le candidat prépare sa présentation dans une autre salle. Le candidat présente ensuite son projet au jury à l’aide d’une présentation de type diaporama. La présentation dure 15 minutes. Entretien technique : 00 h 20 min Le jury questionne le candidat sur les compétences non couvertes par la présentation à l'aide d'un guide de questionnement. Questionnaire professionnel : 00 h 45 min Le candidat étudie un document technique rédigé en anglais et répond en anglais par écrit à une série de questions ouvertes. Il répond ensuite à des questions ouvertes concernant la compétence \"Définir et mettre en place des statistiques de services\". Durée totale de l’épreuve pour le candidat : 01 h 30 min Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance : Le titre professionnel est composé de trois blocs de compétences dénommés certificats de compétences professionnelles (CCP) qui correspondent aux activités précédemment énumérées. Le titre professionnel peut être complété par un ou plusieurs blocs de compétences sanctionnés par des certificats complémentaires de spécialisation (CCS) précédemment mentionnés. Le titre professionnel est accessible par capitalisation de certificats de compétences professionnelles (CCP) ou suite à un parcours de formation et conformément aux dispositions prévues dans l’arrêté du 22 décembre 2015 modifié, relatif aux conditions de délivrance du titre professionnel du ministère chargé de l'emploi.",
+      "units": [
+        {
+          "code": "CP9",
+          "name": "Définir et mettre en place des statistiques de services",
+          "description": "Afin de détecter au plus tôt les dysfonctionnements, les problèmes de performance ou de saturation du stockage, définir pour chaque service les indicateurs qu’il est pertinent de surveiller en prenant en compte les caractéristiques techniques des systèmes déployés, mais aussi les niveaux de service attendus pour chaque client (SLA).",
+          "context": "Cette compétence nécessite un dialogue avec les autres équipes et les responsables techniques.",
+          "topics": [
+            "Définir les indicateurs liés à l’utilisation des ressources des systèmes (CPU, stockage, réseau)",
+            "Définir les indicateurs liés à la sécurité (accès, intrusion)",
+            "Définir les indicateurs liés aux performances des applications (temps de réponse, nombre de connexions simultanées, …)",
+            "Consulter de la documentation technique rédigée en anglais",
+            "Effectuer une veille technologique",
+            "Connaissance des contrats de niveaux de service (SLA)",
+            "Connaissance des principaux risques liés à la mise en ligne d’une application",
+            "Connaissance des principes de la supervision"
+          ],
+          "competencies": [
+            "Les indicateurs choisis sont pertinents",
+            "Les indicateurs tiennent compte des SLA",
+            "Les indicateurs sont exhaustifs"
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP10",
+          "name": "Exploiter une solution de supervision",
+          "description": "En utilisant un système de supervision, qui comprend un serveur, des agents de collecte et une console de supervision, déployer les agents afin de collecter les indicateurs précédemment définis. S’assurer que les transactions entre les agents et le serveur sont sécurisées. Lorsque la console fait apparaitre un défaut sur un indicateur, déterminer l’origine du problème et quelle équipe sera en mesure d’apporter les mesures correctives. Régulièrement, rapporter aux développeurs les statistiques de performance de leurs applications en production.",
+          "context": "Cette compétence nécessite un dialogue avec les autres équipes : réseau, sécurité, stockage, lorsqu’elles existent.",
+          "topics": [
+            "Choisir et installer un outil de supervision",
+            "Installer et configurer une console de supervision",
+            "Déployer des agents de collecte de données sur tous les nœuds de l’infrastructure (container ou serveur)",
+            "S’assurer que les transactions sont sécurisées",
+            "Surveiller la remontée des indicateurs",
+            "Identifier les problèmes et déterminer les équipes concernées",
+            "Faire prendre les mesures correctives",
+            "Rapporter aux développeurs les analyses statistiques concernant une application en production.",
+            "Diagnostiquer un dysfonctionnement et le corriger",
+            "Consulter de la documentation technique rédigée en anglais",
+            "Effectuer une veille technologique",
+            "Dialoguer avec les développeurs",
+            "Dialoguer avec les autres techniciens",
+            "Dialoguer avec les fournisseurs de service cloud",
+            "Connaissance de SNMP",
+            "Connaissance de syslog"
+          ],
+          "competencies": [
+            "Les indicateurs définis sont pertinents",
+            "Les alertes sont correctement interprétées",
+            "Les échanges avec les développeurs sont réguliers"
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP11",
+          "name": "Echanger sur des réseaux professionnels éventuellement en anglais",
+          "description": "Afin de résoudre un problème de configuration, comprendre la cause d’un dysfonctionnement ou installer un nouvel outil, consulter les forums des communautés professionnelles. Lorsqu’un problème est résolu, publier sur les forums des utilisateurs afin d’apporter sa contribution à l’œuvre collective.",
+          "context": "Les documentations des logiciels OpenSource sont souvent succinctes et ne suivent pas les mises à jour fréquentes de ces outils. Le technicien doit donc chercher l’information sur les forums mis en ligne par les communautés professionnelles. La communication dans ces forums se fait souvent en anglais et en respectant une déontologie. Pour être reconnu par les professionnels, l’administrateur système DEVOPS doit s’efforcer de contribuer lui aussi à ces communautés.",
+          "topics": [
+            "Identifier les communautés professionnelles pertinentes",
+            "Rechercher une information sur les forums professionnels",
+            "Tester et valider les informations obtenues",
+            "Publier sur les forums",
+            "Exploiter une documentation technique en anglais",
+            "Utiliser un langage adapté lors de la publication d'informations",
+            "Connaissance de la philosophie des logiciels OpenSource",
+            "Connaissance de la déontologie des forums professionnels"
+          ],
+          "competencies": [
+            "Les articles trouvés sont correctement interprétés",
+            "Les articles publiés en français ou en anglais sont clairs et pertinents",
+            "Les communautés professionnelles identifiées sont pertinentes"
+          ],
+          "evaluation": ""
+        }
+      ]
+    },
+    {
+      "group": "Compétences transversales de l'emploi-type",
+      "units": [
+        {
+          "name": "Mettre en oeuvre une démarche de résolution de problème",
+          "description": "",
+          "topics": [
+            "blème",
+            "Description de la compétence – processus de mise en œuvre",
+            "En présence d’un problème de dysfonctionnement d’un service, appliquer une démarche structurée de diagnostic afin d’en comprendre l'origine.",
+            "Réaliser les tests dans un ordre logique.",
+            "Rétablir la situation et vérifier le bon fonctionnement du service.",
+            "Critères de performance",
+            "Le service est fonctionnel",
+            "Les tests sont réalisés de manière logique",
+            "Apprendre en continu",
+            "Description de la compétence – processus de mise en œuvre",
+            "Pour maintenir ses compétences et sa capacité opérationnelle dans l’emploi, assurer sa veille technologique en tenant compte des évolutions technologiques, des problématiques de cybersécurité et de l’évolution des offres des différents fournisseurs.",
+            "Dans le cadre de sa veille technologique, rechercher des informations en anglais sur Internet",
+            "Critères de performance",
+            "Les principales évolutions technologiques en lien avec le métier sont connues",
+            "Les principales sources d’information sont identifiées",
+            "Les publications en anglais sont comprises"
+          ],
+          "competencies": []
+        }
+      ]
+    }
+  ]
+}

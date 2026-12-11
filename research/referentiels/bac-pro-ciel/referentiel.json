@@ -1,0 +1,198 @@
+{
+ "slug": "bac-pro-ciel",
+ "title": "Baccalauréat professionnel Cybersécurité, Informatique et réseaux, Électronique (CIEL)",
+ "level": "Niveau 4 (Bac)",
+ "authority": "Ministère de l'Éducation nationale",
+ "rncp": "RNCP37489",
+ "officialUrls": [
+  "https://www.francecompetences.fr/recherche/rncp/37489/",
+  "Référentiel BCP_CIEL.pdf (site education.gouv.fr / eduscol ; URL d'origine non conservée par l'agent précédent)"
+ ],
+ "savedFiles": [
+  "sources/BCP_CIEL.pdf",
+  "sources/bcp.txt",
+  "sources/fiche-RNCP37489-francecompetences.html"
+ ],
+ "durationHours": null,
+ "notes": "Niveaux taxonomiques 1 à 3 (le niveau 4 n'est pas utilisé en bac pro) ; C02 Organiser et C05 Concevoir relèvent du niveau 5 et ne sont pas mobilisées. Les horaires élèves ne figurent pas dans le référentiel téléchargé (grille horaire fixée par un autre arrêté, non téléchargé). Compétences extraites du référentiel : seuls les points essentiels des critères d'évaluation sont omis.",
+ "structure": [
+  {
+   "group": "Pôles et blocs de compétences professionnelles",
+   "units": [
+    {
+     "name": "Bloc 1 — Réalisation et maintenance de produits électroniques (U2, E2)",
+     "topics": [
+      "Participer à un projet (C03)",
+      "Réaliser des maquettes et prototypes (C07)",
+      "Maintenir un système électronique ou réseau informatique (C11)",
+      "Pôle d'activités E1 Étude et conception ; E2 Tests et essais ; E3 Production et assemblage ; E4 Intégration matérielle et logicielle ; E5 Maintenance et réparation de produits électroniques"
+     ],
+     "description": "",
+     "competencies": [],
+     "code": "U2",
+     "evaluation": "E2 pratique 3 h ou CCF, coef. 5"
+    },
+    {
+     "name": "Bloc 2 — Mise en œuvre de réseaux informatiques (U31, E31)",
+     "topics": [
+      "Valider la conformité d'une installation (C06)",
+      "Installer les éléments d'un système électronique ou informatique (C09)",
+      "Exploiter un réseau informatique (C10)",
+      "Activités R2 Installation et qualification ; R3 Exploitation et maintien en condition opérationnelle ; R5 Maintenance des réseaux informatiques"
+     ],
+     "description": "",
+     "competencies": [],
+     "code": "U31",
+     "evaluation": "E31 pratique 3 h ou CCF, coef. 5"
+    },
+    {
+     "name": "Bloc 3 — Valorisation de la donnée et cybersécurité (U32, E32)",
+     "topics": [
+      "Communiquer en situation professionnelle (C01)",
+      "Analyser une structure matérielle et logicielle (C04)",
+      "Coder (C08)",
+      "Activités D1 à D3 (cahier des charges, développement et validation de solutions logicielles, gestion d'incidents)"
+     ],
+     "description": "",
+     "competencies": [],
+     "code": "U32",
+     "evaluation": "E32 pratique 3 h ou CCF, coef. 3"
+    }
+   ]
+  },
+  {
+   "group": "Compétences et connaissances associées (annexe III.2)",
+   "units": [
+    {
+     "name": "C01 Communiquer en situation professionnelle (français/anglais)",
+     "topics": [
+      "Communication interpersonnelle (N2)",
+      "Théorie de la communication (N2)",
+      "Communication écrite : cahiers des charges, dossiers de présentation (N3)",
+      "Communication orale : écoute active, empathie, reformulation (N3)",
+      "Règles de présentation et de typographie (N3)"
+     ],
+     "description": "",
+     "competencies": [],
+     "code": "C01"
+    },
+    {
+     "name": "C03 Participer à un projet",
+     "topics": [
+      "Outils de suivi (N2)",
+      "Budgétisation des moyens humains et matériels (N2)",
+      "Gestion de commande (N3)",
+      "Méthodologie de projet (N3)"
+     ],
+     "description": "Évaluée en E2.",
+     "competencies": [],
+     "code": "C03"
+    },
+    {
+     "name": "C04 Analyser une structure matérielle et logicielle",
+     "topics": [
+      "Infrastructures matérielles et logicielles centralisées, décentralisées ou réparties (N3)",
+      "Documents d'architecture : synoptique, schéma de câblage (N3)",
+      "Écosystème réglementaire : CNIL, ANSSI/NIS, Cybermalveillance.gouv.fr, référents gendarmerie (N2)",
+      "SysML : exigences, séquence, blocs, blocs internes (N2)",
+      "Structures électroniques analogiques et numériques (N2) ; structures programmables (N2)",
+      "Programmation en langage évolué (N3) ; électronique analogique (N3) ; anglais technique (N2)"
+     ],
+     "description": "",
+     "competencies": [],
+     "code": "C04"
+    },
+    {
+     "name": "C06 Valider la conformité d'une installation",
+     "topics": [
+      "Réseaux informatiques : protocoles, équipements et outils usuels (N3)",
+      "Principes des modèles en couches (N1) ; architecture des réseaux industriels et tertiaires (N2)",
+      "Structures matérielles analogiques et numériques (N2) ; structures programmables (N2)",
+      "Appareils de mesure (N3)"
+     ],
+     "description": "Évaluée en E31.",
+     "competencies": [],
+     "code": "C06"
+    },
+    {
+     "name": "C07 Réaliser des maquettes et prototypes",
+     "topics": [
+      "Technologies de boîtiers de composants : CMS, traversant, connectiques (N3)",
+      "Fabrication d'un PCB : procédés industriels (N2) ; pose et brasure (N2) ; prototypage (N3)",
+      "Normes IPC (N2) ; normes QSE (N2)",
+      "Développement durable appliqué aux produits électroniques et services numériques (N2)"
+     ],
+     "description": "Évaluée en E2.",
+     "competencies": [],
+     "code": "C07"
+    },
+    {
+     "name": "C08 Coder",
+     "topics": [
+      "Langages de développement, de description et IDE associés (N2)",
+      "Outils de modélisation (N2)",
+      "Politiques et référentiels de sécurisation des applications (N2) ; infrastructures matérielles et logicielles (N2)",
+      "Principes fondamentaux de programmation : variables, alternatives, boucles et fonctions (N3)"
+     ],
+     "description": "Évaluée en E32.",
+     "competencies": [],
+     "code": "C08"
+    },
+    {
+     "name": "C09 Installer les éléments d'un système électronique ou informatique",
+     "topics": [
+      "Plans mécanique et architectural 2D/3D (N3) ; schémas électriques, électroniques et réseaux (N3)",
+      "Technologies de raccordement : filaire, optique, fluidique (N3) ; appareils de mesure : multimètre, oscilloscope (N3) ; outillage mécanique et spécifique (N3)",
+      "Habilitation électrique B1V (N3) ; certification AIPR (N3)",
+      "Modèles OSI/IP (N1) ; protocole IPv4 (N3) ; éléments actifs (N3) ; IoT (N2)",
+      "Serveur et ordinateur : Windows, Linux, virtuels (N2) ; architecture réseau et/ou système (N2)"
+     ],
+     "description": "Évaluée en E31.",
+     "competencies": [],
+     "code": "C09"
+    },
+    {
+     "name": "C10 Exploiter un réseau informatique",
+     "topics": [
+      "Lignes de commandes d'équipements (N3)",
+      "Méthodes de connexion à distance sur un équipement (N3)",
+      "Systèmes d'exploitation UNIX et Windows (N2)",
+      "Bonnes pratiques en sécurité informatique (N2)"
+     ],
+     "description": "Évaluée en E31.",
+     "competencies": [],
+     "code": "C10"
+    },
+    {
+     "name": "C11 Maintenir un système électronique ou réseau informatique",
+     "topics": [
+      "Structures électroniques analogiques et numériques (N3) ; structures programmables (N2)",
+      "Caractérisation de signaux non complexes (N2) ; appareils de mesure : multimètre, oscilloscope, générateurs (N3)",
+      "Formation à l'habilitation électrique BR (N2)",
+      "Économie de la maintenance (N2) ; normes QSE (N1) ; types de maintenance (N2) ; normes IPC de réparation (N2)"
+     ],
+     "description": "Évaluée en E2.",
+     "competencies": [],
+     "code": "C11"
+    }
+   ]
+  },
+  {
+   "group": "Enseignements généraux et examen",
+   "units": [
+    {
+     "name": "Enseignements généraux (blocs 4 à 12)",
+     "topics": [
+      "Économie-gestion (U33, E33 écrit 2 h, coef. 1) ; Prévention santé environnement (U34, E34 écrit 2 h, coef. 1)",
+      "Mathématiques (U11) et physique-chimie (U12) : programmes de l'arrêté du 3 avril 2019 (seconde) et du 3 février 2020 (première et terminale), groupement A (maths) et 2 (physique-chimie) ; E1 coef. 3 (1,5+1,5)",
+      "Langue vivante (U4, coef. 2, niveau B1+) ; Français (U51, coef. 2,5), Histoire-géographie-EMC (U52, coef. 2,5) ; Arts appliqués et cultures artistiques (U6, coef. 1) ; EPS (U7, coef. 1)",
+      "Chef-d'œuvre (évaluation au titre du bac pro, points au-dessus/en dessous de 10, coef. 2)",
+      "Périodes de formation en milieu professionnel : 22 semaines sur le cycle (voie scolaire)"
+     ],
+     "description": "Tableau de synthèse et règlement d'examen (annexes I et IV).",
+     "competencies": []
+    }
+   ]
+  }
+ ]
+}

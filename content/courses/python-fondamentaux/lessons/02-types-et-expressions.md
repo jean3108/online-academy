@@ -119,6 +119,12 @@ print(f"Un billet coûte {prix:.2f} €, soit {prix * 3:.2f} € pour 3.")
 Convertir 135 minutes en heures et minutes : `135 // 60` donne 2 heures, `135 % 60` donne 15 minutes. Le programme affiche « 2 h 15 ».
 :::
 
+## Trois erreurs qui reviennent tout le temps
+
+Premier piège : oublier de convertir une saisie. `age = input("Âge ? ")` donne un texte, et `age + 1` provoque une `TypeError`. Deuxième piège : croire que `int()` arrondit. Il se contente de supprimer la partie décimale, donc `int(-2.7)` vaut `-2` et non `-3`. Troisième piège : mélanger `/` et `//` sans y penser. Quand vous voulez un nombre de paquets entiers, de pages ou de minutes, pensez à la division entière ; quand vous voulez une moyenne, à la division décimale.
+
+Une bonne habitude consiste à **afficher le type** d'une valeur dont vous doutez : `print(type(valeur))` coûte une seconde et évite dix minutes de recherche. Retenez aussi qu'on peut écrire de grands nombres lisiblement avec des tirets bas : `1_000_000` vaut un million.
+
 ## Pratiquons
 
 ```exercise

@@ -1,0 +1,69 @@
+                                                                                                         Taux de réussite : 100 %
+LICENCE professionnelle                                                                                  Diplômés 2026
+                                                                                                                                                           SITE de Sophia Antipolis
+                                                                                                                                                             650 route des Colles
+MÉTIERS DE l’INFORMATIQUE : ADMINISTRATION
+                                                                                                         Taux d'INSERTION : 100 %
+                                                                                                                                                             iut.dept-rt@univ-cotedazur.fr
+ET SÉCURITÉ DES SYSTÈMES ET DES RÉSEAUX                                                                                                                      04 89 15 32 30
+                                                                                                         Actifs en emploi au 01.12.25
+Fiche RNCP : 40102                                                                                       (diplômés 2024 source OVE-IP)                       iut.univ-cotedazur.fr
+
+
+
+
+MODALITÉS                                       OBJECTIF DE LA FORMATION                                COMPÉTENCES
+                                                                                                          Savoir administrer les réseaux et l’Internet : concevoir un projet informatique pour une
+D’ADMISSION                                                                                             entreprise en intégrant les problématiques de disponibilité, de qualité de service, de sécuri-
+                                                Les diplômés de la LP MI ASSR ont pour objectif
+                                                de concevoir, mettre en place et administrer des        té et de supervision. Gérer un projet (documentation technique, maquette, communication
+Sélection                                                                                               avec les acteurs).
+Examen du dossier et entretien                  systèmes informatiques sécurisés et pérennes.
+                                                                                                          Savoir connecter les entreprises et les usagers : déployer un système de communication
+sur convocation                                                                                         fixe ou mobile, intégrant des enjeux de sécurité. Collaborer en mode projet en français et
+                                                Au sein du parcours proposé (cloud et cyber-
+                                                sécurité), ils sont amenés à administrer des            anglais.
+Prérequis
+                                                systèmes d’exploitation, déployer des applications         Savoir créer des outils et des applications informatiques pour les systèmes de
+Bac +2 avec des compétences
+                                                en réseau, superviser des équipements, gérer des        transmission : élaborer des spécifications techniques et le cahier des charges d’une
+dans le domaine de spécialité
+                                                utilisateurs, maintenir le parc matériel.               application informatique. Mettre en œuvre, déployer et maintenir une solution info.
+Date de dépôt du dossier                                                                                Sécuriser l’environnement numérique d’une application. Pratiquer une veille technologique.
+de candidature                                  Ils développent des outils d’automatisation de            Savoir administrer et surveiller un système d’information sécurisé : réalisation d’audits de
+Suivre le calendrier sur Ecandidat              tâches d’administration.                                sécurité, évaluation des vulnérabilités et des risques, déploiement d’outils de surveillance,
+                                                                                                        de défense et d’analyse des traces d’attaques.
+Tarifs                                          Ils déploient et administrent des infrastructures
+Voir rubrique scolarité                         virtualisées et sont initiés à la conteneurisation.     ORGANISATION
+                                                                                                        Les enseignements se déroulent sous la forme de cours magistraux, travaux dirigés,
+Préparation du diplôme                          Ils réalisent des audits, évaluent les vulnérabilités   travaux pratiques. De nombreux projets en autonomie sont proposés. Les périodes de cours
+ Formation en alternance                        et les risques, déploient des outils de surveillance,   alternent avec les périodes en entreprise tout au long de l’année.
+ Formation professionnelle                      de défense et d’analyse a posteriori des traces
+                                                d’attaques.                                             PROGRAMME
+ continue
+                                                                                                         Technologie des réseaux :                     Prise en compte des risques :
+ VAE - Validation des Acquis                      Modalités de contrôle des connaissances                                                              menaces et obligations juridiques,
+                                                                                                         infrastructure des réseaux, services et
+ de l’Expérience                                  et des compétences : contrôle continu intégral                                                       risques, audits et normes, sécurité
+                                                                                                         virtualisation, administration systèmes,
+                                                  Durée de la formation : 1 an                           bases de la sécurité                          physique
+                                                                                                         Administration avancée des systèmes           Menaces, contre-mesures et
+                                                  Possibilité de valider un ou des blocs de              et réseaux : administration systèmes          supervision : défense des systèmes
+                                                  compétences : non                                      avancée, applications, services réseaux       des communications et des applications
+      CONTACTEZ                                   Places ouvertes (rentrée 2026) : 14                    Virtualisation systèmes et réseaux :          Enseignements transversaux :
+      LA MISSION
+                                                                                                         virtualisation et sûreté de                   Anglais, communication, connaissance
+      HANDICAP                                    Niveau d’équivalence du diplôme : bac +3                                                             de l’entreprise, gestion de projets, droit,
+                                                                                                         fonctionnement, conteneurisation
+                                                                                                                                                       développement durable.
+
+
+
+
+                                                                                                                                                                                                         R&T
+LES +                                                                                                   ET APRÈS
+  Enseignements assurés par de nombreux professionnels du secteur                                       Insertion professionnelle
+  Préparation aux certifications professionnelles : CCNAv7 R&S niveau 3 Stormshield CSNA, TOEIC.        MÉTIERS : Administrateur système, réseau, base de données, responsable de la sécurité
+                                                                                                        des systèmes d'information, consultant en sécurité informatique, gestionnaire de base de
+                                                                                                        données.
+

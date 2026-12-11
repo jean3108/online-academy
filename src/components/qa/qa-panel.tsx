@@ -93,7 +93,7 @@ export async function QaPanel(p: QaPanelProps) {
           {q.visibility === "private" ? <p className="text-sm text-muted">Question privée : seuls {isAuthor ? "vous" : "son auteur"} et les enseignants du cours peuvent la voir.</p> : null}
           <Markdown>{q.body}</Markdown>
           <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-3">
-            <VoteButton questionId={q.id} count={q.upvoteCount} voted={q.voted} disabled={isAuthor || q.visibility === "private"} />
+            <VoteButton key={q.id} questionId={q.id} count={q.upvoteCount} voted={q.voted} disabled={isAuthor || q.visibility === "private"} />
             <QuestionActions question={{ id: q.id, title: q.title, body: q.body, isPinned: q.isPinned }} isAuthor={isAuthor} canModerate={thread.manager} afterDeleteHref={href(p, { question: undefined })} />
           </div>
         </article>

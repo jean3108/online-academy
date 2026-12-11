@@ -1,0 +1,308 @@
+Objectifs et contexte de la certification :
+Le master est un diplôme national de l'enseignement supérieur conférant à son titulaire le grade universitaire de master. Il confère les mêmes droits à tous ses titulaires, quel que soit l'établissement qui l'a délivré.
+Le master atteste l'acquisition d'un socle de connaissances et de compétences majoritairement adossées à la recherche dans un champ disciplinaire ou pluridisciplinaire. Le master prépare à la poursuite d'études en doctorat comme à l'insertion professionnelle immédiate après son obtention, et est organisé pour favoriser la formation tout au long de la vie.
+Les parcours de formation en master tiennent compte de la diversité et des spécificités des publics accueillis en formation initiale et en formation continue.
+ Activités visées :
+- Conduite de la transformation numérique de l’entreprise
+- Structuration et pilotage du système d’information en vue de son alignement sur la stratégie de l’entreprise
+- Modélisation et optimisation des processus de l’entreprise
+- Conception et développement de logiciels dans des environnements centralisés, distribués ou mobiles
+- Intégration de systèmes d’information
+- Planification et conduite de projets informatiques
+- Définition, installation et administration des infrastructures matérielles et logicielles
+- Support aux processus de définition et de contrôle de la qualité et de la sécurité de l’information et des systèmes
+- Support aux processus d’assistance aux usagers, notamment en cas de pannes ou de dysfonctionnements.
+ Compétences attestées :
+Compétences transversales
+- Identifier les usages numériques et les impacts de leur évolution sur le ou les domaines concernés par la mention
+- Se servir de façon autonome des outils numériques avancés pour un ou plusieurs métiers ou secteurs de recherche du domaine
+- Mobiliser des savoirs hautement spécialisés, dont certains sont à l’avant-garde du savoir dans un domaine de travail ou d’études, comme base d’une pensée originale
+- Développer une conscience critique des savoirs dans un domaine et/ou à l’interface de plusieurs domaines
+- Résoudre des problèmes pour développer de nouveaux savoirs et de nouvelles procédures et intégrer les savoirs de différents domaines
+- Apporter des contributions novatrices dans le cadre d’échanges de haut niveau, et dans des contextes internationaux
+- Conduire une analyse réflexive et distanciée prenant en compte les enjeux, les problématiques et la complexité d’une demande ou d’une situation afin de proposer des solutions adaptées et/ou innovantes en respect des évolutions de la règlementation
+- Identifier, sélectionner et analyser avec esprit critique diverses ressources spécialisées pour documenter un sujet et synthétiser ces données en vue de leur exploitation
+- Communiquer à des fins de formation ou de transfert de connaissances, par oral et par écrit, en français et dans au moins une langue étrangère
+- Gérer des contextes professionnels ou d’études complexes, imprévisibles et qui nécessitent des approches stratégiques nouvelles
+- Prendre des responsabilités pour contribuer aux savoirs et aux pratiques professionnelles et/ou pour réviser la performance stratégique d'une équipe
+- Conduire un projet (conception, pilotage, coordination d’équipe, mise en œuvre et gestion, évaluation, diffusion) pouvant mobiliser des compétences pluridisciplinaires dans un cadre collaboratif
+- Analyser ses actions en situation professionnelle, s’autoévaluer pour améliorer sa pratique dans le cadre d'une démarche qualité
+- Respecter les principes d’éthique, de déontologie et de responsabilité sociale et environnementale
+- Prendre en compte la problématique du handicap et de l'accessibilité dans chacune de ses actions professionnelles
+Compétences spécifiques de la mention
+- Analyser l’environnement (économique, juridique et sociétal), le fonctionnement et la structure d’une organisation
+- Analyser le fonctionnement d’une organisation en utilisant des outils spécialisés (mathématiques, informatiques et de gestion)
+- Auditer et cartographier les processus d’une organisation
+- Analyser la stratégie d’une organisation et sa stratégie informatique pour assurer l’alignement du SI et sa gouvernance
+- Analyser l’impact des défaillances possibles et des changements dans l’organisation et proposer des actions techniques pour maintenir le SI en conditions opérationnelles ou le faire évoluer
+- Organiser et développer le système décisionnel de l’organisation
+- Développer et gérer le système d’élaboration et de diffusion de l’information et de la connaissance
+- Administrer des infrastructures logicielles dédiées (SGBD, annuaire, messagerie, serveur d’application, CMS, CRM, …)
+- Paramétrer des services supports (systèmes de gestion de flux applicatifs, de stockage, de partage de fichiers, plateformes de développement, …) pour assurer le fonctionnement d’une application logicielle
+- Déployer des architectures logicielles distribuées sur des plateformes supports (Cloud, Machines virtuelles, Conteneurs, Middleware, …)
+- Mettre en œuvre l’architecture de l’infrastructure logicielle en se basant sur le paradigme le plus adapté (Services, Web, Cloud)
+- Définir, adapter et mettre en œuvre une méthode de gestion de projet
+- Définir les ressources d’un projet (humaines, financières et -techniques) et gérer leur affectation
+- Définir les exigences (du système et de son environnement), les planifier avec des priorités et des jalons et les tracer
+- Définir une stratégie de tests, réaliser les tests, établir la recette et les mettre en œuvre
+- Choisir et mettre en œuvre les outils (normes, méthodes et technologies) de sécurité et de qualité satisfaisant les exigences du projet
+- Piloter un projet au quotidien : avancement fonctionnel, relation client, animation d’équipes, gestion de sous-traitance, conduite du changement, …
+- Adapter en continu le pilotage du projet en fonction des changements rencontrés (fonctionnalités, ressources, infrastructure…)
+- Maintenir en condition opérationnelle un SI existant et organiser ses évolutions techniques et fonctionnelles
+- Modéliser de manière fonctionnelle une application d’entreprise avec des méthodes et outils standards : exigences, processus métier et recette applicative
+- Modéliser de manière technique une application d’entreprise en utilisant des méthodes et outils standards : architecture, interface personne système, systèmes de gestion de données, composants
+- Identifier, utiliser et évaluer des outils de gestion du logiciel (analyse de performance, tests, pipeline CI/CD, …)
+- Mettre en place et maintenir l’environnement de développement logiciel et documenter le logiciel produit
+- Développer des applications front-end multi-tiers (client-lourd, WEB, mobiles) et leur interface personne-système
+- Développer des applications back-end multi-tiers (bases de données, serveur d’application, API, WEB Services, ...)
+- Développer et intégrer des composants dans un système existant (spécifique, ERP,ESB, ….)
+- Utiliser des méthodes combinatoires, probabilistes ou concurrentielles comme support à la décision ou à l’optimisation d’un processus, produit ou service
+- Appliquer les techniques de statistiques et de fouille de données dans un composant logiciel
+- Appliquer des concepts mathématiques pour paramétrer et intégrer un composant/service d’Intelligence Artificielle dans une application logicielle
+- Mener un projet de veille (concurrentielle ou technologique)
+- Développer un projet d’innovation
+- Utiliser des outils de créativité pour concevoir de nouveaux concepts, idées, produits ou services
+- Développer un projet de recherche
+- Élaborer un projet entrepreneurial
+- Créer une nouvelle activité ou une nouvelle entreprise
+Dans certains établissements, d'autres compétences spécifiques peuvent permettre de décliner, préciser ou compléter celles qui sont proposées dans le cadre de la mention au niveau national. Pour en savoir plus se reporter au site de l'établissement.
+ Modalités d'évaluation :
+Les modalités du contrôle permettent de vérifier l'acquisition de l'ensemble des aptitudes, connaissances, compétences et blocs de compétences constitutifs du diplôme. Ces éléments sont appréciés soit par un contrôle continu et régulier, soit par un examen terminal, soit par ces deux modes de contrôle combinés.
+Chaque ensemble d'enseignements à une valeur définie en crédits européens (ECTS). Pour l’obtention du grade de Master, une référence commune est fixée correspondant à l'acquisition de 120 crédits ECTS au-delà du grade de licence.
+ Blocs de compétences
+ RNCP39490BC01 - Mettre en œuvre les usages avancés et spécialisés des outils numériques
+ Liste de compétences
+ Modalités d'évaluation
+- Identifier les usages numériques et les impacts de leur évolution sur le ou les domaines concernés par la mention
+- Se servir de façon autonome des outils numériques avancés pour un ou plusieurs métiers ou secteurs de recherche du domaine
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc.
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39490BC02 - Mobiliser et produire des savoirs hautement spécialisés
+ Liste de compétences
+ Modalités d'évaluation
+- Mobiliser des savoirs hautement spécialisés, dont certains sont à l’avant-garde du savoir dans un domaine de travail ou d’études, comme base d’une pensée originale
+- Développer une conscience critique des savoirs dans un domaine et/ou à l’interface de plusieurs domaines
+- Résoudre des problèmes pour développer de nouveaux savoirs et de nouvelles procédures et intégrer les savoirs de différents domaines
+- Apporter des contributions novatrices dans le cadre d’échanges de haut niveau, et dans des contextes internationaux
+- Conduire une analyse réflexive et distanciée prenant en compte les enjeux, les problématiques et la complexité d’une demande ou d’une situation afin de proposer des solutions adaptées et/ou innovantes en respect des évolutions de la réglementation
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39490BC03 - Mettre en œuvre une communication spécialisée pour le transfert de connaissances 
+ Liste de compétences
+ Modalités d'évaluation
+- Identifier, sélectionner et analyser avec esprit critique diverses ressources spécialisées pour documenter un sujet et synthétiser ces données en vue de leur exploitation
+- Communiquer à des fins de formation ou de transfert de connaissances, par oral et par écrit, en français et dans au moins une langue étrangère
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39490BC04 - Contribuer à la transformation en contexte professionnel
+ Liste de compétences
+ Modalités d'évaluation
+- Gérer des contextes professionnels ou d’études complexes, imprévisibles et qui nécessitent des approches stratégiques nouvelles
+- Prendre des responsabilités pour contribuer aux savoirs et aux pratiques professionnelles et/ou pour réviser la performance stratégique d'une équipe
+- Conduire un projet (conception, pilotage, coordination d’équipe, mise en œuvre et gestion, évaluation, diffusion) pouvant mobiliser des compétences pluridisciplinaires dans un cadre collaboratif
+- Analyser ses actions en situation professionnelle, s’autoévaluer pour améliorer sa pratique dans le cadre d'une démarche qualité
+- Respecter les principes d’éthique, de déontologie et de responsabilité sociale et environnementale
+- Prendre en compte la problématique du handicap et de l'accessibilité dans chacune de ses actions professionnelles
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39490BC05 - Analyser la situation d’une organisation en vue d’adapter et gérer son système d’information
+ Liste de compétences
+ Modalités d'évaluation
+- Analyser l’environnement (économique, juridique et sociétal), le fonctionnement et la structure d’une organisation
+- Analyser le fonctionnement d’une organisation en utilisant des outils spécialisés (mathématiques, informatiques et de gestion)
+- Auditer et cartographier les processus d’une organisation
+- Analyser la stratégie d’une organisation et sa stratégie informatique pour assurer l’alignement du SI et sa gouvernance
+- Analyser l’impact des défaillances possibles et des changements dans l’organisation et proposer des actions techniques pour maintenir le SI en conditions opérationnelles ou le faire évoluer 
+- Organiser et développer le système décisionnel de l’organisation
+- Développer et gérer le système d’élaboration et de diffusion de l’information et de la connaissance
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39490BC06 - Adapter et gérer les infrastructures matérielles et logicielles dans un environnement contextualisé
+ Liste de compétences
+ Modalités d'évaluation
+- Administrer des infrastructures logicielles dédiées (SGBD, annuaire, messagerie, serveur d’application, CMS, CRM, …)
+- Paramétrer des services supports (systèmes de gestion de flux applicatifs, de stockage, de partage de fichiers, plateformes de développement…) pour assurer le fonctionnement d’une application logicielle
+- Déployer des architectures logicielles distribuées sur des plateformes supports (Cloud, Machines virtuelles, Conteneurs, Middleware, …)
+- Mettre en œuvre l’architecture de l’infrastructure logicielle en se basant sur le paradigme le plus adapté (Services, Web, Cloud)
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39490BC07 - Conduire des projets d’ingénierie numérique
+ Liste de compétences
+ Modalités d'évaluation
+- Définir, adapter et mettre en œuvre une méthode de gestion de projet
+- Définir les ressources d’un projet (humaines, financières et techniques) et gérer leur affectation
+- Définir les exigences (du système et de son environnement), les planifier avec des priorités et des jalons et les tracer
+- Définir une stratégie de tests, réaliser les tests, établir la recette et les mettre en œuvre
+- Choisir et mettre en œuvre les outils (normes, méthodes et technologies) de sécurité et de qualité satisfaisant les exigences du projet
+- Piloter un projet au quotidien : avancement fonctionnel, relation client, animation d’équipes, gestion de sous-traitance, conduite du changement, …
+- Adapter en continu le pilotage du projet en fonction des changements rencontrés (fonctionnalités, ressources, infrastructure…)
+- Maintenir en condition opérationnelle un SI existant et organiser ses évolutions techniques et fonctionnelles
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39490BC08 - Concevoir, développer et tester des applications dans des environnements spécifiques
+ Liste de compétences
+ Modalités d'évaluation
+- Modéliser de manière fonctionnelle une application d’entreprise avec des méthodes et outils standards : exigences, processus métier et recette applicative
+- Modéliser de manière technique une application d’entreprise en utilisant des méthodes et outils standards : architecture, interface personne système, systèmes de gestion de données, composants
+- Identifier, utiliser et évaluer des outils de gestion du logiciel (analyse de performance, tests, pipeline CI/CD, …)
+- Mettre en place et maintenir l’environnement de développement logiciel et documenter le logiciel produit
+- Développer des applications front-end multi-tiers (client-lourd, WEB, mobiles) et leur interface personne-système
+- Développer des applications back-end multi-tiers (bases de données, serveur d’application, API, WEB Services, ...)
+- Développer et intégrer des composants dans un système existant (spécifique, ERP, ESB)
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39490BC09 - Evaluer ou optimiser un processus / produit / service en utilisant des modèles mathématiques 
+ Liste de compétences
+ Modalités d'évaluation
+- Utiliser des méthodes combinatoires, probabilistes ou concurrentielles comme support à la décision ou à l’optimisation d’un processus, produit ou service
+- Appliquer les techniques de statistiques et de fouille de données dans un composant logiciel
+- Appliquer des concepts mathématiques pour paramétrer et intégrer un composant/service d’Intelligence Artificielle dans une application logicielle
+- Modéliser un raisonnement en utilisant divers types de logiques (premier ordre, logique des propositions, logique des descriptions)
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP39490BC10 - Développer des projets d’innovation, de recherche ou entrepreneurial
+ Liste de compétences
+ Modalités d'évaluation
+- Mener un projet de veille (concurrentielle ou technologique)
+- Développer un projet d’innovation
+- Utiliser des outils de créativité pour concevoir de nouveaux concepts, idées, produits ou services
+- Développer un projet de recherche
+- Élaborer un projet entrepreneurial
+- Créer une nouvelle activité ou une nouvelle entreprise
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance :
+Les modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance sont définies par chaque certificateur qui met en œuvre les dispositifs qu’il juge adaptés : rendu de travaux, mise en situation, évaluation de projet, etc. Ces modalités peuvent être modulées en fonction de la voie d’accès à la certification.
+ Secteur d’activité et type d’emploi
+ Secteurs d’activités :
+J62 : Programmation, conseils et autres activités informatiques
+M71 : Activités d’architecture et d’ingénierie
+M72 : Recherche- développement scientifique
+N82 : Activités administratives et autres activités de soutien aux entreprises
+ Type d'emplois accessibles :
+Les métiers accessibles sont définis en conformité avec la version de 2018 de la nomenclature des métiers SI du CIGREF (
+https://www.cigref.fr/publication-mise-a-jour-2018-de-la-nomenclature-des-metiers-si-du-cigref
+)
+- Gestionnaire d'application
+- Scrum Master (chef de projet SCRUM)
+- Chef de projet MOA (maîtrise d'ouvrage)
+- Chef de projet MOE (maîtrise d'oeuvre)
+- Concepteur/développeur
+- Testeur
+- Intégrateur d'applications
+- Responsable des systèmes applicatifs
+- Administrateur de bases de données
+- Architecte des flux de données
+- Analyste de données
+Après 3 à 5 années d’expérience professionnelle, les diplômés pourront accéder à des postes de :
+- Consultant SI
+- Urbaniste des SI
+- Responsable SI "métier"
+- Chargé d'affaires interne
+- Architecte d'entreprise
+- Responsable Green IT
+- Directeur de projets
+- Product owner
+- Coach Agile
+- Chargé de pilotage SI (PMO)
+- Architecte technique
+- Expert Méthode et outils/Qualité
+- Directeur des systèmes d'information (DSI)
+- Responsable d'entité
+- Responsable d'études
+- Chief Digital Officer (CDO)
+ Code(s) ROME :
+M1801 - 
+ Administration de systèmes d''information
+M1802 - 
+ Expertise et support en systèmes d''information
+M1803 - 
+ Direction des systèmes d''information
+M1805 - 
+ Études et développement informatique
+M1806 - 
+ Conseil et maîtrise d''ouvrage en systèmes d''information
+ Références juridiques des règlementations d’activité :
+ Voie d’accès
+ Le cas échant, prérequis à l’entrée en formation :
+ Le cas échant, prérequis à la validation de la certification :
+ Pré-requis disctincts pour les blocs de compétences :
+Non
+Validité des composantes acquises
+ Voie d’accès à la certification
+ Oui
+ Non
+ Composition des jurys
+ Date de dernière modification
+ Après un parcours de formation sous statut d’élève ou d’étudiant
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ En contrat d’apprentissage
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ Après un parcours de formation continue
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ En contrat de professionnalisation
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ Par candidature individuelle
+ X
+ -
+ -
+ Par expérience
+ X
+Articles L6411-1 à L6423-3 du Code du travail
+ -
+Validité des composantes acquises
+ Oui
+ Non
+ Inscrite au cadre de la Nouvelle Calédonie
+ X
+ Inscrite au cadre de la Polynésie française
+ X
+ Liens avec d’autres certifications professionnelles, certifications ou habilitations
+ Aucune correspondance
+ Base légale
+ Référence au(x) texte(s) règlementaire(s) instaurant la certification :
+Référence au(x) texte(s) règlementaire(s) instaurant la certification
+ Date du JO/BO
+ Référence au JO/BO
+ -
+Code de l'éducation et notamment les articles L611-1 à L612-1-1, L612-5 à L612-6-1, D612-33 à D612-36-4, L613-1, D613-1, D613-6 et D613-7
+Arrêté du 22 janvier 2014 fixant les modalités d'accréditation des établissements d'enseignement supérieur
+Arrêté du 22 janvier 2014 fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master modifié
+Arrêté du 25 avril 2002 relatif au diplôme national de master modifié
+Arrêté du 4 février 2014 fixant la nomenclature des mentions du diplôme national de master modifié
+ Référence des arrêtés et décisions publiés au Journal Officiel ou au Bulletin Officiel (enregistrement au RNCP, création diplôme, accréditation…) :
+Référence des arrêtés et décisions publiés au Journal Officiel ou au Bulletin Officiel (enregistrement au RNCP, création diplôme, accréditation…)
+ Date du JO/BO
+ Référence au JO/BO
+ -
+UNIVERSITÉ DE LA NOUVELLE-CALÉDONIE, arrêté du : 03/07/2023
+ -
+NANTES UNIVERSITÉ, arrêté du : 12/07/2022
+ -
+UNIVERSITÉ DES ANTILLES, arrêté du : 01/07/2022
+ -
+UNIVERSITÉ DE BORDEAUX, arrêté du : 19/07/2022
+ -
+UNIVERSITÉ D'ORLÉANS, arrêté du : 07/07/2021
+ -
+UNIVERSITÉ D'AIX-MAR

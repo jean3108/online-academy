@@ -115,6 +115,12 @@ print(tva(100, 0.055))
 print(tva.__doc__)
 ```
 
+## Pourquoi découper en fonctions ?
+
+Une fonction apporte trois bénéfices. D'abord la **réutilisation** : un code écrit une fois s'appelle partout. Ensuite la **lisibilité** : `if est_majeur(age) and a_un_billet(client):` se lit comme une phrase, alors que dix lignes de calculs dispersées obligent à tout déchiffrer. Enfin la **testabilité** : une petite fonction se vérifie isolément avec quelques `assert`, ce qui est impossible pour un bloc de code collé au milieu d'un programme.
+
+Un bon réflexe pour concevoir une fonction : écrivez d'abord son **nom**, ses **paramètres** et sa **docstring**, puis un exemple d'appel avec le résultat attendu, et seulement ensuite le corps. Si vous hésitez sur ce qu'elle doit renvoyer, c'est que la fonction n'est pas encore bien définie.
+
 ## Pratiquons
 
 ```exercise

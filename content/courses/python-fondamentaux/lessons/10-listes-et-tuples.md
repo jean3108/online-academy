@@ -131,6 +131,12 @@ point[0] = 9               # TypeError : un tuple est immuable
 Utilisez une **liste** pour une collection qui évolue (panier, notes). Utilisez un **tuple** pour un groupe fixe de valeurs de nature différente (coordonnées, couple nom/âge, résultat multiple d'une fonction). L'immuabilité protège contre les modifications accidentelles.
 :::
 
+## Listes de listes et erreurs courantes
+
+Une liste peut contenir d'autres listes : c'est ainsi qu'on représente un tableau à deux dimensions. `grille = [[1, 2, 3], [4, 5, 6]]` possède deux lignes ; `grille[1][2]` vaut `6` (ligne d'indice 1, colonne d'indice 2). On la parcourt avec deux boucles imbriquées : une pour les lignes, une pour les valeurs de chaque ligne.
+
+Trois erreurs reviennent sans cesse. Modifier une liste pendant qu'on la parcourt (retirer des éléments avec `remove` dans une boucle `for` saute des éléments) ; confondre `append` (ajoute **un** élément) et `extend` (ajoute **tous** les éléments d'une autre liste) ; et oublier qu'un indice hors limites déclenche une `IndexError`. Pour l'éviter, vérifiez `len(liste)` ou parcourez directement les éléments.
+
 ## Pratiquons
 
 ```exercise

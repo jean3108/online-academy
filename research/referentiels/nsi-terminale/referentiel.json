@@ -1,0 +1,149 @@
+{
+ "title": "NSI - Numérique et sciences informatiques, enseignement de spécialité, classe terminale générale",
+ "level": "Lycée - Terminale générale (niveau 4, voie générale)",
+ "authority": "Ministère de l’Éducation nationale (annexe du programme ; BO spécial n°8 du 25 juillet 2019 d’après les résultats de recherche, non revérifié sur le BO lui-même)",
+ "officialUrls": [
+  "https://eduscol.education.fr/document/30010/download",
+  "https://eduscol.education.gouv.fr/5823/programmes-et-ressources-en-numerique-et-sciences-informatiques-voie-g",
+  "https://eduscol.education.fr/document/52689/download"
+ ],
+ "savedFiles": [
+  "sources/eduscol30010.pdf",
+  "sources/eduscol30010.txt"
+ ],
+ "durationHours": "6 h hebdomadaires (selon eduscol)",
+ "dataQuality": "Complet : texte intégral de l’annexe lu (six rubriques). Un quart au moins de l’horaire est réservé aux projets. Python 3. Les notions de première non approfondies restent mobilisables à l’épreuve.",
+ "slug": "nsi-terminale",
+ "structure": [
+  {
+   "group": "Rubrique 1 - Histoire de l’informatique",
+   "units": [
+    {
+     "name": "Histoire de l’informatique",
+     "description": "Rubrique du programme de terminale NSI.",
+     "topics": [
+      "Événements clés de l’histoire de l’informatique (complète les repères de première)",
+      "Évolution des rôles relatifs des logiciels et des matériels"
+     ],
+     "competencies": [
+      "Situer dans le temps les principaux événements et protagonistes",
+      "Identifier l’évolution des rôles relatifs des logiciels et des matériels"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 2 - Structures de données",
+   "units": [
+    {
+     "name": "Structures de données",
+     "description": "Rubrique du programme de terminale NSI.",
+     "topics": [
+      "Structures de données, interface et implémentation ; structure abstraite (ex. file avec tableau ou deux piles)",
+      "Vocabulaire de la programmation objet : classes, attributs, méthodes, objets (pas d’héritage/polymorphisme)",
+      "Listes, piles, files : structures linéaires, modes FIFO et LIFO ; dictionnaires, index et clé",
+      "Arbres : structures hiérarchiques ; arbres binaires : nœuds, racines, feuilles, sous-arbres gauche/droit ; taille, hauteur, encadrement de la hauteur",
+      "Graphes : structures relationnelles ; sommets, arcs, arêtes, graphes orientés ou non ; matrice d’adjacence, listes de successeurs/prédécesseurs"
+     ],
+     "competencies": [
+      "Spécifier une structure de données par son interface ; distinguer interface et implémentation ; écrire plusieurs implémentations",
+      "Écrire la définition d’une classe ; accéder aux attributs et méthodes",
+      "Distinguer des structures par le jeu des méthodes ; choisir une structure adaptée ; distinguer recherche dans une liste et dans un dictionnaire",
+      "Identifier des situations nécessitant une structure arborescente ; évaluer des mesures d’arbres binaires",
+      "Modéliser des situations sous forme de graphes ; écrire les implémentations ; passer d’une représentation à une autre"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 3 - Bases de données",
+   "units": [
+    {
+     "name": "Bases de données",
+     "description": "Rubrique du programme de terminale NSI.",
+     "topics": [
+      "Modèle relationnel : relation, attribut, domaine, clef primaire, clef étrangère, schéma relationnel ; contraintes d’intégrité (domaine, relation, référence)",
+      "Base de données relationnelle : structure vs contenu ; anomalies (redondance, insertion, suppression, mise à jour)",
+      "SGBD relationnel : persistance, gestion des accès concurrents, efficacité des requêtes, sécurisation des accès",
+      "Langage SQL : SELECT, FROM, WHERE, JOIN ; DISTINCT, ORDER BY, fonctions d’agrégation (sans GROUP BY/HAVING) ; INSERT, UPDATE, DELETE",
+      "Usage critique et responsable des données"
+     ],
+     "competencies": [
+      "Identifier les concepts du modèle relationnel",
+      "Distinguer structure et contenu ; repérer des anomalies dans un schéma",
+      "Identifier les services rendus par un SGBD",
+      "Identifier les composants d’une requête ; construire des requêtes d’interrogation (SELECT, FROM, WHERE, JOIN) et de mise à jour (UPDATE, INSERT, DELETE)"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 4 - Architectures matérielles, systèmes d’exploitation et réseaux",
+   "units": [
+    {
+     "name": "Architectures matérielles, systèmes d’exploitation et réseaux",
+     "description": "Rubrique du programme de terminale NSI.",
+     "topics": [
+      "Composants intégrés d’un système sur puce (SoC) : microprocesseurs, mémoires locales, interfaces, gestion d’énergie, contrôleurs vidéo, accélérateur graphique, réseaux sur puce",
+      "Gestion des processus et des ressources par un système d’exploitation : création de processus, ordonnancement, interblocage (deadlock)",
+      "Protocoles de routage : RIP (nombre de sauts), OSPF (coût des routes) ; lien avec la recherche de chemin dans un graphe",
+      "Sécurisation des communications : chiffrement symétrique (clef partagée) et asymétrique (clef publique/privée) ; échange de clef symétrique via protocole asymétrique pour HTTPS ; accusés de réception type TCP"
+     ],
+     "competencies": [
+      "Identifier les composants sur un schéma de circuit et les avantages de leur intégration",
+      "Décrire la création d’un processus, l’ordonnancement ; mettre en évidence le risque d’interblocage",
+      "Identifier la route empruntée par un paquet selon le protocole de routage",
+      "Décrire chiffrement symétrique et asymétrique ; décrire l’échange d’une clef pour sécuriser HTTPS"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 5 - Langages et programmation",
+   "units": [
+    {
+     "name": "Langages et programmation",
+     "description": "Rubrique du programme de terminale NSI.",
+     "topics": [
+      "Notion de programme en tant que donnée ; calculabilité, décidabilité ; indécidabilité du problème de l’arrêt",
+      "Récursivité : écrire et analyser un programme récursif",
+      "Modularité : API et bibliothèques, documentation, création et documentation de modules simples",
+      "Paradigmes de programmation : impératif, fonctionnel, objet ; choix selon le champ d’application",
+      "Mise au point des programmes, gestion des bugs : typage, effets de bord, débordements de tableaux, conditionnelle non exhaustive, inégalités, flottants, nommage ; spécification, assertions, jeux de tests"
+     ],
+     "competencies": [
+      "Comprendre que tout programme est aussi une donnée ; que la calculabilité ne dépend pas du langage ; montrer sans formalisme que le problème de l’arrêt est indécidable",
+      "Écrire un programme récursif ; analyser son fonctionnement",
+      "Utiliser des API ; créer et documenter des modules",
+      "Distinguer les paradigmes et choisir selon le cas",
+      "Répondre aux causes typiques de bugs"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 6 - Algorithmique",
+   "units": [
+    {
+     "name": "Algorithmique",
+     "description": "Rubrique du programme de terminale NSI.",
+     "topics": [
+      "Algorithmes sur les arbres binaires et arbres binaires de recherche : taille, hauteur, parcours infixe/préfixe/suffixe et en largeur, recherche et insertion de clé (coût logarithmique si équilibré)",
+      "Algorithmes sur les graphes : parcours en profondeur et en largeur, détection de cycle, recherche de chemin",
+      "Méthode « diviser pour régner » : tri fusion (n log2 n), rotation d’image bitmap",
+      "Programmation dynamique : alignement de séquences, rendu de monnaie",
+      "Recherche textuelle : algorithme de Boyer-Moore (prétraitement du motif)",
+      "Notion de coût en temps ou mémoire : passage de n² à n log2 n, de n à log2 n"
+     ],
+     "competencies": [
+      "Calculer la taille et la hauteur d’un arbre ; le parcourir ; rechercher/insérer une clé dans un ABR",
+      "Parcourir un graphe ; repérer un cycle ; chercher un chemin",
+      "Écrire un algorithme « diviser pour régner »",
+      "Utiliser la programmation dynamique",
+      "Étudier l’algorithme de Boyer-Moore"
+     ]
+    }
+   ]
+  }
+ ]
+}

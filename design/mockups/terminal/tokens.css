@@ -1,0 +1,104 @@
+/* Online Academy — DA « Terminal » — tokens (seul fichier autorisé à contenir des couleurs en dur) */
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&family=IBM+Plex+Sans:ital,wght@0,400..600;1,400..600&display=swap");
+
+/* Clair « listing » */
+:root {
+  --bg: #F4F6F3;
+  --bg-subtle: #E9EDE8;
+  --surface: #FFFFFF;
+  --surface-2: #F0F3EF;
+  --border: #D3D9D2;
+  --border-strong: #748078;
+  --text: #10161D;
+  --text-muted: #4D5866;
+  --text-subtle: #5F6A77;
+  --primary: #0A6E4A;
+  --primary-hover: #085A3C;
+  --primary-fg: #FFFFFF;
+  --primary-soft: #DDF0E6;
+  --accent: #8F5200;
+  --accent-fg: #FFFFFF;
+  --accent-soft: #FBEBD0;
+  --success: #0A6E4A;
+  --success-soft: #DDF0E6;
+  --warning: #8A5A00;
+  --warning-soft: #FBEBD0;
+  --danger: #B3261E;
+  --danger-soft: #FBE1DE;
+  --info: #0B5CAD;
+  --info-soft: #DDEAF8;
+  --ring: #0B5CAD;
+
+  --radius-sm: 2px;
+  --radius: 4px;
+  --radius-lg: 6px;
+  --radius-full: 4px;
+  --shadow-sm: none;
+  --shadow: 0 0 0 1px var(--border-strong);
+  --shadow-lg: 0 0 0 1px var(--border-strong), 0 24px 48px -24px rgb(0 0 0 / 0.55);
+
+  --font-display: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* Extensions propres à la DA (code toujours sombre) */
+  --code-bg: #11151D;
+  --code-bar: #171C26;
+  --code-border: #232A36;
+  --code-fg: #D9E0EA;
+  --code-muted: #7D8799;
+  --code-kw: #C792EA;
+  --code-str: #A5D6A7;
+  --code-fn: #6CB6FF;
+  --code-num: #FFB454;
+  --code-ok: #3DDC97;
+  --code-ok-soft: #0F2A20;
+  --code-bad: #FF7B72;
+  --code-bad-soft: #341614;
+  --dot: #C3CBC2;
+  --overlay: rgb(16 22 29 / 0.55);
+  --selection: #BFE5D2;
+  color-scheme: light;
+}
+
+/* Sombre (mode de référence) */
+[data-theme="dark"] {
+  --bg: #0B0E14;
+  --bg-subtle: #080A0F;
+  --surface: #11151D;
+  --surface-2: #171C26;
+  --border: #232A36;
+  --border-strong: #6B7688;
+  --text: #D9E0EA;
+  --text-muted: #8E99AB;
+  --text-subtle: #7D8799;
+  --primary: #3DDC97;
+  --primary-hover: #5BE5AB;
+  --primary-fg: #06110C;
+  --primary-soft: #0F2A20;
+  --accent: #FFB454;
+  --accent-fg: #1A1000;
+  --accent-soft: #2E2210;
+  --success: #3DDC97;
+  --success-soft: #0F2A20;
+  --warning: #FFB454;
+  --warning-soft: #2E2210;
+  --danger: #FF7B72;
+  --danger-soft: #341614;
+  --info: #6CB6FF;
+  --info-soft: #10243A;
+  --ring: #6CB6FF;
+  --code-bg: #080A0F;
+  --dot: #232A36;
+  --overlay: rgb(0 0 0 / 0.6);
+  --selection: #174C37;
+  color-scheme: dark;
+}
+
+/* Marque blanche : trois écoles de démonstration (primaire relevée en sombre, L OKLCH >= 0,60) */
+[data-school="nova"] { --primary: #5B3FD1; --primary-hover: #4A31B3; --primary-fg: #FFFFFF; --primary-soft: #ECE7FF; }
+[data-theme="dark"] [data-school="nova"] { --primary: #A894FF; --primary-hover: #BCAEFF; --primary-fg: #120A33; --primary-soft: #1D1745; }
+[data-school="pasteur"] { --primary: #0B4A8F; --primary-hover: #093B73; --primary-fg: #FFFFFF; --primary-soft: #DDEAF8; }
+[data-theme="dark"] [data-school="pasteur"] { --primary: #6FA8F0; --primary-hover: #8DBBF5; --primary-fg: #06121F; --primary-soft: #10243A; }
+[data-school="cobalt"] { --primary: #A3430C; --primary-hover: #853509; --primary-fg: #FFFFFF; --primary-soft: #FBE6D8; }
+[data-theme="dark"] [data-school="cobalt"] { --primary: #FF9A62; --primary-hover: #FFB085; --primary-fg: #1F0B00; --primary-soft: #35190B; }

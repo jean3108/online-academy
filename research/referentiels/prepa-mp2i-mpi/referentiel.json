@@ -1,0 +1,616 @@
+{
+ "slug": "prepa-mp2i-mpi",
+ "title": "Classes préparatoires MP2I / MPI : programme d'informatique (1re et 2e années)",
+ "level": "Bac+1 à Bac+2 (CPGE scientifique)",
+ "authority": "Ministère de l'Enseignement supérieur et de la Recherche : BO spécial n°1 du 11 février 2021, Annexe 1 (Programmes d'informatique), voies MP2I et MPI",
+ "officialUrls": [
+  "https://cache.media.education.gouv.fr/file/SPE1-MEN-MESRI-4-2-2021/64/6/spe777_annexe_1373646.pdf",
+  "https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Special1/ESRS2035777A.htm"
+ ],
+ "savedFiles": [
+  "sources/spe777.pdf"
+ ],
+ "structure": [
+  {
+   "group": "Méthodes de programmation et récursivité (S1 à S3-4)",
+   "units": [
+    {
+     "code": "1.1",
+     "name": "Algorithmes et programmes (S1)",
+     "description": "Programme comme mise en œuvre d'un algorithme ; validation et efficacité pratiquées durant les deux années.",
+     "topics": [
+      "Notion de programme comme mise en œuvre d'un algorithme",
+      "Paradigmes impératif structuré, déclaratif fonctionnel, logique (observés sur des exemples, pas de théorie générale ; GOTO hors programme ; le logique n'est mentionné qu'avec les bases de données)",
+      "Caractère compilé ou interprété d'un langage : fichier source -> fichier objet -> exécutable ; fichiers d'interface et d'implémentation",
+      "Représentation des flottants et problèmes de précision des calculs ; comparaisons de flottants tenant compte de la précision",
+      "Terminaison, correction partielle, correction totale ; variant, invariant",
+      "Analyse de complexité : pire cas, cas moyen, coût amorti (quelques exemples simples)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "1.2",
+     "name": "Discipline de programmation (S1, S2, S3-4)",
+     "description": "Discipline à observer dès le début et durant les deux ans.",
+     "topics": [
+      "Spécification des entrées/sorties ; signatures de fonctions toujours précisées",
+      "Annotation par précondition, postcondition, propriété invariante (commentaires)",
+      "Programmation défensive, assertions, sortie du programme ou exception en cas d'assertion fausse ; garanties selon le langage (typage faible en C, fort en OCaml) ; exceptions pas seulement pour les erreurs",
+      "Explicitation et justification des choix de conception, commentaires non paraphrasants"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "1.3",
+     "name": "Validation, test (S1)",
+     "description": "Validation par jeux de tests, phase essentielle du cycle de développement.",
+     "topics": [
+      "Jeu de tests écrit à la main (entrées et sorties attendues), partitionnement des domaines d'entrée, test des limites",
+      "Graphe de flot de contrôle ; chemins faisables ; couverture des sommets (instructions), des arcs (branches), des chemins",
+      "Test exhaustif de la condition d'une boucle ou conditionnelle (conjonctions/disjonctions : toutes les façons de la satisfaire)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "2",
+     "name": "Récursivité et induction (S1, S2)",
+     "description": "Auto-référence, principe d'induction transverse au programme.",
+     "topics": [
+      "Récursivité d'une fonction, récursivité croisée, arbre des activations en cas d'appels multiples (S1)",
+      "Récurrences usuelles T(n)=T(n-1)+an, T(n)=aT(n/2)+b, T(n)=2T(n/2)+f(n) (encadrements ad hoc, pas de théorème-maître)",
+      "Gestion machine : occupation mémoire, pile d'exécution, sauvegarde/restauration de contexte ; éviter factorielle/Fibonacci comme seuls exemples ; dérécursification hors programme",
+      "Ensemble ordonné, prédécesseur/successeur (immédiat), élément minimal, ordre produit, ordre lexicographique, ordre bien fondé (S2)",
+      "Ensemble inductif (plus petit ensemble engendré par assertions et règles d'inférence), ordre induit, preuve par induction structurelle (S2)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Structures de données (S1, S2, S3-4)",
+   "units": [
+    {
+     "code": "3.1",
+     "name": "Types et abstraction (S1)",
+     "description": "Structures de données taillées pour le problème ; distinction abstrait / concret.",
+     "topics": [
+      "Types prédéfinis (booléen, entier, flottant), pointeur, type paramétré (tableau), type composé, tableaux statiques",
+      "Allocation (malloc) et désallocation (free) dynamique",
+      "Structure de données abstraite = type muni d'opérations : constructeur, accesseur, transformateur ; modularité ; plusieurs implémentations interchangeables (POO hors programme)",
+      "Structure mutable vs immuable (illustré en OCaml)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "3.2",
+     "name": "Structures de données séquentielles (S1, S2)",
+     "description": "Listes, piles, files, tableaux associatifs.",
+     "topics": [
+      "Liste : implémentation par tableau (taille maximale, redimensionnement évoqué) ou maillons chaînés ; coût des opérations (S1)",
+      "Pile et file : par tableau ou maillons chaînés (S1)",
+      "Tableau associatif par table de hachage (fonction de hachage et gestion des collisions non exigibles) (S2)",
+      "Sérialisation d'une structure hiérarchique et d'une structure relationnelle (S2)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "3.3",
+     "name": "Structures de données hiérarchiques (S2, S3-4)",
+     "description": "Arbres et structures dérivées.",
+     "topics": [
+      "Définition inductive de l'arbre binaire ; vocabulaire : nœud, nœud interne, racine, feuille, fils, père, hauteur (arbre vide = -1), profondeur, étiquette, sous-arbre ; arbre complet dans un tableau",
+      "Arbre d'arité quelconque, conversion en arbre binaire (expressions arithmétiques, tries, arbres de décision, dendrogrammes)",
+      "Parcours d'arbre : préfixe, infixe, postfixe",
+      "Arbre binaire de recherche (ordre total sur les clés) comme tableau associatif ; arbre bicolore",
+      "Propriété de tas, file de priorité par tas binaire, tri par tas",
+      "Structure unir & trouver (implémentations naïves puis par arbres ; complexité admise) (S3-4)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "3.4",
+     "name": "Structures de données relationnelles : graphes (S2)",
+     "description": "Modèle des graphes et représentations.",
+     "topics": [
+      "Graphe orienté / non orienté G=(S,A), sommet, arc, arête, boucle, degrés d+(s) et d-(s), chemin, cycle",
+      "Connexité, forte connexité, graphe orienté acyclique (DAG), arbre = graphe connexe acyclique, forêt, graphe biparti",
+      "Représentation par matrice d'adjacence ou listes d'adjacence (en C : tableaux statiques)",
+      "Pondération, étiquettes d'arcs/arêtes (graphe de distance, automate fini, diagramme de décision binaire)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Algorithmique (S2, S3-4)",
+   "units": [
+    {
+     "code": "4.1",
+     "name": "Algorithmes probabilistes et d'approximation (S3-4)",
+     "description": "Définitions et exemples choisis.",
+     "topics": [
+      "Algorithme déterministe, probabiliste (Las Vegas, Monte Carlo) ; exemples : k-ième minimum d'un tableau non trié, huit reines, nombre premier cryptographique",
+      "Problème de décision / d'optimisation, instance, fonction de coût, algorithme d'approximation (exemple MAX2SAT)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "4.2",
+     "name": "Exploration exhaustive (S2, S3-4)",
+     "description": "",
+     "topics": [
+      "Recherche par force brute ; retour sur trace (backtracking) (S2)",
+      "Séparation et évaluation (branch and bound), relaxation continue évoquée (S3-4)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "4.3",
+     "name": "Décomposition d'un problème en sous-problèmes (S2, S3-4)",
+     "description": "",
+     "topics": [
+      "Algorithme glouton exact : codage de Huffman, sélection d'activité, ordonnancement de tâches unitaires avec pénalités (S2)",
+      "Glouton d'approximation : couverture de sommets, sac à dos (S3-4)",
+      "Diviser pour régner, rencontre au milieu, dichotomie : tri fusion, comptage d'inversions, deux points les plus proches, recherche dichotomique, somme de sous-ensemble",
+      "Programmation dynamique : sous-structure optimale, chevauchement de sous-problèmes, bas en haut ou mémoïsation, reconstruction de solution ; exemples : somme de sous-ensemble, ordonnancement pondéré, plus longue sous-suite commune, distance d'édition (Levenshtein)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "4.4",
+     "name": "Algorithmique des textes (S2)",
+     "description": "",
+     "topics": [
+      "Recherche dans un texte : Boyer-Moore (version simplifiée), Rabin-Karp",
+      "Compression : algorithme de Huffman, Lempel-Ziv-Welch, décompression associée"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "4.5",
+     "name": "Algorithmique des graphes (S2, S3-4)",
+     "description": "",
+     "topics": [
+      "Parcours en largeur, en profondeur, arborescence d'un parcours ; cycle, bicolorabilité, plus courts chemins en distance unitaire (S2)",
+      "Accessibilité, tri topologique par parcours en profondeur, composantes connexes (S2)",
+      "Composantes fortement connexes : algorithme de Kosaraju, lien avec 2-SAT (S3-4)",
+      "Plus courts chemins : Dijkstra avec file de priorité (listes d'adjacence), Floyd-Warshall (matrice d'adjacence) (S2)",
+      "Arbre couvrant de poids minimum : Kruskal (S3-4)",
+      "Couplage de cardinal maximum dans un graphe biparti par chemins augmentants (Hopcroft-Karp hors programme) (S3-4)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "4.6",
+     "name": "Algorithmique pour l'IA et l'étude des jeux (S3-4)",
+     "description": "",
+     "topics": [
+      "Apprentissage supervisé : k plus proches voisins (distance euclidienne), arbres k-dimensionnels, ID3 (arbres binaires), matrice de confusion, sur-apprentissage",
+      "Apprentissage non supervisé : classification hiérarchique ascendante, k-moyennes (minima locaux)",
+      "Jeux d'accessibilité à deux joueurs sur graphe : stratégie, stratégie gagnante, position gagnante, attracteurs, stratégies sans mémoire",
+      "Heuristique, min-max avec heuristique, élagage alpha-beta",
+      "Graphe d'états, recherche informée A* (admissibilité, monotonie de l'heuristique)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Gestion des ressources de la machine (S1, S3-4)",
+   "units": [
+    {
+     "code": "5.1",
+     "name": "Gestion de la mémoire d'un programme (S1)",
+     "description": "",
+     "topics": [
+      "Pile et tas d'un programme compilé, bloc d'activation",
+      "Portée syntaxique, durée de vie, variables globales/locales/paramètres",
+      "Allocation dynamique en C : malloc/free, pointeur nul, void*, transtypage, relation avec les tableaux, segmentation violation"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "5.2",
+     "name": "Gestion des fichiers et entrées-sorties (S1)",
+     "description": "",
+     "topics": [
+      "Interface de fichiers : taille, accès séquentiel",
+      "Implémentation : blocs, inodes, liens physiques et symboliques, espace de nommage hiérarchique",
+      "Accès, droits, attributs ; montage d'un support amovible",
+      "Fichiers spéciaux : stdin, stdout, stderr, redirections, tubes (pipes) ; Linux comme système support"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "5.3",
+     "name": "Concurrence et synchronisation (S3-4)",
+     "description": "Threads internes à un processus.",
+     "topics": [
+      "Fils d'exécution (pthread en C / Thread en OCaml), création et attente de terminaison, non-déterminisme",
+      "Atomicité, mutex, sémaphores ; algorithme de Peterson (2 fils) ; boulangerie de Lamport",
+      "Rendez-vous, producteur-consommateur, interblocage, équité, dîner des philosophes"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Logique (S2, S3-4)",
+   "units": [
+    {
+     "code": "6.1",
+     "name": "Syntaxe des formules logiques (S2)",
+     "description": "",
+     "topics": [
+      "Variables propositionnelles, connecteurs ¬ ∨ ∧ → ↔, arité",
+      "Formules par induction, représentation en arbre, sous-formule, taille et hauteur",
+      "Quantificateurs ∀ ∃, variables libres/liées, portée, substitution (unification hors programme) ; implémentation des formules propositionnelles sous forme d'arbres"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "6.2",
+     "name": "Sémantique du calcul propositionnel (S2)",
+     "description": "",
+     "topics": [
+      "Valuations, valeur de vérité",
+      "Satisfiabilité, modèle, tautologie, antilogie, ⊤ et ⊥",
+      "Équivalence (De Morgan, tiers exclu, décomposition de l'implication), conséquence logique Γ ⊧ φ",
+      "Formes normales conjonctive et disjonctive, mise sous forme normale (listes de listes de littéraux)",
+      "Problèmes SAT, n-SAT, algorithme de Quine"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "6.3",
+     "name": "Déduction naturelle (S3-4)",
+     "description": "",
+     "topics": [
+      "Règle d'inférence, dérivation, séquent H1..Hn ⊢ C (modus ponens, syllogisme Barbara)",
+      "Arbre de preuve (définition inductive)",
+      "Règles d'introduction/élimination pour ∧ ∨ ¬ →, correction ; règles pour quantificateurs"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Bases de données (S2)",
+   "units": [
+    {
+     "code": "7",
+     "name": "Bases de données et SQL",
+     "description": "Description applicative, interrogation de plusieurs relations ; ni algèbre ni calcul relationnels.",
+     "topics": [
+      "Tables/relations, attributs, domaine, schéma, enregistrements",
+      "Clé primaire (éventuellement multi-attributs) ; index hors programme",
+      "Modèle entité-association 1-1, 1-*, *-* ; clé étrangère ; diagrammes sagittaux informels",
+      "SELECT ... WHERE, projection, AS ; opérateurs + - * / = <> < <= > >= AND OR NOT IS NULL IS NOT NULL",
+      "DISTINCT, LIMIT, OFFSET, ORDER BY",
+      "UNION, INTERSECT, EXCEPT, produit cartésien",
+      "Jointures internes JOIN ... ON, jointure externe à gauche LEFT JOIN, autojointure",
+      "Agrégats MIN MAX SUM AVG COUNT, GROUP BY, HAVING (vs WHERE), requêtes imbriquées (SQL99)",
+      "Hors programme : création/suppression/modification de tables, DDL/TCL/ACL, modèle logique vs physique, NoSQL, optimisation par algèbre relationnelle"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Langages formels, calculabilité et complexité (S3-4)",
+   "units": [
+    {
+     "code": "8.1",
+     "name": "Langages réguliers",
+     "description": "",
+     "topics": [
+      "Alphabet, mot, préfixe, suffixe, facteur, sous-mot, mot vide ε",
+      "Langage, union, concaténation, étoile de Kleene, définition inductive des langages réguliers",
+      "Expressions régulières (∅, ε, |, étoile), expressions étendues (lien POSIX non exigible)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "8.2",
+     "name": "Automates finis",
+     "description": "",
+     "topics": [
+      "Automate fini déterministe, état accessible/co-accessible, émondé, langage reconnu",
+      "ε-transitions, automate non déterministe, déterminisation, construction de Thompson sur exemples",
+      "Automate de Glushkov par Berry-Sethi (langage local, expression linéaire)",
+      "Élimination des états, théorème de Kleene",
+      "Stabilité par union, intersection, complémentaire",
+      "Lemme de l'étoile"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "8.3",
+     "name": "Grammaires non contextuelles",
+     "description": "",
+     "topics": [
+      "Symbole initial, non-terminal, terminal, règle de production, dérivation (⇒, ⇒*), langage engendré, non-contextualité des langages réguliers",
+      "Arbre d'analyse, dérivations gauche/droite, ambiguïté, équivalence faible, « sinon pendant »",
+      "Analyse syntaxique par descente récursive (exemple S→TS|c, T→aSb) ; automates à pile, hiérarchie de Chomsky, LL/LR hors programme"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "9",
+     "name": "Décidabilité et classes de complexité",
+     "description": "",
+     "topics": [
+      "Problème de décision, taille d'instance, opération élémentaire, complexité en temps, classe P",
+      "Réduction polynomiale",
+      "Certificat, classe NP, P ⊆ NP",
+      "NP-complétude, théorème de Cook-Levin (admis : SAT NP-complet), réductions depuis SAT",
+      "Optimisation -> décision par seuil",
+      "Machine universelle, problème de l'arrêt (machine de Turing hors programme)"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Annexes : langages C et OCaml",
+   "units": [
+    {
+     "code": "A.1",
+     "name": "Langage C : à connaître (C99+)",
+     "description": "Exigible sans rappel à la fin de la 1re année.",
+     "topics": [
+      "Typage statique, passage par valeur, portées par accolades, fonctions à nombre de paramètres fixé, pile/tas, allocation statique/dynamique, durée de vie",
+      "Types int8_t/int32_t/int64_t, uint8_t/uint32_t/uint64_t, int, unsigned int, dépassement de capacité, % sur positifs, char et '\\0', double, bool (! && || paresseux), comparaisons, constantes const",
+      "Tableaux statiques et multidimensionnels, struct + typedef, accès v.champ et v->champ, chaînes terminées par nul (strlen, strcpy, strcat)",
+      "if/else, while, for, break ; passage de tableaux et pointeurs, valeurs de retour multiples",
+      "Pointeurs : &, *, NULL, pointeurs pour structures récursives, malloc/sizeof/free, void*, tableaux de taille dynamique et linéarisation ; pas d'arithmétique de pointeurs",
+      "assert, flux standard, printf/scanf élémentaires, fichiers d'en-tête et #include \"f.h\", commentaires"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "A.2",
+     "name": "Langage C : utilisable après rappel",
+     "description": "",
+     "topics": [
+      "#define/#ifndef/#endif (gardes d'en-tête), argc/argv, atoi, initialisateurs de tableaux et de structures, compilation séparée",
+      "fopen (r/w), fclose, fscanf, fprintf",
+      "pthread_create, pthread_join ; pthread_mutex_* ; sémaphores sem_init/sem_destroy/sem_wait/sem_post"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "B.1",
+     "name": "Langage OCaml : à connaître (4+)",
+     "description": "Exigible sans rappel.",
+     "topics": [
+      "Typage statique avec inférence, polymorphisme naïf, passage par valeur, portée lexicale, curryfication, ordre supérieur, mémoire automatique",
+      "let, let rec, let rec ... and ..., fun, let ... in, if then else",
+      "int (+ - * / mod, Division_by_zero), float (+. -. *. /.), bool, comparaisons, char, string (String.length, s.[i], ^, immuabilité)",
+      "n-uplets ; listes ('a list, [], ::, [x;y;z], @, List.length) ; tableaux (Array.length/make/copy, t.(i), t.(i) <- v) ; 'a option ; types sommes et récursifs ; filtrage match avec ordre et _",
+      "Références (ref, !, :=), séquence ;, boucles while et for, unit",
+      "begin...end, print_int/float/string, read_int/float/line, exceptions (raise, try with, failwith), usage de modules M.f"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    },
+    {
+     "code": "B.2",
+     "name": "Langage OCaml : utilisable après rappel",
+     "description": "",
+     "topics": [
+      "mod signes quelconques, **, enregistrements (mutables ou non)",
+      "List : mem, exists, for_all, filter, map, iter ; Array : make_matrix, init, mem, exists, for_all, map, iter",
+      "Queue et Stack (create, is_empty, push, pop, Empty) ; Hashtbl (create, add, remove, mem, find, find_opt, iter)",
+      "for ... downto, function, motifs groupés, types mutuellement récursifs, Sys.argv, compilation ocamlc/ocamlopt",
+      "open_in/out, close_in/out, input_line, output_string ; Thread.create/join ; Mutex.create/lock/unlock"
+     ],
+     "competencies": [
+      "analyser et modéliser un problème",
+      "imaginer et concevoir une solution",
+      "décrire et spécifier",
+      "mettre en œuvre une solution",
+      "justifier et critiquer une solution",
+      "communiquer à l'écrit ou à l'oral"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": "Un seul programme d'informatique couvre MP2I (S1, S2) et MPI (2e année, S3-4) ; les repères S1/S2/S3-4 figurent dans les intitulés. Langages : C, OCaml, SQL. Le PDF contient aussi le programme de physique-chimie MP2I (hors périmètre). L'ancienne option informatique MPSI/MP (programme 2013) a été remplacée par MP2I/MPI à la rentrée 2021 : non téléchargée."
+}

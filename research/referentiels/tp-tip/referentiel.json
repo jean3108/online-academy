@@ -1,0 +1,76 @@
+{
+  "slug": "tp-tip",
+  "title": "Titre professionnel Technicien informatique de proximité (TIP) - successeur du TAI",
+  "level": "Niveau 4 (bac)",
+  "authority": "Ministère chargé de l'emploi (titre professionnel)",
+  "rncp": "RNCP40799 (active, échéance 01-09-2030)",
+  "officialUrls": [
+    "https://www.francecompetences.fr/recherche/rncp/40799/"
+  ],
+  "savedFiles": [
+    "research/referentiels/tp-tip/sources/fiche-RNCP40799-francecompetences.html"
+  ],
+  "note": "Version en vigueur (arrêté du 2 juin 2025, parcours dès 01-09-2025). Seule la fiche RNCP a pu être exploitée ; le REAC TIP n'a pas été téléchargeable (URL certifpro non retrouvée). Pour le détail des savoir-faire, se reporter au REAC TAI 2023 (tp-tai), structure en 3 blocs identique.",
+  "ficheRncp": {
+    "etat": "Active",
+    "echeance": "01-09-2030",
+    "debutParcours": "01-09-2025",
+    "objectifs": "Le technicien informatique de proximité accompagne l'utilisateur dans l'usage quotidien de ses équipements numériques, en assurant un support technique et la maintenance des équipements réseaux de l'entreprise. Il gère les demandes d'assistance et les incidents techniques, déploie les équipements, et veille à leur disponibilité et à leur sécurité. Il intervient sur les infrastructures réseaux et les solutions hébergées dans le cloud.",
+    "activitesVisees": "Le technicien informatique de proximité est le point d'accès aux équipes informatiques pour des utilisateurs et il communique avec eux à distance ou en direct. Il est à l'écoute de l'utilisateur, l'interroge et reformule si nécessaire les observations afin de recueillir les informations nécessaires à la qualification du problème et assure la résolution quand c'est possible. Il adapte son vocabulaire, ses explications et son élocution à l'utilisateur et prend en compte d'éventuelles situations de handicap. Dans le cadre de son activité quotidienne, le technicien informatique de proximité enregistre et suit les demandes d'assistance jusqu'à leur résolution, que ce soit sur site ou à distance. Il accompagne l'utilisateur dans la prise en main de leurs outils numériques, diagnostique les incidents techniques et fournit des solutions adaptées. Lors de chaque interaction, il adapte son vocabulaire et ses explications aux connaissances et aux besoins de l'utilisateur, en prenant en compte d'éventuelles situations de handicap. Le technicien informatique de proximité prépare, configure, et met en service les équipements numériques, tout en suivant les procédures de sécurité pour garantir la protection des données. Il installe et sécurise les équipements réseaux, gère les comptes utilisateurs dans l'annuaire Active Directory, et veille à un accès sécurisé aux ressources de l'entreprise. Le technicien informatique de proximité applique les protocoles de sécurité et les politiques de confidentialité en conformité avec les procédures internes de l'entreprise. Il effectue également une veille professionnelle régulière, recherchant des informations sur des sites spécialisés et consultant des ressources techniques, y compris en anglais, afin de maintenir ses compétences à jour et d'anticiper les évolutions techniques. Il peut travailler au sein d'une entreprise, d'une administration ou d'une collectivité territoriale pour assurer le support interne, ou intervenir sur site chez des clients dans le cadre d'un service externalisé. Il peut également opérer dans un centre de services, notamment au sein d'une entreprise de services du numérique (ESN), pour gérer les demandes et les interventions, parfois à distance à l'aide d'outils spécifiques. Il travaille aussi en atelier pour la préparation, la maintenance des équipements numériques, selon les besoins. Le technicien informatique de proximité est tenu au respect des délais et des durées d'intervention. Il peut effectuer des astreintes. Il travaille en équipe, sous la responsabilité du responsable technique ou du superviseur du centre de services. Ses principaux interlocuteurs sont les utilisateurs finaux, les responsables informatiques, les administrateurs réseaux ou sécurité.",
+    "competencesAttestees": "1. Assurer le support utilisateur\nGérer une demande ou un incident et assurer le suivi du parc\nAssister et accompagner l'utilisateur\nDiagnostiquer un incident technique ou applicatif\n2. Mettre en service des équipements numériques\nPréparer et déployer des équipements numériques\nMaintenir et assurer la disponibilité des équipements numériques\nContribuer à la sécurité d'un équipement numérique et de ses données\n3. Intervenir sur les éléments de l'infrastructure\nDéployer et sécuriser les équipements réseaux\nIntervenir sur un annuaire Active Directory",
+    "secteursEmplois": "Secteurs d’activités :\nTous les secteurs d'activités sont concernés :\nEntreprise de services du numérique (ESN)\nDirection des systèmes d'information (DSI)\nPetites et Moyennes Entreprise (PME) / Petites et Moyennes Industries / Très Petites Entreprises (TPE)\nCollectivité territoriale ou service public\nType d'emplois accessibles :\nTechnicien d'assistance en informatique\nTechnicien de maintenance en informatique\nTechnicien de déploiement\nTechnicien d'assistance en clientèle\nTechnicien Helpdesk\nTechnicien assistance utilisateur\nTechnicien support en informatique\nCode(s) ROME :\nI1401 -\nMaintenance informatique et bureautique\nRéférences juridiques des règlementations d’activité :"
+  },
+  "structure": [
+    {
+      "group": "Blocs de compétences (fiche RNCP)",
+      "units": [
+        {
+          "code": "RNCP40799BC01",
+          "name": "Assurer le support utilisateur",
+          "description": "",
+          "topics": [
+            "Gérer une demande ou un incident et assurer le suivi du parc",
+            "Assister et accompagner l'utilisateur",
+            "Diagnostiquer un incident technique ou applicatif"
+          ],
+          "competencies": [
+            "Gérer une demande ou un incident et assurer le suivi du parc",
+            "Assister et accompagner l'utilisateur",
+            "Diagnostiquer un incident technique ou applicatif"
+          ],
+          "evaluation": "Mise en situation professionnelle : 00 h 45 min En présence du jury, pendant 45 minutes, le candidat répond successivement à une demande d’assistance et à un incident. Lors de l’assistance et de la résolution d’incident, un membre du jury joue le rôle d’un utilisateur tandis que l’autre observe le candidat.  Entretien technique : 00 h 30 min L’entretien technique a lieu à l’issue de la mise en situation professionnelle. Durée totale de l’épreuve pour le candidat : 01 h 15 min"
+        },
+        {
+          "code": "RNCP40799BC02",
+          "name": "Mettre en service des équipements numériques",
+          "description": "",
+          "topics": [
+            "Préparer et déployer des équipements numériques",
+            "Maintenir et assurer la disponibilité des équipements numériques",
+            "Contribuer à la sécurité d'un équipement numérique et de ses données"
+          ],
+          "competencies": [
+            "Préparer et déployer des équipements numériques",
+            "Maintenir et assurer la disponibilité des équipements numériques",
+            "Contribuer à la sécurité d'un équipement numérique et de ses données"
+          ],
+          "evaluation": "Mise en situation professionnelle : 01 h 30 min La mise en situation professionnelle se déroule en deux étapes. Etape 1. Elle se déroule sous surveillance, sans la présence du jury et dure 1 heure. Le candidat effectue des manipulations sur une machine virtuelle ou physique client. Etape 2. Elle se déroule en présence du jury et dure 30 minutes. Le candidat présente le travail réalisé lors de l’étape 1 et répond à une demande que lui soumet le jury.  Entretien technique : 00 h 30 min Le jury conduit un entretien technique basé sur les interventions réalisées par le candidat. Durée totale de l’épreuve pour le candidat : 02 h 00 min"
+        },
+        {
+          "code": "RNCP40799BC03",
+          "name": "Intervenir sur les éléments de l'infrastructure",
+          "description": "",
+          "topics": [
+            "Déployer et sécuriser les équipements réseaux",
+            "Intervenir sur un annuaire Active Directory"
+          ],
+          "competencies": [
+            "Déployer et sécuriser les équipements réseaux",
+            "Intervenir sur un annuaire Active Directory"
+          ],
+          "evaluation": "Mise en situation professionnelle : 01 h 30 min La mise en situation professionnelle se déroule en deux étapes. Etape 1 : Elle se déroule sous surveillance, sans la présence du jury et dure 1 heure. Le candidat effectue des manipulations sur un équipement numérique réseau et sur une machine virtuelle. Etape 2 : Elle se déroule en présence du jury et dure 30 minutes. Le candidat présente le travail réalisé lors de l’étape 1 et répond à une demande que lui soumet le jury.  Entretien technique : 00 h 30 min Le jury conduit un entretien technique basé sur les interventions réalisées par le candidat. Durée totale de l’épreuve pour le candidat : 02 h 00 min Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance : Le titre professionnel est composé de trois blocs de compétences dénommés certificats de compétences professionnelles (CCP) qui correspondent aux activités précédemment énumérées. Le titre professionnel peut être complété par un ou plusieurs blocs de compétences sanctionnés par des certificats complémentaires de spécialisation (CCS). Le titre professionnel est accessible par capitalisation de certificats de compétences professionnelles (CCP) ou suite à un parcours de formation et conformément aux dispositions prévues dans l’arrêté du 22 décembre 2015 modifié, relatif aux conditions de délivrance du titre professionnel du ministère chargé de l'emploi."
+        }
+      ]
+    }
+  ]
+}

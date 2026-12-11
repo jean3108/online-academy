@@ -1,0 +1,1393 @@
+Référentiel d’activités, de compétences et d’évaluation
+
+           Certification professionnelle de niveau 6
+
+
+
+                      Data Analyst
+
+
+
+
+                                                          1
+Article L6113-1 En savoir plus sur cet article... Créé par LOI n°2018-771 du 5 septembre 2018 - art. 31 (V)
+« Les certifications professionnelles enregistrées au répertoire national des certifications professionnelles permettent une validation des compétences et des
+connaissances acquises nécessaires à l'exercice d'activités professionnelles. Elles sont définies notamment par un référentiel d'activités qui décrit les situations de
+travail et les activités exercées, les métiers ou emplois visés, un référentiel de compétences qui identifie les compétences et les connaissances, y compris
+transversales, qui en découlent et un référentiel d'évaluation qui définit les critères et les modalités d'évaluation des acquis. »
+
+La certification professionnelle « Data Analyst » est constituée de quatre (4) blocs de compétences. Chaque bloc de compétence peut être validé de façon
+autonome, indépendamment les uns des autres. Pour obtenir le titre à finalité professionnelle, le candidat doit valider les quatre (4) blocs de compétences
+constituant la certification professionnelle.
+
+L’acquisition d’une compétence repose sur la validation de 100% de ses critères d’évaluation.
+
+
+
+
+                                                                                                                                                                     2
+REFERENTIEL D’ACTIVITES                      REFERENTIEL DE COMPETENCES                            RÉFÉRENTIEL D'ÉVALUATION
+Décrit les situations de travail et les      Identifie les compétences et les connaissances, y     Définit les critères et les modalités d'évaluation des acquis
+activités exercées, les métiers ou emplois   compris transversales, qui découlent du référentiel
+visés                                        d’activités                                               MODALITES D’EVALUATION                                 CRITÈRES D'ÉVALUATION
+
+Bloc de compétences 1 : Piloter la réalisation d’un produit data
+
+A1. Cadrage du produit data                  C1. Étudier un besoin d’analyse de                                                                      - L’analyse des activités de l’équipe
+                                                                                                   E1. Mise en situation
+- Analyse contextualisée des                 données avec les métiers concernés                                                                      couvre les activités métier menées,
+                                                                                                   professionnelle (C1, C2, C3, C4)
+activités de l’équipe métier.​               en les questionnant à l’aide de                                                                         les méthodologies d'organisation du
+                                             techniques d’interview adaptées et                    L’évaluation se fait dans un                      travail et le lien avec les autres
+- Formalisation de l’analyse                 en recensant les sources de données                   contexte de produit data réel ou                  équipes de l’organisation.​
+métier.​                                     existantes afin de définir une liste                  fictif d’une organisation et des
+                                             d’indicateurs et des modalités de                     éléments de preuves de la                         - La formalisation de l’analyse est
+- Planification des entretiens               restitution d’un produit data.                        réalisation du projet.                            rédigée à l’écrit et structurée. ​
+avec les métiers. ​                                                                                La mise en situation a pour but
+​                                                                                                  de confronter le ou la candidat/e                 - Le planning des entretiens est
+- Création d’une grille                                                                            à un besoin data rencontré par                    formalisé.​
+d’entretien.​                                                                                      une équipe métier auquel il ou
+                                                                                                   elle devra répondre dans son                      - La grille d’entretien questionne le
+- Validation du besoin avec les                                                                    intégralité.                                      besoin d’analyse des données, les
+métiers (Par exemple : "je veux                                                                                                                      logiques métier et les éventuelles
+améliorer les revenus").                                                                                                                             besoins complémentaires et
+                                                                                                   Livrable : rapport professionnel                  contraintes liées à l’environnement de
+- Identification des logiques                                                                      individuel.                                       l’équipe métier.
+métier*.​
+                                                                                                   Évaluation :                                      - La grille contient au moins trois
+
+
+                                                                                                                                                                                    3
+- Identification des données     - Correction du rapport            parties : introduction et explication de
+nécessaires au besoin.​          professionnel.                     ce que l'entretien doit apporter à ce
+                                 - Soutenance orale individuelle    travail, questions, conclusion.​
+- Définition des indicateurs.​   (10 minutes).
+                                                                    - La formalisation du besoin
+- Définition des modalités de                                       synthétise de manière fidèle les
+restitution et des outils                                           conclusions des entretiens et les
+anticipés.​                      E2. Simulation devant jury         attentes des métiers concernés.​
+                                 “lancement du produit data”
+- Rédaction du compte rendu      (C4, C5)                           - Les logiques métiers (règles métiers
+des entretiens.​                                                    appliquées, outils métiers utilisés,
+                                 Le/la candidat(e) documente et
+                                                                    données générées par le métier, etc.)
+                                 anime l'introduction d’une
+                                                                    sont décrites dans un livrable
+                                 réunion de lancement d’un
+                                                                    structuré.​
+                                 produit data réel ou fictif.
+                                 Le jeu de rôle a pour but de       - Les données nécessaires pour
+                                 mettre le candidat dans une        répondre au besoin sont identifiées. ​
+                                 posture de conduite de projet,
+                                 lors d’une étape clé de cette      - Les indicateurs identifiés
+                                 activité. Cette simulation         permettent de répondre au besoin
+                                 permettra au candidat ou à la      d’analyse de données. ​
+                                 candidate de présenter les
+                                 documents ressources pour la       - Chaque indicateur est décrit avec :
+                                 coordination de projet, leurs         -​ un intitulé
+                                 usages, ainsi que de montrer au       -​ un objectif (pourquoi cet
+                                 jury la mise en œuvre du travail         indicateur existe ? quelle
+                                 de collaboration et de                   décision permet-il d’éclairer ?)
+                                 communication (interne et             -​ une définition fonctionnelle
+                                 externe).                                métier
+
+
+                                                                                                   4
+                                                                                                                                   - Le format de restitution du produit
+                                                                                                Livrables :
+                                                                                                                                   data est défini (ex. rapport,
+                                                                                                Le support de la présentation et
+                                                                                                                                   présentation, notebook interactif, etc.)
+                                                                                                les documents associés (par
+                                                                                                                                   et les outils anticipés (par exemple,
+                                                                                                exemple : feuille de route,
+                                                                                                                                   dashboard, base de données, fichier,
+                                                                                                calendrier, stratégie de
+                                                                                                                                   etc.). ​
+                                                                                                communication, retours des
+                                                                                                parties prenantes).
+                                                                                                                                   - Les livrables produits sont dans un
+                                                                                                                                   format qui respecte les
+                                                                                                Évaluation : Simulation de
+                                                                                                                                   recommandations d’accessibilité en
+                                                                                                l’introduction de la réunion de
+                                                                                                                                   vigueur (par exemple celles de
+                                                                                                lancement (10 minutes).
+                                                                                                                                   l’association Valentin Haüy1, du
+                                                                                                                                   RGAA2, etc.).
+
+                                               C2. Concevoir un produit data à                                                     - Chaque formule de calcul respecte
+    - Définition des formules de               partir d’une étude de besoin en                                                     la définition de l’indicateur visé. ​
+    calcul des indicateurs.​                   qualifiant les données nécessaires au
+                                               calcul des indicateurs et en spécifiant                                             - Les données nécessaires au calcul
+    - Identification des sources des           un cadre technique et fonctionnel                                                   de chaque indicateur sont listées.
+    données.                                   afin de valider la solution envisagée.
+                                                                                                                                   - Les données disponibles et les
+    - Demande de collecte                                                                                                          données manquantes sont
+    éventuelle des données                                                                                                         identifiées.
+    manquantes :
+       -​ non accessibles mais                                                                                                     - Les sources de données (par
+          existantes dans le                                                                                                       exemple, base de données, fichiers,
+
+1
+    https://www.avh.asso.fr/fr/favoriser-laccessibilite/accessibilite-numerique/accessibilite-des-documents-et-des-courriels-0
+2
+    https://accessibilite.numerique.gouv.fr/
+
+                                                                                                                                                                  5
+      système                       système big data, API, sites web,
+      d’information(auprès des      etc.), internes et externes, disponibles
+      équipes techniques),          ou non, sont listées et ordonnées
+   -​ accessibles mais              dans un livrable structuré.
+      payantes (auprès du chef
+      de projet).​                  - Les sources des données sont
+                                    décrites avec :
+- Identification des questions          -​ le nom de la source,
+métiers auxquelles il n’est pas         -​ le type de source (par
+possible de répondre du fait de             exemple, base des données,
+données manquantes.                         fichier, API),
+                                        -​ le types des données
+- Rédaction des spécifications              (structurées, non structurées),
+fonctionnelles et du backlog,           -​ les modalités d’accès (par
+éventuellement assistée par un              exemple, accès libre ou
+outil d'intelligence artificielle           restreint, licence, conditions
+(IA).                                       d’utilisation). ​
+
+- Définition de la stack            - Le cas échéant, les données
+technique du produit data.          manquantes sont décrites selon leur
+                                    nature (existants dans le système
+- Formalisation d’un dossier de     d’information ou payantes) et
+conception.​                        remontées aux métiers concernés. ​
+
+                                    - Les questions métiers auxquelles il
+                                    n’est pas possible de répondre sont
+                                    listées et étayées au regard des
+                                    données manquantes.​
+
+
+
+                                                                   6
+- Les spécifications fonctionnelles du
+produit data couvrent le contexte, la
+définition métier (indicateurs,
+formules de calcul, seuils), les
+sources des données, la fréquence de
+mise à jour des données, les règles
+de transformation, les modèles des
+données attendues et les critères de
+validation.​
+
+- Les composants de la stack
+technique* sont sélectionnés et
+répondent aux spécifications
+fonctionnelles. Une attention
+particulière est portée sur leur impact
+environnemental.
+
+- La description des composants de
+la stack technique inclut :
+    -​ Langage(s) d’analyse
+    -​ SGBD* du produit
+    -​ Environnement technique de
+        restitution des analyses (par
+        exemple, l’outil de
+        dashboarding, l’outil de
+        présentation.)
+
+- Le dossier de conception est rédigé.
+Il reprend la qualification des sources
+
+
+                               7
+                                                                           de données et les spécifications
+                                                                           techniques et fonctionnelles du
+                                                                           produit data.
+
+                                                                           - Le dossier de conception est dans
+                                                                           un format qui respecte les
+                                                                           recommandations d’accessibilité en
+                                                                           vigueur (par exemple celles de
+                                                                           l’association Valentin Haüy, du
+                                                                           RGAA, etc.).
+
+- Définition de la ou des           C3. Réaliser une veille technique      - La thématique de veille choisie
+thématiques de veille.              et réglementaire en sélectionnant      porte sur un outil et/ou une
+                                    des sources et en collectant et        réglementation mobilisée dans la
+- Planification des temps dédiés    traitant les informations collectées
+                                                                           mise en situation.
+                                    afin de formuler des
+à la veille.
+                                    recommandations pour le produit
+                                                                           - Les temps de veille sont planifiés
+                                    data toujours en phase avec l’état
+- Choix d’un outil d'agrégation                                            régulièrement.
+                                    de l’art.
+des flux d’informations et
+d’actualités, éventuellement                                               - Le choix des outils d’agrégation est
+assisté par un outil                                                       cohérent avec les sources
+d'intelligence artificielle (IA).                                          d’informations visées et le budget
+                                                                           disponible (ex. flux RSS, flux réseaux
+- Choix des modalités de                                                   sociaux, agrégation newsletter, etc).
+partage ou communication des
+synthèses des informations                                                 - Les modalités de communication
+
+
+
+                                                                                                          8
+collectées.                         des synthèses prévoient un format
+                                    qui respecte les recommandations
+- Identification des sources et     d’accessibilité (par exemple celles de
+des flux d’informations utiles à    l’association Valentin Haüy, du
+la veille thématique visée          RGAA, etc.).
+
+- Évaluation de la fiabilité des    - Les informations partagées dans la
+sources et des flux identifiés.     synthèse répondent à la thématique
+                                    de veille choisie.
+- Configuration des outils
+d’agrégation selon les flux et      - Les sources et flux identifiés
+sources et la ou les thématiques    répondent aux critères de fiabilité :
+de veille.                              -​ L’auteur de la page est
+                                            identifié
+- Rédaction des synthèses des
+                                        -​ Des informations sur l’auteur
+informations collectées,
+                                            sont disponibles et confirment
+éventuellement assistée par un
+                                            ses compétences, sa notoriété
+outil d'intelligence artificielle
+                                            et l’absence d’intérêts
+(IA).
+                                            personnels
+                                        -​ l’analyse du contenu est
+                                            valable (date de publication
+                                            récente, sources de
+                                            l'information indiquées, niveau
+                                            de langue correct),
+
+
+
+                                                                      9
+                                                                              -​ la source (site) ou le
+                                                                                  document est structuré
+                                                                              -​ les sources (sites) ou
+                                                                                  documents respectant les
+                                                                                  normes d'accessibilités sont
+                                                                                  privilégiés.
+                                                                              -​ l’information peut être
+                                                                                  confirmée par d’autres sites
+                                                                                  de confiance
+
+
+
+A2. Conduite de projet             C4. Planifier la réalisation d’un       - La feuille de route est formalisée et
+                                   produit data en définissant les         découpée en grandes étapes de
+- Identification des grandes       étapes de production et les
+                                                                           réalisation du projet.
+étapes du projet dans une          méthodes de suivi du projet afin d’en
+feuille de route* (par exemple :   organiser la mise en œuvre.
+                                                                           - Les grandes étapes de la feuille de
+Roadmap, PERT et chemin
+critique, etc.).                                                           route respectent les ensembles
+                                                                           fonctionnels du projet et les
+- Identification des livrables                                             éventuelles priorités du client.
+attendus pour chaque grande
+étape de la feuille de route.
+                                                                           - La feuille de route de réalisation du
+- Identification des besoins de                                            produit data est découpée en tâches.
+validation client à chaque                                                 Les tâches sont formalisées selon la
+grande étape de la feuille de                                              méthode du cadre de gestion de
+route (ex. recette).
+                                                                           projet de l’organisation.
+
+
+                                                                                                           10
+- Configuration des outils de       - La pondération des tâches est
+suivi (par exemple : Scrum          réalisée selon la méthode du cadre
+burndown chart, diagram de
+                                    de gestion de projet de l’organisation.
+Gantt, etc.).
+
+- Découpage de chaque grande        - Les tâches sont planifiées dans
+étape de la feuille de route en     l’outil de suivi.
+tâches (par exemple : Scrum
+backlog, diagram de Gantt, etc.).
+                                    - La planification des rituels respecte
+                                    le cadre de gestion de projet de
+- Pondération des tâches.
+                                    l’organisation.
+
+- Planification de la réalisation
+                                    - Le projet est configuré et planifié
+des tâches sur le calendrier de
+                                    dans l’outil de suivi.
+l’outil de suivi (par exemple :
+Scrum board, Kanban, etc.).
+                                    - Le calendrier rend compte
+- Planification des rituels de          -​ des tâches et livrables
+gestion de projet.                         attendus et dates d’échéance
+                                           associées
+                                        -​ de l’attribution des ressources
+                                        -​ de la pondération des efforts
+                                           nécessaires à la réalisation
+                                           des tâches
+                                        -​ des rituels d’animation du
+                                           travail collaboratif de l’équipe
+                                           projet
+
+
+
+                                                                  11
+- Organisation des rituels de       C5. Coordonner la réalisation             - Les rituels respectent les modalités
+suivi de la réalisation du          technique d’un produit data en            prévues par le cadre de gestion de
+                                    organisant, de manière agile, le
+produit data.                                                                 projet de l’organisation et prennent
+                                    travail et la collaboration des parties
+                                    prenantes dans le but d’atteindre les     en compte les éventuelles situations
+- Suivi des indicateurs             objectifs de production et de qualité.    de handicap des parties prenantes.
+d’avancement.
+                                                                              - Les indicateurs de suivi du produit
+- Planification des étapes de
+                                                                              data sont mis à jour tout au long du
+communication du projet à
+                                                                              projet, lors des rituels de suivi de
+toutes les parties prenantes
+                                                                              l’avancement du projet.
+(livraisons, mise à jour,
+résolution de bugs, etc).​
+                                                                              - Toutes les étapes de
+                                                                              communication du projet sont
+- Réalisation du ou des
+                                                                              planifiées : au lancement, à chaque
+supports de communication,
+                                                                              jalon de la feuille de route, pour les
+éventuellement assistée par un
+                                                                              démonstrations, à la livraison du
+outil d'intelligence artificielle
+                                                                              projet.
+(IA).​
+
+                                                                              - Les supports de communication
+- Communication à chaque
+                                                                              sont partagés et accessibles à toutes
+étape du plan de
+                                                                              les parties prenantes.
+communication, selon le ou les
+supports réalisés.
+                                                                              - Les supports de communications
+                                                                              respectent les préconisations de
+
+
+                                                                                                            12
+- Justification des arbitrages                                                                   mise en page sur des critères
+réalisés tout au long du                                                                         d’accessibilité (par exemple celles de
+développement du produit :                                                                       l’association Valentin Haüy, du
+technique, retards, périmètre                                                                    RGAA, etc.).
+fonctionnel, etc.
+                                                                                                 - Les communications présentent les
+- Encadrement de la production                                                                   orientations choisies et arbitrages
+de la documentation utilisateur                                                                  menés pour la réalisation du projet.
+du produit data. ​
+                                                                                                 - Les tâches de production de la
+- Organisation des temps                                                                         documentation utilisateurs sont
+d’accompagnement à la prise                                                                      planifiées.
+en main du produit data par les
+métiers.​                                                                                        - Les temps d’accompagnement des
+                                                                                                 métiers sont planifiés.
+- Prise en compte des retours
+des parties prenantes tout au                                                                    - Les retours sont traités et analysés
+long de la communication sur le                                                                  et, le cas échéant, intégrés dans la
+produit et sur son avancement.                                                                   feuille de route du produit data des
+                                                                                                 parties prenantes.
+
+Bloc de compétences 2 : Réaliser la collecte, le nettoyage et le stockage des données d’un produit data
+
+A3. Constitution d’un jeu de      C6. Extraire des données depuis                                - Les contraintes techniques propres
+                                                                     E3. Mise en situation
+données                           une source structurée de manière                               aux sources de données sont listées
+
+
+                                                                                                                              13
+                                    sécurisée en programmant un script*    professionnelle (C6, C7, C8, C9)    (par exemple, les règles de connexion
+- Identification des contraintes    adapté en vue de les stocker dans la                                       et de sécurité, l’autorisation d’accès,
+                                                                           L’évaluation se fait dans un
+                                    plateforme de données* du produit                                          le respect du RGPD*).​
+techniques propres aux sources                                             contexte réel ou fictif de
+                                    data.
+de données (consulter la                                                   réalisation d’une zone de
+                                                                                                               - Le script d’extraction de données
+                                                                           données intermédiaire d’un
+documentation, les règles de                                                                                   est fonctionnel : l’ensemble des
+                                                                           produit data, à partir du cadrage
+confidentialité, etc.).                                                                                        données visées est extrait à l’issue de
+                                                                           pour la réalisation d’un produit
+                                                                                                               l’exécution du script.​
+                                                                           data (spécifications
+- Programmation d’un script                                                fonctionnelles et techniques par
+                                                                                                               - Le script comprend un point de
+d’extraction :                                                             exemple) et de la plateforme des
+                                                                           données.                            lancement, l’initialisation des
+    -​ lecture d’un fichier de
+                                                                                                               dépendances et des connexions
+        données structurées                                                Le projet évalué a pour but
+                                                                           d’extraire, structurer et de        externes, les règles logiques
+        (CSV, Excel…) depuis un
+                                                                           pérenniser les données, utiles et   d’extraction, la gestion des erreurs et
+        script (Python, R, etc.),
+                                                                           nécessaires à la réalisation du     des exceptions et la sauvegarde des
+                                                                           produit data.
+                                                                                                               résultats.​
+    -​ connexion
+        programmatique à un                                                Livrable : rapport professionnel
+                                                                                                               - Le script respecte les standards de
+        système de gestion de                                              individuel.
+                                                                                                               sécurité informatiques applicables.
+        base de données et à un
+                                                                           Évaluation :
+        système big data
+                                                                           - Correction du rapport             - Le script d’extraction des données
+        (BigQuery, Snowflake,
+                                                                           professionnel.
+                                                                                                               est versionné* et accessible depuis
+        RedShift, etc.),                                                   - Soutenance orale individuelle
+                                                                                                               un dépôt Git*.​
+        éventuellement assistée                                            (15 minutes).
+        par un outil
+                                                                                                               - L’extraction des données est faite
+
+
+
+                                                                                                                                             14
+       d'intelligence artificielle   depuis un mix entre au moins les
+       (IA),                         sources suivantes : un fichier de
+                                     données, une base de données et un
+   -​ écriture des requêtes          système big data.
+      d’extraction de type SQL
+      de récupération de
+                                     - Le script d’extraction est optimisé
+      données stockées en
+      base de données ou             conformément aux standards
+      depuis un système big          d’éco-conception en vigueur : seules
+      data (BigQuery,                les données nécessaires sont
+      Snowflake, etc),
+                                     extraites.
+      éventuellement assistée
+      par un outil
+      d'intelligence artificielle    - Toutes les données sont importées
+      (IA).                          dans la plateforme data.​
+
+- Exécution programmatique
+                                     - Le script respecte les standards de
+des requêtes d’extraction de
+                                     gestion des données applicables (par
+type SQL*.
+                                     exemple, RGPD, charte interne).
+
+- Exécution programmatique
+des requêtes d’extraction depuis
+un système big data (type
+NoSQL, S3, Google Cloud
+Storage…).​
+
+
+
+
+                                                                  15
+- Programmation de l’import
+des données extraites dans la
+plateforme de données du
+système OLAP*.​
+
+
+- Versionnement du script avec
+Git dans un dépôt.
+
+
+
+
+- Identification des contraintes     C7. Extraire des données depuis        - Les contraintes techniques et
+techniques et juridiques propres     une source non structurée, dans le     juridiques propres aux sources de
+                                     respect de la réglementation en        données sont identifiées (par
+aux sources de données
+                                     vigueur, en programmant un script      exemple, les règles de connexion,
+(consulter la documentation, les
+                                     adapté en vue de les stocker dans la   l’autorisation d’accès, le respect du
+règles de confidentialité, etc.).​   plateforme de données du produit       RGPD).
+                                     data.
+- Lecture d’un fichier de                                                   - Le script d'extraction est conforme
+                                                                            au RGPD et aux CGU des sites et API. ​
+données non structurées (TXT,
+PDF, Doc, …) depuis un script
+                                                                            - Le script respecte les standards de
+(Python, R, etc.).                                                          sécurité informatiques applicables.​
+
+
+- Construction de requêtes                                                  - Le script d’extraction de données
+                                                                            est fonctionnel : l’ensemble des
+HTTP pour la récupération des
+                                                                            données visées est extrait à l’issue de
+données depuis un service web
+                                                                            l’exécution du script.​
+(REST*), éventuellement
+
+
+                                                                                                          16
+assistée par un outil                - Le script comprend un point de
+d'intelligence artificielle (IA).    lancement, l’initialisation des
+                                     dépendances et des connexions
+                                     externes, les règles logiques de
+- Téléchargement d’une source
+                                     traitement, la gestion des erreurs et
+HTML d’une ou plusieurs pages        des exceptions, la fin du traitement et
+web visées par une action de         la sauvegarde des résultats.​
+scraping*, éventuellement
+                                     - Les opérations de filtrage et de
+assistée par un outil
+                                     parsing des données sont effectuées :
+d'intelligence artificielle (IA).
+                                     les données sont transformées et
+                                     structurées pour répondre aux
+- Programmation,                     formats attendus.​
+éventuellement assistée par un
+                                     - Le script d’extraction des données
+outil d'intelligence artificielle
+                                     est versionné et accessible depuis un
+(IA), des filtrages et parsing des
+                                     dépôt Git.​
+données utiles dans les
+résultats obtenus depuis :
+                                     - L’extraction des données est faite
+    -​ une API,
+                                     depuis un mix entre au moins les
+    -​ depuis la lecture d’un ou
+                                     sources suivantes : un service web
+        de plusieurs fichiers de
+                                     (API REST), un fichier de données
+        données non structuré,
+                                     non structurées et un scraping web.
+    -​ et depuis la source
+        HTML d’un site web
+                                     - Toutes les données sont importées
+        (scraping).
+                                     dans la plateforme data.​
+
+
+
+                                                                  17
+- Programmation de l’import
+des données extraites dans la                                             - Le script d’extraction est optimisé
+plateforme de données du                                                  conformément aux standards
+système OLAP.​                                                            d’éco-conception en vigueur: seules
+                                                                          les données nécessaires sont
+- Versionnement du script avec                                            extraites.
+Git dans un dépôt.
+
+
+
+A4. Mise à disposition d’un jeu     C8. Développer des règles de          - Le script de nettoyage des données
+de données exploitable              nettoyage de données de la            est fonctionnel : les données sont
+                                    plateforme de données d’un            effectivement nettoyées (suppression
+- Programmation de                  produit data en programmant, sous
+                                                                          des entrées corrompues et
+l’identification et de la           forme de script, la suppression des
+suppression des entrées             entrées non conformes et              redondants) et normalisées en un
+corrompues dans le jeu de           l’uniformisation des formats en vue   seul jeu de données à l’issue de
+données (par exemple,               de leur analyse.                      l’exécution du script.
+données partielles et/ou
+manquantes), éventuellement
+                                                                          - L'uniformisation des formats
+assistée par un outil
+d'intelligence artificielle (IA).                                         respecte les contraintes métier.
+
+
+- Programmation de                                                        - Le script de nettoyage des données
+l’identification et de la                                                 est versionné et accessible depuis un
+suppression des entrées                                                   dépôt Git.
+redondantes dans le jeu de
+données, éventuellement
+                                                                          - La documentation du script de
+
+
+                                                                                                       18
+assistée par un outil                                                   nettoyage est complète :
+d'intelligence artificielle (IA).                                       dépendances, commandes, les
+                                                                        enchaînements logiques de
+- Programmation de
+                                                                        l’algorithme, les choix de nettoyage
+l’identification des entrées au
+format non normalisé,                                                   et d’uniformisation des formats
+éventuellement assistée par un                                          données.
+outil d'intelligence artificielle
+(IA).
+
+- Programmation de
+l’uniformisation des formats de
+données (par exemple, format
+des dates, des unités, etc.),
+éventuellement assistée par un
+outil d'intelligence artificielle
+(IA).
+
+- Versionnement des scripts
+avec Git dans un dépôt.
+
+- Documentation du script.
+
+
+
+- Modélisation logique des          C9. Structurer une zone de          - La modélisation respecte la
+tables intermédiaires (staging).​   données intermédiaire*, dans le     méthode MERISE*.
+                                    respect de la réglementation en
+- Création des tables ou de         vigueur, en élaborant les modèles
+                                                                        - La modélisation couvre tout le
+vues dans la plateforme de          conceptuels et physiques des
+
+
+                                                                                                    19
+données.                         données afin de disposer des     périmètre des données prévues dans
+                                 données nécessaires au travail   les spécifications fonctionnelles du
+- Versionnement du script avec   d’analyse.
+                                                                  produit data.
+Git dans un dépôt.​
+
+- Documentation des schémas                                       - Le ou les scripts SQL sont
+et des transformations.                                           versionnés et accessibles depuis un
+                                                                  dépôt Git.
+- Rédaction ou mise à jour du
+registre des traitements de
+                                                                  - La documentation des schémas est
+données personnelles pour
+mise en conformité avec le                                        formalisée dans un dictionnaire des
+RGPD.                                                             données.
+
+- Rédaction des procédures de
+                                                                  - La documentation des
+tri des données stockées dans
+                                                                  transformations inclut une
+la base de données pour la
+mise en conformité avec le                                        description de la nature de chaque
+RGPD (par exemple : détection                                     transformation réalisée.
+et suppression des données
+personnelles inutiles, trop                                       - Le registre des traitements de
+anciennes, etc.).
+                                                                  données personnelles intègre
+                                                                  l’ensemble des traitements de
+                                                                  données personnelles impliqués
+                                                                  dans la base de données.
+
+
+                                                                  - Les procédures de tri des données
+
+
+
+                                                                                                 20
+                                                                                                               sont formalisées et assurent une
+                                                                                                               conformité de la base de données
+                                                                                                               avec le RGPD.
+
+
+                                                                                                               - Les procédures de tri détaillent les
+                                                                                                               traitements de conformité
+                                                                                                               (automatisés ou non) à appliquer
+                                                                                                               ainsi que leur fréquence d’exécution.
+
+Bloc de compétences 3 : Réaliser l'ingénierie et l’analyse de données d’un produit data
+
+A5. Développement de                C10. Concevoir des modèles des                                             - Toutes les règles métier du produit
+                                                                          E4. Mise en situation
+l’infrastructure d’analyse des      données analytiques dans le respect                                        data sont traduites en règles de
+                                                                          professionnelle (C10, C11, C12,
+données​                            des logiques métiers, en                                                   gestion.
+                                                                          C13)
+                                    dénormalisant* les modèles
+- Définition des règles de          transactionnels de la zone            L’évaluation se fait dans un         - Les modélisations appliquent les
+gestion*.​                          intermédiaire afin de mettre à        contexte réel ou fictif de           pratiques de modélisation d’entrepôt
+                                    disposition des données rapides à     réalisation de l’infrastructure de   de données (par exemple, en flocon,
+- Dénormalisation des tables        analyser dans le produit data.        traitement des données et leur       en étoile, en constellation).
+entités-relations vers des tables                                         analyse, à partir :
+de faits et dimensions* :                                                    -​ des règles métier,             - Les modélisations logiques et les
+    -​ création de vues                                                      -​ du cadrage pour la             modélisations physiques sont
+        temporaires,                                                            réalisation d’un produit       explicitées sans erreur
+    -​ création des tables,                                                     data (spécifications           d’interprétation.
+        intermédiaires avec des                                                 fonctionnelles et
+        aggregations, jointures,                                                techniques par exemple),       - Les modélisations et les
+        filtrages,                                                           -​ d’une zone de données          transformations respectent les règles
+    -​ création de(s) table(s)                                                                                 de gestion.​
+
+                                                                                                                                            21
+       analytique sur la base de         intermédiaires dans une
+       données analytique.​              plateforme des données        - L’utilisation de vues est justifiée au
+                                      -​ d’un outil de supervision     regard des contraintes de
+- Transformation des données.            configuré avec les alertes    modélisation et/ou technique. ​
+                                         et les limites de
+- Rédaction de tests de                  consommation des              - Les tables nécessaires sont créées
+non-régression.                          ressources sur site et/ou     dans la plateforme de données.​
+                                         cloud,
+- Exécution des tests de              -​ et de l’environnement de      - Les tests de non-régression sont
+non-régression lors de la mise à         test de la chaîne de          exécutés sans erreur.​
+jour des tables.​                        traitement des données.
+                                                                       - Les tests de non-régression
+                                   Le projet évalué a pour but
+- Documentation des                                                    incluent :
+                                   d’automatiser la transformation
+modélisations réalisées.​                                                  -​ les tests de validation (valeurs
+                                   des tables transactionnelles en
+                                                                               non nulles, valeurs uniques,
+                                   tables analytiques, de pérenniser
+- Versionnement du script avec                                                 relations entre les tables,
+                                   ces données et de les analyser.
+Git dans un dépôt.                                                             valeurs possibles d’un champ,
+                                                                               type de données)
+                                   Livrable : rapport professionnel
+- Collecte des bilans de                                                   -​ les tests de respect des règles
+                                   individuel.
+consommation des ressources                                                    de gestion
+sur site et/ou cloud*.                                                     -​ les tests de complétude
+                                   Évaluation :
+                                                                               (aucune donnée n’est
+                                   - Correction du rapport
+- Interprétation des bilans de                                                 manquante)​
+                                   professionnel.
+consommation des ressources
+                                   - Soutenance orale individuelle
+sur site et/ou cloud.​                                                 - Les modélisations sont
+                                   (15 minutes).
+                                                                       documentées.
+- Rédaction ou mise à jour du
+registre des traitements de                                            - Les scripts de modélisation et de
+données personnelles pour mise
+
+
+                                                                                                      22
+en conformité avec le RGPD.                                                                                  test sont versionnés et accessibles
+                                                                       E5. Cas pratique (C14, C15)
+                                                                                                             depuis un dépôt Git.​
+- Rédaction des procédures de                                          L’évaluation se fait à partir d’une
+tri des données stockées dans la                                       chaîne de traitement des
+                                                                       données existante présentant au       - Les bilans de consommations des
+base de données pour la mise
+                                                                       moins une erreur technique, en        ressources sur site et/ou cloud sont
+en conformité avec le RGPD
+                                                                       contexte réel ou fictif.              collectés et correctement interprétés.​
+(par exemple : détection et
+suppression des données                                                Le cas pratique évalué a pour but     - Le registre des traitements de
+personnelles inutiles, trop                                            la mise en place du monitorage
+anciennes, etc.).                                                                                            données personnelles intègre
+                                                                       applicatif et de la résolution d’un
+                                                                       incident technique dans la chaîne     l’ensemble des traitements de
+                                                                       de traitement des données.            données personnelles impliqués dans
+                                                                                                             la base de données.
+                                                                       Livrable :
+                                                                       - Documentation technique du          - Les procédures de tri des données
+                                                                       monitorage.                           sont formalisées et assurent une
+                                                                       - Rapport de l’incident technique.
+                                                                                                             conformité de la base de données
+
+                                                                       Évaluation :                          avec le RGPD.​
+                                                                       - Correction de la
+                                                                       documentation.                        - Les procédures de tri détaillent les
+                                                                       - Soutenance orale individuelle       traitements de conformité
+                                                                       présentant le monitorage de           (automatisés ou non) à appliquer
+                                                                       l’application et la solution          ainsi que leur fréquence d’exécution.
+                                                                       implémentée en réponse à
+- Définition des étapes de la      C11. Orchestrer la chaîne de        l’incident technique traité (10       - Chaque étape de la chaîne est
+chaîne de traitement des           traitement des données d’un         minutes).                             définie et comprend son ou ses
+données.​                          produit data en définissant et en
+
+
+                                                                                                                                          23
+                                  appliquant des étapes de            déclencheurs, la tâche à réaliser et le
+- Configuration du projet dans le transformation et de test afin de   résultat attendu.
+ou les outils d’orchestration*,   disposer, de manière automatique,
+éventuellement assistée par un    des données à analyser.             - La ou les instructions
+outil d’intelligence artificielle                                     d’orchestration* de la chaîne sont
+(IA).​                                                                correctement reconnus et exécutés
+                                                                      par le système.
+- Configuration des connexions
+avec la ou les source(s) des                                          - La ou les instructions
+données et la destination,                                            d’orchestration de la chaîne
+éventuellement assistée par un                                        respectent les spécifications
+outil d'intelligence artificielle                                     fonctionnelles (sources des données,
+(IA).​                                                                fréquence de déclenchement
+                                                                      automatique).
+- Intégration des étapes,
+éventuellement assistée par un                                        - La ou les étapes de la chaîne
+outil d'intelligence artificielle
+                                                                      d’analyse (ingestion, traitement, test)
+(IA).​
+                                                                      sont intégrées comme préalablement
+
+- Configuration de l'exécution                                        définies et s'exécutent sans erreur.
+automatique des étapes de
+                                                                      - Le cas échéant, les fichiers sources
+traitement des données dans
+                                                                      de configuration de la chaîne sont
+l’outil d’orchestration,
+                                                                      versionnées et accessibles dans un
+éventuellement assistée par un
+                                                                      dépôt Git.​
+outil d'intelligence artificielle
+(IA).​
+                                                                      - La chaîne exécute les tests sans
+                                                                      erreur après l’étape de traitement.​
+- Configuration de l’exécution
+automatiques des tests de
+
+
+                                                                                                   24
+non-régression, éventuellement                                         - Les tests incluent :
+assistée par un outil                                                      -​ les tests de validation (valeurs
+d'intelligence artificielle (IA).​                                             non nulles, valeurs uniques,
+                                                                               relations entre les tables,
+- Test de la chaîne.​                                                          valeurs possibles d’un champ,
+                                                                               type de données)
+- Documentation de la                                                      -​ les tests d’anomalies
+configuration et des étapes de                                                 (fraîcheur, volume, dérive)​
+la chaîne, éventuellement
+assistée par un outil                                                  - La chaîne est d’abord testée dans
+d'intelligence artificielle (IA).                                      environnement de test.
+
+                                                                       - La documentation formalisée couvre
+                                                                       :
+                                                                           -​ toutes les étapes de la chaîne,
+                                                                              toutes les tâches et tous les
+                                                                              déclencheurs de la chaîne,
+                                                                           -​ la procédure d’installation, de
+                                                                              configuration et de test de la
+                                                                              chaîne​
+
+                                                                       - La documentation est formalisée
+                                                                       dans un format qui respecte les
+                                                                       recommandations d’accessibilité (par
+                                                                       exemple celles de l’association
+                                                                       Valentin Haüy, du RGAA, etc).
+
+A6. Analyse des données              C12. Développer des requêtes de   - Chaque requête SQL est définie et
+                                     type SQL*, dans le langage de     comprend un objectif, les tables et les
+
+
+                                                                                                    25
+- Définition de la ou des            requête propre à la base de données   colonnes nécessaires.
+requêtes SQL:                        d’un produit data, en implémentant
+   -​ identification de l’objectif   des sélecteurs, des filtres et des    - Les requêtes imbriquées sont
+        pour chaque requête,​        fonctions afin de calculer les        décomposées en expressions SQL
+                                     indicateurs préalablement définis     réutilisables (par ex., CTE, vue).
+   -​ identification des tables      avec les métiers.
+      et colonnes nécessaires                                              - Les jointures nécessaires (par
+      aux calculs des                                                      exemple, INNER, LEFT, RIGHT,
+      indicateurs, ​                                                       OUTER) sont réalisées.​
+
+   -​ identification des axes                                              - Les données nécessaires aux
+      d’optimisation des                                                   calculs sont filtrées à l’aide de
+      requêtes.​                                                           commandes de filtrage (par exemple,
+                                                                           WHERE, HAVING, QUALIFY).​
+- Programmation des requêtes :
+    -​ réalisation des jointures                                           - Les calculs visés utilisent des
+       nécessaires,                                                        fonctions (par exemple, d’agrégation,
+       éventuellement assistée                                             de dates) et/ou des clauses (par
+       par un outil                                                        exemple, sous-requêtes, CTE, vue,
+       d'intelligence artificielle                                         fonctions de fenêtrage).​
+       (IA), ​
+                                                                           - Les cas échéant, les données sont
+   -​ filtrage des données                                                 triées dans l’ordre requis par
+      nécessaires aux calculs,                                             l’indicateur. ​
+      éventuellement assistée
+      par un outil                                                         - Les jointures, commandes de
+      d'intelligence artificielle                                          filtrage, fonctions et/ou clauses
+      (IA),                                                                utilisées dans les requêtes sont
+                                                                           justifiées au regard des calculs visés.​
+
+
+                                                                                                         26
+   -​ développement des
+      calculs en SQL,               - La ou les requêtes s'exécutent sans
+      éventuellement assistée       erreur.​
+      par un outil
+      d'intelligence artificielle   - Les requêtes sont optimisées,
+      (IA) : agrégation,            conformément aux standards
+      fonctions, sous-requêtes,     d’éco-conception en vigueur :
+      etc., ​                           -​ seules les données
+                                            nécessaires sont extraites,
+   -​ le cas échéant, tri des           -​ seuls les tris nécessaires sont
+      données (par exemple,                 effectués.​
+      par date, par valeur,
+      etc.).                        - Le script et les requêtes respectent
+                                    les standards de sécurité
+- Versionnement du ou des
+                                    informatiques applicables (gestion
+scripts SQL avec Git dans un
+                                    des secrets).​
+dépôt.
+
+- Collecte des bilans de            - Les bilans de consommations des
+consommation des ressources         ressources sur site et/ou cloud sont
+sur site et/ou cloud*.
+                                    collectés et correctement interprétés.​
+
+- Interprétation des bilans de
+consommation des ressources         - Les traitements des données
+sur site et/ou cloud.               respectent la RGPD.​
+
+
+                                    - Le ou les scripts SQL sont
+                                    versionnés et accessibles depuis un
+
+
+                                                                   27
+                                                                            dépôt Git.
+
+- Configuration de                  C13. Réaliser une analyse               - L’environnement d’analyse des
+l'environnement d’analyse des       statistique du jeu de données d’un      données est configuré conformément
+données (notebook).​                produit data en interprétant, dans le   aux spécifications techniques.​
+                                    respect du contexte d’origine des
+- Calcul des quantiles*,            données, les résultats des calculs      - Le notebook d’analyse des données
+éventuellement assistée par un      effectués et en écartant les valeurs    est fonctionnel : les mesures,
+outil d'intelligence artificielle   aberrantes afin d’en formaliser, les    graphiques, analyses et traitements
+(IA).​                              distributions, les relations et les     de données visées sont réalisées. ​
+                                    tendances.
+- Analyse des résultats des                                                 - Le cas échéant, le notebook
+calculs face au contexte des                                                d’analyse des données est versionné
+données (localisation,
+                                                                            et accessible depuis un dépôt Git.
+connaissances métiers,
+connaissances générales, etc),
+éventuellement assistée par un                                              - Une étude statistique descriptive
+outil d'intelligence artificielle                                           est effectuée.
+(IA). ​
+                                                                            - Les différentes mesures de position
+- Identification des valeurs                                                (par exemple, moyenne, médiane,
+aberrantes.​                                                                quantiles) et de dispersion (par
+                                                                            exemple, étendue, écart-type, écart
+- Traitement des données                                                    interquartile) sont calculées.
+aberrantes ou erronées
+(supprimer, imputer),                                                       - Les mesures sont accompagnées de
+éventuellement assistés par un                                              graphiques (par exemple, courbe,
+outil d'intelligence artificielle                                           graphique à barre, histogramme).
+(IA).​
+
+
+                                                                                                        28
+                                    - Les mesures et les graphiques sont
+- Traitements complémentaires       complétés par des analyses :
+d’agrégation et de corrélations         -​ de tendance
+éventuels, éventuellement               -​ de dispersion
+assistés par un outil                   -​ de distribution
+d'intelligence artificielle (IA).       -​ de valeurs atypiques ou
+                                           aberrantes(outliers)
+- Collecte des bilans de                -​ de groupe
+consommation des ressources             -​ de relation et dépendance​
+sur site et/ou cloud.
+                                    - Les données aberrantes ou
+- Interprétation des bilans de      erronées sont traitées : suppression,
+consommation des ressources         correction, imputation.​
+sur site et/ou cloud.
+                                    - Les bilans de consommations des
+- Enrichissement éventuel des       ressources sur site et/ou cloud sont
+indicateurs préalablement           collectés et correctement interprétés.​
+définis avec les métiers.
+                                    - Le rapport d’analyse synthétise la
+- Rédaction d’un rapport            nature des données et les constats et
+d’analyse, éventuellement           tendances relevés lors de l’analyse.​
+assistée par un outil
+d'intelligence artificielle (IA).   - Le rapport d’analyse est formalisé
+                                    dans un format qui respecte les
+                                    recommandations d’accessibilité (par
+                                    exemple celles de l’association
+                                    Valentin Haüy, du RGAA)
+
+                                    - Le cas échéant, les nouveaux
+
+
+                                                                 29
+                                                                            indicateurs identifiés lors de l’analyse
+                                                                            sont décrits et définis sous forme de
+                                                                            calculs.​
+
+                                                                            - Le cas échéant, les spécifications
+                                                                            fonctionnelles sont mises à jour avec
+                                                                            les nouveaux indicateurs.
+
+A7. Maintenance en condition       C14. Superviser la chaîne de             - Les métriques couvrent des
+opérationnelle d’une chaîne        traitement des données d’un              indicateurs de bonne santé,
+d’automatisation de
+                                   produit data, à l’aide d’un outil de     consommation des ressources sur
+traitements de données ​
+                                   monitorage, en définissant des           site et/ou cloud.
+- Définition des métriques pour    indicateurs et des seuils d’alerte et
+                                                                            - Les seuils d’alerte sont listés pour
+le monitorage de la chaîne         en intégrant la journalisation afin de
+d'automatisation de traitement                                              chaque métrique à risque dans le
+                                   permettre la détection automatique
+des données.                                                                respect des contraintes de
+                                   d’incidents.
+                                                                            l’organisation (ressources, finances,
+- Définition des seuils devant                                              RSE).
+générer une alerte.
+                                                                            - La journalisation est intégrée aux
+- Intégration de la                                                         sources de la chaîne d'automatisation
+journalisation nécessaire aux                                               de traitement des données.
+objectifs de monitorage, dans la                                            - La journalisation couvre l’ensemble
+chaîne, à travers l’outil de                                                de métriques à surveiller.
+monitorage déjà en place.                                                   - Les alertes sont configurées et en
+                                                                            état de marche, et respectent les
+
+
+                                                                                                          30
+- Intégration d’alertes (e-mail,                                          seuils préalablement définis.
+
+push…) en fonction des
+indicateurs à travers l’outil de
+monitorage déjà en place.
+
+
+- Analyse d'un message              C15. Gérer les incidents techniques   - La ou les causes de l'erreur sont
+
+d’erreur, éventuellement            en effectuant et en documentant les   identifiées correctement.
+
+assistée par un outil               modifications nécessaires à la
+                                    chaîne d’automatisation de            - Les impacts de l’erreur sur le
+d'intelligence artificielle (IA).
+                                    traitement des données d’un produit   produit sont listés de manière
+
+- Recherche d’une solution à        data pour en garantir le              exhaustive.
+
+l’aide de ressources externes :     fonctionnement opérationnel.
+                                                                          - L’erreur est reproduite en
+documentation, plateforme en                                              environnement de développement.
+ligne, etc.​
+​                                                                         - Les ressources (documentation et
+- Implémentation d’une                                                    ressources en ligne) listées dans le
+
+solution, éventuellement                                                  rapport d’incident sont cohérentes
+                                                                          avec le périmètre du problème.
+assistée par un outil
+d'intelligence artificielle (IA).
+                                                                          - La ou les pistes de solution sont
+                                                                          identifiées sur la base des
+- Test et validation d’une
+                                                                          informations collectées.
+solution, éventuellement
+
+
+
+                                                                                                         31
+assistés par un outil               - Le cas échéant, la procédure de
+
+d'intelligence artificielle (IA)​   débogage du code est documentée
+                                    dans le rapport d’incident.
+​
+- Identification des incidents
+                                    - La solution est testée avant d’être
+nécessitant des compétences
+                                    implémentée.
+expertes pour les résoudre
+                                    - La solution retenue permet de
+- Création d’un rapport             résoudre le problème.
+d’incident, éventuellement
+                                    - L'implémentation de la solution ne
+assistée par un outil
+                                    génère pas de nouvelles erreurs.
+d'intelligence artificielle (IA).
+                                    - Le rapport d’incident explicite
+                                    chaque étape de l’implémentation du
+                                    correctif.
+
+
+                                    - Les cas échéant, les incidents
+                                    nécessitant des compétences
+                                    expertes sont listés.
+
+
+                                    - Le rapport d’incident est formalisé
+                                    dans un format qui respecte les
+                                    recommandations d’accessibilité (par
+                                    exemple celles de l’association
+                                    Valentin Haüy, du RGAA).
+
+
+                                                                  32
+                                                                                                                    - Dans le cas d’un correctif qui
+                                                                                                                    modifie du code, la solution est
+                                                                                                                    versionnée dans le dépôt Git du
+                                                                                                                    projet d’application (par exemple
+                                                                                                                    avec une merge request).
+
+Bloc de compétences 4 : Formaliser et interpréter les résultats d’un produit data
+
+A8. Réalisation de visualisations      C16. Définir les représentations                                             - Le ou les objectifs de visualisation
+                                                                                E6. Mise en situation
+des analyses                           graphiques d’un produit data, en                                             identifié(s) (par exemple,
+                                                                                professionnelle (C16, C17)
+                                       choisissant une ou plusieurs                                                 comparaison, relation, distribution,
+- Identification de l’objectif de la   visualisations de données adaptées       L’évaluation se fait dans un
+                                                                                contexte réel ou fictif de          composition, cartographie, etc.) sont
+visualisation.​                        à la nature des données et aux
+                                                                                réalisation d’un tableau de bord,   en adéquation avec la nature des
+                                       objectifs d’analyse, afin de mettre en
+                                       évidence les résultats obtenus.          à partir du cadrage pour la         indicateurs.​
+- Choix du type de la                                                           réalisation d’un produit data
+visualisation des données ​                                                     (spécifications fonctionnelles et   - Chaque type de visualisation (par
+                                                                                techniques par exemple) et
+                                                                                                                    exemple : nuage de points, boîtes à
+- Création des visualisations des                                               tables analytiques.
+données, éventuellement                                                                                             moustache, histogrammes,
+                                                                                Le projet évalué a pour but de      cartographie, etc.) est en adéquation
+assistée par un outil
+                                                                                mettre en forme les données de
+d'intelligence artificielle (IA).                                                                                   avec son objectif.​
+                                                                                tables analytiques.
+
+                                                                                                                    - Les visualisations des données sont
+                                                                                Livrable :
+                                                                                - rapport professionnel             réalisées et intègrent une échelle,
+                                                                                individuel.                         une graduation et des légendes.
+
+                                                                                Évaluation :
+
+
+                                                                                                                                                  33
+                                                                             - Correction du rapport               - Les visualisations produites le sont
+                                                                             professionnel.                        dans un format qui respecte les
+                                                                             - Soutenance orale individuelle       recommandations d’accessibilité en
+                                                                             (10 minutes).
+                                                                                                                   vigueur (RGAA) :
+                                                                             E7. Mise en situation                    -​ Une alternative à chaque
+                                                                             professionnelle (C18, C19)                   visualisation est fournie (sous
+                                                                                                                          la forme d’un texte ou d’un
+                                                                             L’évaluation se fait dans le cadre           tableau de données HTML
+                                                                             d’une situation professionnelle              classique).
+                                                                             réelle ou fictive, à partir d’un
+                                                                                                                      -​ La mise en forme des
+                                                                             tableau de bord d’un produit
+                                                                                                                          visualisations respecte les
+                                                                             data.
+                                                                                                                          règles de mise en page en
+                                                                             Le/la candidat(e) rédige un                  matière d’accessibilité
+                                                                             rapport de synthèse sur les                  (couleurs, motifs, étiquettes,
+                                                                             résultats de l’analyse et les                contrastes, etc.).
+                                                                             conclusions associées et simule
+- Mise en place de                  C17. Réaliser le tableau de bord         la présentation du produit data       - L’environnement technique mis en
+l’environnement technique           d’un produit data à partir d’outils de   réel ou fictif aux équipes métiers.   place assure le bon fonctionnement
+(connecteurs, comptes,              Business Intelligence*, en                                                     du tableau de bord (connecteur au
+dépendances, etc).                  construisant les interfaces et les       Livrables :
+                                                                             - Le rapport de synthèse.             SGBD, connexion effective au SGBD,
+                                    parcours utilisateur et en intégrant
+                                                                             - Le support de la présentation.      dépendances installées, etc.).​
+- Importation des données dans      les visualisations de données afin de
+le tableau de bord.                 permettre la manipulation des
+                                                                             Évaluation :​                         - Les données nécessaires à l’analyse
+                                    résultats de l’analyse statistique
+                                                                             - Correction du rapport de
+- Traduction des besoins métier     réalisée.                                                                      sont importées dans l’outil de tableau
+                                                                             synthèse et du support de
+en éléments d’interface                                                                                            de bord.
+                                                                             présentation.
+interactifs (filtres, pagination,
+
+
+                                                                                                                                                34
+bouton).​                           - Simulation de la présentation
+                                    du produit data aux équipes       - La mise en page et les parcours
+- Définition de la mise en page     métier (10 minutes).              utilisateurs du dashboard sont définis
+du tableau de bord et des
+                                                                      dans un support visuel.
+parcours utilisateurs.​
+                                    ​
+- Intégration des visualisations                                      - Le tableau de bord intègre les
+du tableau de bord,                                                   visualisations nécessaires à l’analyse
+éventuellement assistée par un                                        et permet d’observer tous les
+outil d'intelligence artificielle                                     indicateurs visés par le métier.
+(IA).
+
+                                                                      - La mise en page du tableau de bord
+- Gestion des droits d'accès au
+tableau de bord.​                                                     rend est adaptée :
+                                                                         -​ L’arborescence du tableau de
+- Publication du tableau de                                                  bord respecte les domaines
+bord.                                                                        métiers (ventes, logistique,
+                                                                             etc.),
+                                                                         -​ Le tableau de bord utilise des
+                                                                             éléments d’interface
+                                                                             interactifs qui répondent aux
+                                                                             besoins métier : tri, filtre,
+                                                                             pagination, etc.​
+
+
+                                                                      - L'implémentation du tableau de
+                                                                      bord respecte les normes
+                                                                      d’accessibilité (RGAA) et
+
+
+                                                                                                     35
+                                                                           d’utilisabilité en vigueur.​
+
+
+                                                                           - Les droits d’accès sont configurés et
+                                                                           respectent la politique de sécurité et
+                                                                           de gestion des données personnelles
+                                                                           de l’organisation.
+
+
+                                                                           - Le tableau de bord est disponible
+                                                                           pour les métiers concernés.
+
+A9. Communication des               C18. Synthétiser les résultats de      - Les constats et tendances sont
+résultats d’analyse                 l’analyse des données d’un produit     exprimés sous forme de visualisation
+                                    data en formalisant un livrable        de données.​
+- Structuration du plan détaillé    structuré et argumenté en vue de les
+de présentation des résultats.      restituer aux métiers concernés.       - L’explication contextualisée
+                                                                           s’appuie sur des situations métier et
+- Sélection des visualisations                                             des études de cas correspondant à
+pour le rapport.                                                           chaque constat ou tendance qu’elles
+                                                                           illustrent ou contextualisent.​
+- Explication contextualisée des
+résultats obtenus,                                                         - Le plan présente l’information de
+éventuellement assistée par un                                             manière progressif et inclus :
+outil d'intelligence artificielle                                          contexte métier, méthode d’analyse,
+(IA).                                                                      données, démarche de qualité des
+                                                                           données, constat et tendances,
+- Formalisation d’un rapport de                                            résultats, conclusions,
+synthèse, éventuellement                                                   recommandations.
+assistée par un outil
+
+                                                                                                          36
+d'intelligence artificielle (IA).                                           - Les recommandations proposent
+                                                                            des pistes de décisions stratégiques
+- Relecture et correction du                                                ou opérationnelles pour les métiers
+rapport de synthèse,                                                        et/ou l’organisation.
+éventuellement assistée par un
+outil d'intelligence artificielle                                           - La rédaction du rapport de synthèse
+(IA).                                                                       est conforme aux règles de syntaxe
+                                                                            et d’orthographe de la langue de
+                                                                            rédaction.
+
+                                                                            - Le rapport est formalisé dans un
+                                                                            format qui respecte les
+                                                                            recommandations d’accessibilité (par
+                                                                            exemple celles de l’association
+                                                                            Valentin Haüy, du RGAA).
+
+- Rédaction du fil narratif.​       C19. Restituer à l’oral les constats,   - Le fil narratif est formalisé de
+                                    les tendances et les conclusions de     manière progressive et reprend la
+- Création d’un support visuel      l’analyse des données d’un produit      structure du rapport de synthèse. ​
+accompagnant la restitution,        data, à l’aide d’un support de
+éventuellement assistée par un      présentation structuré afin de          - Le support visuel est formalisé et le
+outil d'intelligence artificielle   soutenir la prise de décision des       contenu est adapté au niveau
+(IA).​                              métiers concernés.                      technique des métiers.
+
+- Intégration éventuelle des                                                - Le support visuel inclut : une mise
+éléments interactifs d’interface                                            en contexte du besoin métier, les
+du dashboard.​                                                              situations métier ou étude de cas, les
+                                                                            résultats des analyses, les
+- Animation de la restitution :                                             conclusions et les recommandations. ​
+
+
+                                                                                                         37
+ introduction, gestion de la prise
+ de parole, réponse aux              - Le cas échéant, le support visuel
+ questions, conclusion.​             intègre des éléments interactifs
+                                     d’interface​
+
+                                     - Le support visuel est formalisé dans
+                                     un format qui respecte les
+                                     recommandations d’accessibilité (par
+                                     exemple celles de l’association
+                                     Valentin Haüy, du RGAA)​
+
+                                     - La restitution orale est effectuée
+                                     dans le respect du fil narratif et du
+                                     temps de parole imparti.​
+
+                                     - Les besoins métiers couverts et
+                                     non-couverts sont explicités.
+
+
+
+
+Glossaire :
+
+
+
+
+                                                                   38
+    ●​ Business Intelligence (BI) : (en français, informatique décisionnelle) regroupe les moyens, outils et méthodes permettant de collecter,
+       consolider, modéliser et restituer des données pour aider à la prise de décision stratégique et offrir une vision d’ensemble de l’activité.3
+    ●​ Dénormalisation : technique de conception de base de données où des structures normalisées sont volontairement simplifiées en
+       dupliquant certaines données pour améliorer les performances de lecture et d’analyse au prix d’une redondance accrue.
+    ●​ Dépôt Git : entrepôt virtuel du projet permettant d'enregistrer les versions de code et d'y accéder au besoin.
+    ●​ Dimension : axe d’analyse stocké dans une table d’un entrepôt de données contenant les attributs descriptifs et qualitatifs d'un
+       processus métier.
+    ●​ Fait : élément issus de données opérationnelles stockées dans une table d’un entrepôt de données. On parle aussi de métrique, pour
+       signifier l’élément de mesure de l’activité étudiée.
+    ●​ Feuille de route : technique de planification stratégique qui place les objectifs d'un projet et les principaux livrables (tâches, jalons) sur
+       une chronologie, tous regroupés dans une seule représentation visuelle ou graphique
+    ●​ Instructions d’orchestration : commandes ou définitions qui déterminent la façon dont un orchestrateur doit exécuter, enchaîner et
+       surveiller les différentes étapes d’une chaîne de traitement de données.
+    ●​ Logique métier : ensemble des principes fonctionnels qui définissent la façon dont le métier fonctionne et comment il prend des
+       décisions et qui s’appuient sur les règles métiers appliquées, outils métiers utilisés, données générées par le métier, etc.
+    ●​ Méthode MERISE : Merise est une méthode d'analyse, de conception et de gestion de projet informatique4.
+    ●​ OLAP : (acronyme de “On-Line Analytical Processing”, en français : traitement analytique en ligne).Système informatique dédié à
+       l’analyse multidimensionnelle des données, permettant d’explorer rapidement de grands volumes d’informations selon différents axes. Il
+       est principalement utilisé pour l’aide à la décision et le reporting.5
+    ●​ Plateforme des données : solution logicielle qui collecte, centralise et gère des données issues de différentes sources, permettant leur
+       traitement, leur intégration et leur exploration pour des usages analytiques ou opérationnels.6
+
+
+
+3
+  Source : https://fr.wikipedia.org/wiki/Informatique_d%C3%A9cisionnelle
+4
+  Source : https://fr.wikipedia.org/wiki/Merise_(informatique)
+5
+  Source : https://fr.wikipedia.org/wiki/Traitement_analytique_en_ligne
+6
+  Source : https://fr.wikipedia.org/wiki/Plateforme_de_gestion_de_donn%C3%A9es
+
+                                                                                                                                                        39
+      ●​ Quantiles : en statistiques, les quantiles sont des valeurs qui divisent un jeu de données ordonné en intervalles contenant une même
+           proportion d’observations, comme la médiane qui sépare les données en deux parts égales.7
+      ●​ Règles de gestion : traduction technique des règles métier.
+      ●​ Règles métiers : énoncés formels qui définissent ou contraignent le fonctionnement d’une organisation, traduisant les politiques,
+           obligations et logiques propres à un domaine d’activité.
+      ●​ Ressources cloud : (en français : ressources en nuage) désignent l’ensemble des services informatiques fournis à distance via Internet,
+           sans que l’utilisateur ait besoin de posséder ou de gérer l’infrastructure physique sous-jacente. Par exemple : de la puissance de calcul
+           (machines virtuelles, processeurs), du stockage de données, des réseaux, etc.
+      ●​ REST (API) : architecture d’API utilisée pour la création de services web (HTTP).
+      ●​ RGPD : Règlement Général sur la Protection des Données. Le RGPD encadre le traitement des données personnelles sur le territoire de
+           l’Union européenne.
+      ●​ Scraping : technique d'extraction du contenu de sites Web, via un script ou un programme, dans le but de le transformer pour permettre
+           son utilisation dans un autre contexte comme l'enrichissement de bases de données.
+      ●​ Script : programme dédié à une unique tâche, souvent dans le cadre d’automatisation.
+      ●​ SGBD : logiciel qui permet de stocker, organiser et manipuler des données dans des bases de données, gérant l’accès, la cohérence et la
+           sécurité des informations. Il inclut un moteur, un catalogue et un langage de requête comme SQL.
+      ●​ SQL : (acronyme de “Structured Query Language”, en français : langage de requête structurée) langage de programmation permettant
+           d’écrire des instructions reconnues par la grande majorité des systèmes de gestion de bases de données relationnelles (abrégé SGBDR)
+           du marché. Ces instructions couvrent 4 domaines :
+               ○​ Langage de définition de données,
+               ○​ Langage de manipulation de données,
+               ○​ Langage de contrôle de données,
+               ○​ Langage de contrôle des transactions.
+
+
+
+7
+    Source : https://fr.wikipedia.org/wiki/Quantile
+
+                                                                                                                                                       40
+      ●​ Stack technique : liste de tous les outils technologiques utilisés par les data analystes pour la réalisation d’un produit data. Dans la pile
+          technique, nous pouvons trouver un ou plusieurs langages de programmation pour l’analyse, une SGBD, l’outil de notebook, l’outil de
+          dashboarding.
+      ●​ Outil d’orchestration : un outil d’orchestration coordonne et automatise l’exécution de tâches ou de flux de travail entre différents
+          systèmes et composants, garantissant que les étapes s’exécutent dans le bon ordre avec gestion des dépendances, erreurs et conditions.
+      ●​ Versionner : garder la trace d’un ou plusieurs fichiers et de l’historique de leurs modifications grâce à un système de gestion de versions.
+      ●​ Zone des données intermédiaire : la zone des données intermédiaire (ou staging area) est un espace de stockage temporaire où les
+          données extraites de sources diverses sont regroupées, nettoyées et transformées avant d’être chargées dans une destination cible
+          comme un entrepôt de données.8
+
+
+
+
+8
+    Source : https://en.wikipedia.org/wiki/Staging_%28data%29
+
+                                                                                                                                                    41
+

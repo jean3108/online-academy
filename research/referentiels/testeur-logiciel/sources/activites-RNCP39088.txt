@@ -1,0 +1,199 @@
+                                 Intitulé : Testeur Logiciels, niveau 5 (ENI Ecole)
+
+
+           REFERENTIEL D’ACTIVITES                                     REFERENTIEL DE COMPETENCES                                                 REFERENTIEL D’EVALUATION
+ décrit les situations de travail et les activités       identifie les compétences et les connaissances, y compris               définit les critères et les modalités d'évaluation des acquis
+    exercées, les métiers ou emplois visés                 transversales, qui découlent du référentiel d’activités            MODALITÉS D’ÉVALUATION                  CRITÈRES D’ÉVALUATION
+Bloc de compétences 1 : Analyser les fonctionnalités et concevoir avec méthode les tests d’une application
+Analyse des spécifications fonctionnelles            Identifier les fonctionnalités à tester en se basant sur les                                                 Exhaustivité de la liste des
+                                                     spécifications fonctionnelles pour établir la liste exhaustives des                                          fonctionnalités
+                                                     fonctionnalités et les faire évoluer à chaque itération (sprint)                                             Pertinence des fonctionnalités
+                                                     agile.                                                                                                       identifiées
+                                                                                                                                                                  Prise en compte des exigences
+                                                                                                                                                                  non fonctionnelles
+                                                     Déterminer les scénarios de test appropriés en fonction des                                                  Compréhension                  des
+                                                     spécifications pour structurer le plan de test                        Questionnaire professionnel            spécifications
+                                                                                                                           portant sur:                           Pertinence des scénarios de tests
+                                                                                                                           -   L'analyse de spécifications        Couverture des cas de test
+                                                                                                                                                                  Documentation du plan de test
+                                                                                                                               fonctionnelles,
+Élaboration avec méthode des plans de test           Concevoir avec rigueur des cas de test en se basant sur les                                                  Identification des différentes
+                                                                                                                           -   L'élaboration de plans de test
+                                                     spécifications et les exigences pour garantir la couverture des                                              fonctionnalités du logiciel à
+                                                     fonctionnalités testées                                               Soutenance d’un rapport d’activité     tester
+                                                                                                                                                                  Les scénarios permettent de
+                                                                                                                           devant un jury de professionnels
+                                                                                                                                                                  couvrir toutes les fonctionnalités
+                                                                                                                           pour valider la capacité à:
+                                                                                                                                                                  du logiciel
+                                                                                                                           -   analyser des spécifications        Les cas de tests sont en
+                                                                                                                               fonctionnelles,                    cohérents vis-à-vis des
+                                                                                                                           - élaborer des plans de test.          spécifications et des exigences
+                                                     Définir, en équipe ou en autonomie, les stratégies de test                                                   Identification     des     risques
+                                                     appropriées pour chaque fonctionnalité                                                                       associés à chaque fonctionnalité
+                                                                                                                                                                  du logiciel
+                                                                                                                                                                  Les tests sont priorisés en tenant
+                                                                                                                                                                  compte de l’importance et la
+                                                                                                                                                                  complexité des risques associés
+                                                                                                                                                                  Identifications d’objectifs clairs
+                                                                                                                                                                  et mesurables pour chaque
+                                                                                                                                                                  fonctionnalité
+                            Intitulé : Testeur Logiciels, niveau 5 (ENI Ecole)
+
+                                             Identifier, dans un processus d'amélioration continue,           les                                          Les     outils    nécessaires     à
+                                             ressources nécessaires pour exécuter les tests de manière efficace                                            l’exécution et au suivi des tests
+                                                                                                                                                           sont mis en place.
+                                                                                                                                                           Le temps et les compétences
+                                                                                                                                                           humaines       nécessaires     sont
+                                                                                                                                                           correctement évalués.
+                                                                                                                                                           Les ressources matérielles pour
+                                                                                                                                                           l’exécution des tests sont
+                                                                                                                                                           connues.
+                                             Appréhender les normes et référentiel de tests permettant de                                                  Les différents niveaux de
+                                             vérifier le niveau d’accessibilité de l’application pour les personnes                                        conformités (A, AA et AAA)
+                                             en situation de handicap                                                                                      sont connus
+                                                                                                                                                           Les règles du RGAA applicables
+                                                                                                                                                           au logiciel testé sont identifiées.
+                                                                                                                                                           Les tests inclus ces critères dans
+                                                                                                                                                           les règles identifiées.
+Bloc de compétences 2 : Exécuter les tests, analyser les résultats et rédiger les rapports d'exécution
+
+Exécution des cas de test                    Préparer l'environnement de test en configurant les infrastructures                                           Les prérequis techniques et
+                                             et les outils nécessaires pour permettre la bonne exécution des                                               logiciels      nécessaires        à
+                                                                                                                      Questionnaire professionnel
+                                             tests.                                                                                                        l'environnement de test sont
+                                                                                                                      portant sur:                         satisfaits.
+                                                                                                                          -    Exécution des tests,        Les connexions et les accès aux
+                                                                                                                          -    Analyse des résultats,      différentes    ressources      sont
+                                                                                                                          -    Rédaction de rapports       vérifiés.
+                                                                                                                               d'exécution.                Les données de test nécessaires
+                                                                                                                                                           sont présentes
+                                             Exécuter les cas de test conformément aux plans établis pour             Soutenance d’un rapport d’activité   Respect des échéances et des
+                                             évaluer le logiciel et garantir sa non régression.                       devant un jury de professionnels     priorités.
+                                                                                                                      pour valider la capacité à :         Suivi des étapes des actions
+                                                                                                                          -    Exécuter des tests,         définies dans les procédures de
+                                                                                                                          -    Analyser des résultats,     test.
+                                                                                                                          -    Rédiger des rapports        Comparer les résultats observés
+                                                                                                                                                           avec les résultats attendus
+                                                                                                                               d'exécution.
+                                                                                                                                                           spécifiés dans les cas de test.
+                                                                                                                                                           Comparer les résultats avec ceux
+                                                                                                                                                           de la campagne de test
+                                                                                                                                                           précédente pour garantir la non
+                                                                                                                                                           régression
+                                  Intitulé : Testeur Logiciels, niveau 5 (ENI Ecole)
+
+
+
+
+                                                   Exécuter les tests manuels pour valider l’accessibilité des           Les techniques adaptées pour
+                                                   fonctions aux personnes en situation de handicap                      simuler les interactions des
+                                                                                                                         personnes en situation de
+                                                                                                                         handicap sont utilisées.
+                                                                                                                         Le testeur est capable d’utiliser
+                                                                                                                         des outils d’assistance
+                                                                                                                         (navigateurs textuels, contrôles
+                                                                                                                         vocaux, ….) pour évaluer
+                                                                                                                         l’accessibilité.
+                                                   Utiliser des outils de suivi des bugs et d'anomalies pour             Documente          le     problème
+                                                   documenter de manière détaillée les problèmes identifiés              identifié,     les     étapes     de
+                                                                                                                         reproduction, les informations
+                                                                                                                         contextuelles et des captures
+                                                                                                                         d’écran.
+                                                                                                                         Respecte les procédures établies
+                                                                                                                         pour le rapport de bugs et des
+                                                                                                                         anomalies.
+                                                                                                                         Sait utiliser les liens entre les
+                                                                                                                         problèmes, les filtres de
+                                                                                                                         recherche, les rapports
+                                                                                                                         personnalisés.
+Analyse des résultats des tests                    Analyser l'intégralité des résultats des tests pour détecter les      Identifie les comportements
+                                                   tendances et les problèmes récurrents                                 inattendus qui se produisent de
+                                                                                                                         manière répétée.
+                                                                                                                         Documente         les    problèmes
+                                                                                                                         récurrents
+                                                                                                                         Identifie les causes des
+                                                                                                                         problèmes récurrents
+                                                   Évaluer la conformité du logiciel par rapport aux spécifications      Enregistre les écarts par rapport
+                                                   fonctionnelles et d'accessibilité pour établir un niveau de qualité   aux                   spécifications
+                                                   du logiciel                                                           fonctionnelles.
+                                                                                                                         Détermine la gravité et l’impact
+                                                                                                                         de chaque écart identifié
+                               Intitulé : Testeur Logiciels, niveau 5 (ENI Ecole)
+
+                                                Proposer des améliorations ou des ajustements en fonction des           Propose des solutions concrètes
+                                                résultats de tous les tests pour améliorer la qualité du logiciel       et réalisables.
+                                                                                                                        Les propositions sont conformes
+                                                                                                                        aux exigences fonctionnelles.
+                                                                                                                        Les propositions tiennent
+                                                                                                                        comptes des contraintes et des
+                                                                                                                        ressources disponibles
+Rédaction des rapports d’exécution de test      Préparer des rapports de test détaillés en fournissant des              Les rapports contiennent :
+                                                informations claires et précises pour permettre une bonne                    -    Les conditions initiales
+                                                interprétation des résultats                                                 -    Les scénarios de test
+                                                                                                                                  utilisés
+                                                                                                                        Les écarts par rapport aux
+                                                                                                                        attentes
+                                                Documenter avec rigueur les procédures de l'intégralité des tests       Les        informations        sont
+                                                utilisés et les configurations de l'environnement de test pour être     structurées : section, titre,
+                                                en mesure de reproduire ces tests                                       numéro, ….
+                                                                                                                        Des exemples concrets illustrent
+                                                                                                                        les configurations
+
+                                                Documenter avec objectivité et honnêteté les problèmes                  Les problèmes sont classés en
+                                                d’accessibilité identifiés afin de proposer une solution corrective     fonction de leur importance et
+                                                pour garantir une accessibilité à toutes et à tous                      gravité sur l’utilisation du
+                                                                                                                        logiciel.
+                                                                                                                        Communication claire des
+                                                                                                                        problèmes rencontrés et des
+                                                                                                                        solutions recommandées.
+                                                Communiquer efficacement à l'écrit et/ou à l'oral, dans le respect      Utilise des tableaux, graphiques,
+                                                des règles de confidentialités et de sécurité des données, les          capture d’écran, …
+                                                résultats de l'intégralité des tests aux parties prenantes concernées   Utilise les termes techniques
+                                                afin de faciliter la mise en place des étapes correctives               appropriés.
+                                                                                                                        Adapte son vocabulaire à la
+                                                                                                                        caractéristique de son public
+                                                                                                                        dans      un      objectif    de
+                                                                                                                        collaboration.
+                                                                                                                        Les recommandations d’actions
+                                                                                                                        correctives sont claires et
+                                                                                                                        concises
+                                                                                                                        La confidentialité des données
+                                                                                                                        est garantie.
+                             Intitulé : Testeur Logiciels, niveau 5 (ENI Ecole)
+
+Bloc de compétences 3 : Automatiser les scénarios de tests et produire un compte rendu d'exécution
+
+
+Automatisation des tests correspondant à un   Sélectionner le Framework de test adapté à l'architecture de                                               Le Framework choisi répond
+scénario                                      l'application pour pouvoir automatiser l'ensemble des scénarios                                            bien à la structure de
+                                              dans une démarche agile de type DevOps (développement et                                                   l’application à tester (Mobile,
+                                              intégration continue).                                                                                     Web, …)
+                                                                                                                                                         Le Framework est connu par les
+                                                                                                                                                         équipes
+                                                                                                                                                         La complexité du Framework
+                                                                                                                                                         est justement proportionnée
+                                                                                                                                                         compte tenu de l’importance de
+                                                                                                                    Questionnaire professionnel          l’application
+                                                                                                                    portant sur:                         Une veille technologique active
+                                                                                                                        -    L'automatisation de tests   est menée
+                                              Transcrire chaque scénario de test à l'aide du langage approprié          -    La production de compte     Tous les scénarios de tests sont
+                                              pour mener les tests de façon automatisés.                                     rendu d'exécution           traités
+                                                                                                                                                         Le code est correctement
+                                                                                                                    Soutenance d’un rapport d’activité   structuré (indentation, nom des
+                                                                                                                    devant un jury de professionnels     variables …)
+                                                                                                                    pour valider la capacité à:          Le code est documenté
+Production d’un compte rendu d’exécution      Produire un compte rendu détaillé d'exécution du plan de tests            -    Automatiser des tests,      Un cadre normé permet est
+                                              pour permettre la correction des erreurs détectées par l'équipe de        -    Produire un compte rendu    utilisé
+                                              développement.                                                                 d'exécution                 Les exigences sont détaillées
+                                                                                                                                                         Les conditions d’exécutions sont
+                                                                                                                                                         précisées
+                                                                                                                                                         Le résultat observé est décrit
+                                                                                                                                                         L’écart avec le résultat souhaité
+                                                                                                                                                         est mis en évidence
+                                              Intégrer les plans d'exécution des tests et leurs rapports dans les                                        Les tests peuvent être exécutés
+                                              outils de gestion de projet pour permettre une automatisation de                                           de façon automatique
+                                              bout en bout et suivre la correction des anomalies.                                                        Les résultats de l’exécution des
+                                                                                                                                                         tests sont remontés dans l’outil
+                                                                                                                                                         de gestion de projet
+

@@ -1,0 +1,232 @@
+Activités visées :
+- Analyse, conception, déploiement et maintenance d’applications, de serveurs d’applications
+- Assistance et conseil auprès des utilisateurs
+- Paramétrage, prototypage et adaptation des applications
+- Conception d’interface
+- Rédaction de documentation technique
+- Veille technologique et informationnelle
+ Compétences attestées :
+• Maîtriser le génie logiciel
+• Maîtriser la programmation
+• Maîtriser les méthodes et techniques de référencement de site web
+• Concevoir, déployer, gérer et faire évoluer une application
+• Connaître les méthodes de gestion de projet informatique
+• Assurer la qualité, la sûreté, la sécurité et la performance des applications
+• Appliquer les normes et standards en vigueur 
+·         Utiliser les outils numériques de référence et les règles de sécurité informatique pour acquérir, traiter, produire et diffuser de l’information ainsi que pour collaborer en interne et en externe.
+·         Identifier, sélectionner et analyser avec esprit critique diverses ressources dans son domaine de spécialité pour documenter un sujet et synthétiser ces données en vue de leur exploitation.
+·         Analyser et synthétiser des données en vue de leur exploitation.
+·         Développer une argumentation avec esprit critique.
+·         Se servir aisément des différents registres d’expression écrite et orale de la langue française.
+·         Communiquer par oral et par écrit, de façon claire et non-ambiguë, dans au moins une langue étrangère.
+·         Identifier et situer les champs professionnels potentiellement en relation avec les acquis de la mention ainsi que les parcours possibles pour y accéder.  
+·         Caractériser et valoriser son identité, ses compétences et son projet professionnel en fonction d’un contexte.  
+·         Identifier le processus de production, de diffusion et de valorisation des savoirs.
+·         Situer son rôle et sa mission au sein d'une organisation pour s’adapter et prendre des initiatives. 
+·         Respecter les principes d’éthique, de déontologie et de responsabilité environnementale.
+·         Travailler en équipe et en réseau ainsi qu’en autonomie et responsabilité au service d’un projet.
+·         Analyser ses actions en situation professionnelle, s’autoévaluer pour améliorer sa pratique.
+Dans certains établissements, d'autres compétences spécifiques peuvent permettre de décliner, préciser ou compléter celles proposées dans le cadre de  la mention au niveau national. Pour en savoir plus se reporter au site de l'établissement.
+ Blocs de compétences
+ RNCP29965BC01 - Usages numériques
+ Liste de compétences
+ Modalités d'évaluation
+ Utiliser les outils numériques de référence et les règles de sécurité informatique pour acquérir, traiter, produire et diffuser de l’information ainsi que pour collaborer en interne et en externe. 
+ Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. Ces modalités d’évaluation peuvent être adaptées en fonction du chemin d’accès à la certification : formation initiale, VAE, formation continue. 
+ RNCP29965BC02 - Exploitation de données à des fins d’analyse
+ Liste de compétences
+ Modalités d'évaluation
+- Identifier, sélectionner et analyser avec esprit critique diverses ressources dans son domaine de spécialité pour documenter un sujet et synthétiser ces données en vue de leur exploitation.
+- Analyser et synthétiser des données en vue de leur exploitation.
+- Développer une argumentation avec esprit critique. 
+ Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. Ces modalités d’évaluation peuvent être adaptées en fonction du chemin d’accès à la certification : formation initiale, VAE, formation continue. 
+ RNCP29965BC03 - Expression et communication écrites et orales
+ Liste de compétences
+ Modalités d'évaluation
+- Se servir aisément des différents registres d’expression écrite et orale de la langue française. 
+- Communiquer par oral et par écrit, de façon claire et non-ambiguë, dans au moins une langue étrangère. 
+ Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. Ces modalités d’évaluation peuvent être adaptées en fonction du chemin d’accès à la certification : formation initiale, VAE, formation continue. 
+ RNCP29965BC04 - Positionnement vis à vis d’un champ professionnel
+ Liste de compétences
+ Modalités d'évaluation
+- Identifier et situer les champs professionnels potentiellement en relation avec les acquis de la mention ainsi que les parcours possibles pour y accéder. 
+- Caractériser et valoriser son identité, ses compétences et son projet professionnel en fonction d’un contexte. 
+- Identifier le processus de production, de diffusion et de valorisation des savoirs. 
+ Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. Ces modalités d’évaluation peuvent être adaptées en fonction du chemin d’accès à la certification : formation initiale, VAE, formation continue. 
+ RNCP29965BC05 - Action en responsabilité au sein d’une organisation professionnelle
+ Liste de compétences
+ Modalités d'évaluation
+ - Situer son rôle et sa mission au sein d'une organisation pour s’adapter et prendre des initiatives.
+- Respecter les principes d’éthique, de déontologie et de responsabilité environnementale. 
+- Travailler en équipe et en réseau ainsi qu’en autonomie et responsabilité au service d’un projet. 
+- Analyser ses actions en situation professionnelle, s’autoévaluer pour améliorer sa pratique. 
+ Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. Ces modalités d’évaluation peuvent être adaptées en fonction du chemin d’accès à la certification : formation initiale, VAE, formation continue. 
+ RNCP29965BC06 - Développement et mise en œuvre d'outils de conception et d'analyse
+ Liste de compétences
+ Modalités d'évaluation
+- Maîtriser le génie logiciel
+- Maîtriser la programmation
+- Maîtriser les méthodes et techniques de référencement de site web
+- Concevoir, déployer, gérer et faire évoluer une application
+- Connaître les méthodes de gestion de projet informatique
+ Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. Ces modalités d’évaluation peuvent être adaptées en fonction du chemin d’accès à la certification : formation initiale, VAE, formation continue. 
+ RNCP29965BC07 - Coordination et mise en œuvre de contrôles qualité et conformité
+ Liste de compétences
+ Modalités d'évaluation
+- Assurer la qualité, la sûreté, la sécurité et la performance des applications
+ Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. Ces modalités d’évaluation peuvent être adaptées en fonction du chemin d’accès à la certification : formation initiale, VAE, formation continue. 
+ RNCP29965BC08 - Application de la réglementation du secteur
+ Liste de compétences
+ Modalités d'évaluation
+- Appliquer les normes et standards en vigueur
+ Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. Ces modalités d’évaluation peuvent être adaptées en fonction du chemin d’accès à la certification : formation initiale, VAE, formation continue. 
+ Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance :
+ Secteur d’activité et type d’emploi
+ Secteurs d’activités :
+- J58 : Edition
+- J62 : Programmation, conseil et autres activités informatiques
+- J63 : Service d'information
+ Type d'emplois accessibles :
+- Développeur
+- Analyste-programmeur
+- Concepteur
+ Code(s) ROME :
+M1805 - 
+ Études et développement informatique
+ Références juridiques des règlementations d’activité :
+ Voie d’accès
+ Le cas échant, prérequis à l’entrée en formation :
+A compléter (Reprise)
+ Le cas échant, prérequis à la validation de la certification :
+ Pré-requis disctincts pour les blocs de compétences :
+Non
+Validité des composantes acquises
+ Voie d’accès à la certification
+ Oui
+ Non
+ Composition des jurys
+ Date de dernière modification
+ Après un parcours de formation sous statut d’élève ou d’étudiant
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements. 
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ En contrat d’apprentissage
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements. 
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ Après un parcours de formation continue
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements. 
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ En contrat de professionnalisation
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation
+- des professionnels qualifiés ayant contribué aux enseignements. 
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ Par candidature individuelle
+ X
+ -
+ -
+ Par expérience
+ X
+Composition définie par le Code de l'éducation : article L613-4 modifié par la loi n°2016-1088 du 8 août 2016 - art. 78
+ -
+Validité des composantes acquises
+ Oui
+ Non
+ Inscrite au cadre de la Nouvelle Calédonie
+ X
+ Inscrite au cadre de la Polynésie française
+ X
+ Liens avec d’autres certifications professionnelles, certifications ou habilitations
+ Aucune correspondance
+ Base légale
+ Référence au(x) texte(s) règlementaire(s) instaurant la certification :
+Référence au(x) texte(s) règlementaire(s) instaurant la certification
+ Date du JO/BO
+ Référence au JO/BO
+ -
+Code de l'éducation et notamment les articles L611-1 à L612-1-1, L612-2 à L612-4, D612-2 à R612-32-6, L613-1, D613-1, D613-6 et D613-7
+Arrêté du 22 janvier 2014 fixant les modalités d'accréditation des établissements d'enseignement supérieur
+Arrêté du 22 janvier 2014 fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master modifié
+Arrêté du 6 décembre 2019 portant réforme de la licence professionnelle
+Arrêté du 27 mai 2014 fixant la nomenclature des mentions du diplôme national de licence professionnelle modifié
+ Référence des arrêtés et décisions publiés au Journal Officiel ou au Bulletin Officiel (enregistrement au RNCP, création diplôme, accréditation…) :
+Référence des arrêtés et décisions publiés au Journal Officiel ou au Bulletin Officiel (enregistrement au RNCP, création diplôme, accréditation…)
+ Date du JO/BO
+ Référence au JO/BO
+ -
+Université de la Nouvelle-Calédonie, arrêté du : 19/07/2019    
+ -
+Aix-Marseille Université, arrêté du : 17/05/2018
+Le Mans Université, arrêté du : 03/07/2017
+Sorbonne Université, arrêté du : 29/07/2016
+Université Claude Bernard - Lyon 1, arrêté du : 28/06/2016
+Université de Bordeaux, arrêté du : 26/05/2018
+Université de Bourgogne - Dijon, arrêté du : 18/04/2017
+Université de Cergy-Pontoise, arrêté du : 03/07/2015
+Université de Clermont Auvergne, arrêté du : 23/03/2017
+Université de Franche-comté - Besançon, arrêté du : 20/04/2017
+Université de La Rochelle, arrêté du : 22/05/2018
+Université de Lille, arrêté du : 17/06/2015
+Université de Lorraine, arrêté du : 19/02/2018
+Université de Montpellier, arrêté du : 05/02/2018
+Université de Perpignan Via domitia, arrêté du : 16/11/2017
+Université de Polynésie Française, arrêté du : 09/06/2017
+Université de Reims champagne-Ardenne, arrêté du : 15/05/2018
+Université de Strasbourg, arrêté du : 28/08/2018
+Université d'Evry-Val-d'Essonne, arrêté du : 05/06/2015
+Université du Havre, arrêté du : 08/06/2017
+Université du Littoral côte d'Opale, arrêté du : 19/06/2015
+Université Grenoble Alpes, arrêté du : 11/07/2016
+Université Paris 8 - Vincennes-Saint-denis, arrêté du : 30/06/2017
+Université Paul Sabatier - Toulouse 3, arrêté du : 01/06/2016
+Université Polytechnique - Hauts de France - Valenciennes, arrêté du : 03/07/2015
+Université Rennes 1, arrêté du : 29/06/2017
+Université Toulouse 1  capitole, arrêté du : 23/05/2016
+ 20/07/2022
+UNIVERSITÉ D'ANGERS, arrêté du : 20/07/2022
+ -
+UNIVERSITÉ CÔTE D'AZUR, arrêté du : 23/03/2018
+ 19/07/2022
+UNIVERSITÉ DE LIMOGES, arrêté du : 19/07/2022
+Référence des arrêtés et décisions publiés au Journal Officiel ou au Bulletin Officiel (enregistrement au RNCP, création diplôme, accréditation…)
+ Date d'échéance de l'enregistrement
+ 01-01-2025
+ Pour plus d’informations
+ Statistiques :
+ Lien internet vers le descriptif de la certification :
+Pour plus d'informations se reporter au site web des établissements.
+ Liste des organismes préparant à la certification :
+ Liste des organismes préparant à la certification
+ Historique des changements de certificateurs :
+Historique des changements de certificateurs
+ Nom légal du certificateur
+ Siret du certificateur
+ Action
+ Date de la modification
+ UNIVERSITE DE RENNES I
+ 19350936100013
+ Est retiré
+ 01-03-2023
+ UNIVERSITE DE RENNES
+ 13003051300019
+ Est ajouté
+ 01-03-2023
+ UNIVERSITE TOULOUSE 1 CAPITOLE
+ 19311382600013
+ Est retiré
+ 01-06-2023
+ UNIVERSITE TOULOUSE CAPITOLE
+ 1300

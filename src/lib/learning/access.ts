@@ -100,3 +100,9 @@ export async function enrolledCourseIds(userId: string): Promise<string[]> {
   const published = await db.select({ id: s.courses.id }).from(s.courses).where(and(inArray(s.courses.id, rows.map((r) => r.id)), eq(s.courses.status, "published")));
   return published.map((c) => c.id);
 }
+
+/** Vrai si l'utilisateur est inscrit au cours (l'XP et la progression ne sont accordés qu'aux inscrits). */
+export async function isEnrolled(userId: string, courseId: string): Promise<boolean> {
+  const [row] = await db.select({ id: s.enrollments.id }).from(s.enrollments).where(and(eq(s.enrollments.userId, userId), eq(s.enrollments.courseId, courseId))).limit(1);
+  return Boolean(row);
+}

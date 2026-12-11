@@ -1,0 +1,337 @@
+{
+  "slug": "tp-tai",
+  "title": "Titre professionnel Technicien d'assistance en informatique (TAI, version 2023)",
+  "level": "Niveau 4 (bac)",
+  "authority": "Ministère chargé de l'emploi (titre professionnel)",
+  "rncp": "RNCP37681 (inactive depuis 01-09-2025 ; remplacée par RNCP40799 TIP)",
+  "officialUrls": [
+    "https://www.francecompetences.fr/recherche/rncp/37681/",
+    "https://certifpro.francecompetences.fr/api/fiches/refActivity/24215/465509"
+  ],
+  "savedFiles": [
+    "research/referentiels/tp-tai/sources/fiche-RNCP37681-francecompetences.html",
+    "research/referentiels/tp-tai/sources/reac-TP-01350-RNCP37681.pdf",
+    "research/referentiels/tp-tai/sources/reac-TP-01350-RNCP37681.txt"
+  ],
+  "durationHours": null,
+  "note": "Version 2023 du TAI (REAC TP-01350). Depuis le 01-09-2025 le titre est remplacé par le titre Technicien informatique de proximité (RNCP40799, dossier tp-tip) dont les trois blocs reprennent cette structure.",
+  "ficheRncp": {
+    "etat": "Inactive",
+    "echeance": "01-09-2025",
+    "debutParcours": "01-09-2023",
+    "objectifs": "Dans le respect des procédures de l'entreprise et de sa politique de sécurité, le technicien d'assistance en informatique prend en compte les sollicitations des utilisateurs, résout les incidents et traite les demandes de service, configure et met en service des équipements numériques, intervient sur les réseaux numériques et les solutions hébergées dans le cloud. Il assiste et dépanne les utilisateurs de ces équipements.",
+    "activitesVisees": "Le technicien d'assistance en informatique est le point d'accès aux équipes informatiques pour des utilisateurs et il communique avec eux à distance ou en direct. Il est à l'écoute de l'utilisateur, l'interroge et reformule si nécessaire les observations afin de recueillir les informations nécessaires à la qualification du problème et assure la résolution quand c'est possible. Il adapte son vocabulaire, ses explications et son élocution à l'utilisateur et prend en compte d'éventuelles situations de handicap. Selon le contexte, il sensibilise l'utilisateur aux bonnes pratiques en matière de sécurité informatique.\nDans toutes ses activités, le technicien d'assistance en informatique applique une démarche structurée de résolution de problèmes et utilise systématiquement des tests pour s'assurer du bon résultat de l'intervention. Il recherche des informations dans des notices techniques, y compris en anglais (niveau A2 du cadre européen commun de référence pour les langues (CECR). Il utilise des bases de connaissances qui sont à sa disposition en interne ou sur le WEB (recherche Google, documentation éditeur…).\nA partir d'une demande d'intervention, le technicien d'assistance en informatique créé un ticket d'incident et qualifie la demande en fonction de son impact et de son urgence. Il traite la demande à distance ou sur site, et, le cas échéant, escalade la demande. A partir du logiciel de gestion de parc, il inventorie les matériels informatiques, en assure la maintenance préventive et met à jour le système de gestion de parc. Afin d'établir un diagnostic concernant un dysfonctionnement matériel ou logiciel, il utilise les outils de tests adéquats, résout le dysfonctionnement, s'assure du fonctionnement matériel et logiciel, ou propose une solution adaptée.\nLe technicien d'assistance en informatique installe, configure ou fait évoluer les équipements numériques et leurs périphériques afin d'adapter le poste de travail aux besoins de l'utilisateur. Dans le cadre d'une opération planifiée ou à la demande d'un utilisateur, il installe un système d'exploitation ou déploie un master et vérifie le bon fonctionnement de l'installation. Il met à jour et personnalise l'environnement système de l'utilisateur. Le technicien d'assistance en informatique identifie et choisit le matériel et les composants en fonction de la demande de l'utilisateur ; il ajoute ou échange des composants, vérifie leur bon fonctionnement afin que le poste de travail soit opérationnel. Il veille à la sécurité physique des matériels, assure la mise à jour des outils de sécurité et contribue à la confidentialité des données d'un équipement numérique.\nLe technicien d'assistance en informatique intervient sur un équipement réseau ou un service de réseau d'une entreprise, au niveau physique et au niveau logique. Il veille à maintenir la continuité du service et respecte les délais prévus dans le contrat de services. Il installe et paramètre un équipement réseau et configure les services réseaux dans le respect des procédures et du plan d'adressage existant.\nLe technicien d'assistance en informatique paramètre le pare-feu des postes utilisateur. Il configure la connexion VPN de l'utilisateur afin qu'il puisse accéder au réseau de l'entreprise. Il configure et sécurise un réseau sans-fil conformément à l'architecture du réseau existant afin d'étendre le réseau. Lors d'une opération planifiée et en tenant compte du domaine Active Directory existant, le technicien d'assistance en informatique intègre un poste de travail ou une imprimante au domaine. Il créé ou supprime un compte d'utilisateur et attribue ou modifie les droits d'accès aux ressources partagées.\nL'emploi s'exerce au sein du centre de services d'une entreprise de services du numérique (ESN), d'une entreprise, d'une administration ou d'une collectivité territoriale. Le technicien d'assistance en informatique est tenu au respect des délais et des durées d'intervention.\nConcernant le respect des engagements de service pris vis-à-vis des utilisateurs. Le technicien gère ses priorités en fonction de la criticité et des engagements de services qui sont pris. Il peut effectuer des astreintes. Il travaille en équipe, sous la responsabilité du responsable technique ou du superviseur du centre de services.\nSes principaux interlocuteurs sont le responsable technique, le superviseur du centre de services, le personnel de l'entreprise ou du service à l'origine de la demande d'intervention et les utilisateurs.",
+    "secteursEmplois": "Secteurs d’activités :\nESN\nDSI\nPME/PMI/TPE\nCollectivité territoriale ou service public\nType d'emplois accessibles :\nTechnicien d'assistance en informatique\nTechnicien de maintenance en informatique\nTechnicien de déploiement\nTechnicien d'assistance en clientèle\nTechnicien Helpdesk\nTechnicien assistance utilisateur\nTechnicien support\nCode(s) ROME :\nI1401 -\nMaintenance informatique et bureautique\nRéférences juridiques des règlementations d’activité :\nSans objet"
+  },
+  "structure": [
+    {
+      "group": "Activité-type 1 / bloc de compétences : Assister ou dépanner les utilisateurs",
+      "description": "Dans le respect des procédures de l’entreprise, le technicien d’assistance en informatique réceptionne et prend en charge les sollicitations en lien avec les postes de travail des utilisateurs. Il est le point d’accès aux équipes informatiques pour les utilisateurs et communique avec eux à distance ou en direct. Il est à l’écoute de l’utilisateur, l’interroge et reformule si nécessaire les observations pour s’assurer de la compréhension mutuelle afin de recueillir les informations nécessaires à la qualification du problème, il assure la résolution quand c’est possible. Tout au long de l’échange, le technicien d’assistance en informatique adapte son vocabulaire, ses explications et son élocution à l’utilisateur et prend en compte d’éventuelles situations de handicap. A partir d’une demande d’intervention, le technicien d’assistance en informatique créé un ticket d’incident et qualifie la demande en fonction de son impact et de son urgence. Il traite la demande à distance ou sur site, et, le cas échéant, escalade la demande. Il effectue la recette avec l’utilisateur afin de s’assurer de sa compréhension et de sa satisfaction. A partir du logiciel de gestion de parc, il inventorie les matériels informatiques et en assure la maintenance préventive. Il met à jour le système de gestion de parc. En réponse à une demande d’assistance d’un utilisateur concernant l’utilisation des ressources collaboratives, bureautiques ou des équipements numériques, le technicien d’assistance en informatique questionne l’utilisateur pour établir un diagnostic. Selon le contexte, il sensibilise l’utilisateur aux bonnes pratiques en matière de sécurité informatique. Il résout les problèmes de synchronisation des ressources en ligne, paramètre les outils et les ressources collaboratives afin de fac",
+      "evaluation": "Mise en situation professionnelle :  01 h 00 min Le candidat prend connaissance des informations sur la plateforme d’évaluation, hors présence du jury, pendant 15 minutes. Puis, en présence du jury, pendant 45 minutes le candidat répond successivement à une demande d’assistance et à un incident. Lors de l’assistance et de la résolution d’incident, un membre du jury joue le rôle d’un utilisateur pendant que l’autre observe le candidat.  Entretien technique : 00 h 30 min L’entretien technique a lieu à l’issue de la mise en situation professionnelle, à l’aide d’un guide d’entretien. Durée totale de l’épreuve pour le candidat : 01 h 30 min",
+      "units": [
+        {
+          "code": "CP1",
+          "name": "Traiter un incident dans un centre de services et assurer le suivi du parc",
+          "description": "A partir d’une demande d’intervention, créer un ticket d’incident et le qualifier en fonction de son impact et de son urgence. Traiter la demande à distance ou sur site et, le cas échéant, escalader la demande. Effectuer la recette avec l’utilisateur afin de satisfaire la demande de l’utilisateur. Documenter les actions réalisées et la solution appliquée dans le dossier d’incident. A partir du logiciel de gestion de parc, inventorier les matériels informatiques. Assurer la maintenance préventive. Mettre à jour le système de gestion de parc",
+          "context": "Cette compétence s'inscrit dans le processus de gestion des incidents et des problèmes selon les standards ITIL. Elle est mise en œuvre dans un centre de services conformément aux bonnes pratiques. La mise en œuvre de cette compétence s’appuie généralement sur un outil de gestion d’assistance. Dans le cas d’un service interne à l’entreprise, le technicien peut se déplacer auprès de l’utilisateur et intervenir en sa présence, sinon il intervient à distance.",
+          "topics": [
+            "Traiter un ticket d'incident à l’aide d’un outil de gestion (saisir le ticket, qualifier l'incident, décider de la suite à donner et clôturer le ticket).",
+            "Utiliser un script de questionnement ou une méthode d’analyse en résolution d’incident.",
+            "Utiliser une base de connaissance.",
+            "Utiliser un logiciel de gestion de parc et de gestion d’incidents.",
+            "Prendre la main à distance sur un poste utilisateur.",
+            "Assurer la gestion de parc.",
+            "Savoir transcrire de manière résumée et précise d’incident les actions réalisées dans les dossiers d’incident.",
+            "Respecter les phases d’une intervention d’assistance.",
+            "Appliquer les techniques d’écoute active.",
+            "Maîtriser sa communication en situation de crise.",
+            "Commenter l’intervention pour l’utilisateur lors d’une prise de contrôle sur son poste.",
+            "Répondre aux questions de l’utilisateur dans un langage adapté.",
+            "Ecouter l’utilisateur et reformuler sa demande dans un langage adapté.",
+            "Prendre en compte d’éventuelles situations de handicap chez l’utilisateur et adapter la communication à ses besoins.",
+            "Connaissance de l’organisation d’un centre de services.",
+            "Connaissance de la démarche ITIL et des bonnes pratiques d'un centre de services."
+          ],
+          "competencies": [
+            "La demande d’intervention est prise en compte.",
+            "Le dossier d’incident est créé et qualifié.",
+            "L’incident est traité ou escaladé via un outil de gestion d'incidents.",
+            "La recette est faite avec l’utilisateur.",
+            "Les actions réalisées et la solution appliquée sont documentées dans le dossier d’incident.",
+            "L’inventaire des matériels informatiques est réalisé.",
+            "Le système de gestion du parc informatique est mis à jour."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP2",
+          "name": "Assister à l’utilisation des ressources collaboratives et bureautiques",
+          "description": "En réponse à une demande d’assistance concernant l’utilisation des ressources collaboratives, bureautiques ou des équipements numériques, expliquer leur utilisation et leur fonctionnement. Adapter son vocabulaire et ses explications au niveau de compréhension de l’utilisateur et prendre en compte d’éventuelles situations de handicap. Sensibiliser les utilisateurs aux bonnes pratiques en matière de sécurité informatique. A la demande d’un utilisateur, résoudre les problèmes de synchronisation des ressources en ligne. Paramétrer les outils et les ressources collaboratives afin de faciliter leurs usages. Rendre compte de l’intervention par écrit, avec des phrases courtes et précises dans un langage adapté au destinataire, dans le respect des procédures de l’entreprise.",
+          "context": "L’assistance porte sur l’utilisation courante des équipements et des ressources numériques. Cette compétence s'exerce au sein d’un centre de services interne ou externe à l'entreprise. Cette compétence s’exerce dans la limite des compétence et habilitations du technicien.Les difficultés organisationnelles sont remontées au hiérarchique afin qu’il arbitre les priorités.",
+          "topics": [
+            "Expliquer l’utilisation d’un poste de travail, ou d’un téléphone ou logiciel.",
+            "Expliquer l’utilisation d’un navigateur Web, et des éléments de sécurité associés.",
+            "Expliquer les fonctionnalités des outils bureautiques.",
+            "Expliquer les fonctionnalités d’une tablette ou d’un smartphone.",
+            "Expliquer l’utilisation des outils de communication asynchrone (messagerie, forum, stockage, ...).",
+            "Expliquer l’utilisation des outils de communication synchrone (visioconférence, partage d’application, discussion, …).",
+            "Expliquer l’utilisation des ressources collaboratives (Microsoft office 365 par ex).",
+            "Paramétrer les outils collaboratifs pour les besoins de l’entreprises.",
+            "Exploiter la solution de bureautique distribuée en Cloud.",
+            "Respecter les phases d’une intervention d’assistance.",
+            "Appliquer les techniques d’écoute active.",
+            "Rédiger et transmettre des notes, des consignes et des procédures en tenant compte des besoins du destinataire.",
+            "Respecter et faire respecter les recommandations de sécurité concernant les équipements numériques.",
+            "Ecouter l’utilisateur et reformuler sa demande dans un langage adapté.",
+            "Prendre en compte d’éventuelles situations de handicap chez l’utilisateur et adapter la communication à ses besoins.",
+            "Maîtriser sa communication en situation de crise.",
+            "Connaissance de base et avancée des suites bureautiques.",
+            "Connaissance des fonctionnalités d’un téléphone IP.",
+            "Connaissance de la configuration et de l’utilisation d’une tablette et d’un smartphone.",
+            "Connaissance des plateformes de travail collaboratif.",
+            "Connaissance des règles de sécurité et de protection des données.",
+            "Connaissance de l’usage des outils de communication en entreprise (réseaux sociaux, sites web, …).",
+            "Connaissance des offres des principaux opérateurs de Cloud."
+          ],
+          "competencies": [
+            "L’utilisation et le fonctionnement des outils collaboratifs et bureautiques sont expliqués à l’utilisateur dans un langage adapté à l’utilisateur.",
+            "La réponse correspond à la demande de l’utilisateur.",
+            "Les ressources sont synchronisées.",
+            "Les fonctionnalités sont correctement paramétrées.",
+            "Un compte-rendu concis est rédigé dans le respect des procédures."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP3",
+          "name": "Diagnostiquer et résoudre un dysfonctionnement numérique",
+          "description": "A partir d'un dysfonctionnement matériel, logiciel constaté ou signalé, recueillir des informations auprès de l’utilisateur, les interroger et reformuler si nécessaire les observations faites par l’utilisateur. Identifier les tests appropriés, les réaliser dans un ordre logique, analyser les résultats et établir un diagnostic. En fonction de la cause du dysfonctionnement, décider de la suite à donner. Le cas échéant, assurer l’intervention et vérifier le bon fonctionnement de l’application ou de l’équipement. Utiliser les outils de tests adéquats afin d’établir un diagnostic. Résoudre le dysfonctionnement et s’assurer du fonctionnement matériel et logiciel ou proposer une solution adaptée.",
+          "context": "Le technicien intervient en atelier ou sur site. La compétence peut s'exercer en présence de l'utilisateur.",
+          "topics": [
+            "Utiliser les outils professionnels de tests et de diagnostics appropriés.",
+            "Appliquer une démarche méthodique de résolution de problème.",
+            "Connaissance de l’ensemble des couches d’un système : Matériel, BIOS, Système, réseau, et applicatifs.",
+            "Connaissance de l’ensemble des outils bureautique.",
+            "Connaissance de l’ensemble des bases de la sécurité informatique (confidentialité des données, vulnérabilités des logiciels, menaces, risques, chiffrement, sécurité TCP/IP, pare-feu…).",
+            "Connaissance du modèle OSI-TCP/IP."
+          ],
+          "competencies": [
+            "Les informations sont recueillies auprès des utilisateurs dans un langage adapté.",
+            "Les tests utilisés sont appropriés.",
+            "La méthode de diagnostic employée est adéquate et efficiente.",
+            "Le fonctionnement matériel et logiciel est vérifié."
+          ],
+          "evaluation": ""
+        }
+      ]
+    },
+    {
+      "group": "Activité-type 2 / bloc de compétences : Mettre en service des équipements numériques",
+      "description": "Dans le respect des procédures et des consignes de l'entreprise, le technicien d'assistance en informatique installe, configure ou fait évoluer les équipements numériques et leurs périphériques afin d'adapter le poste de travail aux besoins de l’utilisateur. Il utilise des notices techniques et les procédures à sa disposition, y compris en anglais (niveau A2 du cadre européen commun de référence pour les langues (CECR)). Dans le cadre d’une opération planifiée ou à la demande d’un utilisateur, le technicien d'assistance en informatique installe un système d'exploitation ou déploie un master et vérifie le bon fonctionnement de l'installation. Il met à jour et personnalise l’environnement système de l’utilisateur. Il raccorde le poste utilisateur au réseau local, configure l’accès au réseau et aux ressources partagées afin de fournir un équipement informatique conforme à la configuration spécifiée. Dans le respect des règles de sécurité, le technicien d'assistance en informatique identifie et choisit le matériel et les composants en fonction de la demande ; il ajoute ou échange des composants. Vérifier le bon fonctionnement du composant échangé ou ajouté afin qu’il soit opérationnel. En tenant compte de la politique de sécurité de l’entreprise, le technicien d'assistance en informatique veille à la sécurité physique des matériels. Il assure la mise à jour des outils de sécurité et contribue à la confidentialité des données d’un équipement numérique. Il sauvegarde et restaure les données afin de prévenir les pertes accidentelles et des utilisations malveillantes. Le technicien d'assistance en informatique sensibilise les utilisateurs au respect des règles d’hygiène informatique recommandée par l’ANSSI et par l'entreprise dans un langage adapté, en tenant compte du contexte",
+      "evaluation": "Mise en situation professionnelle :  01 h 30 min La mise en situation professionnelle se déroule en deux étapes. Etape 1. Elle se déroule sous surveillance, sans la présence du jury et dure 1 heure. Le candidat effectue des manipulations sur une machine virtuelle client. Etape 2. Elle se déroule en présence du jury et dure 30 minutes. Le candidat présente son travail réalisé dans l’étape 1 et répond à une demande que lui soumet le jury.  Entretien technique : 00 h 30 min A l’issue de la mise en situation professionnelle, le jury conduit l’entretien technique à l’aide d’un guide. Une machine assemblée éteinte est mise à disposition pour évaluer la compétence « Intervenir sur les composants matériels d’un ordinateur fixe ou mobile » Durée totale de l’épreuve pour le candidat : 02 h 00 min",
+      "units": [
+        {
+          "code": "CP4",
+          "name": "Installer, déployer et personnaliser un poste utilisateur",
+          "description": "Dans le cadre d’une opération planifiée ou à la demande d’un utilisateur, installer un système d'exploitation ou déployer un master dans le respect des procédures et des consignes de l'entreprise. Vérifier le bon fonctionnement de l'installation. Mettre à jour et personnaliser l’environnement système de l’utilisateur. Raccorder le poste utilisateur au réseau local. Configurer l’accès au réseau et aux ressources partagées afin de fournir un équipement informatique conforme à la configuration spécifiée. Rendre compte à son responsable par une fiche d’intervention sur un support numérique ou papier dans le respect des procédures de l’entreprise.",
+          "context": "Cette compétence est sollicitée lors de la mise à disposition d’un poste client pour un utilisateur. Le technicien prépare le poste client en atelier en cas de déploiement ou sur site pour une installation.",
+          "topics": [
+            "Utiliser les outils d’accessibilité du système d’exploitation pour adapter l’interface aux situations de handicap.",
+            "Installer le système d'exploitation, les pilotes et les logiciels.",
+            "Déployer une matrice de poste utilisateur.",
+            "Partitionner un disque.",
+            "Configurer l’environnement du poste utilisateur.",
+            "Raccorder le poste utilisateur à un réseau filaire ou sans fil.",
+            "Paramétrer et personnaliser le profil utilisateur.",
+            "Mettre à jour les logiciels et effectuer un retour à l’état d’origine après une installation ou une mise à jour.",
+            "Créer, configurer et manipuler des machines virtuelles.",
+            "Assurer une veille technologique sur les systèmes d’exploitation Windows.",
+            "Utiliser des documents techniques rédigé en anglais.",
+            "Rechercher des informations techniques sur des sites francophones et anglophones.",
+            "Effectuer la recette des postes clients.",
+            "Respecter une procédure.",
+            "Compléter une fiche d'intervention ou un compte rendu.",
+            "Connaissance des différents systèmes d'exploitation.",
+            "Connaissance des principes de base des machines virtuelles et des logiciels de virtualisation.",
+            "Notion de la gestion des licences.",
+            "Connaissance d’un outil centralisé de gestion des équipements mobiles (MDM)."
+          ],
+          "competencies": [
+            "L’installation est conforme aux procédures.",
+            "Le test du fonctionnement est réalisé.",
+            "La mise à jour et la personnalisation du système sont réalisées.",
+            "Le poste utilisateur est raccordé au réseau local.",
+            "Les ressources partagées sont accessibles.",
+            "Le compte rendu est transmis dans le respect des procédures de l’entreprise."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP5",
+          "name": "Intervenir sur les composants matériels d’un ordinateur fixe ou mobile",
+          "description": "Dans le respect des règles de sécurité, identifier et choisir le matériel et les composants en fonction de la demande. Ajouter ou échanger des composants. Utiliser et respecter une notice technique, y compris en anglais (niveau A2 du cadre européen commun de référence pour les langues (CECR)). Vérifier le bon fonctionnement du composant échangé ou ajouté afin qu’il soit opérationnel. Rendre compte à son responsable par une fiche d’intervention sur un support numérique ou papier dans le respect des procédures de l’entreprise.",
+          "context": "Dans le cas d’une installation ou d'une évolution, le technicien prépare l’ordinateur en atelier ou sur site. Dans le cas d'un dysfonctionnement le technicien effectue un diagnostic et répare l’équipement ou effectue un échange standard.",
+          "topics": [
+            "Identifier, installer, configurer et tester les différents composants et leurs pilotes.",
+            "Interpréter les erreurs de démarrage d'un ordinateur fixe ou mobile.",
+            "Ajouter, enlever ou remplacer les composants d’un ordinateur fixe ou mobile et en adapter la configuration.",
+            "Compléter une fiche d'intervention ou un compte rendu.",
+            "Assurer une veille technologique sur les composants matériels numériques (évolutions techniques et logicielles).",
+            "Utiliser une notice technique rédigée en anglais.",
+            "Appliquer les règles relatives aux risques électriques (habilitation BS) et électrostatiques.",
+            "Connaissance de l'architecture physique du micro-ordinateur : alimentation, carte mère, processeur, mémoires, protections, SETUP, cartes d'extension.",
+            "Connaissance des différents types de connexion (Bluetooth, Ethernet, Wifi...).",
+            "Connaissance de base des directives européennes relatives à la gestion des déchets électriques et électroniques. (DEEE)."
+          ],
+          "competencies": [
+            "Les règles de sécurité sont respectées.",
+            "Les composants sont identifiés et choisis en fonction de leurs compatibilités.",
+            "La recherche d’information dans les notices techniques est efficace, y compris dans les notices en anglais.",
+            "Le fonctionnement du composant est vérifié.",
+            "Le compte rendu est transmis dans le respect des procédures de l’entreprise."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP6",
+          "name": "Contribuer à la sécurité d'un équipement numérique et de ses données",
+          "description": "En tenant compte de la politique de sécurité de l’entreprise, veiller à la sécurité physique des matériels. Assurer la mise à jour des outils de sécurité. Contribuer à la confidentialité des données d’un équipement numérique. Sauvegarder et restaurer les données afin de prévenir les pertes accidentelles et des utilisations malveillantes. Sensibiliser les utilisateurs au respect des règles d’hygiène informatique recommandée par l’ANSSI et par l'entreprise dans un langage adapté à l’utilisateur, en tenant compte du contexte de travail de l’utilisateur.",
+          "context": "La compétence s’exerce en entreprise ou chez un client de l’entreprise.",
+          "topics": [
+            "Sécuriser physiquement les équipements informatiques.",
+            "Protéger les postes de travail des risques informatiques.",
+            "Mettre en œuvre la sauvegarde des données, des systèmes et leurs restaurations.",
+            "Assurer une veille technologique sur les différentes solutions de sauvegardes (logiciels, matériel, cloud..).",
+            "Sensibiliser les utilisateurs aux règles d’hygiène informatique recommandée par l’ANSSI.",
+            "Sensibiliser le cas échéant l’utilisateur au respect de la confidentialité des données personnelles.",
+            "Connaissance des différents types de virus informatiques et d’intrusions.",
+            "Connaissance des règles d’hygiène informatique recommandées par l’ANSSI.",
+            "Connaissance des notions de redondance et de sauvegarde des données."
+          ],
+          "competencies": [
+            "La politique de sécurité de l’entreprise est respectée.",
+            "Les matériels sont protégés.",
+            "Les mises à jour de sécurité sont assurées.",
+            "La confidentialité des données d’un équipement est respectée.",
+            "Les sauvegardes de données sont vérifiées et utilisables dans le cadre d’une restauration."
+          ],
+          "evaluation": ""
+        }
+      ]
+    },
+    {
+      "group": "Activité-type 3 / bloc de compétences : Intervenir sur les éléments de l'infrastructure",
+      "description": "Dans le respect des règles de gestion, d'organisation et de la politique sécurité, le technicien d’assistance en informatique intervient sur un équipement réseau ou un service de réseau d'une entreprise, au niveau physique et au niveau logique. Il veille à maintenir la continuité du service et respecte les délais prévus dans le contrat de services. A partir d'une demande ou lors d’une opération planifiée, le technicien d’assistance en informatique installe et paramètre un équipement réseau. Il configure les services réseaux dans le respect des procédures et du plan d’adressage existant. Il teste l’équipement réseau afin de s’assurer de son bon fonctionnement. Le technicien d’assistance en informatique paramètre le pare-feu des postes utilisateur. Il configure la connexion VPN de l’utilisateur afin qu’il puisse accéder au réseau. Il configure et sécurise un réseau sans- fil conformément à l’architecture du réseau existant. A la fin de son intervention, il vérifie la connectivité et la disponibilité des ressources réseau. Lors d’une opération planifiée et en tenant compte du domaine Active Directory existant, le technicien d’assistance en informatique intègre un poste de travail ou une imprimante au domaine. Il créé ou supprime un compte d’utilisateur et attribue ou modifie les droits d’accès aux ressources partagées. Il valide le fonctionnement de l'opération afin de maintenir à jour l'annuaire réseau et rend compte de chaque intervention. L’activité s’exerce au sein du centre de services d’une entreprise de services du numérique (ESN), d’une entreprise, d’une administration ou d’une collectivité territoriale. Elle peut s’exercer à distance ou sur site, selon le contexte dans le cadre d'une opération planifiée d'installation, de mise à jour, ou de déploiement. Le technic",
+      "evaluation": "Mise en situation professionnelle :  01 h 30 min La mise en situation professionnelle se déroule en deux étapes. Etape 1. Elle se déroule sous surveillance, sans la présence du jury et dure 1 heure. Le candidat effectue des manipulations sur un équipement réseau sans fil et une machine virtuelle de serveur. Etape 2. Elle se déroule en présence du jury et dure 30 minutes. Le candidat présente son travail réalisé dans l’étape 1 et répond à une demande que lui soumet le jury.  Entretien technique : 00 h 30 min A l’issue de la mise en situation professionnelle, le jury conduit l’entretien technique à l’aide d’un guide. Durée totale de l’épreuve pour le candidat : 02 h 00 min Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance : Le titre professionnel est composé de trois blocs de compétences dénommés certificats de compétences professionnelles (CCP) qui correspondent aux activités précédemment énumérées. Le titre professionnel peut être complété par un ou plusieurs blocs de compétences sanctionnés par des certificats complémentaires de spécialisation (CCS) précédemment mentionnés. Le titre professionnel est accessible par capitalisation de certificats de compétences professionnelles (CCP) ou suite à un parcours de formation et conformément aux dispositions prévues dans l’arrêté du 22 décembre 2015 modifié, relatif aux conditions de délivrance du titre professionnel du ministère chargé de l'emploi.",
+      "units": [
+        {
+          "code": "CP7",
+          "name": "Installer et configurer les équipements et services réseaux",
+          "description": "A partir d'une demande ou lors d’une opération planifiée, installer, paramétrer un équipement réseau. Configurer les services réseaux dans le respect des procédures et du plan d’adressage existant. Tester l’équipement réseau afin de s’assurer de son bon fonctionnement.",
+          "context": "Cette compétence s'exerce en entreprise, parfois en clientèle sur un petit réseau local. Le technicien se trouve sous la responsabilité d'un administrateur réseau. Il peut être autonome en cas d'intervention sur un petit réseau local.",
+          "topics": [
+            "Installer, câbler un routeur, un commutateur et un point d’accès sans fil.",
+            "Mettre à jour sa configuration à partir de consignes de l’administrateur réseau.",
+            "Configurer le service DHCP.",
+            "Partager des fichiers sur un serveur de fichier d’un réseau local.",
+            "Configurer une imprimante réseau.",
+            "Assurer une veille technologique sur les réseaux (évolutions techniques et logicielles).",
+            "Lire un schéma d'architecture réseau.",
+            "Maintenir la documentation technique du réseau.",
+            "Connaissance des architectures physiques et logiques des réseaux.",
+            "Connaissance des principes de DNS et de DHCP.",
+            "Connaissance des principes du routage IP.",
+            "Connaissance des modèles OSI et TCP/IP.",
+            "Connaissance des bases de l’adressage IP : adresse IP, masque de sous réseau, passerelle.",
+            "Connaissances des principes du NAT, PAT.",
+            "Connaissance des règles de sécurisation des équipements (ssh).",
+            "Connaissances de base sur le réseau local virtuel (VLAN)."
+          ],
+          "competencies": [
+            "L’équipement réseau est installé et paramétré.",
+            "Les services réseaux sont configurés.",
+            "Les procédures sont respectées.",
+            "Le plan d’adressage existant est respecté.",
+            "L’équipement réseau est testé."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP8",
+          "name": "Intervenir sur un réseau sécurisé",
+          "description": "Dans le respect de la politique de sécurité de l’entreprise, paramétrer le pare-feu des postes utilisateurs. Configurer la connexion VPN d’un utilisateur afin que les utilisateurs puissent accéder au réseau de l’entreprise. Configurer et sécuriser un réseau sans-fil conformément à l’architecture du réseau existant afin d’étendre le réseau. Vérifier la connectivité et la disponibilité des ressources réseau à la fin de son intervention.",
+          "context": "Le technicien intervient sur les éléments de sécurité sous la responsabilité du service informatique de l’entreprise.",
+          "topics": [
+            "Ajouter ou modifier une règle de filtrage sur un pare-feu d’un poste utilisateur.",
+            "Configurer la connexion VPN utilisateur.",
+            "Installer, configurer et sécuriser un réseau sans fil (nom de réseau, mot de passe et sécurité WI-FI, filtrage",
+            "MAC).",
+            "Connecter un périphérique au réseau sans fil.",
+            "Assurer une veille technologique sur les réseaux (évolutions techniques et logicielles).",
+            "Effectuer la recette de l’intervention.",
+            "Connaissance de l’architecture d’un réseau sécurisé (pare-feu, DMZ, ...).",
+            "Connaissance du principe des VPN."
+          ],
+          "competencies": [
+            "La politique de sécurité de l’entreprise est respectée.",
+            "Le pare-feu est paramétré.",
+            "La connexion VPN de l’utilisateur est configurée et opérationnelle.",
+            "Le réseau sans fil est configuré et sécurisé.",
+            "Les tests sont réalisés.",
+            "Les équipements sans fil ont accès aux ressources."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP9",
+          "name": "Intervenir sur un annuaire Active Directory",
+          "description": "Lors d’une opération planifiée et en tenant compte du domaine Active Directory existant, intégrer un poste de travail ou une imprimante au domaine. Créer ou supprimer un compte d’utilisateur. Attribuer ou modifier les droits d’accès aux ressources partagées. Valider le fonctionnement de l'opération afin de maintenir à jour l'annuaire réseau et rendre compte de chaque intervention.",
+          "context": "Cette compétence est liée aux stratégies de sécurité informatique mises en place par l’entreprise. Elle est mobilisée lorsque les utilisateurs rencontrent des problèmes d’accès aux ressources ou d’authentification ou lorsque des modifications dans l’organisation de l’entreprise nécessitent la modification de l’annuaire. Elle s’exerce en entreprise sous la responsabilité d'un administrateur réseau.",
+          "topics": [
+            "Ajouter une ressource au domaine.",
+            "Ajouter un utilisateur au domaine.",
+            "Intervenir sur les droits d’accès des utilisateurs.",
+            "Ajouter des imprimantes réseau au serveur d’impression.",
+            "Mettre à jour la documentation technique.",
+            "Connaissance de base de l’architecture Active Directory.",
+            "Connaissance des règles de sécurité (Droits et GPO)."
+          ],
+          "competencies": [
+            "L’équipement est intégré au domaine.",
+            "La création ou la suppression d’un compte utilisateur est conforme à la demande.",
+            "Les accès aux ressources partagées sont conformes à la demande.",
+            "Le fonctionnement de l’opération est validé.",
+            "Le compte rendu de chaque intervention est explicite."
+          ],
+          "evaluation": ""
+        }
+      ]
+    },
+    {
+      "group": "Compétences transversales de l'emploi-type",
+      "units": [
+        {
+          "name": "Communiquer",
+          "description": "",
+          "topics": [
+            "iquer",
+            "Description de la compétence – processus de mise en œuvre",
+            "Afin d’identifier la cause d’un dysfonctionnement dans les meilleurs délais, écouter la demande de l’utilisateur, lui demander des précisions ou l’interroger sur les dysfonctionnements afin d’établir des hypothèses concernant la cause du dysfonctionnement. Reformuler les observations faites par l’utilisateur.",
+            "Tout au long de l’échange, adapter son langage, son élocution et la vitesse de son élocution aux besoins de l’utilisateur. Tenir compte de la situation et de l’outil de communication et s’assurer tout au long de l’échange de la compréhension de l’utilisateur. Formuler des consignes précises pour guider l’utilisateur lors d’une prise de contrôle à distance de son poste. Adapter la communication aux éventuels besoins d’un utilisateur en situation de handicap.",
+            "Critères de performance",
+            "Les informations sont recueillies auprès de l’utilisateur dans un langage adapté.",
+            "L’utilisation et le fonctionnement des outils collaboratifs et bureautiques sont expliqués à l’utilisateur dans un langage adapté.",
+            "Apprendre en continu",
+            "Description de la compétence – processus de mise en œuvre",
+            "Afin d’améliorer continuellement l’efficacité de ses interventions et la communication avec les usagers, consulter des forums professionnels et participer à l’échange, poser des questions précises et donner des réponses précises, y compris en anglais (niveau A2 du cadre européen commun de référence pour les langues (CECR)). En cas de problème récurrent ou d’observation inhabituelle, en faire part à son supérieur hiérarchique et échanger avec les autres membres de l’équipe.",
+            "S’informer régulièrement sur l’actualité de son environnement professionnel immédiat et échanger avec ses pairs. Assurer de façon régulière et pertinente une veille concernant les évolutions techniques et logicielles susceptibles d’avoir un impact sur les demandes des utilisateurs.",
+            "Critères de performance",
+            "Les questions et réponses émises sur les forums sont précises, y compris en anglais.",
+            "La veille concernant les évolutions techniques et logicielles est régulière et pertinente."
+          ],
+          "competencies": []
+        }
+      ]
+    }
+  ]
+}

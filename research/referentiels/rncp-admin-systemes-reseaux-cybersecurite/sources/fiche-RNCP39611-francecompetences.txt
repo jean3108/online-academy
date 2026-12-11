@@ -1,0 +1,767 @@
+
+Rechercher une certification - France compétences
+Contenu
+Recherche
+Menu
+Pied de page
+ Médiation
+ International
+Rechercher
+certifications
+certifications
+base documentaire
+base documentaire
+articles
+articles
+Rechercher
+ Qui sommes-nous
+Bouton Icône
+Nos missions 
+Financer
+ Financement du système
+ Répartition des contributions
+ Pilotage de la péréquation interbranches
+ Veille sur la soutenabilité du système
+Réguler
+ Régulation du marché
+ Certification professionnelle
+ Niveaux de prise en charge des contrats d’apprentissage
+ Observation des coûts
+ Conseil en évolution professionnelle
+ Qualité de la formation
+ Transition professionnelle
+Améliorer
+ Amélioration de l'écosystème
+ Études et évaluations
+ Grande Bibliothèque
+ Trouver son OPCO
+ Médiation
+Notre organisation
+Stratégie
+ Notre feuille de route stratégique
+Gouvernance
+ Conseil d'administration
+ Président du Conseil d'administration
+ Commissions thématiques
+Organisation interne
+ Nos équipes
+ Directeur général et délégations de signature
+ Nous rejoindre
+Publications institutionnelles
+ Rapports d'activité
+ Comptes annuels
+ Certification professionnelle
+Bouton Icône
+Certification
+professionnelle
+ Trouver une certification professionnelle
+ Enregistrer une certification professionnelle
+ Qu'est-ce que la certification professionnelle
+ Documentation et aide
+ Décisions d'enregistrement
+Les articles les plus récents sur la certification professionnelle
+ Certification professionnelle : le calendrier des séances de la Commission pour 2027
+ Décisions d’enregistrement aux répertoires nationaux – Novembre 2026
+ Métiers en particulière évolution ou en émergence : la liste est actualisée
+ Formation, Apprentissage, Parcours professionnel
+Bouton Icône
+Comprendre
+l'écosystème
+ Qui fait quoi
+ Le rôle de France compétences
+Je suis professionnel 
+du secteur
+Je souhaite
+ Enregistrer une certification professionnelle
+ Trouver une certification professionnelle
+ Déposer mes données comptables et analytiques
+ Télécharger le référentiel des niveaux de prise en charge
+ Trouver mon OPCO
+ Accéder à la Grande Bibliothèque
+ Consulter les études et publications de France compétences
+ Me reporter aux délibérations de France compétences
+ Parcourir l'espace tutoriel de la certification pofessionnelle
+Je suis salarié, demandeur
+d’emploi, apprenti
+Je souhaite
+ Accéder à mon compte formation 
+ Trouver une certification professionnelle
+ Faire un point sur ma carrière
+ Connaitre les dispositifs de la formation 
+ Me renseigner sur l’apprentissage 
+ Engager une médiation (CEP ou PTP) 
+ Consulter les études et publications de France compétences 
+Je suis 
+employeur
+Je souhaite
+ Trouver mon OPCO 
+ Trouver une certification professionnelle
+ Connaitre les niveaux de prise en charge de l'apprentissage 
+ Accompagner mes salariés 
+ Accéder à des études sectorielles 
+ Consulter les études et publications de France compétences
+ Ressources, Publications
+Bouton Icône
+Ressources 
+de la certification professionnelle
+ Guides et Vadémécum 
+ Notices d'aide et Notes d'analyse
+ Calendrier des commissions 
+ Rapport de référencement du cadre français au cadre européen des certifications
+Travaux 
+d’évaluation
+ Toutes les publications 
+ Notes d'études
+ Rapports d'études 
+Rapports
+annuels
+ Rapports d'activité
+ Rapport sur l'usage des fonds 
+ Rapports de la médiation
+ Rapports d'exécution de la feuille de route stratégique
+ Nos dernières publications
+Bouton Icône
+Calendrier des commissions de la certification professionnelle
+Bouton Icône
+Désignation modificative des membres des commissions Audit et Finances, Évaluation et Recommandations
+ Décisions, Textes juridiques 
+Bouton Icône
+Délibérations 
+du Conseil 
+d’administration
+ Délibérations du Conseil d’administration 
+Décisions d’enregistrement
+des certifications professionnelles 
+ Décisions d’enregistrements aux répertoires nationaux 
+Textes légaux
+et réglementaires
+ Textes de lois, décrets et arrêtés
+ Cadre normatif de la certification professionnelle
+Rechercher
+Ouvrir le menu de navigation
+Certification professionnelle
+ Accueil
+ Trouver une certification
+ Répertoire national des certifications professionnelles
+ Administrateur systèmes, réseaux et cybersécurité
+Administrateur systèmes, réseaux et cybersécurité
+Code de la fiche :
+RNCP39611
+Etat :
+Active
+ Télécharger la fiche
+ Aide en ligne
+Supplément Europass :
+FR
+-
+ EN
+Bouton Icône
+ Veuillez recopier les caractères :
+* Ce champ est obligatoire
+ Valider
+L'essentiel
+Nomenclature
+du niveau de qualification
+ Niveau 6
+Code(s) NSF
+ 326n : 
+ Analyse informatique, conception d'architecture de réseaux
+Formacode(s)
+ 31034 : 
+ Administration système
+ 31045 : 
+ Cybersécurité
+ 24220 : 
+ Gestion réseau informatique
+ 24273 : 
+ Architecture réseau
+ 31008 : 
+ Système information
+Date d’échéance
+de l’enregistrement
+ 01-10-2029
+ Nomenclature
+du niveau de qualification
+Niveau 6
+ Code(s) NSF
+326n : 
+ Analyse informatique, conception d'architecture de réseaux
+ Formacode(s)
+31034 : 
+ Administration système
+31045 : 
+ Cybersécurité
+24220 : 
+ Gestion réseau informatique
+24273 : 
+ Architecture réseau
+31008 : 
+ Système information
+ Date d’échéance
+de l’enregistrement
+01-10-2029
+Certificateur(s)
+Résumé de la certification
+Blocs de compétences
+Secteur d’activité et type d’emploi
+Voie d’accès
+Liens avec d’autres certifications professionnelles, certifications ou habilitations
+Base légale
+Pour plus d’informations
+ Certificateur(s)
+ Nom légal
+ Siret
+ Nom commercial
+ Site internet
+ ASSOCIATION POUR LA GESTION DE 3IL
+ 39770462800015
+ Groupe 3iL
+ https://www.3il-ingenieurs.fr
+ Résumé de la certification
+ Objectifs et contexte de la certification :
+L'Administrateur Systèmes, Réseaux et Cybersécurité est un professionnel IT essentiel qui assure le bon fonctionnement, la sécurité et l'efficacité des infrastructures technologiques au sein des organisations. 
+Il gère et maintient les systèmes d'exploitation en s'assurant de leur mise à jour, leur sécurité et leur optimisation pour garantir une performance optimale. 
+ Activités visées :
+Administration et optimisation des systèmes d’exploitation et la virtualisation pour la sécurité et la performance
+Administration des serveurs, de la virtualisation et Gestion de la qualité de services
+Maintien de la haute disponibilité et automatisation des systèmes
+Configuration et administration de l’infrastructure réseau et des solutions cloud.
+Configuration de l'infrastructure Réseaux
+Conception et réalisation de l'intégration et le déploiement continu (Cloud & Devops)
+Sécurisation et mise en place de stratégies de cybersécurité et protection des données
+Mise en œuvre des politiques de sécurité et gestion des risques par l'Ethical Hacking
+Administration des systèmes de sécurité et des contrôles d'accès
+Supervision et contrôle de la protection des données et de la conformité réglementaire
+Conduite de projet d'infrastructure systèmes et réseaux sécurisée
+Étude de faisabilité et définition des exigences techniques
+Planification et suivi de projet selon les méthodologies agiles
+Recherche documentaire et veille technologique en contexte multilingue
+ Compétences attestées :
+Administrer et optimiser les systèmes d'exploitation Unix, Linux et Windows en tenant compte des bonnes pratiques de la qualité de service (QoS), en collaboration avec les équipes techniques, pour assurer les exigences de performance et de fiabilité de l'entreprise
+Concevoir des topologies systèmes à l'aide d'un annuaire, en structurant efficacement les ressources informatiques et la gestion des identités et des accès aux différentes ressources, pour répondre aux besoins opérationnels, et respecter les politiques d'accès et sécurité de l'entreprise
+Concevoir et déployer des environnements virtualisés à l'aide de plateformes spécialisées On-Premise ou sur un cloud provider, en coopération avec les architectes système, pour rationaliser l'utilisation des ressources informatiques et répondre à l'évolutivité des besoins de l'entreprise
+Concevoir, gérer et administrer les systèmes de gestion de bases de données relationnelles et NoSQL, en appliquant les principes d'optimisation des bases de données et en collaboration avec les développeurs et les analystes de données, pour garantir la cohérence, la qualité, la sécurité et l’accessibilité permanente des informations
+Mettre en œuvre des solutions de redondance, de réplication et de clustering, en tenant compte des contraintes de sécurité et de performance, afin la continuité de l'activité de l'entreprise
+Surveiller et optimiser les performances des systèmes informatiques en utilisant des outils de monitoring et d'analyse, en coordination avec les équipes d'exploitation, pour détecter et résoudre proactivement les problèmes techniques et améliorer la performance des systèmes
+Manager le processus de gestion des incidents informatiques en utilisant un système de ticketing pour conduire, hiérarchiser ou escalader les incidents en collaboration avec les équipes techniques et en respectant les SLA définis pour assurer une reprise ou continuité des activités de l'entreprise
+Automatiser les tâches d'administration en développant et en appliquant des scripts en Python, Shell, et Bash, pour augmenter l'efficacité opérationnelle et réduire les délais de réponse en cas de problèmes ou de besoins de maintenance
+Configurer l'infrastructure réseau à l'aide de protocoles et d'équipements adaptés aux besoins fonctionnels et en collaboration avec l'équipe réseau, pour assurer une connectivité fluide et sécurisée du système d'information
+Déployer les solutions de télécommunications, de réseaux de données et voix, en supervisant l'installation et la configuration dans l'environnement de production, en collaboration avec les équipes techniques et les fournisseurs, pour garantir l'efficacité des communications internes et externes et assurer la continuité des services
+Superviser et assurer la maintenance du réseau en utilisant des systèmes de monitoring, en collaboration avec les équipes de sécurité informatique et d'exploitation, pour maintenir une performance réseau optimale
+Développer des environnements virtualisés en utilisant une plateforme conteneurisation pour standardiser et simplifier le déploiement d'applications sur tous types d'infrastructure
+Coordonner les containeurs avec des logiciels d'orchestration en garantissant l'activité des pipelines d'intégration et de déploiement continus pour optimiser la résilience et la performance des applications
+Intégrer et déployer les pratiques de sécurité dans les processus de développement et d'exploitation en collaborant avec les équipes de développement et en utilisant des outils DevOps, pour maitriser les risques et assurer la conformité des applications sur des plateformes cloud
+Développer, documenter et mettre en œuvre des politiques de sécurité informatique, en évaluant les risques et en établissant des stratégies de mitigation en collaboration avec les équipes de gouvernance et de conformité, et en se servant d'outils d'analyse de risques et en réalisant des procédures pour renforcer la posture de sécurité de l'entreprise et protéger les actifs informationnels
+Conduire des audits de sécurité réguliers pour évaluer l'efficacité des mesures de sécurité en place, en utilisant des méthodologies d'audit standardisées et en collaboration avec les équipes internes et les auditeurs externes, afin de détecter les faiblesses et de recommander des améliorations
+Élaborer et mettre en œuvre des actions correctives en analysant les résultats des audits de sécurité et en identifiant les vulnérabilités et les non-conformités, en coopération avec les équipes de sécurité et de conformité, afin d'améliorer continuellement les mesures de sécurité de l'organisation et de garantir la conformité réglementaire
+Implémenter les outils et systèmes de sécurité tels que les pares-feux, les IDS/IPS, en s'assurant de leur configuration optimale et de leur mise à jour, en travaillant de concert avec l'équipe réseau et les spécialistes de la sécurité, pour prévenir les intrusions et protéger les réseaux de l'entreprise
+Administrer les systèmes de gestion des identités et des accès (IAM), en mettant en œuvre des politiques d'accès rigoureuses et en utilisant des technologies d'authentification avancées (MFA) et tenant compte de personnes en situation de handicap, pour garantir que seul le personnel autorisé a accès aux systèmes critiques et aux données sensibles
+Superviser les opérations de sauvegarde et de restauration des données, en élaborant des plans de reprise après sinistre, en coopération avec les équipes IT et les parties prenantes opérationnelles, pour assurer la continuité des activités et la protection des données
+Assurer le support et le suivi des incidents IT en supervisant les équipes techniques à l'aide d'outils de gestion d'incidents et en communiquant avec les utilisateurs et différentes parties prenantes, afin de respecter les objectifs en RTO et RPO établis par les SLA dans le Plan de Reprise d'Activité sous la Direction des Systèmes d'Information
+Assurer la conformité aux réglementations de protection des données, telles que le RGPD, en menant des évaluations et des audits de conformité, en collaboration avec les conseillers juridiques et les experts en réglementation, et en mettant en place des actions correctives, pour éviter les sanctions et renforcer la confiance des parties prenantes dans la gouvernance des données de l'entreprise
+Analyser les besoins opérationnels et les traduire en exigences fonctionnelles et techniques détaillées, en conduisant des études de faisabilité et en évaluant les options technologiques, pour définir des solutions informatiques qui s'alignent avec les objectifs stratégiques de l'entreprise
+Rédiger des documents de spécification technique qui serviront de référence pour les décisions technologiques et les investissements, en assurant que les solutions choisies soient viables, rentables et conformes aux normes de l'industrie
+Orchestrer et animer des projets informatiques en utilisant des méthodologies agiles pour planifier, exécuter et surveiller le travail de développement, et en facilitant la communication entre toutes les parties prenantes y compris en situation de handicap pour atteindre les objectifs définis
+Optimiser la gestion des projets en termes d’avancement, gestion des priorités et ajustements grâce à des outils de gestion de projet tels que JIRA ou Trello afin de maximiser l'efficacité de l'équipe, respecter les délais et garantir la qualité des livrables
+Gérer le budget de projet en utilisant des outils de gestion financière (ex. Microsoft Project, Excel, ou des logiciels spécialisés comme SAP) et des techniques de budgétisation (ex. répartition des coûts, analyse de la valeur acquise), en respectant les contraintes financières et temporelles du projet, afin d'assurer une utilisation optimale des ressources et de garantir la rentabilité et le succès du projet
+Analyser des contenus de diverses sources d'informations spécialisés, en mobilisant ses connaissances technologiques et sa maitrise de l'anglais, pour résoudre des incidents ou répondre à des besoins précis et ponctuels en soutien du Système d'Information (SI)
+Mettre en place une veille technologique et règlementaire en relation avec l'activité de l'entreprise en sélectionnant des sources d'information multilingues, en s'assurant de la véracité de leurs contenus et en utilisant des outils de collecte avancés pour un stockage et une organisation efficace des données récoltées dans une base de connaissance
+Analyser les données brutes collectées dans la base de connaissances technologiques en comparant les différents résultats afin d'établir différentes hypothèses ou scénarii d'évolution, d'optimisation et de sécurisation des infrastructures
+Diffuser les hypothèses ou scénarii aux collaborateurs du département IT (Information Technology) en utilisant des outils collaboratifs et en déterminant une fréquence idéale de diffusion pour améliorer les connaissances et une montée en compétence de l'équipe et le soutien du processus décisionnel et l'innovation au sein du projet
+ Modalités d'évaluation :
+Modalités d'évaluation par voie d'accès de la formation :
+Mises en situations professionnelles écrites, orales ou sur machine spécifiques pour chacun des 4 blocs + évaluation complémentaire post-blocs d'un Projet d'Étude Professionnel.
+Modalités d'évaluation par voie d'accès de la VAE :
+Élaboration d’un dossier de validation et entretien avec un jury VAE
+ Blocs de compétences
+ RNCP39611BC01 - Administrer et optimiser les systèmes d'exploitation et la virtualisation pour la sécurité et la performance
+ Liste de compétences
+ Modalités d'évaluation
+Administrer et optimiser les systèmes d'exploitation Unix, Linux et Windows en tenant compte des bonnes pratiques de la qualité de service (QoS), en collaboration avec les équipes techniques, pour assurer les exigences de performance et de fiabilité de l'entreprise
+Concevoir des topologies systèmes à l'aide d'un annuaire, en structurant efficacement les ressources informatiques et la gestion des identités et des accès aux différentes ressources, pour répondre aux besoins opérationnels, et respecter les politiques d'accès et sécurité de l'entreprise
+Concevoir et déployer des environnements virtualisés à l'aide de plateformes spécialisées On-Premise ou sur un cloud provider, en coopération avec les architectes système, pour rationaliser l'utilisation des ressources informatiques et répondre à l'évolutivité des besoins de l'entreprise
+Concevoir, gérer et administrer les systèmes de gestion de bases de données relationnelles et NoSQL, en appliquant les principes d'optimisation des bases de données et en collaboration avec les développeurs et les analystes de données, pour garantir la cohérence, la qualité, la sécurité et l’accessibilité permanente des informations
+Mettre en œuvre des solutions de redondance, de réplication et de clustering, en tenant compte des contraintes de sécurité et de performance, afin la continuité de l'activité de l'entreprise
+Surveiller et optimiser les performances des systèmes informatiques en utilisant des outils de monitoring et d'analyse, en coordination avec les équipes d'exploitation, pour détecter et résoudre proactivement les problèmes techniques et améliorer la performance des systèmes
+Manager le processus de gestion des incidents informatiques en utilisant un système de ticketing pour conduire, hiérarchiser ou escalader les incidents en collaboration avec les équipes techniques et en respectant les SLA définis pour assurer une reprise ou continuité des activités de l'entreprise
+Automatiser les tâches d'administration en développant et en appliquant des scripts en Python, Shell, et Bash, pour augmenter l'efficacité opérationnelle et réduire les délais de réponse en cas de problèmes ou de besoins de maintenance
+Mise en situation reconstituée  : Dossier d'architecture technique + Mise en place de la solution mise en œuvre
+Mise en situation reconstituée : Analyser une architecture et son PCA pour proposer des améliorations et des outils de monitoring adaptés
+Compte-rendu d'amélioration de l'architecture
+ Pré-requis à l’entrée en formation pour le bloc :
+Être titulaire d'une certification de niveau 5 dans le domaine informatique.
+ Pré-requis à la validation pour le bloc :
+Avoir suivi la formation de préparation du bloc concerné.
+ RNCP39611BC02 - Configurer et administrer l'infrastructure réseau et les solutions cloud
+ Liste de compétences
+ Modalités d'évaluation
+Configurer l'infrastructure réseau à l'aide de protocoles et d'équipements adaptés aux besoins fonctionnels et en collaboration avec l'équipe réseau, pour assurer une connectivité fluide et sécurisée du système d'information
+Déployer les solutions de télécommunications, de réseaux de données et voix, en supervisant l'installation et la configuration dans l'environnement de production, en collaboration avec les équipes techniques et les fournisseurs, pour garantir l'efficacité des communications internes et externes et assurer la continuité des services
+Superviser et assurer la maintenance du réseau en utilisant des systèmes de monitoring, en collaboration avec les équipes de sécurité informatique et d'exploitation, pour maintenir une performance réseau optimale
+Développer des environnements virtualisés en utilisant une plateforme conteneurisation pour standardiser et simplifier le déploiement d'applications sur tous types d'infrastructure
+Coordonner les containeurs avec des logiciels d'orchestration en garantissant l'activité des pipelines d'intégration et de déploiement continus pour optimiser la résilience et la performance des applications
+Intégrer et déployer les pratiques de sécurité dans les processus de développement et d'exploitation en collaborant avec les équipes de développement et en utilisant des outils DevOps, pour maitriser les risques et assurer la conformité des applications sur des plateformes cloud
+Mise en situation reconstituée à travers une étude de cas: Dossier technique de la solution (Topologie, Fiches de test, ...) + Mise en service de la solutions
+Mise en situation reconstituée : Mise en place d'un système d'automatisation d'intégration et de déploiement continu. (Individuelle)
+ Pré-requis à l’entrée en formation pour le bloc :
+Être titulaire d'une certification de niveau 5 dans le domaine informatique.
+ Pré-requis à la validation pour le bloc :
+Avoir suivi la formation de préparation du bloc concerné.
+ RNCP39611BC03 - Élaborer et mettre en œuvre des stratégies de cybersécurité et de protection des données
+ Liste de compétences
+ Modalités d'évaluation
+Développer, documenter et mettre en œuvre des politiques de sécurité informatique, en évaluant les risques et en établissant des stratégies de mitigation en collaboration avec les équipes de gouvernance et de conformité, et en se servant d'outils d'analyse de risques et en réalisant des procédures pour renforcer la posture de sécurité de l'entreprise et protéger les actifs informationnels
+Conduire des audits de sécurité réguliers pour évaluer l'efficacité des mesures de sécurité en place, en utilisant des méthodologies d'audit standardisées et en collaboration avec les équipes internes et les auditeurs externes, afin de détecter les faiblesses et de recommander des améliorations
+Élaborer et mettre en œuvre des actions correctives en analysant les résultats des audits de sécurité et en identifiant les vulnérabilités et les non-conformités, en coopération avec les équipes de sécurité et de conformité, afin d'améliorer continuellement les mesures de sécurité de l'organisation et de garantir la conformité réglementaire
+Implémenter les outils et systèmes de sécurité tels que les pares-feux, les IDS/IPS, en s'assurant de leur configuration optimale et de leur mise à jour, en travaillant de concert avec l'équipe réseau et les spécialistes de la sécurité, pour prévenir les intrusions et protéger les réseaux de l'entreprise
+Administrer les systèmes de gestion des identités et des accès (IAM), en mettant en œuvre des politiques d'accès rigoureuses et en utilisant des technologies d'authentification avancées (MFA) et tenant compte de personnes en situation de handicap, pour garantir que seul le personnel autorisé a accès aux systèmes critiques et aux données sensibles
+Superviser les opérations de sauvegarde et de restauration des données, en élaborant des plans de reprise après sinistre, en coopération avec les équipes IT et les parties prenantes opérationnelles, pour assurer la continuité des activités et la protection des données
+Assurer le support et le suivi des incidents IT en supervisant les équipes techniques à l'aide d'outils de gestion d'incidents et en communiquant avec les utilisateurs et différentes parties prenantes, afin de respecter les objectifs en RTO et RPO établis par les SLA dans le Plan de Reprise d'Activité sous la Direction des Systèmes d'Information
+Assurer la conformité aux réglementations de protection des données, telles que le RGPD, en menant des évaluations et des audits de conformité, en collaboration avec les conseillers juridiques et les experts en réglementation, et en mettant en place des actions correctives, pour éviter les sanctions et renforcer la confiance des parties prenantes dans la gouvernance des données de l'entreprise
+Mise en situation reconstituée : Rapport d’analyse et préconisations
+Mise en situation reconstituée :  A partir d'une étude de cas d'une infrastructure réseau d'entreprise, le candidat proposera un rapport d’analyse et de préconisations d'amélioration de l'existant
+Mise en situation reconstituée : Mise en place d'un plan de sauvegarde à partir de l'étude de cas
+ Pré-requis à l’entrée en formation pour le bloc :
+Être titulaire d'une certification de niveau 5 dans le domaine informatique.
+ Pré-requis à la validation pour le bloc :
+Avoir suivi la formation de préparation du bloc concerné.
+ RNCP39611BC04 - Conduire la gestion de projets d'infrastructure systèmes et réseaux sécurisée
+ Liste de compétences
+ Modalités d'évaluation
+Analyser les besoins opérationnels et les traduire en exigences fonctionnelles et techniques détaillées, en conduisant des études de faisabilité et en évaluant les options technologiques, pour définir des solutions informatiques qui s'alignent avec les objectifs stratégiques de l'entreprise
+Rédiger des documents de spécification technique qui serviront de référence pour les décisions technologiques et les investissements, en assurant que les solutions choisies soient viables, rentables et conformes aux normes de l'industrie.
+Orchestrer et animer des projets informatiques en utilisant des méthodologies agiles pour planifier, exécuter et surveiller le travail de développement, et en facilitant la communication entre toutes les parties prenantes y compris en situation de handicap pour atteindre les objectifs définis
+Optimiser la gestion des projets en termes d’avancement, gestion des priorités et ajustements grâce à des outils de gestion de projet tels que JIRA ou Trello afin de maximiser l'efficacité de l'équipe, respecter les délais et garantir la qualité des livrables
+Gérer le budget de projet en utilisant des outils de gestion financière (ex. Microsoft Project, Excel, ou des logiciels spécialisés comme SAP) et des techniques de budgétisation (ex. répartition des coûts, analyse de la valeur acquise), en respectant les contraintes financières et temporelles du projet, afin d'assurer une utilisation optimale des ressources et de garantir la rentabilité et le succès du projet
+Analyser des contenus de diverses sources d'informations spécialisés, en mobilisant ses connaissances technologiques et sa maitrise de l'anglais, pour résoudre des incidents ou répondre à des besoins précis et ponctuels en soutien du Système d'Information (SI)
+Mettre en place une veille technologique et règlementaire en relation avec l'activité de l'entreprise en sélectionnant des sources d'information multilingues, en s'assurant de la véracité de leurs contenus et en utilisant des outils de collecte avancés pour un stockage et une organisation efficace des données récoltées dans une base de connaissance
+Analyser les données brutes collectées dans la base de connaissances technologiques en comparant les différents résultats afin d'établir différentes hypothèses ou scénarii d'évolution, d'optimisation et de sécurisation des infrastructures
+Diffuser les hypothèses ou scénarii aux collaborateurs du département IT (Information Technology) en utilisant des outils collaboratifs et en déterminant une fréquence idéale de diffusion pour améliorer les connaissances et une montée en compétence de l'équipe et le soutien du processus décisionnel et l'innovation au sein du projet
+Mise en situation reconstituée : Rédaction d'une étude d'avant-projet
+Mise en situation professionnelle reconstituée : Compte rendu d'activité (livrables collectifs) + Soutenance individuelle
+Mise en situation reconstituée:  Rédaction d'un rapport de veille multilingue + Présentation orale de son rapport de veille multilingue
+ Pré-requis à l’entrée en formation pour le bloc :
+Être titulaire d'une certification de niveau 5 dans le domaine informatique.
+ Pré-requis à la validation pour le bloc :
+Avoir suivi la formation de préparation du bloc concerné.
+ Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance :
+Voie d’accès à la certification par la formation : 
+Validation des 4 blocs de compétences par leurs modalités d’évaluations spécifiques et évaluation complémentaire (soutenance orale portant sur une période d’application pratique en entreprise d’au moins 3 mois évaluée par un jury de professionnels).
+Voie d’accès à la certification par la VAE  : 
+Validation de l’ensemble des blocs de compétences par un dossier de valorisation et entretien devant un jury VAE.
+L’accès à la certification professionnelle est également possible par la mise en œuvre d’un parcours mixte (formation + VAE).     
+ Secteur d’activité et type d’emploi
+ Secteurs d’activités :
+Les "Administrateurs Systèmes, Réseaux et Cybersécurité" trouvent leur place dans une multitude de secteurs, reflétant leur polyvalence et leur importance cruciale. Ils sont indispensables dans les domaines de la finance, de la santé, de l'éducation, des technologies de l'information, et bien plus encore. Chaque secteur compte sur ces professionnels pour maintenir une infrastructure informatique robuste, sécurisée, et adaptative, capable de soutenir des opérations complexes et de protéger des données critiques. Opter pour une certification dans ce domaine ouvre des portes à des carrières dynamiques et essentielles, dotées de perspectives d'évolution et d'innovation constantes dans un environnement technologique en évolution rapide.
+ Type d'emplois accessibles :
+Administrateur systèmes et réseaux (et sécurité)
+Administrateur systèmes (et sécurité)
+Administrateur réseaux (et sécurité)
+Administrateur infrastructures
+Administrateur d'infrastructures et cloud
+Administrateur cybersécurité
+Responsable infrastructure systèmes et réseaux
+ Code(s) ROME :
+M1802 - 
+ Expertise et support en systèmes d''information
+M1801 - 
+ Administration de systèmes d''information
+ Références juridiques des règlementations d’activité :
+En France, les métiers d'Administrateur Systèmes, Réseaux et Cybersécurité sont encadrés par plusieurs réglementations spécifiques, en particulier dans les domaines de la cybersécurité et de la protection des données. Ces règlementations incluent des exigences de souveraineté pour les fournisseurs de services cloud, des normes strictes contre la corruption, ainsi que des mesures de protection des lanceurs d'alerte et de régulation des pratiques de lobbying.
+Les cadres juridiques comme la loi Sapin II imposent aux entreprises des obligations en matière de lutte contre la corruption, tandis que des régulations comme SecNumCloud spécifient des conditions de contrôle et de propriété pour les entreprises de services cloud, limitant notamment la participation étrangère pour assurer que les données soient stockées et traitées au sein de l'UE.
+De plus, des autorités régulatoires telles que la Commission Nationale de l'Informatique et des Libertés (CNIL) et l'Agence Nationale de la Sécurité des Systèmes d'Information (ANSSI) jouent un rôle crucial. La CNIL assure la conformité au Règlement Général sur la Protection des Données (RGPD), qui fixe les règles de traitement des données personnelles dans l'UE. L'ANSSI, quant à elle, offre des directives pour la sécurisation des systèmes d'information, essentielles pour les administrateurs systèmes, réseaux et cybersécurité dans leur mission de protection des infrastructures critiques.
+Les réglementations n'imposent pas à un "administrateur systèmes, réseaux et cybersécurité" d'être de posséder des diplômes spécifiques supplémentaire. Cependant, elles requièrent que les pratiques et les procédures de gestion des données et de la sécurité soient conformes aux standards imposés.
+Ainsi, bien qu'une certification ou une formation spécifique ne soit pas une obligation légale, elles sont fortement recommandées pour assurer la conformité et pour démontrer la compétence dans la gestion sécurisée des systèmes d'information et la protection des données personnelles. Des certifications peuvent aider les professionnels à prouver leur connaissance et leur engagement envers ces pratiques, augmentant leur crédibilité et leur valeur sur le marché du travail.
+ Voie d’accès
+ Le cas échant, prérequis à l’entrée en formation :
+Cursus en 3 ans, être titulaire d'un baccalauréat
+Cursus en 1 an : être titulaire d'une certification de niveau 5 dans le domaine informatique
+ Le cas échant, prérequis à la validation de la certification :
+ Pré-requis disctincts pour les blocs de compétences :
+Oui
+Validité des composantes acquises
+ Voie d’accès à la certification
+ Oui
+ Non
+ Composition des jurys
+ Date de dernière modification
+ Après un parcours de formation sous statut d’élève ou d’étudiant
+ X
+Le jury de certification est composé de 4 membres dont 2 professionnels (externes)  travaillant dans le domaine d’activité de la certification
+ 02-10-2024
+ En contrat d’apprentissage
+ X
+Le jury de certification est composé de 4 membres dont 2 professionnels (externes) travaillant dans le domaine d’activité de la certification
+ 02-10-2024
+ Après un parcours de formation continue
+ X
+Le jury de certification est composé de 4 membres dont 2 professionnels (externes) travaillant dans le domaine d’activité de la certification
+ 02-10-2024
+ En contrat de professionnalisation
+ X
+Le jury de certification est composé de 4 membres dont 2 professionnels (externes) travaillant dans le domaine d’activité de la certification
+ 02-10-2024
+ Par candidature individuelle
+ X
+ -
+ -
+ Par expérience
+ X
+Le jury de certification est composé de 4 membres dont 2 professionnels (externes) travaillant dans le domaine d’activité de la certification
+ 02-10-2024
+Validité des composantes acquises
+ Oui
+ Non
+ Inscrite au cadre de la Nouvelle Calédonie
+ X
+ Inscrite au cadre de la Polynésie française
+ X
+ Liens avec d’autres certifications professionnelles, certifications ou habilitations
+ Certifications professionnelles enregistrées au RNCP en correspondance totale :
+Certifications professionnelles enregistrées au RNCP en correspondance totale
+ Code et intitulé de la certification professionnelle reconnue en correspondance
+ RNCP36075 - Administrateur systèmes et réseaux
+ Certifications professionnelles enregistrées au RNCP en correspondance partielle :
+Certifications professionnelles enregistrées au RNCP en correspondance partielle
+ Bloc(s) de compétences concernés
+ Code et intitulé de la certification professionnelle reconnue en correspondance partielle
+ Bloc(s) de compétences en correspondance partielle
+ RNCP39611BC01 - Administrer et optimiser les systèmes d'exploitation et la virtualisation pour la sécurité et la performance
+ RNCP35587 - Administrateur système et réseau
+ RNCP35587BC01 - Administrer les systèmes serveurs dans le contexte de sécurité d’une entreprise
+ RNCP39611BC01 - Administrer et optimiser les systèmes d'exploitation et la virtualisation pour la sécurité et la performance
+ET
+RNCP39611BC02 - Configurer et administrer l'infrastructure réseau et les solutions cloud
+ET
+RNCP39611BC03 - Élaborer et mettre en œuvre des stratégies de cybersécurité et de protection des données
+ RNCP35093 - Administrateur systèmes et réseaux
+ RNCP35093BC01 - Analyse des besoins et conception d'infrastructures systèmes et réseaux
+ET
+RNCP35093BC02 - Implémentation, configuration et déploiement des systèmes et réseaux informatiques dans le respect des normes de sécurité
+ET
+RNCP35093BC03 - Surveillance du bon fonctionnement, de la performance et de la sécurité des systèmes et réseaux informatiques
+ET
+RNCP35093BC04 - Gestion des incidents, opération de maintenance et gestion des évolutions des systèmes et réseaux
+ RNCP39611BC01 - Administrer et optimiser les systèmes d'exploitation et la virtualisation pour la sécurité et la performance
+ET
+RNCP39611BC02 - Configurer et administrer l'infrastructure réseau et les solutions cloud
+ET
+RNCP39611BC03 - Élaborer et mettre en œuvre des stratégies de cybersécurité et de protection des données
+ RNCP36370 - Administrateur systèmes, réseaux et sécurité
+ RNCP36370BC01 - Modéliser, concevoir et documenter un SI sécurisé
+ET
+RNCP36370BC02 - Mettre en production et déployer un SI sécurisé
+ET
+RNCP36370BC03 - Administrer et maintenir un SI au quotidien
+ET
+RNCP36370BC04 - Superviser, contrôler, optimiser un SI en continu
+ RNCP39611BC01 - Administrer et optimiser les systèmes d'exploitation et la virtualisation pour la sécurité et la performance
+ET
+RNCP39611BC02 - Configurer et administrer l'infrastructure réseau et les solutions cloud
+ET
+RNCP39611BC03 - Élaborer et mettre en œuvre des stratégies de cybersécurité et de protection des données
+ RNCP38108 - Administrateur de systèmes et réseaux sécurisés
+ RNCP38108BC01 - Modéliser une infrastructure systèmes, réseaux sécurisée et respectueuse de la politique RSE
+ET
+RNCP38108BC02 - Déployer et administrer une infrastructure systèmes et réseaux sécurisée
+ET
+RNCP38108BC03 - Assurer la maintenance d’une infrastructure systèmes et réseaux sécurisée
+ET
+RNCP38108BC04 - Optimiser la performance des systèmes et réseaux informatiques sécurisés 
+ RNCP39611BC03 - Élaborer et mettre en œuvre des stratégies de cybersécurité et de protection des données
+ RNCP34237 - Expert en systèmes d’information et sécurité 
+ RNCP34237BC02 - Supervision et sécurisation des systèmes d’information
+ RNCP39611BC04 - Conduire la gestion de projets d'infrastructure systèmes et réseaux sécurisée
+ RNCP34206 - Administrateur/rice de systèmes d’information
+ RNCP34206BC01 - Piloter un projet de développement d’un système d’information au sein d’une organisation.
+ET
+RNCP34206BC02 - Définir les caractéristiques d’une infrastructure informatique sur la base des besoins du client et des enjeux de sécurité informatique.
+ RNCP39611BC04 - Conduire la gestion de projets d'infrastructure systèmes et réseaux sécurisée
+ RNCP34474 - Administrateur système, réseau et sécurité
+ RNCP34474BC01 - Conception d'un système d’information
+ET
+RNCP34474BC04 - Manager un projet dans le secteur des systèmes, réseaux et sécurité informatique
+ Anciennes versions de la certification professionnelle reconnues en correspondance partielle :
+Anciennes versions de la certification professionnelle reconnues en correspondance partielle
+ Bloc(s) de compétences concernés
+ Code et intitulé de la certification professionnelle reconnue en correspondance partielle
+ Bloc(s) de compétences en correspondance partielle
+ RNCP39611BC01 - Administrer et optimiser les systèmes d'exploitation et la virtualisation pour la sécurité et la performance
+ RNCP34412 - Concepteur de systèmes d'information
+ RNCP34412BC02 - Concevoir l’architecture des SI de l’entreprise
+ET
+RNCP34412BC04 - Installer et Exploiter le SI de l’entreprise 
+ RNCP39611BC04 - Conduire la gestion de projets d'infrastructure systèmes et réseaux sécurisée
+ RNCP34412 - Concepteur de systèmes d'information
+ RNCP34412BC03 - Gérer d’un projet informatique d'entreprise
+ Base légale
+ Référence au(x) texte(s) règlementaire(s) instaurant la certification :
+Référence au(x) texte(s) règlementaire(s) instaurant la certification
+ Date du JO/BO
+ Référence au JO/BO
+ 10/10/2004
+Arrêté du 8 octobre 2004 publié au Journal Officiel du 10 octobre 2004 portant enregistrement au répertoire national des certifications professionnelles. Enregistrement pour cinq ans
+ Référence des arrêtés et décisions publiés au Journal Officiel ou au Bulletin Officiel (enregistrement au RNCP, création diplôme, accréditation…) :
+Référence des arrêtés et décisions publiés au Journal Officiel ou au Bulletin Officiel (enregistrement au RNCP, création diplôme, accréditation…)
+ Date du JO/BO
+ Référence au JO/BO
+ 27/01/2020
+Date de décision : 27/01/2020 – Durée de l’enregistrement : 5 ans – Date d'échéance de l'enregistrement : 27/01/2025
+ 31/12/2014
+Arrêté du 22 décembre 2014 publié au Journal Officiel du 31 décembre 2014 portant enregistrement au répertoire national des certifications professionnelles. Enregistrement pour un an, au niveau II, sous l'intitulé "Concepteur de systèmes d'information" avec effet au 22 juillet 2014, jusqu'au 31 décembre 2015
+ 21/12/2018
+Arrêté du 17 décembre 2018 publié au Journal Officiel du 21 décembre 2018 portant enregistrement au répertoire national des certifications professionnelles. Enregistrement pour un an, au niveau II, avec effet au 17 mars 2018, jusqu'au 21 décembre 2019
+ 17/03/2016
+Arrêté du 25 février 2016 publié au Journal Officiel du 17 mars 2016 portant enregistrement au répertoire national des certifications professionnelles. Enregistrement pour deux ans, au niveau II, sous l'intitulé "Concepteur de systèmes d'information" avec effet au 31 décembre 2015, jusqu'au 17 mars 2018
+ 22/07/2010
+Arrêté du 12 juillet 2010 publié au Journal Officiel du 22 juillet 2010 portant enregistrement au répertoire national des certifications professionnelles. Enregistrement pour quatre ans, au niveau II, sous l'intitulé Concepteur de systèmes d'information, avec effet au 22 juillet 2010, jusqu'au 22 juillet 2014
+ Référence autres (passerelles...) :
+Référence autres (passerelles...)
+ Date du JO/BO
+ Référence au JO/BO
+ 13/10/1991
+Arrêté du 16 septembre 1991 publié au Journal Officiel du 13 octobre 1991 portant homologation de titres et diplômes de l'enseignement technologique. Homologation sous l'intitulé 'Concepteur de systèmes d'information informatisés
+ 12/10/2024
+Arrêté du 3 octobre 2002 publié au Journal Officiel du 12 octobre 2002 portant homologation de titres et diplômes de l'enseignement technologique. L'homologation prend effet à compter du 1er janvier 1991 et jusqu'au 31 décembre 2003
+ 25/04/2002
+Décret n° 2004-171 du 19 février 2004 modifiant le décret n° 2002-616 du 26 avril 2002 relatif au répertoire national des certifications professionnelles (publié au Journal Officiel du 22 février 2004). La validité du titre est prorogée jusqu'au 31 décembre 2005
+ 30/07/1999
+Arrêté du 22 juillet 1999 publié au Journal Officiel du 30 juillet 1999 portant homologation de titres et diplômes de l'enseignement technologique : CCI de Limoges et CCI de Rodez
+ 14/12/1995
+Arrêté du 28 novembre 1995 publié au Journal Officiel du 14 décembre 1995 portant homologation de titres et diplômes de l'enseignement technologique (Ancienne appelation de l'organisme: IIPME)
+ Date du dernier Journal Officiel ou Bulletin Officiel :
+27-01-2020
+Référence autres (passerelles...)
+ Date de décision
+ 01-10-2024
+ Durée de l'enregistrement en années
+ 5
+ Date d'échéance de l'enregistrement
+ 01-10-2029
+ Date de dernière délivrance possible de la certification
+ 01-10-2033
+ Pour plus d’informations
+ Statistiques :
+Statistiques
+ Année d'obtention de la certification
+ Nombre de certifiés
+ Nombre de certifiés à la suite d’un parcours vae
+ Taux d'insertion global à 6 mois (en %)
+ Taux d'insertion dans le métier visé à 6 mois (en %)
+ Taux d'insertion dans le métier visé à 2 ans (en %)
+ 2022
+ 134
+ 1
+ 94
+ 65
+ 69
+ 2021
+ 104
+ 2
+ 90
+ 57
+ 56
+ 2020
+ 78
+ 0
+ 86
+ 67
+ 75
+ 2019
+ 35
+ 0
+ 80
+ 47
+ 55
+ Liste des organismes préparant à la certification :
+ Liste des organismes préparant à la certification
+ Certification(s) antérieure(s) :
+Certification(s) antérieure(s)
+ Code de la fiche
+ Intitulé de la certification remplacée
+RNCP34412
+ Concepteur de systèmes d'information
+ Référentiel d'activité, de compétences et d'évaluation :
+Référentiel d’activité, de compétences et d’évaluation
+Lettre d'information
+ S'abonner
+ Suivez-nous sur
+les réseaux sociaux
+Autorité nationale de financement et de régulation de la formation professionnelle et de l’apprentissage
+Autorité nationale de financement et de régulation de la formation professionnelle et de l’apprentissage
+ gouvernement.fr
+ ministère du travail 
+ legifrance.gouv.fr
+ service-public.fr
+ data.gouv.fr
+ Offres d'emploi
+ Espace presse
+ Marchés publics
+ Gestion des données personnelles
+ Gestion des cookies
+ Plan du site
+ Accessibilité : partiellement conforme 
+ CGU
+ Mentions légales
+ Contactez-nous
+Bouton Icône
+Rechercher
+Rechercher
+Filtrer la recherche par type de contenu
+certifications
+certifications
+base documentaire
+base documentaire
+articles
+articles
+Bouton Icône
+ Qui sommes-nous
+ Nos missions 
+ Notre organisation
+ Certification professionnelle
+ Certification
+professionnelle
+ Formation, Apprentissage, Parcours professionnel
+ Comprendre
+l'écosystème
+ Je suis professionnel 
+du secteur
+ Je suis salarié, demandeur
+d’emploi, apprenti
+ Je suis 
+employeur
+ Ressources, Publications
+ Ressources 
+de la certification professionnelle
+ Travaux 
+d’évaluation
+ Rapports
+annuels
+ Décisions, Textes juridiques 
+ Délibérations 
+du Conseil 
+d’administration
+ Décisions d’enregistrement
+des certifications professionnelles 
+ Textes légaux
+et réglementaires
+ Médiation
+ International
+Fermer le menu de navigation
+Nos missions 
+Financer
+ Financement du système
+ Répartition des contributions
+ Pilotage de la péréquation interbranches
+ Veille sur la soutenabilité du système
+Réguler
+ Régulation du marché
+ Certification professionnelle
+ Niveaux de prise en charge des contrats d’apprentissage
+ Observation des coûts
+ Conseil en évolution professionnelle
+ Qualité de la formation
+ Transition professionnelle
+Améliorer
+ Amélioration de l'écosystème
+ Études et évaluations
+ Grande Bibliothèque
+ Trouver son OPCO
+ Médiation
+Fermer le menu de navigation
+Notre organisation
+Stratégie
+ Notre feuille de route stratégique
+Gouvernance
+ Conseil d'administration
+ Président du Conseil d'administration
+ Commissions thématiques
+Organisation interne
+ Nos équipes
+ Directeur général et délégations de signature
+ Nous rejoindre
+Publications institutionnelles
+ Rapports d'activité
+ Comptes annuels
+Fermer le menu de navigation
+Certification
+professionnelle
+ Trouver une certification professionnelle
+ Enregistrer une certification professionnelle
+ Qu'est-ce que la certification professionnelle
+ Documentation et aide
+ Décisions d'enregistrement
+Fermer le menu de navigation
+Comprendre
+l'écosystème
+ Qui fait quoi
+ Le rôle de France compétences
+Fermer le menu de navigation
+Je suis professionnel 
+du secteur
+Je souhaite
+ Enregistrer une certification professionnelle
+ Trouver une certification professionnelle
+ Déposer mes données comptables et analytiques
+ Télécharger le référentiel des niveaux de prise en charge
+ Trouver mon OPCO
+ Accéder à la Grande Bibliothèque
+ Consulter les études et publications de France compétences
+ Me reporter aux délibérations de France compétences
+ Parcourir l'espace tutoriel de la certification pofessionnelle
+Fermer le menu de navigation
+Je suis salarié, demandeur
+d’emploi, apprenti
+Je souhaite
+ Accéder à mon compte formation 
+ Trouver une certification professionnelle
+ Faire un point sur ma carrière
+ Connaitre les dispositifs de la formation 
+ Me renseigner sur l’apprentissage 
+ Engager une médiation (CEP ou PTP) 
+ Consulter les études et publications de France compétences 
+Fermer le menu de navigation
+Je suis 
+employeur
+Je souhaite
+ Trouver mon OPCO 
+ Trouver une certification professionnelle
+ Connaitre les niveaux de prise en charge de l'apprentissage 
+ Accompagner mes salariés 
+ Accéder à des études sectorielles 
+ Consulter les études et publications de France compétences
+Fermer le menu de navigation
+Ressources 
+de la certification professionnelle
+ Guides et Vadémécum 
+ Notices d'aide et Notes d'analyse
+ Calendrier des commissions 
+ Rapport de référencement du cadre français au cadre européen des certifications
+Fermer le menu de navigation
+Travaux 
+d’évaluation
+ Toutes les publications 
+ Notes d'études
+ Rapports d'études 
+Fermer le menu de navigation
+Rapports
+annuels
+ Rapports d'activité
+ Rapport sur l'usage des fonds 
+ Rapports de la médiation
+ Rapports d'exécution de la feuille de route stratégique
+Fermer le menu de navigation
+Délibérations 
+du Conseil 
+d’administration
+ Délibérations du Conseil d’administration 
+Fermer le menu de navigation
+Décisions d’enregistrement
+des certifications professionnelles 
+ Décisions d’enregistrements aux répertoires nationaux 
+Fermer le menu de navigation
+Textes légaux
+et réglementaires
+ Textes de lois, décrets et arrêtés
+ Cadre normatif de la certification professionnelle
+ Top

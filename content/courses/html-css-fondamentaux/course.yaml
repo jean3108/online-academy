@@ -1,0 +1,76 @@
+title: HTML et CSS — construire des pages web modernes
+subtitle: Du premier document HTML à une page responsive, accessible et soignée
+description: |-
+  Ce cours vous emmène, pas à pas, de zéro à la création de pages web complètes avec HTML5 et CSS3. Vous commencez par comprendre ce qui se passe quand un navigateur affiche une page, puis vous structurez du contenu avec les balises sémantiques, les formulaires et les tableaux. Vous apprenez ensuite à mettre en forme avec le modèle de boîte, Flexbox et Grid, et à adapter vos pages à tous les écrans grâce au responsive design. L'accessibilité, les variables CSS, les outils de développement du navigateur et la validation W3C sont intégrés tout au long du parcours. Chaque leçon contient des démonstrations modifiables en direct, des exercices avec solution et des quiz : aucune installation n'est nécessaire. Le cours se termine par un mini-projet guidé : une page de présentation complète, adaptable et accessible.
+level: debutant
+durationHours: 16
+category: developpement-web
+emoji: 🎨
+tags: [html, css, web, responsive, accessibilite, flexbox, grid, formulaires]
+objectives:
+  - Structurer une page avec un document HTML5 valide et des balises sémantiques adaptées au contenu
+  - Construire des formulaires avec validation native et des tableaux de données accessibles
+  - Appliquer des règles CSS en maîtrisant sélecteurs, cascade, spécificité et héritage
+  - Dimensionner et espacer des éléments avec le modèle de boîte, les unités et les variables CSS
+  - Réaliser des mises en page avec Flexbox, Grid et les propriétés de positionnement
+  - Rendre une page responsive (mobile first, media queries, images adaptatives) et accessible (alt, labels, titres, contrastes, ARIA)
+  - Diagnostiquer et corriger une page avec les outils de développement du navigateur et le validateur W3C
+prerequisites:
+  - Savoir utiliser un navigateur web et un éditeur de texte simple
+  - Aucune connaissance en programmation n'est nécessaire
+modules:
+  - title: Structurer le contenu avec HTML
+    description: Comprendre le web, puis écrire des documents HTML5 sémantiques avec texte, liens, images, listes, tableaux et formulaires.
+    lessons:
+      - 01-fonctionnement-du-web
+      - 02-structure-et-semantique
+      - 03-texte-liens-images-listes
+      - 04-tableaux-et-formulaires
+      - 05-quiz-module-1
+  - title: Accessibilité et bases de CSS
+    description: Rendre le contenu utilisable par tous, puis le mettre en forme avec sélecteurs, cascade, modèle de boîte, couleurs et typographie.
+    lessons:
+      - 06-accessibilite
+      - 07-selecteurs-cascade
+      - 08-modele-de-boite-et-unites
+      - 09-couleurs-et-typographie
+      - 10-quiz-module-2
+  - title: Maîtriser la mise en page
+    description: Comprendre le flux, le positionnement, puis composer des interfaces avec Flexbox et Grid.
+    lessons:
+      - 11-flux-et-positionnement
+      - 12-flexbox
+      - 13-grid
+      - 14-quiz-module-3
+  - title: Responsive, organisation et qualité
+    description: Adapter les pages à tous les écrans, factoriser avec les variables, animer avec sobriété et contrôler la qualité.
+    lessons:
+      - 15-responsive-design
+      - 16-variables-et-transitions
+      - 17-organisation-outils-validation
+      - 18-quiz-module-4
+      - 19-mini-projet
+      - 20-quiz-final
+faq:
+  - q: Faut-il installer un logiciel pour suivre ce cours ?
+    a: Non. Les démonstrations s'exécutent dans votre navigateur et vous pouvez les modifier en direct. Pour vos propres projets, un simple éditeur de texte (par exemple Visual Studio Code) et un navigateur récent suffisent.
+    lesson: fonctionnement-du-web
+  - q: HTML et CSS sont-ils des langages de programmation ?
+    a: Non. HTML est un langage de **balisage** qui décrit la structure et le sens du contenu ; CSS est un langage de **style** qui décrit l'apparence. Ils ne contiennent ni variables d'exécution ni boucles. La programmation arrive avec JavaScript.
+  - q: Pourquoi ma page s'affiche-t-elle différemment d'un navigateur à l'autre ?
+    a: Les navigateurs ont des feuilles de style par défaut légèrement différentes et n'implémentent pas toutes les nouveautés en même temps. Écrivez du HTML valide, testez sur au moins deux navigateurs et vérifiez la compatibilité d'une propriété récente avant de l'utiliser.
+    lesson: selecteurs-cascade
+  - q: Dois-je utiliser Flexbox ou Grid ?
+    a: Les deux, selon le besoin. Flexbox organise des éléments sur **un seul axe** (une barre de navigation, une rangée de boutons). Grid organise sur **deux axes** (une grille de cartes, une page entière). Ils se combinent très bien.
+    lesson: grid
+  - q: Pourquoi ma règle CSS n'est-elle pas appliquée ?
+    a: Trois causes fréquentes. Une règle plus spécifique ou plus tardive l'emporte, le sélecteur ne cible pas ce que vous croyez, ou la propriété est invalide. Ouvrez les outils de développement (F12), inspectez l'élément et regardez les déclarations barrées.
+    lesson: selecteurs-cascade
+  - q: Mon site doit-il vraiment être accessible ?
+    a: Oui. L'accessibilité améliore l'usage pour tous (lecture au soleil, clavier seul, connexion lente) et c'est une obligation légale pour de nombreux services. Elle coûte peu quand elle est pensée dès le départ avec des balises sémantiques, des textes alternatifs et des contrastes suffisants.
+    lesson: accessibilite
+  - q: Quelle est la différence entre `em`, `rem` et `px` ?
+    a: "`px` est une unité absolue. `rem` est relative à la taille de police de l'élément racine ; `em` est relative à celle de l'élément courant. Préférez `rem` pour les tailles de texte afin de respecter les réglages de l'utilisateur."
+    lesson: modele-de-boite-et-unites
+  - q: Faut-il utiliser un framework CSS dès le début ?
+    a: Non. Maîtrisez d'abord le CSS natif. Un framework est un outil qui suppose que vous comprenez la cascade, le modèle de boîte et les mises en page ; sans cela, vous ne saurez pas corriger ce qui ne marche pas.

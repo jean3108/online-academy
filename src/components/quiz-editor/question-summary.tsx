@@ -12,10 +12,10 @@ export function QuestionSummary({ question: q }: { question: QuizQuestion }) {
           {q.choices.map((c) => (
             <li key={c.id} className="flex items-start gap-2">
               {c.correct ? <Check aria-label="Bonne réponse" className="mt-0.5 size-4 shrink-0 text-success" /> : <X aria-label="Mauvaise réponse" className="mt-0.5 size-4 shrink-0 text-faint" />}
-              <span className={c.correct ? "font-medium" : "text-muted"}>
+              <div className={c.correct ? "font-medium" : "text-muted"}>
                 <MarkdownClient inline>{c.text}</MarkdownClient>
-                {c.feedback ? <span className="block text-xs text-muted">{c.feedback}</span> : null}
-              </span>
+                {c.feedback ? <p className="text-xs text-muted">{c.feedback}</p> : null}
+              </div>
             </li>
           ))}
         </ul>

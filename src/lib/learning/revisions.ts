@@ -45,5 +45,5 @@ export async function loadDueCards(userId: string, limit = 30): Promise<{ cards:
     }
   }
   due.sort((a, b) => Number(a.isNew) - Number(b.isNew) || a.at - b.at);
-  return { cards: due.slice(0, limit).map(({ at: _at, ...c }) => c), total: due.length };
+  return { cards: due.slice(0, limit).map((c) => ({ lessonId: c.lessonId, blockId: c.blockId, index: c.index, front: c.front, back: c.back, courseTitle: c.courseTitle, lessonTitle: c.lessonTitle, isNew: c.isNew })), total: due.length };
 }

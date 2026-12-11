@@ -42,7 +42,6 @@ export function CompleteButton({ lessonId, completed, tracking }: { lessonId: st
 export function BookmarkButton({ lessonId, bookmarked }: { lessonId: string; bookmarked: boolean }) {
   const [on, setOn] = React.useState(bookmarked);
   const [pending, start] = React.useTransition();
-  React.useEffect(() => setOn(bookmarked), [bookmarked]);
   return (
     <Button
       variant="ghost"

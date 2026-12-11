@@ -123,6 +123,12 @@ print(sorted(python ^ sql))      # différence symétrique : dans un seul des de
 Un ordre ou des doublons à conserver : **liste**. Un accès par nom : **dictionnaire**. Une appartenance rapide, des doublons à éliminer, des comparaisons de groupes : **ensemble**. Une valeur fixe : **tuple**.
 :::
 
+## Choisir ses clés et éviter les pièges
+
+Les clés d'un dictionnaire doivent être **immuables** : des chaînes, des nombres ou des tuples conviennent, une liste est refusée (`TypeError`). Pour représenter des coordonnées, une clé `(2, 3)` fonctionne donc parfaitement. Choisissez des clés stables et explicites : l'identifiant d'un étudiant plutôt que son nom, qui peut changer ou se répéter.
+
+Souvenez-vous aussi que modifier un dictionnaire pendant qu'on le parcourt provoque une erreur : construisez un nouveau dictionnaire ou parcourez une copie des clés (`list(d)`). Enfin, rappelez-vous qu'un ensemble ne conserve pas l'ordre : si l'ordre compte, passez par `sorted(...)` ou gardez une liste.
+
 ## Pratiquons
 
 ```exercise

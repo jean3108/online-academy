@@ -11,7 +11,7 @@ import * as s from "@/db/schema";
 import { canManageCourse, getCurrentUser } from "@/lib/auth";
 import { awardXp, XP } from "@/lib/gamification";
 import { revalidatePath } from "next/cache";
-import { getLessonAccess } from "./access";
+import { getLessonAccess, isEnrolled } from "./access";
 import { markLessonCompleted, recomputeProgress } from "./progress";
 import { newId } from "@/lib/ids";
 import { gradeQuiz, quizAnswersSchema, resolveFeedbackMode, resolvePassingScore, toScoreOnly } from "@/lib/quiz/grade";
@@ -112,6 +112,7 @@ export async function submitQuizAttempt(
  */
 async function afterQuizAttempt(user: s.User, quiz: s.Quiz, passed: boolean, score: number): Promise<void> {
   try {
+    if (!(await isEnrolled(user.id, quiz.courseId))) return; // pas d'XP ni de progression hors inscription
     if (passed) {
       await awardXp(user.id, "quiz", XP.quizPassed, quiz.id);
       if (score >= 100) await awardXp(user.id, "quiz_perfect", XP.quizPerfect, quiz.id);
@@ -157,14 +158,14 @@ export async function saveExerciseResult(input: { lessonId: string; blockId: str
   const user = await getCurrentUser();
   if (!user) return { ok: true, saved: false, solved, attempts: 0 };
 
-  const [lesson] = await db.select({ id: s.lessons.id, blocks: s.lessons.blocks }).from(s.lessons).where(eq(s.lessons.id, lessonId)).limit(1);
+  const [lesson] = await db.select({ id: s.lessons.id, courseId: s.lessons.courseId, blocks: s.lessons.blocks }).from(s.lessons).where(eq(s.lessons.id, lessonId)).limit(1);
   const block = lesson?.blocks.find((b) => b.id === blockId);
   if (!lesson || !block || !SOLVABLE_TYPES.has(block.type)) return { ok: false, error: "Exercice introuvable." };
 
   const where = and(eq(s.exerciseResults.userId, user.id), eq(s.exerciseResults.lessonId, lessonId), eq(s.exerciseResults.blockId, blockId));
   const [existing] = await db.select().from(s.exerciseResults).where(where).limit(1);
   const now = new Date();
-  const firstSolve = solved && !existing?.solved;
+  const firstSolve = solved && !existing?.solved && (await isEnrolled(user.id, lesson.courseId));
   if (existing) {
     const nowSolved = existing.solved || solved;
     await db
@@ -233,7 +234,7 @@ export async function reviewFlashcard(input: { lessonId: string; blockId: string
     await db.insert(s.flashcardReviews).values({ userId: user.id, cardKey, courseId: lesson.courseId, ...next, dueAt, updatedAt: now });
   }
   // 1 XP « carte » par carte et par jour (idempotent par type + référence).
-  await awardXp(user.id, "flashcard", XP.flashcard, `${cardKey}:${new Date().toISOString().slice(0, 10)}`);
+  if (await isEnrolled(user.id, lesson.courseId)) await awardXp(user.id, "flashcard", XP.flashcard, `${cardKey}:${new Date().toISOString().slice(0, 10)}`);
   revalidatePath("/revisions");
   return { ok: true, saved: true, intervalDays: next.intervalDays, dueAt: dueAt.toISOString() };
 }

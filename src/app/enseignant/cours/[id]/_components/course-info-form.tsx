@@ -78,7 +78,7 @@ export function CourseInfoForm({ courseId, initial, importedFromFiles }: { cours
     <form onSubmit={submit} noValidate className="space-y-6">
       {importedFromFiles ? (
         <Alert variant="info" title="Cours importé depuis des fichiers">
-          Vos modifications faites ici sont conservées : la synchronisation du contenu ignore les cours modifiés dans l'application (sauf option « force »).
+          Vos modifications faites ici sont conservées : la synchronisation du contenu ignore les cours modifiés dans l&apos;application (sauf option « force »).
         </Alert>
       ) : null}
       {error ? <Alert variant="danger">{error}</Alert> : null}

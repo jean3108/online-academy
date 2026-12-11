@@ -1,0 +1,455 @@
+{
+  "slug": "tp-tssr",
+  "title": "Titre professionnel Technicien supérieur systèmes et réseaux (TSSR, version 2023)",
+  "level": "Niveau 5 (bac+2)",
+  "authority": "Ministère chargé de l'emploi (titre professionnel)",
+  "rncp": "RNCP37682 (inactive depuis 01-09-2026) ; nouvelle version RNCP42463 (parcours dès 01-09-2026)",
+  "officialUrls": [
+    "https://www.francecompetences.fr/recherche/rncp/37682/",
+    "https://certifpro.francecompetences.fr/api/fiches/refActivity/24216/465511",
+    "https://www.francecompetences.fr/recherche/rncp/42463/"
+  ],
+  "savedFiles": [
+    "research/referentiels/tp-tssr/sources/fiche-RNCP37682-francecompetences.html",
+    "research/referentiels/tp-tssr/sources/fiche-RNCP42463-francecompetences.html",
+    "research/referentiels/tp-tssr/sources/reac-TP-01351-RNCP37682.pdf",
+    "research/referentiels/tp-tssr/sources/reac-TP-01351-RNCP37682.txt"
+  ],
+  "durationHours": null,
+  "note": "Détail (compétences, savoir-faire) issu du REAC 2023. La nouvelle version RNCP42463 (parcours certifiants dès 01-09-2026, échéance 31-08-2031) ajoute l'IA ; son REAC n'a pas pu être téléchargé : voir bloc 'nouvelleVersionRNCP42463'.",
+  "ficheRncp": {
+    "etat": "Inactive",
+    "echeance": "01-09-2026",
+    "debutParcours": "01-09-2023",
+    "objectifs": "Dans le respect des procédures et des consignes, le technicien supérieur systèmes et réseaux participe à la mise en service et au maintien en condition opérationnelle de l'infrastructure informatique. Il intervient sur les systèmes et les réseaux, sur les éléments matériels et logiciels qui composent l'infrastructure, afin d'offrir aux utilisateurs et aux clients le niveau de service attendu par l'entreprise. Il adopte systématiquement une démarche structurée de résolution de problème. Il met en place une veille informatique afin de se tenir au courant des évolutions techniques et d'actualiser ses compétences en continu.",
+    "activitesVisees": "Le technicien systèmes et réseaux assure le support aux utilisateurs. Il reçoit les demandes, il peut être amené à questionner directement l'utilisateur, en prenant en compte d'éventuelles situations de handicap. Il reformule sa demande pour comprendre et analyser le problème et pour trouver une solution. Il transmet aux utilisateurs des consignes orales ou écrites et les sensibilise aux règles de sécurité, dans un langage adapté à leur niveau de compréhension.\nLe technicien assure l'exploitation quotidienne des serveurs et du réseau IP : il suit les journaux d'événements et les mises à jour, il surveille les indicateurs d'utilisation. Il effectue les modifications courantes concernant les comptes utilisateurs, les droits et les autorisations selon les prescriptions des administrateurs système.\nA partir du signalement d'un dysfonctionnement, le technicien analyse le problème et utilise les outils à sa disposition ou contacte le support technique des fournisseurs afin qu'ils réalisent les actions nécessaires pour rétablir le niveau de service. Il exploite les solutions de virtualisation, d'accès distants et de sécurisation, conformément aux contrats de service et à la charte de sécurité de l'entreprise. Le technicien systèmes et réseaux exploite et maintien des serveurs dans une infrastructure virtualisée. Il exploite et maintient les applications communes de l'entreprise, notamment la messagerie et les applications bureautiques en ligne. Le technicien systèmes et réseaux participe à la mise en œuvre et exploite des solutions d'interconnexion des sites distants de l'entreprise et de sécurisation des accès à internet. Il configure, surveille et sécurise les accès distants des utilisateurs nomades.\nIl communique en anglais, au niveau B1 (utilisateur indépendant) du cadre européen commun de référence pour les langues (CECRL) pour l'expression et la compréhension écrite, et au niveau A2 (utilisateur élémentaire) pour l'expression et la compréhension orale.\nLe technicien intervient sur les différents éléments de l'infrastructure, locale (on premise) ou distante (Cloud public ou privé) : serveurs physiques et virtuels, applications communes (bureautique et messagerie) souvent en ligne, réseau local et connexions au réseaux distants.\nLe technicien travaille dans le respect des procédures et des consignes, seul ou en équipe, sous la responsabilité d'un responsable technique ou d'un administrateur d'infrastructure. Il est en contact avec les utilisateurs, le responsable technique ou le superviseur du centre de services, les administrateurs de l'infrastructure informatique, les fournisseurs et les sous-traitants.\nL'activité s'exerce au sein d'une entreprise de services numériques (ESN) en infogérance sur site ou hors site, ou de la direction des systèmes d'information (DSI) d'une entreprise.\nDes astreintes, le travail en horaires décalés ou les jours non ouvrés sont possibles.",
+    "secteursEmplois": "Secteurs d’activités :\nEntreprise de services numériques (ESN)\nDSI des entreprises\nCollectivités territoriales\nPME\nStructures hospitalières\nType d'emplois accessibles :\nTechnicien systèmes et réseau\nTechnicien support\nTechnicien d'exploitation\nTechnicien informatique\nCode(s) ROME :\nI1401 -\nMaintenance informatique et bureautique\nM1810 -\nProduction et exploitation de systèmes d''information\nRéférences juridiques des règlementations d’activité :\nNéant"
+  },
+  "structure": [
+    {
+      "group": "Activité-type 1 / bloc de compétences : Exploiter les éléments de l'infrastructure et assurer le support aux utilisateurs",
+      "description": "Le technicien supérieur systèmes et réseaux (TSSR) assure le support des utilisateurs dans un centre de services ; il est l’intermédiaire entre l’utilisateur et le fournisseur de services, interne (DSI) ou externe, dans le respect des procédures et des consignes. Le technicien assure l’exploitation quotidienne des éléments de l’infrastructure informatique. À partir d’une demande d’évolution provenant des administrateurs de l’infrastructure, il réalise les modifications nécessaires. Le technicien prend en charge les demandes des utilisateurs et les alertes et remontées des systèmes de supervision ; il assure le premier niveau d’intervention, ou il effectue une escalade vers le niveau supérieur. Il peut être amené à questionner les utilisateurs afin de reformuler les demandes. Il analyse le problème ou le dysfonctionnement. Dans le respect des engagements de service (Service Level Agreement), des règles de sécurité et des procédures, le technicien propose une solution ou un contournement du problème. Il transmet aux utilisateurs des consignes orales ou écrites et les sensibilise aux règles de sécurité, dans un langage adapté à leur niveau de compréhension. Il crée un dossier d'incident et le cas échéant, déclenche l'escalade ou le transfert ; il suit le dossier jusqu'à sa clôture afin de satisfaire la demande de l'utilisateur. Le technicien assure l’exploitation quotidienne des serveurs et du réseau IP : il suit les journaux d’événements et les mises à jour, il surveille les indicateurs d’utilisation. Il effectue les modifications courantes (comptes, droits, autorisations) selon les prescriptions des administrateurs système. A partir d'un incident signalé par un utilisateur ou d’une alerte issue d’un système de supervision, il analyse le problème et fait un diagnostic pou",
+      "evaluation": "Mise en situation professionnelle : 02 h 00 min La mise en situation professionnelle se déroule en deux phases. 1. Le candidat effectue des manipulations sur des machines virtuelles de serveurs. Le candidat dispose de consignes pour tracer ses interventions. Cette phase est effectuée sous surveillance, sans la présence du jury et dure 1 heure. 2. Le candidat prend connaissance des informations sur l’infrastructure, hors présence du jury, pendant 15 minutes ; puis, en présence du jury, il résout un incident et répond à différentes demandes que lui présente le jury. Le jury joue le rôle de l’utilisateur ou du responsable et observe le candidat durant sa prestation, pendant 45 minutes.  Entretien technique : 00 h 45 min Le jury s’appuie sur le document traçant les interventions de la première phase de la mise en situation professionnelle, sur les résultats du questionnaire professionnel et sur le guide de l’entretien technique.  Questionnaire professionnel : 01 h 30 min Le candidat répond à des questions ouvertes. Une question au moins porte sur la compréhension d’une documentation ou d’une question écrite technique en anglais. Durée totale de l’épreuve pour le candidat : 04 h 15 min",
+      "units": [
+        {
+          "code": "CP1",
+          "name": "Assurer le support utilisateur en centre de services",
+          "description": "Réceptionner la demande d’un utilisateur portant sur ses équipements numériques ou sur l’accès à des ressources distantes via le réseau. Questionner l’utilisateur afin de reformuler sa demande, en prenant en compte d’éventuelles situations de handicap. Etablir un diagnostic. Dans le respect des règles de sécurité, proposer une solution définitive ou temporaire, ou un contournement du problème. Transmettre aux utilisateurs des consignes orales ou écrites et les sensibiliser aux règles de sécurité, dans un langage adapté à leur niveau de compréhension. Créer un dossier d'incident et qualifier cet incident. Le cas échéant, déclencher l'escalade ou le transfert du dossier. Suivre le dossier jusqu'à sa clôture afin de satisfaire la demande de l'utilisateur, dans le respect des procédures et du contrat de service. Dans le cadre d'évolutions planifiées, rédiger des notes et des modes opératoires afin d'aider les utilisateurs à prendre en main leur nouvel environnement de travail. Classifier et répertorier les incidents. Repérer les incidents qualifies ou récurrents sans solution connue afin d’en trouver la cause et de proposer une solution. Documenter la solution, la diffuser et l'enregistrer dans la base de connaissances.",
+          "context": "Cette compétence est mise en œuvre dans un centre de services conformément aux règles de bonnes pratiques de la démarche ITIL (Information Technology Infrastructure Library). La mise en œuvre de cette compétence s'appuie généralement sur un outil de gestion d'assistance. Le technicien intervient à distance ou se déplace auprès de l'utilisateur. Le technicien, dans son rôle d’assistance, est l’intermédiaire entre l’utilisateur et le fournisseur. En fonction du fournisseur et des horaires, le support technique peut être à l’étranger et nécessiter une communication orale, ou écrite par messagerie instantanée en anglais. Le TSSR dans son rôle d’assistance aux utilisateurs est chargé de les sensibiliser à la sécurité et de les inciter à respecter les règles établies dans la charte de sécurité de l’entreprise. Le technicien doit respecter des durées maximales d’intervention avant d’escalader au niveau supérieur.",
+          "topics": [
+            "Utiliser un logiciel de gestion de parc et de gestion d’incidents",
+            "Réaliser des opérations de maintenance avec un outil de prise de contrôle à distance.",
+            "Prendre en compte la sécurité, dans la résolution des incidents et dans la proposition de solutions de contournement.",
+            "Appliquer un script de questionnement ou une méthode d'analyse en résolution d'incident",
+            "Respecter les phases d’une intervention d’assistance (prise en compte, suivi, escalade, transfert…)",
+            "Utiliser les techniques d’investigation et de récupération d’informations auprès de l’utilisateur.",
+            "Sensibiliser les utilisateurs à une utilisation éco-responsable des équipements numériques.",
+            "Sensibiliser les utilisateurs aux bonnes pratiques élémentaires de sécurité informatique.",
+            "Établir et mettre à jour la documentation technique.",
+            "Communiquer à l'oral avec un niveau de langage et un vocabulaire adapté à l'utilisateur.",
+            "Rédiger des comptes rendus d’intervention clairs, concis et correctement orthographiés.",
+            "Faire valider les résultats de l'intervention par le demandeur.",
+            "Maîtriser sa communication en situation de crise.",
+            "Connaissance de l’architecture matérielle et logicielle des équipements numériques et les systèmes d’exploitation",
+            "Connaissance des fonctions courantes des outils bureautiques",
+            "Connaissance de la configuration et de l’utilisation d’un client de messagerie et d’un navigateur Internet",
+            "Connaissance des fonctionnalités d’un téléphone IP",
+            "Connaissance de base des directives européennes relatives à la gestion des déchets électriques et électroniques",
+            "Connaissance de base des directives européennes relatives au RGPD",
+            "Connaissance des règles de sécurité et de protection des données",
+            "Connaissance de l’usage des outils de communication en entreprise dont les outils collaboratifs (réseaux sociaux, sites web, ...)",
+            "Connaissance des processus de gestion des incidents et de gestion des problèmes au sens ITIL",
+            "Connaissance des fondamentaux du câblage réseau et des connexions sans fil.",
+            "Connaissance de base des systèmes d'adressage IP."
+          ],
+          "competencies": [
+            "La communication écrite et orale est adaptée à l’interlocuteur (niveau de langage et vocabulaire).",
+            "La solution proposée correspond à la demande de l’utilisateur.",
+            "Les procédures de gestion d’incidents et les règles de sécurité sont respectées.",
+            "La base de connaissances est correctement renseignée.",
+            "Les dossiers d’incidents et de problèmes sont créés et qualifiés de manière pertinente."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP2",
+          "name": "Exploiter des serveurs Windows et un domaine ActiveDirectory",
+          "description": "Assurer l’exploitation quotidienne d’un serveur Windows et d’un domaine Active Directory ; suivre les journaux d’événements, surveiller les indicateurs d’utilisation et suivre les mises à jour. Créer, modifier et supprimer les comptes utilisateurs, modifier les autorisations et les droits selon les prescriptions des administrateurs système. A partir d’une demande de l’équipe d’administration, ajouter, modifier ou supprimer des objets élémentaires dans l’annuaire Active Directory. A partir d'un incident signalé par un utilisateur ou d’une alerte issue d’un système de supervision, analyser le problème et faire un diagnostic pour dépanner un serveur Windows dans le but d'assurer la continuité de service. Enregistrer ses interventions dans les documents d’exploitation du serveur.",
+          "context": "Cette compétence est liée aux stratégies de sécurité informatique mises en place par l'entreprise. Elle est mobilisée lorsque les utilisateurs rencontrent des problèmes d'accès aux ressources ou d'authentification, ou lors de modifications dans l’organisation de l’entreprise nécessitant la modification de l’annuaire (par exemples : embauche de salariés, réorganisation des services, fin de contrat, …).",
+          "topics": [
+            "Exploiter un serveur Windows (utiliser les outils d’administration, surveiller les événements)",
+            "Configurer les partages, les droits d’accès et les permissions conformément aux demandes des administrateurs.",
+            "Créer, modifier et supprimer des objets dans un annuaire Active Directory",
+            "Intégrer un poste client au domaine",
+            "Appliquer un script de questionnement ou une méthode d'analyse en résolution d'incident",
+            "Adopter une démarche de diagnostic logique et efficace.",
+            "Communiquer avant toute évolution, dégradation ou interruption d'un service.",
+            "Etablir et mettre à jour la documentation technique.",
+            "Assurer la veille technologique sur les systèmes d’exploitation Windows (mises à jour, problèmes recensés, évolution).",
+            "Communiquer à l'oral avec un niveau de langage et un vocabulaire adapté à l'utilisateur.",
+            "Savoir lire et comprendre sans erreur une documentation technique en français et en anglais.",
+            "Exploiter une documentation technique ou une interface de logiciel en français et en anglais",
+            "Savoir communiquer sur des forums, éventuellement en anglais.",
+            "Connaissance des concepts de base des annuaires de type LDAP",
+            "Connaissance des principes des partages, des autorisations d’accès et des permissions",
+            "Connaissance des principes de base de la sécurité informatique (bonnes pratiques)",
+            "Connaissance des différents moyens d’authentification",
+            "Connaissance des éléments d'une charte de sécurité informatique (politique de mots de passe, règles de sécurité, plan de sauvegardes et de secours)"
+          ],
+          "competencies": [
+            "Les modifications dans l’annuaire correspondent à la demande.",
+            "Le serveur et les services sont opérationnels.",
+            "La démarche de diagnostic est logique et efficace.",
+            "Les documents d’exploitation du serveur sont mis à jour."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP3",
+          "name": "Exploiter des serveurs Linux",
+          "description": "Assurer l’exploitation quotidienne d’un serveur Linux ; suivre les journaux d’événements, surveiller les indicateurs d’utilisation et suivre les mises à jour. Créer, modifier et supprimer les comptes utilisateurs, modifier les autorisations et les droits selon les prescriptions des administrateurs système. A partir d'un incident signalé par un utilisateur ou d’une alerte issue d’un système de supervision, analyser le problème et faire un diagnostic pour dépanner le serveur Linux dans le but d'assurer la continuité de service. Enregistrer ses interventions dans les documents d’exploitation du serveur.",
+          "context": "Cette compétence est mise en œuvre sur des serveurs de solutions open source installés pour les besoins du service informatique lui-même (par exemple gestion de parc, supervision, ...). Cette compétence est également mobilisée pour les serveurs d’infrastructures, qu’il s’agisse des serveurs de virtualisation, de stockage ou de pare-feu (Proxmox, Openstack, FreeNas, PfSense, etc...). L’utilisation des solutions open source nécessite de lire et d’écrire en anglais pour consulter les communautés internationales d’utilisateurs.",
+          "topics": [
+            "Exploiter un serveur Linux (utiliser les outils d’administration, surveiller les événements, suivre les mises à jour)",
+            "Gérer les utilisateurs, les droits et les partages.",
+            "Appliquer un script de questionnement ou une méthode d'analyse en résolution d'incident",
+            "Adopter une démarche de diagnostic logique et efficace.",
+            "Communiquer avant toute évolution, dégradation ou interruption d'un service.",
+            "Etablir et mettre à jour la documentation technique.",
+            "Assurer la veille technologique sur les systèmes d’exploitation Linux (mises à jour, problèmes recensés, évolution).",
+            "Communiquer à l'oral avec un niveau de langage et un vocabulaire adapté à l'utilisateur.",
+            "Savoir lire et comprendre sans erreur une documentation technique en français et en anglais.",
+            "Exploiter une documentation technique ou une interface de logiciel en français et en anglais",
+            "Savoir communiquer sur des forums, éventuellement en anglais.",
+            "Connaissance de la culture Unix/Linux et du « monde » open source",
+            "Connaissance des familles de distributions.",
+            "Connaissance des principes des partages, des autorisations d’accès et des permissions",
+            "Connaissance des principes de base de la sécurité informatique (bonnes pratiques)",
+            "Connaissance des différents moyens d’authentification",
+            "Connaissance des éléments d'une charte de sécurité informatique (politique de mots de passe, règles de sécurité, plan de sauvegardes et de secours)"
+          ],
+          "competencies": [
+            "Les modifications correspondent à la demande.",
+            "Le serveur et les services sont opérationnels.",
+            "La démarche de diagnostic est logique et efficace.",
+            "Les documents d’exploitation du serveur sont mis à jour."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP4",
+          "name": "Exploiter un réseau IP",
+          "description": "Assurer l’exploitation quotidienne d’un réseau IP : suivre les journaux d’événements, surveiller les alertes et les indicateurs d’utilisation et suivre les mises à jour. A partir d’une demande d’évolution, configurer et mettre en service des équipements actifs du réseau local. A partir du signalement d'un dysfonctionnement du réseau local, établir un diagnostic, et dépanner l’équipement ou contacter le support technique du fournisseur pour qu’il réalise les actions correctives afin d’assurer la continuité de service. Enregistrer ses interventions dans les documents d’exploitation.",
+          "context": "Cette compétence est mobilisée lorsque les utilisateurs rencontrent des problèmes d'accès aux ressources résaux. Le dysfonctionnement d'un service réseau peut être signalé par le technicien support de niveau 1 ou des techniciens, ou par une remontée d’alarme, si une supervision de réseau est installée.",
+          "topics": [
+            "Exploiter les remontées d’un outil de supervision (utilisation, alarmes)",
+            "Utiliser des outils de diagnostic et d’analyse réseau.",
+            "Configurer et sécuriser un réseau sans fil.",
+            "Assurer la maintenance matérielle et logicielle des équipements actifs du réseau local.",
+            "Appliquer les recommandations de l’ANSSI en matière de sécurité du réseau.",
+            "Adopter une démarche de diagnostic logique et efficace.",
+            "Communiquer avant toute évolution, dégradation ou interruption d'un service.",
+            "Etablir et mettre à jour la documentation technique du réseau (schémas physique et logique).",
+            "Assurer la veille technologique sur les réseaux (évolutions techniques et logicielles).",
+            "Communiquer à l'oral avec un niveau de langage et un vocabulaire adapté à l'utilisateur.",
+            "Savoir lire et comprendre sans erreur une documentation technique en français et en anglais.",
+            "Exploiter une documentation technique ou une interface de logiciel en français et en anglais",
+            "Savoir communiquer sur des forums, éventuellement en anglais.",
+            "Connaissance du modèle OSI et de l’architecture TCP-IP.",
+            "Connaissance des protocoles de la suite TCP-IP.",
+            "Connaissance approfondie de l’adressage IP.",
+            "Connaissance de la technologie des équipements d’interconnexion.",
+            "Connaissance des topologies physique et logique des réseaux.",
+            "Connaissance des principes de base de la sécurité informatique (bonnes pratiques)"
+          ],
+          "competencies": [
+            "Le diagnostic respecte une démarche structurée selon les couches réseau.",
+            "Les modifications correspondent à la demande d’évolution.",
+            "Le réseau est opérationnel, conformément au contrat de service.",
+            "Les documents d’exploitation sont mis à jour."
+          ],
+          "evaluation": ""
+        }
+      ]
+    },
+    {
+      "group": "Activité-type 2 / bloc de compétences : Maintenir l'infrastructure et contribuer à son évolution et à sa sécurisation",
+      "description": "Le technicien systèmes et réseaux maintient en conditions opérationnelles l’infrastructure informatique hybride de l’entreprise (infrastructure locale et distante, physique et virtuelle). Il exploite et maintient les applications communes de l’entreprise, notamment la messagerie et les applications bureautiques en ligne, il assure une assistance de niveau 2, en escalade depuis le niveau 1. Il contribue aux évolutions de l’infrastructure, sous la responsabilité d’un administrateur d’infrastructure. Dans le respect des procédures et des consignes, à partir du signalement d’un dysfonctionnement, il analyse le problème et utilise les outils ou contacte le support technique des fournisseurs afin qu’ils réalisent les actions nécessaires pour rétablir le niveau de service. Il exploite les solutions de virtualisation, d’accès distants et de sécurisation des accès externes, conformément aux contrats de service et à la charte de sécurité de l’entreprise. Il gère les sauvegardes et les restaurations, dans le cadre du plan de restauration d’activité (PRA) et du plan de continuité d’activité (PCA) de l’entreprise. Il exploite un service de déploiement des postes de travail et configure le déploiement des mises à jour. Il exploite et maintient une infrastructure de bureau virtuel (Virtual Desktop Infrastructure). A partir d’une demande d’évolution, le technicien ajoute, modifie ou supprime les fonctionnalités des serveurs Windows et Linux, il configure et met en service les équipements actifs du réseau. A partir d'une demande du service informatique, il sélectionne, adapte ou crée des scripts afin d'automatiser les tâches. Le technicien utilise des outils de supervision et de prise en main à distance, les outils d’administration fournis par les administrateurs de l’infrastructure et ",
+      "evaluation": "Mise en situation professionnelle :  01 h 30 min La mise en situation professionnelle se déroule en deux phases. 1. Le candidat effectue des manipulations sur des machines virtuelles de serveurs. Le candidat dispose de consignes pour tracer ses interventions. Cette phase est effectuée sous surveillance, sans la présence du jury et dure 45 minutes. 2. Le candidat prend connaissance des informations sur l’infrastructure, hors présence du jury, pendant 15 minutes ; puis, en présence du jury, il répond à différentes demandes que lui présente le jury. Le jury joue le rôle du responsable et observe le candidat durant sa prestation, pendant 30 minutes.  Entretien technique : 00 h 45 min Le jury s’appuie sur le document traçant les interventions de la première phase de la mise en situation professionnelle, sur les résultats du questionnaire professionnel et sur le guide de l’entretien technique. Durée totale de l’épreuve pour le candidat : 04 h 00 min Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance : Le titre professionnel est composé de deux blocs de compétences dénommés certificats de compétences professionnelles (CCP) qui correspondent aux activités précédemment énumérées. Le titre professionnel peut être complété par un ou plusieurs blocs de compétences sanctionnés par des certificats complémentaires de spécialisation (CCS) précédemment mentionnés. Le titre professionnel est accessible par capitalisation de certificats de compétences professionnelles (CCP) ou suite à un parcours de formation et conformément aux dispositions prévues dans l’arrêté du 22 décembre 2015 modifié, relatif aux conditions de délivrance du titre professionnel du ministère chargé de l'emploi.",
+      "units": [
+        {
+          "code": "CP5",
+          "name": "Maintenir des serveurs dans une infrastructure virtualisée",
+          "description": "A partir d'un cahier des charges et d’un contrat de services, et dans le respect des procédures et des règles de sécurité, mettre en service dans un environnement virtualisé, des serveurs à des fins de test, de validation ou de mise en exploitation. Exploiter et maintenir les applications communes de l’entreprise, notamment la messagerie et les applications bureautiques en ligne. A partir du signalement d’un dysfonctionnement, analyser le problème et faire un diagnostic. Utiliser les outils d’administration des différents environnements ou contacter le support technique du fournisseur afin qu’il réalise les actions correctives pour rétablir le niveau de service. A partir d’une demande d’évolution, utiliser les outils d’administration des différents environnements et/ou contacter le support technique du fournisseur afin qu’il réalise les actions nécessaires, comme mettre en place ou faire évoluer une règle de gestion (Group Policy Object GPO) sur un annuaire AD ou ajouter une fonctionnalité sur un serveur Linux. Enregistrer ses interventions dans les documents d’exploitation.",
+          "context": "Lorsqu’une partie de l’infrastructure est hébergée dans le Cloud, qu’il s’agisse d’une simple architecture IAAS (Infrastructure as a service) ou d’applications SAAS (Software as a service) ou de services hébergés en PAAS (Platform as a service) le TSSR est sollicité dès qu’un dysfonctionnement ou un problème de performance apparaît. Le TSSR peut être amené à consulter les contrats conclus avec les opérateurs et à appeler le support technique dédié. Il est en relation avec différents fournisseurs : pour les accès réseau distants, pour les hébergements en Cloud. Il est le relais entre ces fournisseurs et l’utilisateur final. Il a un rôle de surveillance de l’utilisation des ressources, et peut intervenir pour respecter des principes d’écoresponsabilité.",
+          "topics": [
+            "Utiliser un outil de gestion centralisé d’environnement virtuel pour exploiter les hôtes et les machines virtuelles.",
+            "Utiliser l’outil de gestion centralisé pour surveiller les ressources et suivre les performances",
+            "Utiliser les outils d’administration dédiés.",
+            "Spécifier et implémenter les nouvelles règles de gestion (GPO) dans un annuaire Active Directory",
+            "Créer, modifier et supprimer des objets dans un annuaire Active Directory",
+            "Personnaliser le système Linux en fonction du rôle du serveur",
+            "Exploiter la solution de messagerie et de bureautique distribuée en Cloud.",
+            "Exploiter les espaces de stockage en Cloud.",
+            "Adopter une démarche de diagnostic logique et efficace.",
+            "Communiquer avant toute évolution, dégradation ou interruption d'un service.",
+            "Coordonner les interventions (acteurs, périmètre, actions, enchainement).",
+            "Etablir et mettre à jour la documentation technique de l'environnement de virtualisation.",
+            "Consulter et tenir compte des contrats de service.",
+            "Prendre en compte les principes d’écoresponsabilité.",
+            "Assurer la veille technologique sur les différentes offres et techniques (logiciels de virtualisation, offres",
+            "Cloud).",
+            "Identifier les différents interlocuteurs.",
+            "Communiquer à l'oral avec un niveau de langage et un vocabulaire adapté à l'utilisateur.",
+            "Savoir lire et comprendre sans erreur une documentation technique en français et en anglais.",
+            "Exploiter une documentation technique ou une interface de logiciel en français et en anglais",
+            "Savoir communiquer sur des forums, éventuellement en anglais.",
+            "Connaissance des spécificités d’un data center (énergie, refroidissement, réseau, sécurité d’accès)",
+            "Connaissance des équipements matériels du cluster (serveurs, baies de stockage, switch)",
+            "Connaissance de la notion de container",
+            "Connaissance des différentes architectures de Cloud Computing : IaaS, PaaS, SaaS",
+            "Connaissance des offres des principaux opérateurs de Cloud",
+            "Connaissance des différents métiers liés au Cloud et au BigData"
+          ],
+          "competencies": [
+            "Les outils d’administration des applications en ligne sont correctement utilisés.",
+            "Les modifications réalisées ou les actions demandées sont conformes à la demande.",
+            "La démarche de diagnostic est logique et efficace.",
+            "Les procédures en vigueur et les règles de sécurité sont respectées.",
+            "Les documents d’exploitation sont mis à jour."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP6",
+          "name": "Automatiser des tâches à l’aide de scripts",
+          "description": "A partir d'une demande du service informatique, sélectionner, adapter ou créer des scripts afin d'automatiser une tâche sur un serveur Windows ou Linux. Tester le script pour vérifier que son fonctionnement est conforme aux attendus. Documenter le script pour permettre sa maintenance et sa réutilisation. Comprendre et modifier les scripts d'installation ou de configuration fournis par un éditeur afin de les adapter aux besoins.",
+          "context": "Le technicien est amené à automatiser les tâches sur un serveur Windows aussi bien que sur un serveur Linux. Le langage de script des serveurs Linux le plus utilisé est bash. Le langage de script des serveurs Windows est celui proposé par Microsoft pour la configuration des serveurs (du type Powershell). Les scripts dont il est question sont à usage interne de la DSI ou du service informatique de l’entreprise.",
+          "topics": [
+            "Rechercher un script d'automatisation de tâche et l’adapter à un besoin donné.",
+            "Tester et documenter un script d'automatisation de tâche.",
+            "Planifier sur un serveur le déclenchement d'une tâche automatisée.",
+            "Adopter une démarche de résolution d’erreurs logique et efficace.",
+            "Gérer les versions et les évolutions des scripts",
+            "Savoir communiquer sur des forums, éventuellement en anglais.",
+            "Savoir lire et comprendre sans erreur la documentation d’un langage de script en français et en anglais.",
+            "Connaissance des bases de la programmation nécessaires à l'écriture d'un script (variables, paramètres et structures de contrôle).",
+            "Connaissance des notions élémentaires des langages de script en environnement Windows et Linux."
+          ],
+          "competencies": [
+            "Les scripts sur le serveur Microsoft sont testés et fonctionnent conformément à la demande.",
+            "Les scripts sur le serveur Linux sont testés et fonctionnent conformément à la demande.",
+            "Les scripts sont documentés."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP7",
+          "name": "Maintenir et sécuriser les accès à Internet et les interconnexions des réseaux",
+          "description": "Participer à la mise en œuvre et exploiter des solutions logicielles et matérielles d’interconnexion des réseaux de l’entreprise et de sécurisation des accès à Internet, en assurant l’accès aux ressources et en respectant la charte de sécurité. Sauvegarder régulièrement le journal des accès à Internet pour respecter les obligations de traçabilité. A partir du signalement d'un dysfonctionnement, établir un diagnostic, remédier au défaut ou contacter le support technique du fournisseur afin qu’il réalise les actions correctives et vérifier la conformité du fonctionnement aux spécifications du contrat de service et de la charte de sécurité. Configurer, surveiller et sécuriser les accès distants des utilisateurs nomades. Enregistrer ses interventions dans les documents d’exploitation.",
+          "context": "Les entreprises passent par des opérateurs ou par des Entreprises de Service Numériques (ESN) pour mettre en place leurs accès Internet et leurs accès distants. Le TSSR participe à cette mise en place et exploite les solutions mises en œuvre.",
+          "topics": [
+            "Configurer des réseaux locaux virtuels (VLAN).",
+            "Configurer, tester et dépanner un service de filtrage IP (pare-feu)",
+            "Configurer, tester et dépanner les systèmes de protection d'accès à Internet (serveur proxy, antivirus, anti- spam, anti-malware)",
+            "Configurer, tester et dépanner des listes d’accès sur les équipements d’interconnexion (routeurs, commutateurs)",
+            "Participer à la mise en œuvre d’une DMZ",
+            "Participer à la configuration d’un protocole de routage statique et dynamique",
+            "Participer à la configuration et surveiller le fonctionnement des connexions inter sites (VPN site à site)",
+            "Intervenir sur une infrastructure de clés publiques (PKI)",
+            "Participer à la configuration, installer et configurer les clients locaux et surveiller le fonctionnement des accès distants sécurisés des utilisateurs nomades (VPN)",
+            "Gérer les outils de journalisation (logs) et assurer les sauvegardes.",
+            "Appliquer les recommandations de l’ANSSI en matière de sécurité du réseau.",
+            "Adopter une démarche de diagnostic logique et efficace.",
+            "Communiquer avant toute évolution, dégradation ou interruption d'un service.",
+            "Etablir et mettre à jour la documentation technique.",
+            "Assurer la veille technologique sur les différentes offres des fournisseurs d’accès.",
+            "Sensibiliser les utilisateurs à une utilisation éco-responsable des équipements numériques.",
+            "Identifier les différents interlocuteurs.",
+            "Communiquer à l'oral avec un niveau de langage et un vocabulaire adapté à l'utilisateur.",
+            "Savoir lire et comprendre sans erreur une documentation technique en français et en anglais.",
+            "Exploiter une documentation technique ou une interface de logiciel en français et en anglais",
+            "Savoir communiquer sur des forums, éventuellement en anglais.",
+            "Connaissance des risques liés à la sécurité",
+            "Connaissance des principes de la QoS (Quality of Service).",
+            "Connaissance des principes fondamentaux d’une authentification sécurisée",
+            "Connaissance des notions de chiffrement, clé secrète, clé publique, certificat, …",
+            "Connaissance des offres d’interconnexion des opérateurs",
+            "Connaissance des principales obligations légales liées à la protection des données",
+            "Connaissance des organismes compétents en sécurité (agence ANSSI, PSSI, RSSI)",
+            "Connaissance des dispositifs de détection et de prévention d’intrusion",
+            "Connaissance d’un outil de gestion de l’infrastructure en Cloud (de type Meraki, Ubiquiti, Aruba HP)"
+          ],
+          "competencies": [
+            "Les modifications sont conformes à la demande d’évolution et documentées.",
+            "Dans le cas d’un incident, les niveaux de service et de sécurité sont rétablis.",
+            "La démarche de diagnostic est logique et efficace.",
+            "Les accès des utilisateurs nomades sont conformes aux besoins et aux recommandations de sécurité."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP8",
+          "name": "Mettre en place, assurer et tester les sauvegardes et les restaurations des éléments de l’infrastructure",
+          "description": "Participer à la mise en œuvre des solutions logicielles et matérielles de sauvegarde des données, du système d’exploitation, des machines virtuelles et des configurations des équipements, dans le respect de la stratégie de sécurité de l’entreprise et conformément au Plan de Restauration d’Activité (PRA) et au Plan de Continuité d’Activité (PCA) de l’entreprise : consulter les journaux d’événements et d’incidents, vérifier l’exécution des traitements et gérer les espaces de stockage dédiés aux sauvegardes. Réaliser de manière régulière des tests de restauration et de reprise d’exploitation. Mettre à jour les documents d’exploitation (procédures, plannings, suivi des modifications).",
+          "context": "Les sauvegardes sont un des moyens essentiels de la politique de sécurité des entreprises, aussi bien dans le cas d’incidents techniques que d’attaques externes.",
+          "topics": [
+            "Utiliser les solutions de sauvegardes adaptées aux fichiers, aux bases de données (CRM, ERP, Messagerie, …), aux systèmes, aux configurations et aux machines virtuelles.",
+            "Mettre en œuvre et tester les restaurations.",
+            "Maintenir le fonctionnement et assurer la disponibilité des outils de sauvegarde et de restauration.",
+            "Prendre en compte et respecter la stratégie de sauvegarde, le PCA et le PRA.",
+            "Définir les procédures et planifier les sauvegardes.",
+            "Définir les procédures et planifier les tests de restauration.",
+            "Assurer la traçabilité de la politique de sauvegarde : documenter les procédures, les outils, les actions, etc.",
+            "Assurer la veille technologique sur les différentes solutions de sauvegardes (logiciels, matériel, virtuelles, cloud, …)",
+            "Communiquer avant toute évolution, dégradation ou interruption d'un service.",
+            "Prendre en compte les principes d’écoresponsabilité.",
+            "Communiquer à l’écrit et à l'oral avec un niveau de langage et un vocabulaire adapté à l'utilisateur.",
+            "Savoir lire et comprendre sans erreur une documentation technique en français et en anglais.",
+            "Exploiter une documentation technique ou une interface de logiciel en français et en anglais",
+            "Savoir communiquer sur des forums, éventuellement en anglais.",
+            "Communiquer avec les fournisseurs.",
+            "Connaître les objectifs et les contraintes des sauvegardes.",
+            "Connaitre les types de sauvegardes totales, incrémentielles, différentielles",
+            "Connaitre les différents types de supports",
+            "Connaitre les différentes solutions de sauvegardes du marché et leurs contraintes",
+            "Connaitre la classification des sauvegardes : on-line, near-line, off-line"
+          ],
+          "competencies": [
+            "Les sauvegardes sont fonctionnelles et conformes au Plan de Restauration d’Activité (PRA) et au Plan de",
+            "Continuité d’Activité (PCA).",
+            "Le suivi des espaces de stockage dédiés aux sauvegardes est assuré.",
+            "Les tests de restauration sont régulièrement effectués."
+          ],
+          "evaluation": ""
+        },
+        {
+          "code": "CP9",
+          "name": "Exploiter et maintenir les services de déploiement des postes de travail.",
+          "description": "Exploiter un service de déploiement : configurer les paramètres, créer et faire évoluer les images (masters) des environnements de travail des utilisateurs, tester le fonctionnement. Rédiger les procédures de déploiement et tenir à jour les documents d’exploitation, selon les prescriptions des administrateurs de l’infrastructure. Configurer le déploiement des mises à jour pour garantir le bon niveau de sécurité des systèmes et des logiciels. Exploiter et maintenir une infrastructure de bureau virtuel (Virtual Desktop Infrastructure) selon les prescriptions des administrateurs de l’infrastructure. Enregistrer ses interventions dans les documents d’exploitation.",
+          "context": "Lorsque le parc devient trop important, les tâches de préparation du poste de travail sont automatisées via les services de de´ploiement. La mise aà jour régulière des systèmes d’exploitation des postes de travail et des logiciels est une règle élémentaire de sécurité. Les objectifs de support des matériels personnel dans le cadre des politiques de BYOD (Bring Your Own Device) poussent les entreprises à intégrer des postes de travail virtuels décentralisés (VDI) afin de fournir des outils et une expérience d’entreprise homogène aux utilisateurs. Les objectifs de réduction des coûts de maintenance des infrastructures poussent les entreprises à remplacer les postes de travail par des terminaux clients légers.",
+          "topics": [
+            "Administration et exploitation d’un serveur de déploiement (création et mises à jour des images, définition des clients, planification, etc.)",
+            "Mise à jour de la documentation et mise à jour de la base de données de configuration.",
+            "Rédaction d’une procédure de déploiement.",
+            "Préparation, test et suivi du déploiement des mises à jour logicielles (de type WSUS/dépôt local Linux)",
+            "Configuration d’un serveur et d’une architecture de client léger. Déploiement des bureaux et des applications virtuelles.",
+            "Adopter une démarche de test et de résolution d’erreurs logique et efficace.",
+            "Communiquer avant toute évolution, dégradation ou interruption d'un service.",
+            "Établir et mettre à jour la documentation technique.",
+            "Assurer la veille technologique sur les différentes offres (outils de déploiement et VDI).",
+            "Prendre en compte les principes d’écoresponsabilité.",
+            "Communiquer avec un niveau de langage et un vocabulaire adapté à l'utilisateur.",
+            "Communiquer avec les fournisseurs.",
+            "Savoir lire et comprendre sans erreur une documentation technique en français et en anglais.",
+            "Exploiter une documentation technique ou une interface de logiciel en français et en anglais",
+            "Savoir communiquer sur des forums, éventuellement en anglais.",
+            "Connaissance des bases de l'administration des systèmes d'exploitation",
+            "Connaissance du fonctionnement des services réseau nécessaires au déploiement (annuaire, DNS, DHCP, boot Pxe)",
+            "Connaissance de base des règles juridiques relatives aux licences logicielles",
+            "Connaissance des différents outils de déploiement en fonction des systèmes d’exploitation.",
+            "Connaissance des différents outils de mise à jour centralisée en fonction des systèmes d’exploitation.",
+            "Connaissance des principes d’une infrastructure VDI et des clients légers.",
+            "Connaissance de la notion de BYOD."
+          ],
+          "competencies": [
+            "L’environnement de travail de l’utilisateur est conforme aux prescriptions des administrateurs de l’infrastructure.",
+            "Le déploiement des mises à jour a lieu sur tous les équipements, les logiciels de sécurité sont à jour.",
+            "Le terminal VDI ou client léger est opérationnel et permet l’accès aux ressources, dans le respect des prescriptions des administrateurs de l’infrastructure."
+          ],
+          "evaluation": ""
+        }
+      ]
+    },
+    {
+      "group": "Compétences transversales de l'emploi-type",
+      "units": [
+        {
+          "name": "Communiquer",
+          "description": "",
+          "topics": [
+            "iquer",
+            "Description de la compétence – processus de mise en œuvre",
+            "Identifier les interlocuteurs : clients, utilisateurs, responsable technique ou superviseur de Centre de services, administrateurs de l’infrastructures, fournisseurs et sous-traitants. Adapter son niveau de langage et son vocabulaire à son interlocuteur.",
+            "Utiliser les techniques d’investigation et de récupération d’informations auprès de l’utilisateur ou du client pour collecter ses besoins et les éléments du contexte (entreprise, lieu de travail, outil sutilisés).",
+            "Transmettre à l’utilisateur des consignes claires et explicites pour qu’il effectue les manipulations sur son poste de travail.",
+            "Lors d’entretiens techniques, avec un fournisseur, un sous-traitant, exprimer de manière claire et structurée ses demandes, exposer clairement le problème ou le besoin, argumenter si besoin pour faire respecter le contrat de service.",
+            "Rédiger des comptes rendus d’intervention clairs, concis et correctement orthographiés.",
+            "Mettre à jour de manière précise, exacte et concise les documents d’exploitation.",
+            "Savoir lire et comprendre sans erreur une documentation technique en français et en anglais, exploiter une interface de logiciel en français et en anglais, savoir communiquer sur des forums, éventuellement en anglais.",
+            "Niveaux requis en anglais selon le Cadre européen commun de référence pour les langues (CECRL) :",
+            " Expression écrite, compréhension écrite : niveau B1.",
+            " Expression orale, compréhension orale : niveau A2.",
+            "Critères de performance",
+            "Les interlocuteurs sont identifiés (utilisateurs, clients, fournisseurs, sous-traitant, administrateurs de l‘entreprise)",
+            "Le problème ou le besoin de l’utilisateur ou du client est explicité, le contexte est défini.",
+            "Les consignes transmises sont claires et exploitables, adaptées au niveau de l’utilisateur.",
+            "Le problème ou le besoin sont exprimés clairement et précisément au partenaire (fournisseur, sous- traitant), oralement ou par écrit, de manière structurée et adaptée au contexte",
+            "La documentation technique est interprétée sans erreur et l’interface logicielle est utilisée correctement.",
+            "La documentation technique est mise à jour et exploitable par un collègue.",
+            "Mettre en oeuvre une démarche de résolution de problème",
+            "Description de la compétence – processus de mise en œuvre",
+            "En présence d’un problème de dysfonctionnement d’un équipement, d’un système ou d’un service, adopter une démarche structurée de diagnostic de résolution de problèmes adaptée au dysfonctionnement afin d’en comprendre l'origine et de le résoudre.",
+            "Définir les tests permettant de préciser le diagnostic et ceux permettant de valider la solution apportée.",
+            "Réaliser dans un ordre logique les tests et en analyser les résultats.",
+            "Rétablir la situation et vérifier le rétablissement du fonctionnement et de la qualité de service.",
+            "Critères de performance",
+            "La démarche structurée de résolution de problème est adaptée au dysfonctionnement",
+            "Les tests sont réalisés de manière logique et leurs résultats sont analysés",
+            "Le service est opérationnel, conformément au contrat de service éventuel.",
+            "Apprendre en continu",
+            "Description de la compétence – processus de mise en œuvre",
+            "Pour maintenir ses compétences et sa capacité opérationnelle dans l’emploi, mettre en place un système de veille technologique permettant de suivre l’actualité des évolutions technologiques, organisationnelles et des problématiques de sécurité.",
+            "Pour résoudre des problèmes, s’auto-former en recherchant des informations sur Internet ou dans des documentations techniques, y compris en anglais, et en sollicitant l’appui des personnes compétentes.",
+            "Critères de performance",
+            "Le système de veille mis en place permet de suivre l’actualité de la profession, les principales évolutions technologies et les problématiques de sécurité en lien avec le métier",
+            "Les informations issues de l’auto-formation et de la veille technologique sont exploitables pour résoudre un problème",
+            "Les publications en anglais sont comprises (niveau B1 CECRL)"
+          ],
+          "competencies": []
+        }
+      ]
+    }
+  ],
+  "nouvelleVersionRNCP42463": {
+    "etat": "Active",
+    "echeance": "31-08-2031",
+    "debutParcours": "01-09-2026",
+    "objectifs": "Le technicien supérieur systèmes et réseaux assure le support aux utilisateurs et contribue à l’exploitation, à la sécurisation et au maintien en conditions opérationnelles des infrastructures informatiques d’une organisation. Il intervient sur les environnements systèmes, réseaux et virtualisés, en intégrant des outils d’intelligence artificielle comme l'aide à l’analyse, au diagnostic et à l’optimisation des activités techniques, dans le respect des exigences de sécurité, de conformité et de continuité de service.",
+    "activitesVisees": "Il accompagne les utilisateurs dans l’usage des outils numériques, sensibilise aux bonnes pratiques, notamment en matière de sécurité, d’éthique et de sobriété numérique, et prend en compte les besoins spécifiques des utilisateurs, y compris en situation de handicap. Il qualifie et traite les demandes et incidents, applique les procédures de résolution et d’escalade et assure la traçabilité de ses interventions.\nIl exploite les éléments de l’infrastructure informatique, incluant les réseaux IP, les serveurs Windows et Linux et les environnements virtualisés hébergés sur site ou dans le cloud. Il surveille le fonctionnement des infrastructures, met en service les équipements et services, gère les accès et les droits dans des environnements hybrides et met en œuvre les politiques de sécurité définies par l’organisation.\nIl contribue au maintien en conditions opérationnelles de l’infrastructure en automatisant et en optimisant les tâches techniques, notamment par l’usage encadré d’outils d’intelligence artificielle appliqués aux scripts. Il participe à la mise en œuvre des dispositifs de sauvegarde, de continuité et de reprise d’activité, supervise les composants de l’infrastructure, applique les mises à jour et rédige la documentation associée afin d’assurer la fiabilité, la pérennité et l’évolutivité des systèmes.\nLe technicien intervient seul ou en équipe, en lien avec les autres techniciens, les équipes systèmes et réseaux et sous la responsabilité d’un responsable technique. Il se tient à jour des évolutions technologiques, notamment dans les domaines de l’intelligence artificielle, des nouvelles technologies de l’information, de la cybersécurité, de la virtualisation, du cloud computing et des réseaux.\nL’activité implique le respect des procédures internes, des politiques de sécurité, de confidentialité et de conformité réglementaire. Des astreintes, le travail en horaires décalés ou les jours non ouvrés peuvent être requis selon les contraintes de service. L’emploi s’exerce au sein d’un service support, d’un centre de services ou de la direction des systèmes d’information d’une organisation, ou dans une entreprise de services numériques, en infogérance sur site ou à distance.",
+    "competencesAttestees": "Assurer le support aux utilisateurs - Exploiter l’intelligence artificielle et encadrer son usage. - Assurer le déploiement des équipements numériques et accompagner à l’utilisation des outils collaboratifs. - Apporter une assistance technique.\nExploiter les éléments de l’infrastructure - Exploiter un réseau IP. - Installer et assurer l’exploitation de serveurs Windows et Linux. - Exploiter des serveurs dans une infrastructure virtualisée. - Gérer les accès et la sécurité dans un environnement hybride.\nMaintenir en conditions opérationnelles l’infrastructure - Optimiser des scripts à l’aide de l'intelligence artificielle. - Assurer la continuité et la reprise de l’infrastructure. - Mettre à jour et superviser les éléments de l’infrastructure.",
+    "blocs": [
+      {
+        "code": "RNCP42463BC01",
+        "name": "Assurer le support aux utilisateurs",
+        "competences": [
+          "Exploiter l’intelligence artificielle et encadrer son usage.",
+          "Assurer le déploiement des équipements numériques et accompagner à l’utilisation des outils collaboratifs.",
+          "Apporter une assistance technique."
+        ],
+        "evaluation": "Mise en situation professionnelle : 02 h 15 min La mise en situation professionnelle se déroule en trois phases. - Le candidat réalise des manipulations sur des machines virtuelles de clients. Il dispose de consignes pour assurer la traçabilité de ses interventions, notamment par la réalisation de captures d’écran. À partir de sa production, il prépare une présentation orale illustrant ses démarches et les résultats obtenus. Cette phase se déroule sous surveillance, et dure 1 heure. - Le candidat dispose de 15 min dans un local isolé, sous surveillance, pour préparer la présentation orale de sa production. Pendant 30 minutes, il présente sa production et répond aux questions du jury. - En présence du jury, le candidat intervient sur un incident. Le jury joue le rôle du client ou du responsable et observe le candidat pendant 30 minutes. Entretien technique : 00 h 30 min A partir des résultats du questionnaire professionnel du candidat , le jury le questionne sur les compétences. Questionnaire professionnel : 00 h 30 min - Le candidat répond à des questions ouvertes sous surveillance. - Une question au moins porte sur la compréhension d’une documentation ou d’une question technique en anglais. Durée totale de l’épreuve pour le candidat : 03 h 15 min"
+      },
+      {
+        "code": "RNCP42463BC02",
+        "name": "Exploiter les éléments de l’infrastructure",
+        "competences": [
+          "Exploiter un réseau IP.",
+          "Installer et assurer l’exploitation de serveurs Windows et Linux.",
+          "Exploiter des serveurs dans une infrastructure virtualisée.",
+          "Gérer les accès et la sécurité dans un environnement hybride."
+        ],
+        "evaluation": "Mise en situation professionnelle : 02 h 15 min La mise en situation professionnelle se déroule en trois phases. - Le candidat réalise des manipulations sur des machines virtuelles de serveurs et clients et dispose de consignes pour assurer la traçabilité de ses interventions, notamment par la réalisation de captures d’écran. À partir de sa production, il prépare une présentation orale illustrant ses démarches et les résultats obtenus. Cette phase se déroule sous surveillance, et dure 1 heure. - Le candidat dispose de 15 min dans un local isolé, sous surveillance, pour préparer la présentation orale de sa production. Pendant 30 minutes, il présente sa production et répond aux questions du jury. - En présence du jury, le candidat intervient sur un incident réseau en présence du jury. Ce dernier joue le rôle du client ou du responsable et observe le candidat pendant 30 minutes. Entretien technique : 00 h 30 min A partir des résultats du questionnaire professionnel du candidat , le jury le questionne sur les compétences. Questionnaire professionnel : 00 h 45 min - Le candidat répond à des questions ouvertes sous surveillance. - Une question au moins porte sur la compréhension d’une documentation ou d’une question technique en anglais. Durée totale de l’épreuve pour le candidat : 03 h 30 min"
+      },
+      {
+        "code": "RNCP42463BC03",
+        "name": "Maintenir en conditions opérationnelles l’infrastructure",
+        "competences": [
+          "Optimiser des scripts à l’aide de l'intelligence artificielle.",
+          "Assurer la continuité et la reprise de l’infrastructure.",
+          "Mettre à jour et superviser les éléments de l’infrastructure."
+        ],
+        "evaluation": "Mise en situation professionnelle : 01 h 45 min La mise en situation professionnelle se déroule en deux phases. - Le candidat réalise des manipulations sur des machines virtuelles de serveurs et clients et dispose de consignes pour assurer la traçabilité de ses interventions, notamment par la réalisation de captures d’écran. À partir de sa production, il prépare une présentation orale illustrant ses démarches et les résultats obtenus. Cette phase se déroule sous surveillance, et dure 1 heure. - Le candidat dispose de 15 min dans un local isolé, sous surveillance, pour préparer la présentation orale de sa production. Pendant 30 minutes, il présente sa production et répond aux questions du jury. Entretien technique : 00 h 30 min A partir des résultats du questionnaire professionnel du candidat , le jury le questionne sur les compétences. Questionnaire professionnel : 00 h 45 min - Le candidat répond à des questions ouvertes sous surveillance. - Une question au moins porte sur la compréhension d’une documentation ou d’une question technique en anglais. Durée totale de l’épreuve pour le candidat : 03 h 00 min Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance : Le titre professionnel est composé de trois blocs de compétences dénommés certificats de compétences professionnelles (CCP) qui correspondent aux activités précédemment énumérées. Le titre professionnel peut être complété par un ou plusieurs blocs de compétences sanctionnés par des certificats complémentaires de spécialisation (CCS) précédemment mentionnés. Le titre professionnel est accessible par capitalisation de certificats de compétences professionnelles (CCP) ou suite à un parcours de formation et conformément aux dispositions prévues dans l’arrêté du 22 décembre 2015 modifié, relatif aux conditions de délivrance du titre professionnel du ministère chargé de l'emploi."
+      }
+    ]
+  }
+}

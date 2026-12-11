@@ -1,0 +1,197 @@
+{
+ "title": "NSI - Numérique et sciences informatiques, enseignement de spécialité, classe de première générale",
+ "level": "Lycée - Première générale (niveau 4, voie générale)",
+ "authority": "Ministère de l’Éducation nationale (BO spécial n°1 du 22 janvier 2019, arrêté et annexe)",
+ "officialUrls": [
+  "https://eduscol.education.fr/document/30007/download",
+  "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm",
+  "https://eduscol.education.gouv.fr/5823/programmes-et-ressources-en-numerique-et-sciences-informatiques-voie-g",
+  "https://eduscol.education.fr/document/52689/download"
+ ],
+ "savedFiles": [
+  "sources/eduscol30007.pdf",
+  "sources/eduscol30007.txt"
+ ],
+ "durationHours": "4 h hebdomadaires (selon eduscol)",
+ "dataQuality": "Complet : texte intégral de l’annexe officielle lu (huit rubriques, contenus / capacités attendues / commentaires). Un quart au moins de l’horaire est réservé aux projets (groupes de 2 à 4 élèves). Langage : Python 3.",
+ "slug": "nsi-premiere",
+ "structure": [
+  {
+   "group": "Rubrique 1 - Histoire de l’informatique",
+   "units": [
+    {
+     "name": "Histoire de l’informatique",
+     "description": "Rubrique du programme de première NSI ; les rubriques ne constituent pas un plan de cours.",
+     "topics": [
+      "Événements clés de l’histoire de l’informatique et leurs protagonistes (rubrique transversale : 1936 machine universelle, 1948 premiers ordinateurs, 1969 Internet)"
+     ],
+     "competencies": [
+      "Situer dans le temps les principaux événements de l’histoire de l’informatique et leurs protagonistes"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 2 - Représentation des données : types et valeurs de base",
+   "units": [
+    {
+     "name": "Représentation des données : types et valeurs de base",
+     "description": "Rubrique du programme de première NSI ; les rubriques ne constituent pas un plan de cours.",
+     "topics": [
+      "Écriture d’un entier positif dans une base b>=2 (bases 2, 10, 16 privilégiées)",
+      "Représentation binaire d’un entier relatif ; complément à 2 ; tailles courantes 8/16/32/64 bits ; entiers de taille arbitraire de Python",
+      "Représentation approximative des nombres réels : notion de flottant (0.1+0.2 != 0.3 ; éviter le test d’égalité ; IEEE-754 non exigible)",
+      "Valeurs booléennes 0/1 ; opérateurs and, or, not (xor évoqué) ; table d’une expression booléenne ; caractère séquentiel de certains opérateurs ; addition binaire",
+      "Représentation d’un texte en machine : ASCII, ISO-8859-1, Unicode"
+     ],
+     "competencies": [
+      "Passer d’une base à une autre",
+      "Évaluer le nombre de bits nécessaires à l’écriture en base 2 d’un entier, d’une somme ou d’un produit",
+      "Utiliser le complément à 2",
+      "Calculer sur quelques exemples la représentation de réels : 0.1, 0.25, 1/3",
+      "Dresser la table d’une expression booléenne",
+      "Identifier l’intérêt des différents systèmes d’encodage ; convertir un fichier texte entre encodages"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 3 - Représentation des données : types construits",
+   "units": [
+    {
+     "name": "Représentation des données : types construits",
+     "description": "Rubrique du programme de première NSI ; les rubriques ne constituent pas un plan de cours.",
+     "topics": [
+      "p-uplets (tuples) et p-uplets nommés",
+      "Tableau indexé, tableau donné en compréhension ; tableaux de tableaux (matrices a[i][j]) ; itération sur un tableau (listes Python ; slices non exigibles ; pas de NumPy)",
+      "Dictionnaires par clés et valeurs ; méthodes keys(), values(), items() ; enregistrements (ex. données EXIF)"
+     ],
+     "competencies": [
+      "Écrire une fonction renvoyant un p-uplet de valeurs",
+      "Lire et modifier les éléments d’un tableau grâce à leurs index",
+      "Construire un tableau par compréhension",
+      "Utiliser des tableaux de tableaux pour représenter des matrices",
+      "Itérer sur les éléments d’un tableau ou d’un dictionnaire",
+      "Construire une entrée de dictionnaire"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 4 - Traitement de données en tables",
+   "units": [
+    {
+     "name": "Traitement de données en tables",
+     "description": "Rubrique du programme de première NSI ; les rubriques ne constituent pas un plan de cours.",
+     "topics": [
+      "Indexation de tables (tableau doublement indexé ou tableau de p-uplets partageant les mêmes descripteurs)",
+      "Importer une table depuis un fichier texte tabulé ou CSV",
+      "Recherche dans une table : critères en logique propositionnelle, doublons, tests de cohérence",
+      "Tri d’une table suivant une colonne (fonction de tri intégrée)",
+      "Fusion de tables ; notion de domaine de valeurs"
+     ],
+     "competencies": [
+      "Importer une table depuis un fichier CSV",
+      "Rechercher les lignes d’une table vérifiant des critères",
+      "Trier une table suivant une colonne",
+      "Construire une nouvelle table en combinant deux tables"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 5 - Interactions entre l’homme et la machine sur le Web",
+   "units": [
+    {
+     "name": "Interactions entre l’homme et la machine sur le Web",
+     "description": "Rubrique du programme de première NSI ; les rubriques ne constituent pas un plan de cours.",
+     "topics": [
+      "Modalités de l’interaction entre l’homme et la machine : composants graphiques d’une page HTML, événements et fonctions associées (JavaScript)",
+      "Interaction dans une page Web : analyse et modification des méthodes exécutées lors d’un clic",
+      "Interaction client-serveur : requêtes HTTP, réponses du serveur, ce qui est exécuté côté client ou serveur et dans quel ordre",
+      "Passage de paramètres au serveur par HTTP ; transmission chiffrée (HTTPS)",
+      "Formulaire d’une page Web ; requêtes GET et POST (valeurs transmises, confidentialité)"
+     ],
+     "competencies": [
+      "Identifier les composants graphiques permettant d’interagir avec une application Web",
+      "Identifier les événements traités par les fonctions associées aux composants",
+      "Distinguer ce qui est exécuté sur le client ou sur le serveur",
+      "Reconnaître quand et pourquoi la transmission est chiffrée",
+      "Analyser le fonctionnement d’un formulaire simple ; distinguer GET et POST"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 6 - Architectures matérielles et systèmes d’exploitation",
+   "units": [
+    {
+     "name": "Architectures matérielles et systèmes d’exploitation",
+     "description": "Rubrique du programme de première NSI ; les rubriques ne constituent pas un plan de cours.",
+     "topics": [
+      "Modèle d’architecture séquentielle (von Neumann) ; mono et multiprocesseur ; circuits combinatoires (fonctions booléennes) ; exécution d’une séquence d’instructions de type langage machine",
+      "Transmission de données dans un réseau : paquets, encapsulation, protocole simple de récupération de perte de paquets (bit alterné) ; lien avec TCP/IP vu en seconde",
+      "Architecture d’un réseau (réseau local de l’établissement) ; simuler ou mettre en œuvre un réseau",
+      "Systèmes d’exploitation : fonctions, commandes de base en ligne de commande, droits et permissions d’accès aux fichiers ; libres vs propriétaires",
+      "Périphériques d’entrée et de sortie : capteurs et actionneurs ; Interface Homme-Machine (IHM) ; objets connectés, systèmes embarqués, robots"
+     ],
+     "competencies": [
+      "Distinguer les rôles et caractéristiques des constituants d’une machine",
+      "Dérouler l’exécution d’une séquence d’instructions simples type langage machine",
+      "Mettre en évidence l’intérêt du découpage en paquets et de l’encapsulation",
+      "Dérouler le protocole du bit alterné",
+      "Identifier les fonctions d’un système d’exploitation ; utiliser la ligne de commande ; gérer les droits",
+      "Identifier le rôle des capteurs et actionneurs ; réaliser par programmation une IHM répondant à un cahier des charges"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 7 - Langages et programmation",
+   "units": [
+    {
+     "name": "Langages et programmation",
+     "description": "Rubrique du programme de première NSI ; les rubriques ne constituent pas un plan de cours.",
+     "topics": [
+      "Constructions élémentaires : séquences, affectation, conditionnelles, boucles bornées et non bornées, appels de fonction",
+      "Diversité et unité des langages de programmation (styles impératif, fonctionnel, objet, logique, événementiel ; langages de description/requête)",
+      "Spécification : prototyper une fonction, préconditions, postconditions, assertions",
+      "Mise au point de programmes : jeux de tests (un succès de tests ne garantit pas la correction), documentation",
+      "Utilisation de bibliothèques : lire la documentation (aucune bibliothèque exigible)"
+     ],
+     "competencies": [
+      "Mettre en évidence un corpus de constructions élémentaires",
+      "Repérer traits communs et particuliers d’un nouveau langage",
+      "Prototyper une fonction ; décrire pré- et postconditions",
+      "Utiliser des jeux de tests",
+      "Utiliser la documentation d’une bibliothèque"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Rubrique 8 - Algorithmique",
+   "units": [
+    {
+     "name": "Algorithmique",
+     "description": "Rubrique du programme de première NSI ; les rubriques ne constituent pas un plan de cours.",
+     "topics": [
+      "Parcours séquentiel d’un tableau : recherche d’une occurrence, d’un extremum, calcul d’une moyenne (coût linéaire)",
+      "Tris par insertion et par sélection ; invariant de boucle, terminaison, coût quadratique dans le pire cas",
+      "Algorithme des k plus proches voisins (apprentissage)",
+      "Recherche dichotomique dans un tableau trié ; variant de boucle ; terminaison",
+      "Algorithmes gloutons (sac à dos, rendu de monnaie)",
+      "Notions de preuve de correction (invariant), terminaison (variant)"
+     ],
+     "competencies": [
+      "Écrire un algorithme de recherche d’occurrence, d’extremum, de moyenne",
+      "Écrire un algorithme de tri et décrire un invariant de boucle",
+      "Prédire la classe d’un élément par les k plus proches voisins",
+      "Montrer la terminaison de la recherche dichotomique à l’aide d’un variant",
+      "Résoudre un problème grâce à un algorithme glouton"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,3 +1,4 @@
+import { Markdown } from "@/components/markdown";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ExternalLink, MapPin, Palette } from "lucide-react";
@@ -97,7 +98,7 @@ export default async function SchoolPage({ params }: Props) {
         <p role="note" className="rounded-md border border-border-strong bg-subtle p-4 text-sm font-medium">
           Parcours aligné sur le programme public de l&apos;établissement. Online Academy est indépendant et n&apos;est pas affilié à cet établissement.
         </p>
-        {school.description ? <p className="max-w-3xl whitespace-pre-line text-muted">{school.description}</p> : null}
+        {school.description ? <Markdown className="max-w-3xl text-muted">{school.description}</Markdown> : null}
 
         <section aria-labelledby="parcours-ecole">
           <h2 id="parcours-ecole" className="mb-4 font-display text-2xl font-bold">

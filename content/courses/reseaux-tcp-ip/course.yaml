@@ -1,0 +1,97 @@
+title: Réseaux informatiques — comprendre TCP/IP
+subtitle: De la trame Ethernet à la requête HTTPS, en passant par le calcul de sous-réseaux
+description: |-
+  Vous utilisez le réseau tous les jours, mais savez-vous ce qui se passe entre le clic sur un lien et l'affichage de la page ? Ce cours vous ouvre la boîte noire, couche après couche : modèles OSI et TCP/IP, Ethernet et ARP, adressage IPv4 et IPv6, routage, ICMP, TCP et UDP, DNS, DHCP, HTTP, TLS, NAT et pare-feu.
+
+  Vous apprendrez à **calculer** des sous-réseaux (CIDR, VLSM), à **lire** une table de routage et une capture Wireshark, et à **diagnostiquer** une panne avec `ip`, `ping`, `traceroute`, `dig` et `ss`. Les diagrammes d'échanges, les jeux d'ordonnancement et les exercices Python (module `ipaddress`) vous font manipuler chaque notion plutôt que la mémoriser.
+
+  Le cours se termine par un mini-projet guidé : concevoir le réseau d'une petite entreprise. Aucun matériel n'est nécessaire, tout se fait dans le navigateur.
+level: debutant
+durationHours: 12
+category: reseaux-systemes
+emoji: 🌐
+tags:
+  - réseaux
+  - tcp-ip
+  - ipv4
+  - sous-réseaux
+  - routage
+  - dns
+  - wireshark
+objectives:
+  - Situer un protocole dans le modèle OSI ou TCP/IP et décrire l'encapsulation d'un message
+  - Expliquer le rôle d'une trame Ethernet, d'une adresse MAC, d'un commutateur et d'ARP
+  - Calculer l'adresse réseau, la diffusion et la plage d'hôtes d'une adresse IPv4 en notation CIDR, puis découper un réseau en sous-réseaux (VLSM)
+  - Lire une table de routage et prévoir le chemin d'un paquet (route la plus spécifique, passerelle par défaut)
+  - Décrire les échanges ICMP, TCP, UDP, DNS, DHCP et HTTPS (poignée de main, ports, résolution, bail)
+  - Expliquer NAT, filtrage par pare-feu et bonnes pratiques de sécurité réseau
+  - Diagnostiquer une panne avec les commandes ip, ping, traceroute, dig et ss, et lire une capture Wireshark
+prerequisites:
+  - Savoir utiliser un ordinateur et un navigateur web
+  - Aucune connaissance en réseau n'est nécessaire
+  - Savoir compter en binaire est un plus (il est revu dans le cours)
+status: published
+modules:
+  - title: Comprendre le réseau et ses couches
+    description: Le rôle d'un réseau, les modèles OSI et TCP/IP, Ethernet, les adresses MAC et ARP.
+    lessons:
+      - 01-a-quoi-sert-un-reseau
+      - 02-modeles-osi-et-tcp-ip
+      - 03-ethernet-mac-et-arp
+      - 04-quiz-module-1
+  - title: L'adressage IP
+    description: Adresses IPv4, masques, CIDR, découpage en sous-réseaux, VLSM et introduction à IPv6.
+    lessons:
+      - 05-adresses-ipv4-et-masques
+      - 06-sous-reseaux-et-vlsm
+      - 07-introduction-a-ipv6
+      - 08-quiz-module-2
+  - title: Acheminer et transporter les données
+    description: Routage, ICMP (ping et traceroute), TCP et UDP.
+    lessons:
+      - 09-routage
+      - 10-icmp-ping-et-traceroute
+      - 11-tcp-et-udp
+      - 12-quiz-module-3
+  - title: Services, sécurité et diagnostic
+    description: DNS, DHCP, HTTP/HTTPS, TLS, NAT, pare-feu, Wi-Fi, commandes de diagnostic et Wireshark.
+    lessons:
+      - 13-dns-et-dhcp
+      - 14-http-tls-et-nat
+      - 15-pare-feu-securite-et-wifi
+      - 16-diagnostic-et-wireshark
+      - 17-quiz-module-4
+  - title: Projet et évaluation finale
+    description: Concevoir un réseau d'entreprise, puis valider l'ensemble du cours.
+    lessons:
+      - 18-mini-projet-reseau-pme
+      - 19-quiz-final
+faq:
+  - q: Dois-je installer un logiciel ou du matériel pour suivre ce cours ?
+    a: |-
+      Non. Les exercices de code (Python, module `ipaddress`) s'exécutent dans votre navigateur et les diagrammes sont fournis.
+      Pour aller plus loin, vous pouvez installer **Wireshark** (gratuit) et ouvrir un terminal sur votre ordinateur : les commandes vues dans la leçon de diagnostic fonctionnent sous Linux, macOS et, avec des noms légèrement différents, sous Windows.
+  - q: Faut-il connaître le binaire pour calculer des sous-réseaux ?
+    a: |-
+      Un peu, mais la leçon sur les masques le revoit pas à pas. L'essentiel est de savoir qu'un octet contient 8 bits et de connaître les puissances de 2 jusqu'à 256 (1, 2, 4, 8, 16, 32, 64, 128, 256).
+    lesson: adresses-ipv4-et-masques
+  - q: Quelle différence entre le modèle OSI et le modèle TCP/IP ?
+    a: |-
+      OSI est un modèle **théorique** à 7 couches, utile pour raisonner et pour communiquer entre techniciens. TCP/IP est le modèle **réellement utilisé** sur Internet, à 4 couches (accès réseau, internet, transport, application). Les deux se correspondent : les couches 5 à 7 d'OSI sont regroupées en une seule couche application dans TCP/IP.
+    lesson: modeles-osi-et-tcp-ip
+  - q: Pourquoi mon adresse IP change-t-elle alors que je n'ai rien fait ?
+    a: |-
+      Votre ordinateur obtient en général son adresse par **DHCP** : le serveur vous la prête pour une durée limitée (le bail) et peut vous en attribuer une autre au renouvellement. Côté Internet, votre fournisseur d'accès peut aussi changer l'adresse publique de votre box.
+    lesson: dns-et-dhcp
+  - q: ping fonctionne mais le site web ne s'ouvre pas. Que vérifier ?
+    a: |-
+      Cela prouve que la couche IP fonctionne jusqu'à la cible, mais pas le service. Testez ensuite la **résolution DNS** (`dig` ou `nslookup`), puis le **port** (`ss` côté serveur, un test de connexion côté client), puis les règles du **pare-feu**. Un serveur peut aussi refuser de répondre au ping tout en servant parfaitement le web.
+    lesson: diagnostic-et-wireshark
+  - q: IPv6 va-t-il remplacer IPv4 ?
+    a: |-
+      C'est en cours depuis des années, mais les deux cohabitent encore longtemps (technique de la « double pile »). Maîtriser IPv4 reste indispensable, et les principes (couches, routage, ports) sont les mêmes avec IPv6.
+    lesson: introduction-a-ipv6
+  - q: Pourquoi dit-on que HTTPS protège « le chemin » mais pas le site ?
+    a: |-
+      TLS chiffre et authentifie la communication entre votre navigateur et le serveur : un intermédiaire ne lit pas le contenu. En revanche, il ne dit rien de l'honnêteté du site : un site malveillant peut très bien avoir un certificat valide.
+    lesson: http-tls-et-nat

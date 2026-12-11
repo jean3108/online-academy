@@ -14,7 +14,6 @@ import {
   useSensors,
   type DragEndEvent,
   type DragOverEvent,
-  type DragStartEvent,
 } from "@dnd-kit/core";
 import { SortableContext, arrayMove, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
@@ -64,12 +63,14 @@ export function CurriculumEditor({ courseId, initial }: { courseId: string; init
   const router = useRouter();
   const [modules, setModules] = React.useState<ModuleItem[]>(initial);
   const modulesRef = React.useRef(modules);
+  // eslint-disable-next-line react-hooks/refs -- miroir de l'état lu par les gestionnaires de glisser-déposer
   modulesRef.current = modules;
   const [announce, setAnnounce] = React.useState("");
   const [newModule, setNewModule] = React.useState("");
   const [pending, startTransition] = React.useTransition();
   const [toDelete, setToDelete] = React.useState<{ type: "module" | "lesson"; id: string; title: string } | null>(null);
 
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- resynchronisation avec les données serveur après router.refresh()
   React.useEffect(() => setModules(initial), [initial]);
 
   const sensors = useSensors(useSensor(PointerSensor, { activationConstraint: { distance: 6 } }), useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }));
@@ -97,7 +98,7 @@ export function CurriculumEditor({ courseId, initial }: { courseId: string; init
     return null;
   };
 
-  const onDragStart = (_e: DragStartEvent) => {
+  const onDragStart = () => {
     setAnnounce("Élément saisi.");
   };
 
@@ -217,7 +218,7 @@ export function CurriculumEditor({ courseId, initial }: { courseId: string; init
       {modules.length === 0 ? (
         <EmptyState title="Aucun module" description="Ajoutez un premier module pour commencer à structurer votre cours." />
       ) : (
-        <DndContext sensors={sensors} collisionDetection={closestCorners} onDragStart={onDragStart} onDragOver={onDragOver} onDragEnd={onDragEnd} onDragCancel={() => router.refresh()}>
+        <DndContext id="curriculum-dnd" sensors={sensors} collisionDetection={closestCorners} onDragStart={onDragStart} onDragOver={onDragOver} onDragEnd={onDragEnd} onDragCancel={() => router.refresh()}>
           <SortableContext items={modules.map((m) => M + m.id)} strategy={verticalListSortingStrategy}>
             <ol className="space-y-5">
               {modules.map((m, mi) => (

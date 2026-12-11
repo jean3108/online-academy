@@ -1,0 +1,261 @@
+Objectifs et contexte de la certification :
+La licence professionnelle est un diplôme national de l'enseignement supérieur qui confère à son titulaire le grade de licence. Elle confère les mêmes droits à tous ses titulaires, quel que soit l'établissement qui l'a délivrée.
+La licence professionnelle poursuit un objectif d'insertion professionnelle et elle est organisée pour favoriser la formation tout au long de la vie.
+La licence professionnelle favorise la personnalisation des parcours de formation et offre des dispositifs d'accompagnement pédagogique, en tenant compte de la diversité et des spécificités des publics accueillis en formation initiale et en formation continue.
+Cette certification a pour but de faciliter l’insertion professionnelle dans des domaines informatiques en croissance continue. Elle permet d’assurer aux jeunes diplômés et aux professionnels une reconversion dans les secteurs informatiques. Elle assure, enfin, une évolution de carrière en adéquation avec la demande du marché de l’informatique.
+Elle permet d'exercer dans les métiers de l'analyse et de la conception de systèmes d'information et de décision.
+ Activités visées :
+- Analyse, conception et conduite d’un projet lié à une application informatique
+- Conception de systèmes décisionnels et d’entrepôts de données
+- Conception, exploitation et administration de bases de données
+- Mise en œuvre, gestion et pilotage d’entrepôts de données
+- Conception et programmation d’applications web
+- Conception et programmation d’applications mobiles
+- Exploitation et pilotage de systèmes d'information
+ Compétences attestées :
+Compétences transversales :
+- Utiliser les outils numériques de référence et les règles de sécurité informatique pour acquérir, traiter, produire et diffuser de l’information ainsi que pour collaborer en interne et en externe
+- Identifier et sélectionner avec esprit critique diverses ressources dans son domaine de spécialité pour documenter un sujet
+- Analyser et synthétiser des données en vue de leur exploitation
+- Développer une argumentation avec esprit critique
+- Se servir aisément des différents registres d’expression écrite et orale de la langue française
+- Communiquer par oral et par écrit, de façon claire et non ambiguë, dans au moins une langue étrangère
+- Identifier et situer les champs professionnels potentiellement en relation avec les acquis de la mention ainsi que les parcours possibles pour y accéder 
+- Caractériser et valoriser son identité, ses compétences et son projet professionnel en fonction d’un contexte
+- Identifier le processus de production, de diffusion et de valorisation des savoirs
+- Situer son rôle et sa mission au sein d'une organisation pour s’adapter et prendre des initiatives 
+- Travailler en équipe et en réseau ainsi qu’en autonomie et responsabilité au service d’un projet 
+- Analyser ses actions en situation professionnelle, s’autoévaluer pour améliorer sa pratique
+- Respecter les principes d’éthique, de déontologie et de responsabilité sociale et environnementale
+- Prendre en compte la problématique du handicap et de l'accessibilité dans chacune de ses actions professionnelles
+Compétences spécifiques :
+- Choisir, installer et paramétrer les outils d’automatisation et de contrôle des systèmes d’information : automates d’exécution des traitements, des sauvegardes, outils de supervision, d’analyse de performance
+- Mesurer et analyser la performance et la conformité du système d’information à l’aide des données opérationnelles (statistiques, indicateurs, tableaux de bord, rapports…)
+- Mettre en œuvre des plans d’évolution ou de correction en liaison avec les données d’analyse du système d’information et les démarches d’informatique durable
+- Mettre en place les méthodes et les pratiques d'ingénierie des systèmes d'information en respectant les principes de transition écologique
+- Identifier et intégrer de nouvelles techniques et approches en vue d’optimisation et d’évolution du système d’information en utilisant les outils d’écoconception numérique
+- Configurer et paramétrer un progiciel
+- Concevoir et modéliser des architectures de bases de données et de systèmes décisionnels
+- Concevoir les interfaces applicatives pour les systèmes de gestion de données
+- Mener des analyses et des développements sur les bases de données et les systèmes décisionnels, en utilisant les langages de programmation adaptés au contexte
+- Mettre en place les éléments d’optimisation et de sécurisation des bases de données (détection des intrusions, gestion des incidents de sécurité, etc.)
+- Analyser, optimiser et transformer les données afin de mettre en place des systèmes décisionnels
+- Utiliser des outils de gestion d'entrepôts de données pour développer des rapports analytiques
+- Développer un schéma de système décisionnel en appliquant une méthodologie de conception et un outil de modélisation adapté
+- Concevoir et mettre en œuvre les bases de données relationnelles
+- Exploiter et administrer les bases de données relationnelles en veillant à la cybersécurité et à la protection des données personnelles (RGPD)
+- Concevoir et mettre en œuvre des applications web ou mobiles en lien avec le SI
+ - S’appuyer sur les outils d’IA dans l’exploitation des bases de données (analyse prédictives, sécurisation, optimisation, etc)
+- Appliquer les méthodes techniques pour assurer l’accessibilité des applications web et mobiles
+- Mettre en vigueur les référentiels et les standards d’écoconception logicielle
+- Analyser les besoins du client et rédiger le dossier d’étude d’expression des besoins
+- Réaliser l'étude préliminaire : cahier des charges et analyse fonctionnelle
+- Conduire les projets sur l’ensemble de leur cycle de vie, du recueil des besoins des utilisateurs jusqu’à la transmission aux services en charge de l’exploitation et du décommissionnement
+- Mettre en œuvre une méthodologie de conception de tests logiciels en valorisant les principes d’accessibilité d’un service numérique
+- Mettre en œuvre les règles et les normes en vigueur pour assurer la durabilité et la continuité d’un projet informatique
+- Assurer la formation des utilisateurs de progiciel
+Dans certains établissements, d'autres compétences spécifiques peuvent permettre de décliner, préciser ou compléter celles proposées dans le cadre de la mention au niveau national.
+Pour en savoir plus se reporter au site de l'établissement.
+ Modalités d'évaluation :
+Les modalités du contrôle permettent de vérifier l'acquisition de l'ensemble des aptitudes, connaissances, compétences et blocs de compétences constitutifs du diplôme. Ces éléments sont appréciés soit par un contrôle continu et régulier, soit par un examen terminal, soit par ces deux modes de contrôle combinés. 
+Chaque ensemble d'enseignements à une valeur définie en crédits européens (ECTS). Pour l’obtention du grade de licence, une référence commune est fixée correspondant à l'acquisition de 180 crédits ECTS.
+ Blocs de compétences
+ RNCP40293BC01 - Utiliser les outils numériques de référence
+ Liste de compétences
+ Modalités d'évaluation
+Utiliser les outils numériques de référence et les règles de sécurité informatique pour acquérir, traiter, produire et diffuser de l’information ainsi que pour collaborer en interne et en externe
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP40293BC02 - Exploiter des données à des fins d’analyse
+ Liste de compétences
+ Modalités d'évaluation
+- Identifier et sélectionner avec esprit critique diverses ressources dans son domaine de spécialité pour documenter un sujet
+- Analyser et synthétiser des données en vue de leur exploitation
+- Développer une argumentation avec esprit critique
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc.
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP40293BC03 - S’exprimer et communiquer à l’oral, à l’écrit, et dans au moins une langue étrangère
+ Liste de compétences
+ Modalités d'évaluation
+- Se servir aisément des différents registres d’expression écrite et orale de la langue française
+- Communiquer par oral et par écrit, de façon claire et non ambiguë, dans au moins une langue étrangère
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP40293BC04 - Se positionner vis à vis d’un champ professionnel
+ Liste de compétences
+ Modalités d'évaluation
+- Identifier et situer les champs professionnels potentiellement en relation avec les acquis de la mention ainsi que les parcours possibles pour y accéder 
+- Caractériser et valoriser son identité, ses compétences et son projet professionnel en fonction d’un contexte
+- Identifier le processus de production, de diffusion et de valorisation des savoirs
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP40293BC05 - Agir en responsabilité au sein d’une organisation professionnelle
+ Liste de compétences
+ Modalités d'évaluation
+- Situer son rôle et sa mission au sein d'une organisation pour s’adapter et prendre des initiatives 
+- Travailler en équipe et en réseau ainsi qu’en autonomie et responsabilité au service d’un projet 
+- Analyser ses actions en situation professionnelle, s’autoévaluer pour améliorer sa pratique
+- Respecter les principes d’éthique, de déontologie et de responsabilité sociale et environnementale
+- Prendre en compte la problématique du handicap et de l'accessibilité dans chacune de ses actions professionnelles
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP40293BC06 - Concevoir et piloter un système d’information
+ Liste de compétences
+ Modalités d'évaluation
+- Choisir, installer et paramétrer les outils d’automatisation et de contrôle des systèmes d’information : automates d’exécution des traitements, des sauvegardes, outils de supervision, d’analyse de performance
+- Mesurer et analyser la performance et la conformité du système d’information à l’aide des données opérationnelles (statistiques, indicateurs, tableaux de bord, rapports…)
+- Mettre en œuvre des plans d’évolution ou de correction en liaison avec les données d’analyse du système d’information et les démarches d’informatique durable
+- Mettre en place les méthodes et les pratiques d'ingénierie des systèmes d'information en respectant les principes de transition écologique
+- Identifier et intégrer de nouvelles techniques et approches en vue d’optimisation et d’évolution du système d’information en utilisant les outils d’écoconception numérique
+- Configurer et paramétrer un progiciel
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP40293BC07 - Concevoir et mettre en œuvre un système de gestion de données informatiques
+ Liste de compétences
+ Modalités d'évaluation
+- Concevoir et modéliser des architectures de bases de données et de systèmes décisionnels
+- Concevoir les interfaces applicatives pour les systèmes de gestion de données
+- Mener des analyses et des développements sur les bases de données et les systèmes décisionnels, en utilisant les langages de programmation adaptés au contexte
+- Mettre en place les éléments d’optimisation et de sécurisation des bases de données (détection des intrusions, gestion des incidents de sécurité, etc.)
+- Analyser, optimiser et transformer les données afin de mettre en place des systèmes décisionnels
+- Utiliser des outils de gestion d'entrepôts de données pour développer des rapports analytiques
+- Développer un schéma de système décisionnel en appliquant une méthodologie de conception et un outil de modélisation adapté
+- Concevoir et mettre en œuvre les bases de données relationnelles
+- Exploiter et administrer les bases de données relationnelles en veillant à la cybersécurité et à la protection des données personnelles (RGPD)
+- Concevoir et mettre en œuvre des applications web ou mobiles en lien avec le SI
+- S’appuyer sur les outils d’IA dans l’exploitation des bases de données (analyse prédictives, sécurisation, optimisation, etc)
+- Appliquer les méthodes techniques pour assurer l’accessibilité des applications web et mobiles
+- Mettre en vigueur les référentiels et les standards d’écoconception logicielle
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ RNCP40293BC08 - Gérer un projet informatique
+ Liste de compétences
+ Modalités d'évaluation
+- Analyser les besoins du client et rédiger le dossier d’étude d’expression des besoins
+- Réaliser l'étude préliminaire : cahier des charges et analyse fonctionnelle
+- Conduire les projets sur l’ensemble de leur cycle de vie, du recueil des besoins des utilisateurs jusqu’à la transmission aux services en charge de l’exploitation et du décommissionnement
+- Mettre en œuvre une méthodologie de conception de tests logiciels en valorisant les principes d’accessibilité d’un service numérique
+- Mettre en œuvre les règles et les normes en vigueur pour assurer la durabilité et la continuité d’un projet informatique
+- Assurer la formation des utilisateurs de progiciel
+Chaque certificateur accrédité met en œuvre les modalités qu’il juge adaptées : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités d’évaluation peuvent être adaptées en fonction de la voie d’accès à la certification.
+ Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance :
+Les modalités d'acquisition de la certification par capitalisation des blocs de compétences blocs de compétences et/ou par correspondance sont définies par chaque certificateur qui met en œuvre les dispositifs qu’il juge adaptés : rendu de travaux, mise en situation, évaluation de projet, etc. 
+Ces modalités peuvent être modulées en fonction de la voie d’accès à la certification.
+ Secteur d’activité et type d’emploi
+ Secteurs d’activités :
+Codes NAF :
+62.01Z Programmation informatique
+62.02A Conseil en systèmes et logiciels informatiques
+62.09Z Autres activités informatiques
+ Type d'emplois accessibles :
+- Concepteur développeur de systèmes d’aide à la décision et d’entrepôts de données
+- Développeur décisionnel - Business Intelligence
+- Concepteur d'applications informatiques
+- Concepteur développeur d’applications informatiques
+- Concepteur développeur d’applications web et de commerce électronique
+- Concepteur développeur d’applications mobiles 
+- Administrateur  de bases de données
+- Développeur d'applications informatiques
+- Administrateur de site Web
+- Développeur web mobile
+- Développeur Big Data
+- Développeur full-stack
+- Architecte de bases de données
+- Administrateur système informatique
+- Qualiticien logiciel en informatique
+- Auditeur informaticien
+- Auditeur en système d'information
+ Code(s) ROME :
+M1801 - 
+ Administration de systèmes d''information
+M1805 - 
+ Études et développement informatique
+M1802 - 
+ Expertise et support en systèmes d''information
+ Références juridiques des règlementations d’activité :
+ Voie d’accès
+ Le cas échant, prérequis à l’entrée en formation :
+- Diplômés BAC+2 scientifique (L2, DUT, BTS, DPCT du Cnam, etc.)
+- Personnes engagées dans la vie professionnelle dans le secteur de l'informatique mais ne détenant pas le diplôme requis.  
+Dans ce cas, le processus de recrutement passe, dans un premier temps, par la validation des acquis professionnels (VAP)
+ Le cas échant, prérequis à la validation de la certification :
+ Pré-requis disctincts pour les blocs de compétences :
+Non
+Validité des composantes acquises
+ Voie d’accès à la certification
+ Oui
+ Non
+ Composition des jurys
+ Date de dernière modification
+ Après un parcours de formation sous statut d’élève ou d’étudiant
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation 
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ En contrat d’apprentissage
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation 
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ Après un parcours de formation continue
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation 
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ En contrat de professionnalisation
+ X
+Leur composition comprend :
+- une moitié d'enseignants-chercheurs, d'enseignants ou de chercheurs participant à la formation 
+- des professionnels qualifiés ayant contribué aux enseignements
+- des professionnels qualifiés n'ayant pas contribué aux enseignements
+ -
+ Par candidature individuelle
+ X
+ -
+ -
+ Par expérience
+ X
+Articles L6411-1 à L6423-3 du Code du travail
+ -
+Validité des composantes acquises
+ Oui
+ Non
+ Inscrite au cadre de la Nouvelle Calédonie
+ X
+ Inscrite au cadre de la Polynésie française
+ X
+ Liens avec d’autres certifications professionnelles, certifications ou habilitations
+ Aucune correspondance
+ Base légale
+ Référence au(x) texte(s) règlementaire(s) instaurant la certification :
+Référence au(x) texte(s) règlementaire(s) instaurant la certification
+ Date du JO/BO
+ Référence au JO/BO
+ -
+Code de l'éducation et notamment les articles L611-1 à L612-1-1, L612-2 à L612-4, D612-2 à R612-32-6, L613-1, D613-1, D613-6 et D613-7
+Arrêté du 22 janvier 2014 fixant les modalités d'accréditation des établissements d'enseignement supérieur
+Arrêté du 22 janvier 2014 fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master modifié
+Arrêté du 6 décembre 2019 portant réforme de la licence professionnelle
+Arrêté du 27 mai 2014 fixant la nomenclature des mentions du diplôme national de licence professionnelle modifié
+ Référence des arrêtés et décisions publiés au Journal Officiel ou au Bulletin Officiel (enregistrement au RNCP, création diplôme, accréditation…) :
+Référence des arrêtés et décisions publiés au Journal Officiel ou au Bulletin Officiel (enregistrement au RNCP, création diplôme, accréditation…)
+ Date du JO/BO
+ Référence au JO/BO
+ -
+CONSERVATOIRE NATIONAL DES ARTS ET MÉTIERS, arrêté du : 8/07/2021
+NANTES UNIVERSITE, arrêté du : 12/07/2022
+UNIVERSITE CLAUDE BERNARD LYON 1, arrêté du : 22/07/2022
+UNIVERSITE DE BORDEAUX, arrêté du : 19/07/2022
+UNIVERSITÉ DE MONTPELLIER, arrêté du : 13/07/2021
+UNIVERSITE DE TOULOUSE, arrêté du : 31/08/2021
+UNIVERSITE DE VERSAILLES-SAINT-QUENTIN-EN-YVELINES (UVSQ), arrêté du : 28/05/2021
+UNIVERSITE D'EVRY VAL D'ESSONNE, arrêté du : 03/06/2021
+UNIVERSITE GRENOBLE ALPES, arrêté du : 02/06/2021
+UNIVERSITE SAVOIE M

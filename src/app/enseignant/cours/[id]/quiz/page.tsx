@@ -27,7 +27,7 @@ export default async function CourseQuizzesPage({ params, searchParams }: { para
   const { erreur } = await searchParams;
   const user = await requireRole("teacher");
   if (!(await canManageCourse(user, id))) notFound();
-  const [course] = await db.select({ id: s.courses.id, title: s.courses.title }).from(s.courses).where(eq(s.courses.id, id)).limit(1);
+  const [course] = await db.select({ id: s.courses.id }).from(s.courses).where(eq(s.courses.id, id)).limit(1);
   if (!course) notFound();
 
   const quizzes = await db
@@ -52,11 +52,10 @@ export default async function CourseQuizzesPage({ params, searchParams }: { para
   const createAction = createQuizAction.bind(null, id);
 
   return (
-    <div className="mx-auto w-full max-w-5xl">
+    <div className="w-full">
       <PageHeader
         title="Quiz du cours"
-        description={course.title}
-        breadcrumb={[{ label: "Mes cours", href: "/enseignant/cours" }, { label: course.title, href: `/enseignant/cours/${id}` }, { label: "Quiz" }]}
+        description="Rédigez vos quiz à la main ou laissez l'assistant vous proposer des questions à partir de vos leçons."
       />
 
       <Card className="mb-8">

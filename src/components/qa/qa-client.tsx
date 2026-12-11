@@ -36,7 +36,7 @@ function MarkdownEditor({ id, label, value, onChange, rows = 5, placeholder }: {
       </div>
       {preview ? (
         <div className="min-h-24 rounded-md border border-border bg-surface-2 p-3" aria-live="polite">
-          {value.trim() ? <MarkdownClient>{value}</MarkdownClient> : <p className="text-sm text-muted">Rien à prévisualiser pour l'instant.</p>}
+          {value.trim() ? <MarkdownClient>{value}</MarkdownClient> : <p className="text-sm text-muted">Rien à prévisualiser pour l&apos;instant.</p>}
         </div>
       ) : (
         <Textarea id={id} rows={rows} value={value} onChange={(e) => onChange(e.target.value)} placeholder={placeholder} maxLength={10_000} />
@@ -158,9 +158,9 @@ export function AnswerForm({ questionId }: { questionId: string }) {
 
 export function VoteButton({ questionId, count, voted, disabled }: { questionId: string; count: number; voted: boolean; disabled?: boolean }) {
   const router = useRouter();
-  const [state, setState] = React.useState({ count, voted });
+  const [override, setState] = React.useState<{ count: number; voted: boolean } | null>(null);
+  const state = override ?? { count, voted };
   const [pending, start] = React.useTransition();
-  React.useEffect(() => setState({ count, voted }), [count, voted]);
   return (
     <Button
       variant={state.voted ? "secondary" : "outline"}

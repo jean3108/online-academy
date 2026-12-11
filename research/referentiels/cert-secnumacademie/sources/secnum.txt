@@ -1,0 +1,50 @@
+SecNumacademie
+ Fermer
+Paramètres d'affichage
+Choisissez un thème pour personnaliser l'apparence du site.Thème clair
+Thème sombre
+SystèmeUtilise les paramètres système.
+RépubliqueFrançaise
+Menu
+SecNumacadémie
+Paramètres d'affichage
+FermerParamètres d'affichage
+La plateforme SecNumacadémie est actuellement fermée dans le cadre d'un travail de refonte.
+Une nouvelle version du MOOC, repensée pour offrir une expérience de formation de nouvelle génération, sera mise en ligne courant 2026.
+Refonte de la plateforme SecNumacadémie
+Cette refonte vise à proposer à chaque utilisateur une expérience de formation personnalisée, fondée sur un parcours adapté à son profil, décliné en trois niveaux de maîtrise :
+Niveau 1 - Découverte (grand public)
+A destination d'un public novice dans le domaine de la cybersécurité, ne disposant d'aucun prérequis particulier, et souhaitant acquérir les notions de base ainsi que les bonnes pratiques générales en matière de cybersécurité.
+Niveau 2 - Intermédiaire (professionnels utilisant le numérique au quotidien, ou étudiants)
+A destination d'un public ayant déjà une première culture en cybersécurité et souhaitant approfondir sa compréhension des enjeux, des risques et des cadres organisationnels et réglementaires de la cybersécurité.
+Niveau 3 - Approfondissement
+A destination d'un public travaillant déjà dans le domaine de la cybersécurité, et souhaitant renforcer ses compétences dans cette discipline.
+Les nouveaux parcours intégreront :
+Une attestation de réussite à chaque parcours finalisé
+Des interactions variées au sein des modules
+Des contenus accessibles
+Ainsi que de nouvelles unités pédagogiques
+Ressources disponibles
+Dans l'intervalle, des guides et ressources en ligne sont disponibles sur le site de l'ANSSI pour vous accompagner dans vos besoins en cybersécurité :
+Guide d'hygiène informatique
+Infrastructure de gestion de clés (IGC)
+Se protéger des fuites de données
+Recommandations de sécurité pour un système d'IA générative
+Recommandations relatives à l'authentification multifacteur et aux mots de passe
+Recommandations relatives à l'interconnexion d'un SI à Internet
+Sécuriser un site web
+Sécurité relative au Nomadisme
+Recommandations de sécurité concernant l'analyse des flux HTTPS
+Toutes les autres publications sont ici
+Mes services cyber
+Contact
+Pour toute demande d'information : secnumacademie@ssi.gouv.fr
+Nous vous remercions de votre compréhension.
+RépubliqueFrançaise
+info.gouv.fr
+service-public.gouv.fr
+legifrance.gouv.fr
+data.gouv.fr
+Accessibilité : totalement conforme
+Paramètres d'affichage
+Sauf mention explicite de propriété intellectuelle détenue par des tiers, les contenus de ce site sont proposés sous licence etalab-2.0

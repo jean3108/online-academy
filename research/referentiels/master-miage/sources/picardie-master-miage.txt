@@ -1,0 +1,238 @@
+                                              MASTER
+                                              MÉTHODES INFORMATIQUES APPLIQUÉES À
+                                              LA GESTION DES ENTREPRISES
+UFR des Sciences
+Pôle scientifique Saint-Leu, 33 rue Saint-
+Leu
+                                              Objectifs
+80039 Amiens Cedex 1                          Le Master MIAGE a pour vocation de former des professionnels de niveau cadre à l'ingénierie
+https://sciences.u-picardie.fr/               des systèmes d'information.
+                                              Cette formation permet d'acquérir une double compétence en informatique et gestion très
+                                              recherchée en milieu professionnel.
+ Domaine                                      Présente dans 20 universités de France, le rayonnement de la formation en milieu professionnel
+ Sciences, Technologie, Santé                 assure un taux d'insertion professionnelle dans le domaine supérieur à 90% dans les trois mois
+                                              suivant la fin de la formation.
+ Modalités de formation
+ Formation initiale                           Tous les détails sont sur ce site : https://miage-amiens.fr (https://miage-amiens.fr/)
+ Formation continue
+ En alternance                                Parcours
+ A distance
+                                                Organisation des systèmes d'information de l'entreprise (M2)
+                                                Ingénierie du numérique et systèmes d’information (M1 - M2)
+ Effectifs                                      Ingénierie de la transformation digitale (M2)
+ Capacité d'accueil : 65 étudiants
+                                                Ingénierie des données de la décision (M2)
+ Lieu(x) de formation
+                                              Compétences
+ UFR des Sciences
+                                                Maîtriser la gestion de projet informatique (cycle en V et méthode agile)
+
+ Contact                                        Maîtriser la conception et le développement d'applications d'entreprises
+ Formation continue :                           Connaître les mécanismes de la gestion d'une entreprise.
+ 03 22 80 81 39
+ sfcu@u-picardie.fr
+ Formation Initiale :                         Après la formation
+ Master MIAGE Scolarité
+                                              Débouchés professionnels
+ 03 22 82 88 07
+ miage@u-picardie.fr                            A l'issue de la formation : analyste concepteur, développeur d'application, assistant maîtrise
+                                                d'ouvrage, assistant chef de projet
+ Candidature                                    A moyen terme (2 à 5 ans) : chef de projet, expert technique et méthodes, consultant, chef de
+ https://www.u-
+                                                service
+ picardie.fr/formation/candidater-s-
+ inscrire/                                      A long terme : Directeur des systèmes d'information, chef d'entreprise, architecte des SI,
+                                                conseiller en stratégie des SI, responsable recherche et développement
+ A savoir
+ Niveau d'entrée : Niveau II (Licence ou      Organisation
+ maîtrise universitaire)
+ Niveau de sortie : Niveau I (supérieur à     Le Master se déroule sur deux années. En formation en présence, la première année est un
+ la maîtrise)                                 tronc commun qui permet de déterminer le parcours de son choix. La spécialisation intervient en
+ Coût de la formation : 7 020 €               deuxième année au travers d'un parcours type. Les étudiants en formation à distance se voient
+ Pour le M1                                   proposer un parcours spécifique dès le M1.
+ Prise en charge des frais de                 En formation en présence, la première année les étudiants ont le choix entre un stage en fin
+ formation possible                           d'année de 6 mois et une alternance (tout type de contrat). En deuxième année, tous les
+                                              étudiants sont en alternance. En formation à distance une présence de 20 semaines minimum en
+ Volume horaire : 468 h en M1 et 420 h        entreprise dans le domaine de la formation est exigée sur chaque année.
+ en M2
+                                              Ce Master (Master eMIAGE) proposé en formation à distance est destiné aux personnes en
+ Demander une étude personnalisée de          formation continue et aux personnes qui ne peuvent se rendre sur le lieu de la formation
+ financement : https://www.u-                 (résidents à l'étranger, personnes handicapées ou empêchées...). Pour tout renseignement
+ picardie.fr/formation/formation-             contacter M. Josse (laurent.josse@u­picardie.fr)
+ professionnelle-continue/financer-son-
+ projet-formation
+                                              Calendrier et périodes de formation
+ En savoir plus sur la Formation
+ continue : https://www.u-picardie.fr/sfcu/   M1 et M2 à distance : stages longs
+
+                                              Contrôle des connaissances
+                                              Contrôle continu intégral.
+
+                                              Responsable(s) pédagogique(s)
+                                              Responsable du Master et de la 2ème année
+                                              Anne Lapujade
+                                              anne.lapujade@u-picardie.fr
+                                              Responsable du M1
+                                              Catherine Barry
+                                              catherine.barry@u-picardie.fr
+
+                                              Titre du catalogue - 11/12/2026                                                          page 1
+Références & certifications
+Identifiant RNCP : 39490
+Codes ROME :
+  M1801 : Administration de systèmes d'information
+  M1802 : Expertise et support en systèmes d'information
+  M1803 : Direction des systèmes d'information
+  M1805 : Études et développement informatique
+  M1806 : Conseil et maîtrise d'ouvrage en systèmes d'information
+Codes FORMACODE :
+  31054 : Informatique et systèmes d’information
+Codes NSF :
+  326 : Informatique, traitement de l'information, réseaux de transmission des données
+
+Programme
+(POUR ANNEXE)                                               Volume       CM TD TP ECTS
+                                                            horaire
+BONUS OPTIONNEL MASTER 1
+BC01_MIAGE1 METTRE EN OEUVRE UNE
+COMMUNICATION SPÉCIALISÉE P
+- BC01_C02_MIAGE1 Communiquer à des fins de                                                6
+formation ou de tr
+  - BC01_C02_R01_MIAGE1 Anglais                                 24            24
+
+  - BC01_C02_PP01_MIAGE1 Projet professionnel                   3              3
+- Communication éc
+  - BC01_C02_PP02_MIAGE1 Projet professionnel                   3              3
+- Communication or
+  - BC01_C02_R02_MIAGE1 Communication                           24        6   18
+
+- BC01_C01_MIAGE1 Identifier, sélectionner et                                              3
+analyser avec es
+ - BC01_C01_ECSI01_MIAGE1 Etude de cas SI -                     9         3    6
+Analyse préliminair
+BC02_MIAGE1 CONTRIBUER À LA
+TRANSFORMATION EN CONTEXTE PROFE
+- BC02_C03_MIAGE1 Analyser ses actions en                                                  3
+situation profession
+  - BC02_C03_PP03_MIAGE1 Projet Professionnel                   3              3
+- Bilan de compét
+- BC02_C01_MIAGE1 Prendre des responsabilités                                              3
+pour contribuer
+  - BC02_C01_ECSI10_MIAGE1 Etude de cas SI -                    3              3
+Prise de recul et a
+BC03_MIAGE1 ANALYSER LA SITUATION D'UNE
+ORGANISATION EN VUE
+- BC03_C01_MIAGE1 Analyser l'environnement                                                 6
+(économique, juridi
+  - Choix Ressource
+     - BC03_C01_R03_MIAGE1 Droit du travail                     24        6   18
+
+   - BC03_C01_R04_MIAGE1 Gestion de                             24        6   18
+production
+  - BC03_C01_R01_MIAGE1 Economie politique                      24       16    8
+
+  - BC03_C01_R02_MIAGE1 Théorie des                             24       16    8
+organisations
+BC04_MIAGE1 CONDUIRE DES PROJETS
+D'INGÉNIERIE NUMÉRIQUE
+- BC04_C02_MIAGE1 Définir les exigences (du                                                4
+système et de son
+
+Titre du catalogue - 11/12/2026                                                          page 2
+(POUR ANNEXE)                                       Volume    CM TD TP ECTS
+                                                    horaire
+ - BC04_C02_ECSI02_MIAGE1 Etude de cas SI -            3          3
+Analyse du besoin e
+  - BC04_C02_R01_MIAGE1 Définition des                 8      2   6
+exigences
+- BC04_C01_MIAGE1 Définir les ressources d'un                            2
+projet (humaines
+  - BC04_C01_R01_MIAGE1 Définition des                 8      2   6
+ressources
+- BC04_C03_MIAGE1 Piloter un projet au quotidien                         6
+: avancement
+  - BC04_C03_ECSI09_MIAGE1 Etude de cas SI -           3          3
+Pilotage (planifica
+  - BC04_C03_R01_MIAGE1 Pilotage d'un projet           8      2   6
+
+BC05_MIAGE1 CONCEVOIR, DÉVELOPPER ET
+TESTER DES APPLICATIONS
+- BC05_C06_MIAGE1 Développer des applications                            4
+back-end multi-t
+ - BC05_C06_R01_MIAGE1 Applications Back-             24          24
+end en architecture cl
+ - BC05_C06_ECSI08_MIAGE1 Etude de cas SI -            3          3
+Développement colla
+- BC05_C05_MIAGE1 Développer des applications                            4
+front-end multi-
+  - BC05_C05_R01_MIAGE1 Applications Web              24          24
+front end
+ - BC05_C05_ECSI07_MIAGE1 Etude de cas SI -            3          3
+Développement colla
+- BC05_C03_MIAGE1 Identifier, utiliser et évaluer                        3
+des outils d
+ - BC05_C03_R02_MIAGE1 Ingénierie du logiciel -       24      6   18
+Qualité du code
+ - BC05_C03_ECSI05_MIAGE1 Etude de cas SI -            3          3
+Utiliser des outils
+ - BC05_C03_R01_MIAGE1 Ingénierie du logiciel -       24          24
+Versionning et
+- BC05_C01_MIAGE1 Modéliser de manière                                   4
+fonctionnelle une appli
+  - BC05_C01_ECSI03_MIAGE1 Etude de cas SI -           6          6
+Elaboration du cahi
+  - BC05_C01_R01_MIAGE1 Modélisation                  24      3   21
+fonctionnelle d'une applica
+- BC05_C02_MIAGE1 Modéliser de manière                                   4
+technique une applicati
+ - BC05_C02_R03_MIAGE1 Bonne pratique de              24          24
+modélisation : SOLID,
+ - BC05_C02_ECSI04_MIAGE1 Etude de cas SI -            3          3
+Conception d'une ap
+  - BC05_C02_R02_MIAGE1 Modéliser une IMH             24      6   18
+respectant les normes
+  - BC05_C02_R01_MIAGE1 Modéliser, optimiser          24      6   18
+et requêter une bas
+- BC05_C04_MIAGE1 Mettre en place et maintenir                           2
+l'environnement
+
+
+Titre du catalogue - 11/12/2026                                        page 3
+(POUR ANNEXE)                                   Volume    CM TD TP ECTS
+                                                horaire
+ - BC05_C04_ECSI06_MIAGE1 Etude de cas SI -        3          3
+Environnement de dé
+BC06_MIAGE1 EVALUER OU OPTIMISER UN
+PROCESSUS/PRODUIT/SERVIC
+- BC06_C01_MIAGE1 Utiliser des méthodes                              2
+combinatoires, probabi
+ - BC06_C01_R01_MIAGE1 Analyse et décision        24      6   18
+en entreprise
+BC07_MIAGE1 MOBILISER ET PRODUIRE DES
+SAVOIRS HAUTEMENT SPÉC
+- BC07_C02_MIAGE1 Développer une conscience                          1
+critique des savoi
+  - BC07_C02_R01_MIAGE1 Analyser les savoirs       7      2   5
+(niveau 1)
+- BC07_C01_MIAGE1 Mobiliser des savoirs                              2
+hautement spécialisés,
+  - BC07_C01_R01_MIAGE1 Mobiliser des savoirs      7      2   5
+(niveau 1)
+- BC07_C03_MIAGE1 Résoudre des problèmes                             1
+pour développer de no
+ - BC07_C03_R01_MIAGE1 Proposer de                 5      1   4
+nouveaux savoirs (niveau 1)
+BC08_MIAGE1 MOBILISER DES COMPÉTENCES
+ET SAVOIRS TRANSVERSAU
+- Choix Apprentissage/Stage
+  - BC08_PP_Apprentissage_MIAGE1 Projet
+Professionnel - Apprenti
+  - BC08_PP_Stage_MIAGE1 Projet Professionnel
+- Stage
+- BC08_ECSI_MIAGE1 Etude de cas SI
+
+
+
+
+Titre du catalogue - 11/12/2026                                    page 4
+

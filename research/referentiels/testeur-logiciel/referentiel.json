@@ -1,0 +1,311 @@
+{
+ "slug": "testeur-logiciel",
+ "title": "Testeur logiciels (niveau 5, ENI Ecole — certification RNCP, hors titres professionnels du ministère du Travail)",
+ "level": "Niveau 5",
+ "authority": "ENI Ecole",
+ "rncp": "RNCP39088",
+ "officialUrls": [
+  "https://www.francecompetences.fr/recherche/rncp/39088/",
+  "https://www.francecompetences.fr/wp-json/api/v1/activity/export/25899/522431 (référentiel d’activités, compétences, évaluation)"
+ ],
+ "savedFiles": [
+  "research/referentiels/testeur-logiciel/sources/activites-RNCP39088.pdf",
+  "research/referentiels/testeur-logiciel/sources/activites-RNCP39088.txt",
+  "research/referentiels/testeur-logiciel/sources/fiche-RNCP39088-francecompetences.html"
+ ],
+ "durationHours": null,
+ "rncpStatus": "Fiche active (consultée le 11/12/2026) ; dates relevées sur la fiche (début des parcours / échéance d'enregistrement / etc.) : 31-05-2027, 03-06-2024",
+ "certifier": "ENI ECOLE",
+ "jobs": "Testeur Logiciels - Testeur Fonctionnel - Testeur Informatique - Analyste de Test - Analyste Fonctionnel",
+ "rome": [
+  "M1805 -"
+ ],
+ "structure": [
+  {
+   "group": "RNCP39088BC01 — Analyser les fonctionnalités et concevoir avec méthode les tests d’une application",
+   "evaluation": "Questionnaire professionnel portant sur l'analyse de spécifications fonctionnelles et l'élaboration de plans de test. Soutenance d’un rapport d’activités devant un jury de professionnels pour valider la capacité à analyser des spécifications fonctionnelles, et à élaborer des plans de test.",
+   "units": [
+    {
+     "code": "C1",
+     "name": "Identifier les fonctionnalités à tester en se basant sur les spécifications fonctionnelles",
+     "description": "Identifier les fonctionnalités à tester en se basant sur les spécifications fonctionnelles pour établir la liste exhaustives des fonctionnalités et les faire évoluer à chaque itération (sprint) agile",
+     "topics": [
+      "Identifier les fonctionnalités à tester en se basant sur les spécifications fonctionnelles"
+     ],
+     "competencies": [
+      "Identifier les fonctionnalités à tester en se basant sur les spécifications fonctionnelles pour établir la liste exhaustives des fonctionnalités et les faire évoluer à chaque itération (sprint) agile"
+     ],
+     "objective": "pour établir la liste exhaustives des fonctionnalités et les faire évoluer à chaque itération (sprint) agile"
+    },
+    {
+     "code": "C2",
+     "name": "Déterminer les scénarios de test appropriés en fonction des spécifications",
+     "description": "Déterminer les scénarios de test appropriés en fonction des spécifications pour structurer le plan de test",
+     "topics": [
+      "Déterminer les scénarios de test appropriés en fonction des spécifications"
+     ],
+     "competencies": [
+      "Déterminer les scénarios de test appropriés en fonction des spécifications pour structurer le plan de test"
+     ],
+     "objective": "pour structurer le plan de test"
+    },
+    {
+     "code": "C3",
+     "name": "Concevoir avec rigueur des cas de test en se basant sur les spécifications et les exigences",
+     "description": "Concevoir avec rigueur des cas de test en se basant sur les spécifications et les exigences pour garantir la couverture des fonctionnalités testées",
+     "topics": [
+      "Concevoir avec rigueur des cas de test en se basant sur les spécifications et les exigences"
+     ],
+     "competencies": [
+      "Concevoir avec rigueur des cas de test en se basant sur les spécifications et les exigences pour garantir la couverture des fonctionnalités testées"
+     ],
+     "objective": "pour garantir la couverture des fonctionnalités testées"
+    },
+    {
+     "code": "C4",
+     "name": "Définir, en équipe ou en autonomie, les stratégies de test appropriées",
+     "description": "Définir, en équipe ou en autonomie, les stratégies de test appropriées pour chaque fonctionnalité",
+     "topics": [
+      "Définir, en équipe ou en autonomie, les stratégies de test appropriées"
+     ],
+     "competencies": [
+      "Définir, en équipe ou en autonomie, les stratégies de test appropriées pour chaque fonctionnalité"
+     ],
+     "objective": "pour chaque fonctionnalité"
+    },
+    {
+     "code": "C5",
+     "name": "Identifier, dans un processus d'amélioration continue,  les ressources nécessaires",
+     "description": "Identifier, dans un processus d'amélioration continue,  les ressources nécessaires pour exécuter les tests de manière efficace",
+     "topics": [
+      "Identifier, dans un processus d'amélioration continue,  les ressources nécessaires"
+     ],
+     "competencies": [
+      "Identifier, dans un processus d'amélioration continue,  les ressources nécessaires pour exécuter les tests de manière efficace"
+     ],
+     "objective": "pour exécuter les tests de manière efficace"
+    },
+    {
+     "code": "C6",
+     "name": "Appréhender les normes et référentiels de tests permettant de vérifier le niveau d’accessibilité numérique de l’application",
+     "description": "Appréhender les normes et référentiels de tests permettant de vérifier le niveau d’accessibilité numérique de l’application pour les personnes en situation de handicap",
+     "topics": [
+      "Appréhender les normes et référentiels de tests permettant de vérifier le niveau d’accessibilité numérique de l’application"
+     ],
+     "competencies": [
+      "Appréhender les normes et référentiels de tests permettant de vérifier le niveau d’accessibilité numérique de l’application pour les personnes en situation de handicap"
+     ],
+     "objective": "pour les personnes en situation de handicap"
+    }
+   ]
+  },
+  {
+   "group": "RNCP39088BC02 — Exécuter les tests, analyser les résultats et rédiger les rapports d'exécution",
+   "evaluation": "Questionnaire professionnel portant sur l'exécution des tests, l'analyse des résultats, et la rédaction de rapports d'exécution. Soutenance d’un rapport d’activités devant un jury de professionnels pour valider la capacité à exécuter des tests, analyser des résultats, et rédiger des rapports d'exécution.",
+   "units": [
+    {
+     "code": "C1",
+     "name": "Préparer l'environnement de test en configurant les infrastructures et les outils nécessaires",
+     "description": "Préparer l'environnement de test en configurant les infrastructures et les outils nécessaires pour permettre la bonne exécution des tests",
+     "topics": [
+      "Préparer l'environnement de test",
+      "configurant les infrastructures et les outils nécessaires"
+     ],
+     "competencies": [
+      "Préparer l'environnement de test en configurant les infrastructures et les outils nécessaires pour permettre la bonne exécution des tests"
+     ],
+     "objective": "pour permettre la bonne exécution des tests"
+    },
+    {
+     "code": "C2",
+     "name": "Exécuter les cas de test conformément aux plans établis",
+     "description": "Exécuter les cas de test conformément aux plans établis pour évaluer le logiciel et garantir sa non régression",
+     "topics": [
+      "Exécuter les cas de test conformément aux plans établis"
+     ],
+     "competencies": [
+      "Exécuter les cas de test conformément aux plans établis pour évaluer le logiciel et garantir sa non régression"
+     ],
+     "objective": "pour évaluer le logiciel et garantir sa non régression"
+    },
+    {
+     "code": "C3",
+     "name": "Exécuter des tests manuels",
+     "description": "Exécuter des tests manuels pour valider l’accessibilité numérique des fonctions aux personnes en situation de handicap",
+     "topics": [
+      "Exécuter des tests manuels"
+     ],
+     "competencies": [
+      "Exécuter des tests manuels pour valider l’accessibilité numérique des fonctions aux personnes en situation de handicap"
+     ],
+     "objective": "pour valider l’accessibilité numérique des fonctions aux personnes en situation de handicap"
+    },
+    {
+     "code": "C4",
+     "name": "Utiliser des outils de suivi des bugs",
+     "description": "Utiliser des outils de suivi des bugs pour documenter de manière détaillée les problèmes identifiés",
+     "topics": [
+      "Utiliser des outils de suivi des bugs"
+     ],
+     "competencies": [
+      "Utiliser des outils de suivi des bugs pour documenter de manière détaillée les problèmes identifiés"
+     ],
+     "objective": "pour documenter de manière détaillée les problèmes identifiés"
+    },
+    {
+     "code": "C5",
+     "name": "Analyser l'intégralité des résultats des tests",
+     "description": "Analyser l'intégralité des résultats des tests pour détecter les tendances et les problèmes récurrents",
+     "topics": [
+      "Analyser l'intégralité des résultats des tests"
+     ],
+     "competencies": [
+      "Analyser l'intégralité des résultats des tests pour détecter les tendances et les problèmes récurrents"
+     ],
+     "objective": "pour détecter les tendances et les problèmes récurrents"
+    },
+    {
+     "code": "C6",
+     "name": "Évaluer la conformité du logiciel par rapport aux spécifications fonctionnelles et d'accessibilité numérique",
+     "description": "Évaluer la conformité du logiciel par rapport aux spécifications fonctionnelles et d'accessibilité numérique pour établir un niveau de qualité du logiciel",
+     "topics": [
+      "Évaluer la conformité du logiciel par rapport aux spécifications fonctionnelles et d'accessibilité numérique"
+     ],
+     "competencies": [
+      "Évaluer la conformité du logiciel par rapport aux spécifications fonctionnelles et d'accessibilité numérique pour établir un niveau de qualité du logiciel"
+     ],
+     "objective": "pour établir un niveau de qualité du logiciel"
+    },
+    {
+     "code": "C7",
+     "name": "Proposer des améliorations ou des ajustements en fonction des résultats de tous les tests",
+     "description": "Proposer des améliorations ou des ajustements en fonction des résultats de tous les tests pour améliorer la qualité du logiciel",
+     "topics": [
+      "Proposer des améliorations ou des ajustements en fonction des résultats de tous les tests"
+     ],
+     "competencies": [
+      "Proposer des améliorations ou des ajustements en fonction des résultats de tous les tests pour améliorer la qualité du logiciel"
+     ],
+     "objective": "pour améliorer la qualité du logiciel"
+    },
+    {
+     "code": "C8",
+     "name": "Préparer des rapports de test détaillés en fournissant des informations claires et précises",
+     "description": "Préparer des rapports de test détaillés en fournissant des informations claires et précises pour permettre une bonne interprétation des résultats",
+     "topics": [
+      "Préparer des rapports de test détaillés",
+      "fournissant des informations claires et précises"
+     ],
+     "competencies": [
+      "Préparer des rapports de test détaillés en fournissant des informations claires et précises pour permettre une bonne interprétation des résultats"
+     ],
+     "objective": "pour permettre une bonne interprétation des résultats"
+    },
+    {
+     "code": "C9",
+     "name": "Documenter avec rigueur les procédures de l'intégralité des tests utilisés et les configurations de l'environnement de test",
+     "description": "Documenter avec rigueur les procédures de l'intégralité des tests utilisés et les configurations de l'environnement de test pour être en mesure de reproduire ces tests",
+     "topics": [
+      "Documenter avec rigueur les procédures de l'intégralité des tests utilisés et les configurations de l'environnement de test"
+     ],
+     "competencies": [
+      "Documenter avec rigueur les procédures de l'intégralité des tests utilisés et les configurations de l'environnement de test pour être en mesure de reproduire ces tests"
+     ],
+     "objective": "pour être en mesure de reproduire ces tests"
+    },
+    {
+     "code": "C10",
+     "name": "Documenter avec objectivité et honnêteté les problèmes d’accessibilité numérique identifiés",
+     "description": "Documenter avec objectivité et honnêteté les problèmes d’accessibilité numérique identifiés, afin de proposer une solution corrective permettant de garantir une accessibilité à toutes et à tous",
+     "topics": [
+      "Documenter avec objectivité et honnêteté les problèmes d’accessibilité numérique identifiés"
+     ],
+     "competencies": [
+      "Documenter avec objectivité et honnêteté les problèmes d’accessibilité numérique identifiés, afin de proposer une solution corrective permettant de garantir une accessibilité à toutes et à tous"
+     ],
+     "objective": "afin de proposer une solution corrective permettant de garantir une accessibilité à toutes et à tous"
+    },
+    {
+     "code": "C11",
+     "name": "Communiquer efficacement à l'écrit et/ou à l'oral, dans le respect des règles de confidentialité et de sécurité des données,  les résultats de l'intégralité des tests aux",
+     "description": "Communiquer efficacement à l'écrit et/ou à l'oral, dans le respect des règles de confidentialité et de sécurité des données,  les résultats de l'intégralité des tests aux parties prenantes concernées afin de faciliter la mise en place des étapes correctives",
+     "topics": [
+      "Communiquer efficacement à l'écrit et/ou à l'oral",
+      "des règles de confidentialité et de sécurité des données,  les résultats de l'intégralité des tests aux parties prenantes concernées"
+     ],
+     "competencies": [
+      "Communiquer efficacement à l'écrit et/ou à l'oral, dans le respect des règles de confidentialité et de sécurité des données,  les résultats de l'intégralité des tests aux parties prenantes concernées afin de faciliter la mise en place des étapes correctives"
+     ],
+     "objective": "afin de faciliter la mise en place des étapes correctives"
+    }
+   ]
+  },
+  {
+   "group": "RNCP39088BC03 — Automatiser les scénarios de tests et produire un compte rendu d'exécution",
+   "evaluation": "Questionnaire professionnel portant sur l'automatisation de tests, et la production de comptes rendu d'exécution. Soutenance d’un rapport d’activités devant un jury de professionnels pour valider la capacité à automatiser des tests, et produire un compte rendu d'exécution.",
+   "units": [
+    {
+     "code": "C1",
+     "name": "Sélectionner le Framework de test adapté à l'architecture de l'application",
+     "description": "Sélectionner le Framework de test adapté à l'architecture de l'application pour pouvoir automatiser l'ensemble des scénarios dans une démarche agile de type DevOps (développement et intégration continue)",
+     "topics": [
+      "Sélectionner le Framework de test adapté à l'architecture de l'application"
+     ],
+     "competencies": [
+      "Sélectionner le Framework de test adapté à l'architecture de l'application pour pouvoir automatiser l'ensemble des scénarios dans une démarche agile de type DevOps (développement et intégration continue)"
+     ],
+     "objective": "pour pouvoir automatiser l'ensemble des scénarios dans une démarche agile de type DevOps (développement et intégration continue)"
+    },
+    {
+     "code": "C2",
+     "name": "Transcrire chaque scénario de test à l'aide du langage approprié",
+     "description": "Transcrire chaque scénario de test à l'aide du langage approprié pour mener les tests de façon automatisée",
+     "topics": [
+      "Transcrire chaque scénario de test",
+      "du langage approprié"
+     ],
+     "competencies": [
+      "Transcrire chaque scénario de test à l'aide du langage approprié pour mener les tests de façon automatisée"
+     ],
+     "objective": "pour mener les tests de façon automatisée"
+    },
+    {
+     "code": "C3",
+     "name": "Produire un compte rendu détaillé, simple et  précis d'exécution du plan de tests",
+     "description": "Produire un compte rendu détaillé, simple et  précis d'exécution du plan de tests, pour permettre la correction des erreurs détectées par l'équipe de développement",
+     "topics": [
+      "Produire un compte rendu détaillé, simple et  précis d'exécution du plan de tests"
+     ],
+     "competencies": [
+      "Produire un compte rendu détaillé, simple et  précis d'exécution du plan de tests, pour permettre la correction des erreurs détectées par l'équipe de développement"
+     ],
+     "objective": "pour permettre la correction des erreurs détectées par l'équipe de développement"
+    },
+    {
+     "code": "C4",
+     "name": "Intégrer les plans d'exécution des tests et leurs rapports dans les outils de gestion de projet",
+     "description": "Intégrer les plans d'exécution des tests et leurs rapports dans les outils de gestion de projet pour permettre une automatisation de bout en bout et suivre la correction des anomalies",
+     "topics": [
+      "Intégrer les plans d'exécution des tests et leurs rapports dans les outils de gestion de projet"
+     ],
+     "competencies": [
+      "Intégrer les plans d'exécution des tests et leurs rapports dans les outils de gestion de projet pour permettre une automatisation de bout en bout et suivre la correction des anomalies"
+     ],
+     "objective": "pour permettre une automatisation de bout en bout et suivre la correction des anomalies"
+    }
+   ]
+  }
+ ],
+ "summary": "Le Testeur Logiciels travaille dans des contextes variés, allant des petites et moyennes entreprises aux grands groupes, généralement au sein d’éditeurs de logiciels, ou d’ESN (Entreprises de Services du Numérique), ou d’organisations dans le domaine du service et de l’industrie, qui disposent d’un service informatique qui développe leurs solutions logicielles pour usage interne ou externe. Le périmètre d'intervention et de relation dépend de la nature et de la taille du ou des projets à couvrir. Ce professionnel doit être en mesure de planifier, créer, exécuter les tests mais également de documenter les défauts identifiés et synthétiser ces informations dans des rapports d’exécution. Ce travail peut s’intégrer dans un processus d’intégration continue. Il est le garant de la qualité logicielle et il doit faire preuve d’éthique professionnelle.",
+ "activitesVisees": [
+  "Le Testeur Logiciels doit s'assurer que la couverture fonctionnelle du logiciel soit en adéquation avec les besoins exprimés par les utilisateurs dans un cahier des charges, tout en garantissant que le logiciel fonctionne normalement, sans bug ou problème qui pourrait affecter les utilisateurs.",
+  "Ses grandes activités : Analyser les fonctionnalités et concevoir avec méthode les tests, exécuter les tests, analyser les résultats et rédiger les rapports d'exécution, automatiser les scénarios de tests et produire un compte rendu d'exécution."
+ ],
+ "note": "Il n'existe pas de titre professionnel du ministère du Travail « Testeur logiciel » repéré dans le RNCP actif : la certification de niveau 5 retenue est celle d'ENI Ecole (RNCP39088, échéance 31-05-2027). D'autres fiches actives existent : RNCP41887 (Test Academy, niveau 5, échéance 28-01-2029) et RNCP39976 (M2i, niveau 6, échéance 18-12-2029) — non détaillées ici.",
+ "autresFichesActives": [
+  "RNCP41887 Testeur logiciels (LOUVERS / Test Academy, niveau 5, échéance 28-01-2029)",
+  "RNCP39976 Testeur logiciel (M2I, niveau 6, échéance 18-12-2029)"
+ ],
+ "dataQuality": "Moyenne : compétences et modalités d’évaluation issues de la fiche France compétences et du référentiel du certificateur ; pas de liste de savoirs détaillée (\"topics\" dérivés des clauses de chaque compétence).",
+ "durationNote": "La durée de formation n'est pas fixée par le REAC / la fiche RNCP consultés (elle dépend de l'organisme de formation) ; non renseignée."
+}

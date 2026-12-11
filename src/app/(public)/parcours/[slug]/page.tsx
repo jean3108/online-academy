@@ -1,3 +1,4 @@
+import { Markdown } from "@/components/markdown";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -118,7 +119,7 @@ export default async function ProgramPage({ params, searchParams }: Props) {
           </p>
         ) : null}
 
-        {program.description ? <p className="max-w-3xl whitespace-pre-line text-muted">{program.description}</p> : null}
+        {program.description ? <Markdown className="max-w-3xl text-muted">{program.description}</Markdown> : null}
 
         {program.outcomes.length > 0 ? (
           <section aria-labelledby="competences">

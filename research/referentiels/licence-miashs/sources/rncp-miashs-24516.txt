@@ -1,0 +1,296 @@
+Le Répertoire National des Certiﬁcations Professionnelles (RNCP)
+Résumé descriptif de la certiﬁcation Code RNCP : 24516
+Intitulé
+Licence : Licence Mathématiques et informatique appliquées aux sciences humaines et sociales (MIASHS) (ﬁche nationale)
+
+                                                                                                                  QUALITÉ DU(ES)
+                            AUTORITÉ RESPONSABLE DE LA CERTIFICATION                                            SIGNATAIRE(S) DE LA
+                                                                                                                   CERTIFICATION
+  Université Lumière - Lyon 2, Aix-Marseille Université, Université de          Recteur de
+  Bordeaux, Université de Bretagne Occidentale - Brest, Université de Caen      l’académie,
+  Normandie, Université Savoie Mont Blanc - Chambéry, Université de             Chancelier des
+  Lorraine, Université Paris-Est Marne-La-Vallée (UPEM), Université Paul Valéry universités ;
+  - Montpellier 3, Université Panthéon Sorbonne - Paris 1, Université Paris-    Président de
+  Ouest-Nanterre-La Défense - Paris 10, Université Paris Diderot - Paris 7,     l'Université
+  Université de Pau et des Pays de l'Adour, Université de Rennes 1, Université accréditée pour
+  Toulouse 1 Capitole, Université Jean Jaurès - Toulouse 2, Université Paul     délivrer le diplôme.
+  Sabatier - Toulouse 3, Université de Versailles Saint-Quentin-en-Yvelines,
+  Université Clermont Auvergne, Université Grenoble Alpes, Université de
+  Rennes 2, Université Paris 8 - Vincennes-Saint-Denis, Université de Lille,
+  Université Nice Sophia Antipolis
+Niveau et/ou domaine d'activité
+II (Nomenclature de 1969)
+6 (Nomenclature Europe)
+Convention(s) :
+Code(s) NSF :
+114 Mathématiques
+Formacode(s) :
+Résumé du référentiel d'emploi ou éléments de compétence acquis
+    - Gestion et résolution de problèmes dans les diﬀérents domaines des mathématiques appliquées, d’économie et de gestion,
+- Sélection dans son domaine de données quantitatives ou qualitatives et suivi régulier ou ponctuel pour la direction de l'entreprise, le
+service utilisateur ou les usagers.
+- Interprétation et mise en place des informations, des indicateurs statistiques
+- Appréciation, des situations, diagnostic, mise en place de tendances ou élaboration de prévisions dans le cadre d'analyses et d'études
+spéciﬁques.
+- Préconisationde choix ou mise à disposition d’outils d'aide à la décision.
+- Transmission du savoir, diﬀusion des connaissances, réalisation de séquences d’animation scientiﬁque, enseignement
+    - Mettre en œuvre des outils mathématiques et informatiques pour des applications relevant du domaine SHS, du droit, de l’économie et
+de la gestion.
+- Appliquer des approches raisonnées de résolution de problèmes par décompositions et/ou approximations successives et mettre en œuvre
+des méthodes d’analyse pour concevoir des applications et algorithmes à partir d’un cahier des charges partiellement donné.
+- Mettre en œuvre des techniques algorithmiques et de programmation (impérative et objet) et se servir aisément d’au moins un langage de
+programmation y aﬀérent.
+- Concevoir le traitement informatisé d’informations de diﬀérentes natures, telles que des données, des images et des textes.
+- Choisir, sur des critères objectifs, les structures de données et construire les algorithmes les mieux adaptés à un problème donné.
+- Analyser et interpréter les résultats produits par l'exécution d'un programme.
+- Expliquer et documenter la mise en œuvre d'une solution informatique.
+- Concevoir, implémenter et exploiter des bases de données.
+- Traduire un problème simple en langage mathématique.
+- Se servir aisément des bases du raisonnement probabiliste ; mettre en œuvre une démarche statistique pour le traitement des données.
+- Construire et rédiger une démonstration mathématique synthétique et rigoureuse.
+- Résoudre des équations de façon exacte et par des méthodes numériques.
+- Caractériser et utiliser les outils et techniques visant à assurer la sécurité des systèmes informatiques pendant leur développement et leur
+utilisation.
+
+
+    - Situer son rôle et sa mission au sein d'une organisation pour s'adapter et prendre des initiatives.
+- Identiﬁer le processus de production, de diﬀusion et de valorisation des savoirs.
+- Respecter les principes d’éthique, de déontologie et de responsabilité environnementale.
+- Travailler en équipe autant qu’en autonomie et responsabilité au service d’un projet.
+- Identiﬁer et situer les champs professionnels potentiellement en relation avec les acquis de la mention ainsi que les parcours possibles
+pour y accéder.
+- Caractériser et valoriser son identité, ses compétences et son projet professionnel en fonction d’un contexte.
+- Prendre du recul face à une situation
+
+
+    - Utiliser les outils numériques de référence et les règles de sécurité informatique pour acquérir, traiter, produire et diﬀuser de
+l’information ainsi que pour collaborer en interne et en externe
+- Identiﬁer, sélectionner et analyser avec esprit critique diverses ressources dans son domaine de spécialité pour documenter un sujet et
+synthétiser ces données en vue de leur exploitation
+- Analyser et synthétiser des données en vue de leur exploitation
+- Développer une argumentation avec esprit critique
+- Se servir aisément des diﬀérents registres d’expression écrite et orale de la langue française
+- Communiquer par oral et par écrit, de façon claire et non-ambiguë, dans au moins une langue étrangère
+- Identiﬁer et situer les champs professionnels potentiellement en relation avec les acquis de la mention ainsi que les parcours possibles
+pour y accéder
+- Caractériser et valoriser son identité, ses compétences et son projet professionnel en fonction d’un contexte
+- Identiﬁer le processus de production, de diﬀusion et de valorisation des savoirs
+- Se situer son rôle et sa mission au sein d'une organisation pour s’adapter et prendre des initiatives
+- Respecter les principes d’éthique, de déontologie et de responsabilité environnementale
+- Travailler en équipe et en réseau ainsi qu’en autonomie et responsabilité au service d’un projet
+- Analyser ses actions en situation professionnelle, s’autoévaluer pour améliorer sa pratique
+
+
+   Chaque mention peut être déclinée en parcours (anciennement spécialités) permettant d'acquérir des compétences complémentaires.
+Pour plus d'information, se reporter aux liens renvoyant sur les sites des diﬀérentes universités habilités/accréditées.
+Secteurs d'activité ou types d'emplois accessibles par le détenteur de ce diplôme, ce titre ou ce certiﬁcat
+   K : Activités ﬁnancières et d'assurance
+M : Activités spécialisées, scientiﬁques et techniques
+N : Activités de services administratifs et de soutien
+    - Expert, chargé de mission, chargé d'études (R et D),
+    - Chef de projet en traitement de données, systèmes d'information, aide à la décision (banques, assurances, entreprises, sociétés de
+service, organismes d'études ou de sondage), multimédia, sites internet, modèlisation, statistique, ﬁnance, gestion
+    - Adjoints ou assistants de directeurs
+    - Responsables de Bureaux, Cadres administratifs
+- Gérant de société ou d’entreprise
+    - Cadre de banque, d’assurance, d’organisme ﬁnancier
+    - Assistants d’études
+    - Formateurs
+Codes des ﬁches ROME les plus proches :
+M1801 : Administration de systèmes d'information
+M1805 : Études et développement informatique
+H1206 : Management et ingénierie études, recherche et développement industriel
+M1403 : Études et prospectives socio-économiques
+M1802 : Expertise et support en systèmes d'information
+Modalités d'accès à cette certiﬁcation
+Descriptif des composantes de la certiﬁcation :
+    Les modalités du contrôle permettent de vériﬁer l'acquisition de l'ensemble des aptitudes, connaissances, compétences et blocs de
+compétences constitutifs du diplôme. Ces éléments sont appréciés soit par un contrôle continu et régulier, soit par un examen terminal, soit
+par ces deux modes de contrôle combinés.
+    Concernant l’évaluation des blocs de compétences, chaque certiﬁcateur accrédité met en œuvre les modalités qu’il juge adaptées :
+rendu de travaux, mise en situation, évaluation de projet, etc. Ces modalités d’évaluation peuvent être adaptées en fonction du chemin
+d’accès à la certiﬁcation : formation initiale, VAE, formation continue.
+    Chaque ensemble d'enseignements à une valeur déﬁnie en crédits européens (ECTS). Pour l’obtention du grade de licence, une référence
+commune est ﬁxée correspondant à l'acquisition de 180 crédits ECTS.
+Bloc de compétence :
+
+                 INTITULÉ                                          DESCRIPTIF ET MODALITÉS D'ÉVALUATION
+  Bloc de compétence n°1 de                - Utiliser les outils numériques de référence et les règles de sécurité
+  la ﬁche n° 24516 - Usages                informatique pour acquérir, traiter, produire et diﬀuser de
+  digitaux et numériques                   l’information ainsi que pour collaborer en interne et en externe.
+  Bloc de compétence n°2 de                - Identiﬁer, sélectionner et analyser avec esprit critique diverses
+  la ﬁche n° 24516 -                       ressources dans son domaine de spécialité pour documenter un
+  Exploitation de données à                sujet et synthétiser ces données en vue de leur exploitation.
+  des ﬁns d’analyse                        - Analyser et synthétiser des données en vue de leur exploitation.
+                                           - Développer une argumentation avec esprit critique.
+           INTITULÉ                            DESCRIPTIF ET MODALITÉS D'ÉVALUATION
+Bloc de compétence n°3 de - Se servir aisément des diﬀérents registres d’expression écrite et
+la ﬁche n° 24516 -            orale de la langue française.
+Expression et communication - Communiquer par oral et par écrit, de façon claire et non-ambiguë,
+écrites et orales             dans au moins une langue étrangère.
+Bloc de compétence n°4 de - Identiﬁer et situer les champs professionnels potentiellement en
+la ﬁche n° 24516 -            relation avec les acquis de la mention ainsi que les parcours
+Positionnement vis à vis d’un possibles pour y accéder.
+champ professionnel           - Caractériser et valoriser son identité, ses compétences et son
+                              projet professionnel en fonction d’un contexte.
+                              - Identiﬁer le processus de production, de diﬀusion et de valorisation
+                              des savoirs.
+Bloc de compétence n°5 de - Situer son rôle et sa mission au sein d'une organisation pour
+la ﬁche n° 24516 - Action en s’adapter et prendre des initiatives.
+responsabilité au sein d’une - Respecter les principes d’éthique, de déontologie et de
+organisation professionnelle responsabilité environnementale.
+                              - Travailler en équipe et en réseau ainsi qu’en autonomie et
+                              responsabilité au service d’un projet.
+                              - Analyser ses actions en situation professionnelle, s’autoévaluer
+                              pour améliorer sa pratique.
+Bloc de compétence n°6 de • Caractériser et utiliser les outils et techniques visant à assurer la
+la ﬁche n° 24516 -            sécurité des systèmes informatiques pendant leur développement et
+Identiﬁcation d'un            leur utilisation.
+questionnement au sein d'un
+champ disciplinaire
+Bloc de compétence n°7 de • Analyser et interpréter les résultats produits par l'exécution d'un
+la ﬁche n° 24516 - Analyse programme.
+d'un questionnement en        • Traduire un problème simple en langage mathématique.
+mobilisant des concepts
+disciplinaires
+Bloc de compétence n°8 de • Mettre en oeuvre des outils mathématiques et informatiques pour
+la ﬁche n° 24516 - Mise en des applications relevant du domaine SHS, du droit, de l’économie et
+oeuvre de méthodes et         de la gestion.
+d'outils du champ             • Appliquer des approches raisonnées de résolution de problèmes
+disciplinaire                 par décompositions et/ou approximations successives et mettre en
+                              oeuvre des méthodes d’analyse pour concevoir des applications et
+                              algorithmes à partir d’un cahier des charges partiellement donné.
+                              • Mettre en oeuvre des techniques algorithmiques et de
+                              programmation (impérative et objet) et se servir aisément d’au
+                              moins un langage de programmation y aﬀérent.
+                              • Concevoir le traitement informatisé d’informations de diﬀérentes
+                              natures, telles que des données, des images et des textes.
+                              • Choisir, sur des critères objectifs, les structures de données et
+                              construire les algorithmes les mieux adaptés à un problème donné.
+                              • Expliquer et documenter la mise en oeuvre d'une solution
+                              informatique.
+                              • Concevoir, implémenter et exploiter des bases de données.
+                              • Se servir aisément des bases du raisonnement probabiliste ;
+                              mettre en oeuvre une démarche statistique pour le traitement des
+                              données.
+                              • Construire et rédiger une démonstration mathématique
+                              synthétique et rigoureuse.
+                              • Résoudre des équations de façon exacte et par des méthodes
+                              numériques.
+Validité des composantes acquises : illimitée
+
+       CONDITIONS D'INSCRIPTION À LA
+                                                    OUINON                            COMPOSITION DES JURYS
+              CERTIFICATION
+  Après un parcours de formation                     X        Leur composition comprend :
+  sous statut d'élève ou d'étudiant                           - une moitié d'enseignants-chercheurs, d'enseignants
+                                                              ou de chercheurs participant à la formation
+                                                              - des professionnels qualiﬁés ayant contribué aux
+                                                              enseignements.
+                                                              - des professionnels qualiﬁés n'ayant pas contribué aux
+                                                              enseignements
+  En contrat d'apprentissage                         X        Leur composition comprend :
+                                                              - une moitié d'enseignants-chercheurs, d'enseignants
+                                                              ou de chercheurs participant à la formation
+                                                              - des professionnels qualiﬁés ayant contribué aux
+                                                              enseignements.
+                                                              - des professionnels qualiﬁés n'ayant pas contribué aux
+                                                              enseignements
+  Après un parcours de formation                     X        Leur composition comprend :
+  continue                                                    - une moitié d'enseignants-chercheurs, d'enseignants
+                                                              ou de chercheurs participant à la formation
+                                                              - des professionnels qualiﬁés ayant contribué aux
+                                                              enseignements.
+                                                              - des professionnels qualiﬁés n'ayant pas contribué aux
+                                                              enseignements
+  En contrat de professionnalisation                 X        Leur composition comprend :
+                                                              - une moitié d'enseignants-chercheurs, d'enseignants
+                                                              ou de chercheurs participant à la formation
+                                                              - des professionnels qualiﬁés ayant contribué aux
+                                                              enseignements.
+                                                              - des professionnels qualiﬁés n'ayant pas contribué aux
+                                                              enseignements
+  Par candidature individuelle          X
+  Par expérience dispositif VAE prévu X   Composition déﬁnie par le Code de l'éducation : article
+  en 2002                                 L613-4 modiﬁé par la loi n°2016-1088 du 8 août 2016 -
+                                          art. 78
+
+                                                                                                                         OUI       NON
+  Accessible en Nouvelle Calédonie                                                                                                   X
+  Accessible en Polynésie Française                                                                                                  X
+
+           LIENS AVEC D'AUTRES CERTIFICATIONS                                ACCORDS EUROPÉENS OU INTERNATIONAUX
+
+Base légale
+Référence du décret général :
+    - Arrêté du 22 janvier 2014 ﬁxant les modalités d'accréditation d'établissements d’enseignement supérieur
+    - Arrêté du 22 janvier 2014 ﬁxant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de
+licence professionnelle et de master
+    - Arrêté du 22 janvier 2014 ﬁxant la nomenclature des mentions du diplôme national de licence
+    - Arrêté du 30 juillet 2018 relatif au diplôme national de licence
+    - Arrêté du 30 juillet 2018 modiﬁant l'arrêté du 22 janvier 2014 ﬁxant le cadre national des formations conduisant à la délivrance des
+diplômes nationaux de licence, de licence professionnelle et de master
+Référence arrêté création (ou date 1er arrêté enregistrement) :
+    Aix-Marseille Université, arrêté du : 17/05/2018
+    Université Clermont Auvergne, arrêté du : 23/03/2017
+    Université de Bordeaux, arrêté du : 26/05/2016
+    Université de Bretagne-Occidentale - Brest, arrêté du : 27/07/2017
+    Université de Caen-Normandie, arrêté du : 07/02/2017
+    Université de Lille, arrêté du : 17/06/2015
+  Université de Lorraine, arrêté du : 19/02/2018
+  Université de Pau et des Pays de l'Adour, arrêté du : 02/06/2016
+  Université de Versailles Saint-Quentin-en-Yvelines, arrêté du : 03/03/2016
+  Université Grenoble Alpes, arrêté du : 11/07/2016
+  Université Jean-Jaurès - Toulouse 2, arrêté du : 15/04/2016
+  Université Lumière - Lyon 2, arrêté du : 23/05/2016
+  Université Nice Sophia Antipolis, arrêté du : 28/05/2018
+  Université Panthéon Sorbonne - Paris 1, arrêté du : 19/09/2017
+  Université Paris 8 - Vincennes-Saint-Denis, arrêté du : 30/06/2017
+  Université Paris Diderot - Paris 7, arrêté du : 11/09/2014
+  Université Paris-Est Marne-La-Vallée, arrêté du : 15/06/2015
+  Université Paris-Ouest-Nanterre-La Défense - Paris 10, arrêté du : 30/06/2017
+  Université Paul Sabatier - Toulouse 3, arrêté du : 01/06/2016
+  Université Paul-Valéry-Montpellier, arrêté du : 30/03/2018
+  Université Rennes 1, arrêté du : 29/06/2017
+  Université Rennes 2, arrêté du : 29/06/2017
+  Université Savoie Mont Blanc - Chambéry, arrêté du : 24/06/2016
+  Université Toulouse 1 Capitole, arrêté du : 23/05/2016
+Référence du décret et/ou arrêté VAE :
+  - Décret VAE – Code de l’éducation : article L 613-3 modiﬁé par la loi n° 2015-366 du 31 mars 2015
+  - Décret n° 2017-1135 du 4 juillet 2017 relatif à la mise en œuvre de la validation des acquis de l'expérience
+Références autres :
+Pour plus d'informations
+Statistiques :
+   Pour plus d'informations se reporter au site web des établissements
+Autres sources d'information :
+   Pour plus d'informations se reporter au site web des établissements
+Aix-Marseille Université
+Université Clermont Auvergne
+Université de Bordeaux
+Université de Bretagne-Occidentale - Brest
+Université de Caen-Normandie
+Université de Lille
+Université de Lorraine
+Université de Pau et des Pays de l'Adour
+Université de Versailles Saint-Quentin-en-Yvelines
+Université Grenoble Alpes
+Université Jean-Jaurès - Toulouse 2
+Université Lumière - Lyon 2
+Université Nice Sophia Antipolis
+Université Panthéon Sorbonne - Paris 1
+Université Paris 8 - Vincennes-Saint-Denis
+Université Paris Diderot - Paris 7
+Université Paris-Est Marne-La-Vallée
+Université Paris-Ouest-Nanterre-La Défense - Paris 10
+Université Paul Sabatier - Toulouse 3
+Université Paul-Valéry-Montpellier
+Université Rennes 1
+Université Rennes 2
+Université Savoie Mont Blanc - Chambéry
+Université Toulouse 1 Capitole
+Lieu(x) de certiﬁcation :
+   Pour plus d'informations se reporter au site web des établissements
+Lieu(x) de préparation à la certiﬁcation déclarés par l'organisme certiﬁcateur :
+   Pour plus d'informations se reporter au site web des établissements
+Historique de la certiﬁcation :
+

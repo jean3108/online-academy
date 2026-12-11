@@ -1,0 +1,755 @@
+{
+ "title": "Licence mention Informatique (L1-L3)",
+ "level": "Bac+3 (niveau 6, 180 ECTS)",
+ "authority": "Ministère de l'Enseignement supérieur et de la Recherche ; diplôme national délivré par les universités accréditées (RNCP 24514, fiche nationale)",
+ "rncp": "RNCP24514",
+ "durationHours": "≈400 h L1 + ≈1100 h L2-L3 (Montpellier)",
+ "slug": "licence-informatique",
+ "officialUrls": [
+  "https://www.francecompetences.fr/recherche/rncp/24514/ (fiche nationale Licence Informatique, RNCP24514)",
+  "https://certifpro.francecompetences.fr/api/fiches/downloadAncFormat/16253",
+  "https://formations.umontpellier.fr/fr/formations/licence-XA/licence-informatique-ME136.html",
+  "https://formations.umontpellier.fr/plugins/odf-web/um1/_content/program-fruai0342321nprme136-2/L2-L3%2520LICENCE%2520INFORMATIQUE.pdf",
+  "https://formations.umontpellier.fr/fr/formations/licence-XA/l1-portail-informatique-KNYKZSA5.html",
+  "https://informatique-fds.edu.umontpellier.fr/etudiants/offre-de-formation-licence/",
+  "https://informatique-fds.edu.umontpellier.fr/files/2021/05/Licence-1-enseignements.pdf",
+  "https://informatique-fds.edu.umontpellier.fr/files/2021/05/Licence-2-enseignements.pdf",
+  "https://informatique-fds.edu.umontpellier.fr/files/2021/05/Licence-3-enseignements.pdf",
+  "https://informatique-fds.edu.umontpellier.fr/files/2021/05/Licence-Info-Presentation-et-Programme.pdf",
+  "https://sciences.edu.umontpellier.fr/files/2026/01/Licence-Info-2025.pdf"
+ ],
+ "savedFiles": [
+  "research/referentiels/licence-informatique/sources/l1.html",
+  "research/referentiels/licence-informatique/sources/l1ue/Algorithmique_des_structures_lin_aires.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/Anglais_L1_S2_Informatique.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/Architecture_et_assembleur.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/Bases_de_donn_es.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/Bases_de_l_algorithmique_et_de_la_programmation.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/Environnement_informatique.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/L1_PORTAIL_INFORMATIQUE.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/M_thodologie_universitaire.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/Math_matiques_pour_l_informatique_1.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/Math_matiques_pour_l_informatique_2.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/Parcours_d_Ouverture_et_de_Responsabilisation__tudiante__POR.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/Programmation_par_objets.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/Projet_bilan.pdf",
+  "research/referentiels/licence-informatique/sources/l1ue/Structures_discr_tes.pdf",
+  "research/referentiels/licence-informatique/sources/rncp-referentiel-activites-24514.pdf",
+  "research/referentiels/licence-informatique/sources/um-L2-L3.pdf",
+  "research/referentiels/licence-informatique/sources/um-L2-info.pdf",
+  "research/referentiels/licence-informatique/sources/um-fds-Licence-1-enseignements.pdf",
+  "research/referentiels/licence-informatique/sources/um-fds-Licence-2-enseignements.pdf",
+  "research/referentiels/licence-informatique/sources/um-fds-Licence-3-enseignements.pdf",
+  "research/referentiels/licence-informatique/sources/um-fds-Licence-Info-Presentation-et-Programme.pdf",
+  "research/referentiels/licence-informatique/sources/um-fds-Licence_Info-LMD5.pdf",
+  "research/referentiels/licence-informatique/sources/um-licence-info-2025.pdf"
+ ],
+ "dataQuality": "Compétences nationales : officielles (RNCP). Notions par UE : maquette réelle de l'Université de Montpellier (FDS) 2021 pour les contenus détaillés ; maquette 2026-2027 pour intitulés/ECTS (contenus détaillés non publiés, sauf Architecture et assembleur). Pas de maquette Sorbonne/Lyon 1/Bordeaux téléchargée. Les PDF du référentiel de compétences MESR de 2014 n'ont pas été récupérés (fiche RNCP utilisée à la place).",
+ "structure": [
+  {
+   "group": "Référentiel national de compétences (fiche RNCP 24514) – blocs",
+   "units": [
+    {
+     "name": "Bloc 1 – Identification d'un questionnement au sein d'un champ disciplinaire",
+     "description": "",
+     "topics": [
+      "Techniques de gestion de l'aléatoire (probabilités et statistique) et rôle dans le traitement de données",
+      "Choix sur critères objectifs des structures de données et des algorithmes adaptés à un problème"
+     ]
+    },
+    {
+     "name": "Bloc 2 – Analyse d'un questionnement en mobilisant des concepts disciplinaires",
+     "description": "",
+     "topics": [
+      "Analyse et interprétation des résultats d'exécution d'un programme",
+      "Concepts fondamentaux de complexité, calculabilité, décidabilité, vérification",
+      "Éléments fonctionnels et architecture matérielle d'un ordinateur ; informations constructeurs ; routines simples en langage machine",
+      "Fonctionnement des systèmes et réseaux ; sécurité des systèmes pendant développement et utilisation"
+     ]
+    },
+    {
+     "name": "Bloc 3 – Mise en œuvre de méthodes et d'outils du champ disciplinaire",
+     "description": "",
+     "topics": [
+      "Résolution de problèmes complexes par décompositions/approximations successives, analyse à partir d'un cahier des charges partiel",
+      "Paradigmes algorithmiques et de programmation : impératif, fonctionnel, objet, multitâche ; plusieurs langages",
+      "Traitement informatisé de données, images, textes",
+      "Rôle des tests et preuves de correction ; tests élémentaires, invariants de boucle",
+      "Documentation d'une solution technique",
+      "Conception, implémentation, exploitation de bases de données",
+      "Outils logiques et algébriques : théorie des langages et compilation, logique et raisonnement, ordres, induction",
+      "Démonstration mathématique rigoureuse",
+      "Logiciel de calcul formel ou scientifique"
+     ]
+    },
+    {
+     "name": "Bloc 4 – Usages digitaux et numériques",
+     "description": "",
+     "topics": [
+      "Outils numériques de référence et règles de sécurité informatique pour acquérir, traiter, produire, diffuser l'information et collaborer"
+     ]
+    },
+    {
+     "name": "Bloc 5 – Exploitation de données à des fins d'analyse",
+     "description": "",
+     "topics": [
+      "Identifier, sélectionner, analyser avec esprit critique des ressources",
+      "Analyser et synthétiser des données",
+      "Argumentation critique"
+     ]
+    },
+    {
+     "name": "Bloc 6 – Expression et communication écrites et orales",
+     "description": "",
+     "topics": [
+      "Registres d'expression écrite et orale en français",
+      "Communication écrite et orale dans au moins une langue étrangère"
+     ]
+    },
+    {
+     "name": "Bloc 7 – Positionnement vis-à-vis d'un champ professionnel",
+     "description": "",
+     "topics": [
+      "Champs professionnels liés à la mention et parcours d'accès",
+      "Valorisation de son identité, compétences et projet professionnel",
+      "Processus de production, diffusion et valorisation des savoirs"
+     ]
+    },
+    {
+     "name": "Bloc 8 – Action en responsabilité au sein d'une organisation professionnelle",
+     "description": "",
+     "topics": [
+      "Rôle et mission dans une organisation, initiative",
+      "Éthique, déontologie, responsabilité environnementale",
+      "Travail en équipe/réseau et en autonomie au service d'un projet",
+      "Auto-évaluation de ses actions"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Licence 1 – Semestre 1 (tronc commun, maquette 2021)",
+   "units": [
+    {
+     "name": "Algorithmique 1",
+     "description": "",
+     "topics": [
+      "notion de problème, instance, taille de l'instance",
+      "complexité, terminaison, preuve de validité",
+      "traitement itératif",
+      "structures : tableaux, listes chaînées, piles, files",
+      "fonctions récursives : recherche dichotomique",
+      "tris : insertion, sélection, fusion, autres exemples"
+     ],
+     "code": "HAI101I",
+     "hours": "45h"
+    },
+    {
+     "name": "Programmation fonctionnelle",
+     "description": "",
+     "topics": [
+      "lambda-calcul (modèle de calcul des langages fonctionnels)",
+      "OCaml : types de base et définitions",
+      "déclarations de fonctions",
+      "tuples et listes",
+      "types sommes et enregistrements",
+      "exceptions",
+      "fonctions d'ordre supérieur, itérateurs sur les listes",
+      "modules et foncteurs (si le temps le permet)"
+     ],
+     "code": "HAI102I",
+     "hours": "45h"
+    },
+    {
+     "name": "Utilisation de systèmes informatiques",
+     "description": "",
+     "topics": [
+      "session, fichiers (types), répertoires, droits d'accès",
+      "programme, processus",
+      "commandes et langage de commandes",
+      "démarrage (boot, multi-boot), mode console vs graphique",
+      "client/serveur, protocole, identification, internet",
+      "expressions régulières",
+      "commandes Linux, bash, écriture de scripts, pages man",
+      "configuration des applications réseaux, outils time/ping",
+      "installation d'un système Linux et configuration réseau"
+     ],
+     "code": "HAI103I",
+     "hours": "36h"
+    },
+    {
+     "name": "Jouons aux automates déterministes",
+     "description": "",
+     "topics": [
+      "langages et représentation, langages rationnels",
+      "automates d'états finis, langage reconnu",
+      "opérations sur automates et langages",
+      "automates non déterministes et déterminisation",
+      "expressions régulières, langages réguliers",
+      "minimisation d'un automate déterministe"
+     ],
+     "code": "HAI104I",
+     "hours": "27h"
+    },
+    {
+     "name": "Mathématiques pour l'informatique",
+     "description": "",
+     "topics": [
+      "combinatoire et dénombrement",
+      "logique",
+      "suites et récurrences"
+     ],
+     "code": "HAI105X",
+     "hours": "36h"
+    },
+    {
+     "name": "Anglais S1",
+     "description": "",
+     "topics": [],
+     "code": "HAL101L",
+     "hours": "9h"
+    },
+    {
+     "name": "Mineure Bio-info : BioInfo 1",
+     "description": "",
+     "topics": [
+      "rappels de biologie, formats de données, banques/bases de données",
+      "BioPython : Seq et SeqRecord",
+      "analyse et comparaison de séquences par scripts Python",
+      "récupération de séquences dans les banques de données",
+      "projet d'automatisation d'analyse de séquences"
+     ],
+     "code": "HAI109H",
+     "hours": "36h"
+    },
+    {
+     "name": "Mineure EEA : Mathématiques pour l'EEA / Électronique 1 / Électronique 2",
+     "description": "",
+     "topics": [
+      "dérivation",
+      "intégration",
+      "nombres complexes"
+     ],
+     "code": "HAI106X / HAE101E / HAE102E",
+     "hours": "18h + 36h + 18h"
+    },
+    {
+     "name": "Mineure Remise à niveau : Python",
+     "description": "",
+     "topics": [
+      "syntaxe, variables, types, affectation",
+      "structures conditionnelles et itératives",
+      "listes, chaînes de caractères",
+      "récursivité",
+      "mini-projets"
+     ],
+     "code": "HAI108I2",
+     "hours": "36h"
+    },
+    {
+     "name": "Mineure Remise à niveau : Mathématiques",
+     "description": "",
+     "topics": [
+      "calcul élémentaire : fractions, puissances, logarithme, sommations",
+      "logique et raisonnement : négation, connecteurs, quantificateurs, implication, équivalence, contraposée",
+      "raisonnement par contraposition, récurrence, absurde",
+      "analyse : limite, dérivation, extremum",
+      "suites et récurrences",
+      "probabilités"
+     ],
+     "code": "HAI107I2",
+     "hours": "36h"
+    }
+   ]
+  },
+  {
+   "group": "Licence 1 – Semestre 2 (tronc commun, maquette 2021)",
+   "units": [
+    {
+     "name": "Algorithmique 2",
+     "description": "",
+     "topics": [
+      "structures arborescentes : arbres binaires, tas, ABR, files de priorité",
+      "tri par tas, borne inférieure sur le tri",
+      "graphes : matrices d'adjacence, listes d'arêtes, listes de voisins",
+      "connexité, parcours en profondeur et en largeur, tri topologique",
+      "plus courts chemins : Dijkstra avec tas"
+     ],
+     "code": "HAI201I",
+     "hours": "45h"
+    },
+    {
+     "name": "Programmation événementielle et Web",
+     "description": "",
+     "topics": [
+      "HTTP, HTML, CSS, bootstrap",
+      "langage PHP",
+      "langage JavaScript"
+     ],
+     "code": "HAI203I",
+     "hours": "36h"
+    },
+    {
+     "name": "Programmation C",
+     "description": "",
+     "topics": [
+      "variables, constantes, types, opérateurs, expressions, instructions, structures de contrôle, fonctions",
+      "environnement en mémoire, notion d'adresse",
+      "enregistrement, tableau, pointeur",
+      "segments mémoire d'un processus : compteur ordinal, données, pile, tas",
+      "appel de fonctions",
+      "allocation statique et dynamique",
+      "mode noyau, appels système, E/S et fichiers",
+      "modularité",
+      "compilation, édition des liens, make",
+      "débogueur"
+     ],
+     "code": "HAI202I",
+     "hours": "45h"
+    },
+    {
+     "name": "Mathématiques du choix collectif",
+     "description": "",
+     "topics": [
+      "modèles et résultats du choix collectif (Borda, Condorcet)",
+      "choix computationnel"
+     ],
+     "code": "HAI204X",
+     "hours": "36h"
+    },
+    {
+     "name": "Culture générale",
+     "description": "",
+     "topics": [],
+     "code": "HA2G00H",
+     "hours": "18h"
+    },
+    {
+     "name": "Anglais S2",
+     "description": "",
+     "topics": [],
+     "code": "HAL201L",
+     "hours": "18h"
+    },
+    {
+     "name": "Mineure Bio-info : BioInfo 2 / Bio-Stats",
+     "description": "",
+     "topics": [
+      "séquençage/assemblage, comparaison de séquences (motifs, alignement, BLAST)",
+      "BioPython : objets alignement et blast",
+      "git et snakemake",
+      "pipeline d'automatisation de comparaison de séquences"
+     ],
+     "code": "HAI208H / HAI207X",
+     "hours": "36h + 36h"
+    },
+    {
+     "name": "Mineures EEA et Remise à niveau : Probabilités-statistiques",
+     "description": "",
+     "topics": [
+      "probabilités et statistiques"
+     ],
+     "code": "HAI205X",
+     "hours": "36h"
+    },
+    {
+     "name": "Architecture des ordinateurs et assembleur",
+     "description": "",
+     "topics": [
+      "évolution technologique, principe de Von Neumann",
+      "instructions : format, codage, accès mémoire",
+      "unité de traitement : éléments combinatoires et séquentiels, fonctionnement, améliorations",
+      "décodage d'instruction, microprogrammation",
+      "interruptions : principe, vectorisation",
+      "entrées/sorties, circuits d'interface"
+     ],
+     "code": "HAI206E",
+     "hours": "36h"
+    }
+   ]
+  },
+  {
+   "group": "Licence 2 – Semestres 3 et 4 (maquette 2021)",
+   "units": [
+    {
+     "name": "Modélisation et programmation Objet 1",
+     "description": "",
+     "topics": [
+      "UML : architecture générale, diagrammes de cas d'utilisation, de classes et d'instances",
+      "acteurs, scénarios, classes, instances, attributs, opérations, associations, interfaces, spécialisation",
+      "Java : classe, instance, héritage, variables/méthodes de classe, visibilité, paquetages",
+      "liaisons statique et dynamique",
+      "traduction des associations ; collections (listes, dictionnaires) ; classes génériques"
+     ],
+     "code": "HAI301I",
+     "hours": "45h"
+    },
+    {
+     "name": "SI et BD 1",
+     "description": "",
+     "topics": [
+      "modèle entité/association, modèle relationnel",
+      "modélisation des traitements (MCT, MOT)",
+      "création, manipulation, interrogation de BD relationnelles"
+     ],
+     "code": "HAI302I",
+     "hours": "45h"
+    },
+    {
+     "name": "Systèmes",
+     "description": "",
+     "topics": [
+      "systèmes d'exploitation, Unix, programmation C avec appels système",
+      "entrées/sorties",
+      "processus lourds (fork)",
+      "systèmes de fichiers",
+      "signaux",
+      "tubes anonymes et nommés",
+      "threads et synchronisation"
+     ],
+     "code": "HAI303I",
+     "hours": "45h"
+    },
+    {
+     "name": "Logique propositionnelle",
+     "description": "",
+     "topics": [
+      "syntaxe : connecteurs, formules, formes normales et clausales",
+      "sémantique : modèle, tables de vérité, satisfiabilité, validité, conséquence",
+      "modélisation de problèmes",
+      "preuve formelle : séquents, système LK, résolution",
+      "correction et complétude",
+      "correspondance de Curry-Howard",
+      "introduction à la logique du premier ordre"
+     ],
+     "code": "HAI304I",
+     "hours": "45h"
+    },
+    {
+     "name": "Programmation web 2",
+     "description": "",
+     "topics": [
+      "sessions et cookies en PHP",
+      "PDO, ORM, frameworks PHP",
+      "AJAX, jQuery",
+      "cartes (OpenLayers), D3.js",
+      "web sockets avec Node.js",
+      "frameworks JavaScript, Web Service"
+     ],
+     "code": "HAI305I",
+     "hours": "36h"
+    },
+    {
+     "name": "Arithmétique",
+     "description": "",
+     "topics": [
+      "bases et changement de bases",
+      "représentation des nombres",
+      "arithmétique modulaire",
+      "primalité, décomposition, pgcd, Bézout"
+     ],
+     "code": "HAI306X",
+     "hours": "36h"
+    },
+    {
+     "name": "Modélisation et programmation Objet 2",
+     "description": "",
+     "topics": [
+      "principe de substitution de Liskov",
+      "liaison dynamique/statique approfondies",
+      "classes imbriquées, paquetages, modules",
+      "généricité, sous-typage",
+      "programmation par contrats : interfaces, assertions, exceptions",
+      "introspection, annotations",
+      "flux de données (streams)",
+      "diagrammes dynamiques UML, composants, déploiement"
+     ],
+     "code": "HAI401I",
+     "hours": "45h"
+    },
+    {
+     "name": "Modèles de calculs",
+     "description": "",
+     "topics": [
+      "jeux de Post",
+      "automates déterministes/non déterministes, expressions rationnelles",
+      "fonctions récursives primitives",
+      "machines de Turing",
+      "automates cellulaires",
+      "introduction à la logique pour raisonner sur les modèles de calcul"
+     ],
+     "code": "HAI402I",
+     "hours": "45h"
+    },
+    {
+     "name": "Algorithmique 3",
+     "description": "",
+     "topics": [
+      "algorithmes gloutons, arbre couvrant de poids minimum, codage de Huffman",
+      "union-find",
+      "diviser pour régner, théorème maître, multiplication d'entiers, calculs de rang",
+      "programmation dynamique : plus courts chemins tous couples, distance d'édition, voyageur de commerce"
+     ],
+     "code": "HAI403I",
+     "hours": "45h"
+    },
+    {
+     "name": "IP, protocoles et communication",
+     "description": "",
+     "topics": [
+      "composants matériels réseau, modèle OSI, service/protocole, TCP/IP",
+      "couche réseau : adressage IP, routage, protocoles de routage, congestion, erreurs",
+      "couche transport, TCP",
+      "DHCP, DNS",
+      "simulation de réseaux"
+     ],
+     "code": "HAI404I",
+     "hours": "36h"
+    },
+    {
+     "name": "Projet de programmation 1",
+     "description": "",
+     "topics": [
+      "analyse, conception, développement en groupe d'un projet de grande échelle",
+      "rapport et soutenance"
+     ],
+     "code": "HAI405I",
+     "hours": "45h"
+    },
+    {
+     "name": "Algèbre linéaire et calcul matriciel",
+     "description": "",
+     "topics": [],
+     "code": "HAI406X",
+     "hours": "36h"
+    },
+    {
+     "name": "Anglais S3 / S4",
+     "description": "",
+     "topics": [],
+     "code": "HAL301L / HAL401L",
+     "hours": "18h + 18h"
+    }
+   ]
+  },
+  {
+   "group": "Licence 3 – Semestres 5 et 6 (maquette 2021)",
+   "units": [
+    {
+     "name": "Ateliers de génie logiciel",
+     "description": "",
+     "topics": [
+      "gestion de version",
+      "modélisation",
+      "développement de tests",
+      "virtualisation",
+      "intégration continue"
+     ],
+     "code": "HAI501I",
+     "hours": "45h"
+    },
+    {
+     "name": "SI et BD 2",
+     "description": "",
+     "topics": [
+      "conception de BD : extension E/A et UML",
+      "dépendances fonctionnelles et normalisation : fermeture transitive, couverture minimale, dépendances multivaluées, chase, formes normales",
+      "SQL avancé : LMD, LDD, LCD",
+      "transactions",
+      "langage procédural, triggers",
+      "index et optimisation",
+      "SGBD Oracle (MySQL, Postgres en projet)"
+     ],
+     "code": "HAI502I",
+     "hours": "45h"
+    },
+    {
+     "name": "Algorithmique 4",
+     "description": "",
+     "topics": [
+      "recherche exhaustive et retour sur trace (backtrack)",
+      "algorithmes d'approximation",
+      "analyse en moyenne et analyse amortie",
+      "algorithmes probabilistes, tables de hachage"
+     ],
+     "code": "HAI503I",
+     "hours": "45h"
+    },
+    {
+     "name": "Logique du premier ordre",
+     "description": "",
+     "topics": [
+      "syntaxe des termes et formules",
+      "interprétations, modèles",
+      "calcul des séquents",
+      "formes prénexes, Skolem, normales",
+      "unification, résolution",
+      "Prolog",
+      "théorème de complétude",
+      "indécidabilité et incomplétude de l'arithmétique (présentation informelle)"
+     ],
+     "code": "HAI504I",
+     "hours": "45h"
+    },
+    {
+     "name": "Calcul formel et scientifique",
+     "description": "",
+     "topics": [
+      "logiciel de calcul : interprète, bibliothèques",
+      "calcul dans N, Z, Q, R, C et expressions symboliques (polynômes, trigonométrie, suites, séries)",
+      "résolution d'équations, visualisation graphique",
+      "limites des logiciels de calcul"
+     ],
+     "code": "HAI507I",
+     "hours": "36h"
+    },
+    {
+     "name": "Préprofessionnalisation en informatique",
+     "description": "",
+     "topics": [
+      "marché de l'emploi, secteurs, métiers",
+      "projet professionnel, réseau",
+      "communication orale et écrite"
+     ],
+     "code": "HAI505I",
+     "hours": "18h"
+    },
+    {
+     "name": "Exposés (scientifiques et pro) par parcours",
+     "description": "",
+     "topics": [
+      "interventions de chercheurs et d'industriels",
+      "masters Informatique (IASD, Imagine, Algorithmique, GL, RIC), BioInformatique, Géomatique, MEEF NSI"
+     ],
+     "code": "HAI506I",
+     "hours": "18h"
+    },
+    {
+     "name": "Compilation / Analyse syntaxique et interprétation",
+     "description": "",
+     "topics": [
+      "théorie des langages formels",
+      "analyse lexicale par automates d'états finis",
+      "analyse syntaxique descendante par automate à pile",
+      "analyse syntaxique ascendante par automate à pile"
+     ],
+     "code": "HAI601I",
+     "hours": "45h"
+    },
+    {
+     "name": "Complexité, calculabilité, décidabilité",
+     "description": "",
+     "topics": [
+      "calculabilité",
+      "classes P, NP, NP-complet, co-NP, NL",
+      "réduction polynomiale"
+     ],
+     "code": "HAI602I",
+     "hours": "45h"
+    },
+    {
+     "name": "Vérification",
+     "description": "",
+     "topics": [
+      "systèmes critiques",
+      "méthodes formelles déductives",
+      "model-checking"
+     ],
+     "code": "HAI603I",
+     "hours": "45h"
+    },
+    {
+     "name": "Programmation multitâches",
+     "description": "",
+     "topics": [
+      "multi-thread et multi-processus en C",
+      "partage de données et synchronisation",
+      "échange de messages TCP et UDP",
+      "systèmes répartis, parallélisation, évaluation"
+     ],
+     "code": "HAI604I",
+     "hours": "45h"
+    },
+    {
+     "name": "Données multimédia",
+     "description": "",
+     "topics": [
+      "son : traitement du signal, filtrage, bande passante",
+      "images : segmentation, filtrage",
+      "vidéo : détection et suivi de cibles",
+      "3D : maillages, OpenGL, animation, jeux"
+     ],
+     "code": "HAI605I",
+     "hours": "45h"
+    },
+    {
+     "name": "Projet de programmation 2",
+     "description": "",
+     "topics": [],
+     "code": "HAI606I",
+     "hours": "45h"
+    },
+    {
+     "name": "Anglais S5",
+     "description": "",
+     "topics": [],
+     "code": "HAL501L",
+     "hours": "18h"
+    }
+   ]
+  },
+  {
+   "group": "Montpellier – maquette 2026-2027 (fiches formations.umontpellier.fr, ECTS)",
+   "units": [
+    {
+     "name": "L1 S1 : Bases de l'algorithmique et de la programmation (8), Bases de données (5), Mathématiques pour l'informatique 1 (6), Structures discrètes (5), Environnement informatique (4), Méthodologie universitaire (2)",
+     "description": "",
+     "topics": [
+      "intitulés seuls : contenus détaillés non publiés dans les fiches 2026"
+     ],
+     "ects": 30
+    },
+    {
+     "name": "L1 S2 : Programmation par objets (7), Algorithmique des structures linéaires (7), Mathématiques pour l'informatique 2 (6), Architecture et assembleur (4 ; 13,5h CM, 10,5h TD, 12h TP), Projet bilan (3), Anglais (2), POR (1)",
+     "description": "",
+     "topics": [
+      "Architecture et assembleur : circuits numériques combinatoires et séquentiels, architecture de calculateur (recherche et séquencement d'instructions, accès mémoire, interruptions), Von Neumann, format et codage d'instructions, microprogrammation, entrées/sorties"
+     ],
+     "ects": 30
+    },
+    {
+     "name": "L2 S3 : Algorithmique des structures arborescentes (6), Modélisation et programmation avancée par objets (6), Web : architecture 3-tiers (5), Système (5), Mathématiques 3 (4), Anglais (2), ASTRE – transition écologique (2)",
+     "description": "",
+     "topics": [
+      "intitulés seuls"
+     ],
+     "ects": 30
+    },
+    {
+     "name": "L2 S4 : Réseaux et programmation multitâches (7), Modèles de calculs (5), Projet de programmation 1 (5), Mathématiques 4 – algèbre linéaire (4), Programmation fonctionnelle (4), Projet personnel et professionnel (2), Anglais (2), POR (1)",
+     "description": "",
+     "topics": [
+      "intitulés seuls"
+     ],
+     "ects": 30
+    },
+    {
+     "name": "L3 S5 : Logique (7), Ingénierie logicielle (6), Méthodes algorithmiques (6), Base de données 2 (5), Web avancé (4), Anglais (2)",
+     "description": "",
+     "topics": [
+      "intitulés seuls"
+     ],
+     "ects": 30
+    },
+    {
+     "name": "L3 S6 : Compilation (6), Complexité et calculabilité (5), Projet de programmation 2 (5), Introduction à l'apprentissage automatique (3), Anglais (2), PORE (1), un choix parmi Logique et systèmes intelligents / Données multimédia (4), un choix parmi Bioinfo / Calcul formel et scientifique (4)  – ou stage (10) en parcours alternance",
+     "description": "",
+     "topics": [
+      "intitulés seuls"
+     ],
+     "ects": 30
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,683 @@
+
+Rechercher une certification - France compétences
+Contenu
+Recherche
+Menu
+Pied de page
+ Médiation
+ International
+Rechercher
+certifications
+certifications
+base documentaire
+base documentaire
+articles
+articles
+Rechercher
+ Qui sommes-nous
+Bouton Icône
+Nos missions 
+Financer
+ Financement du système
+ Répartition des contributions
+ Pilotage de la péréquation interbranches
+ Veille sur la soutenabilité du système
+Réguler
+ Régulation du marché
+ Certification professionnelle
+ Niveaux de prise en charge des contrats d’apprentissage
+ Observation des coûts
+ Conseil en évolution professionnelle
+ Qualité de la formation
+ Transition professionnelle
+Améliorer
+ Amélioration de l'écosystème
+ Études et évaluations
+ Grande Bibliothèque
+ Trouver son OPCO
+ Médiation
+Notre organisation
+Stratégie
+ Notre feuille de route stratégique
+Gouvernance
+ Conseil d'administration
+ Président du Conseil d'administration
+ Commissions thématiques
+Organisation interne
+ Nos équipes
+ Directeur général et délégations de signature
+ Nous rejoindre
+Publications institutionnelles
+ Rapports d'activité
+ Comptes annuels
+ Certification professionnelle
+Bouton Icône
+Certification
+professionnelle
+ Trouver une certification professionnelle
+ Enregistrer une certification professionnelle
+ Qu'est-ce que la certification professionnelle
+ Documentation et aide
+ Décisions d'enregistrement
+Les articles les plus récents sur la certification professionnelle
+ Certification professionnelle : le calendrier des séances de la Commission pour 2027
+ Décisions d’enregistrement aux répertoires nationaux – Novembre 2026
+ Métiers en particulière évolution ou en émergence : la liste est actualisée
+ Formation, Apprentissage, Parcours professionnel
+Bouton Icône
+Comprendre
+l'écosystème
+ Qui fait quoi
+ Le rôle de France compétences
+Je suis professionnel 
+du secteur
+Je souhaite
+ Enregistrer une certification professionnelle
+ Trouver une certification professionnelle
+ Déposer mes données comptables et analytiques
+ Télécharger le référentiel des niveaux de prise en charge
+ Trouver mon OPCO
+ Accéder à la Grande Bibliothèque
+ Consulter les études et publications de France compétences
+ Me reporter aux délibérations de France compétences
+ Parcourir l'espace tutoriel de la certification pofessionnelle
+Je suis salarié, demandeur
+d’emploi, apprenti
+Je souhaite
+ Accéder à mon compte formation 
+ Trouver une certification professionnelle
+ Faire un point sur ma carrière
+ Connaitre les dispositifs de la formation 
+ Me renseigner sur l’apprentissage 
+ Engager une médiation (CEP ou PTP) 
+ Consulter les études et publications de France compétences 
+Je suis 
+employeur
+Je souhaite
+ Trouver mon OPCO 
+ Trouver une certification professionnelle
+ Connaitre les niveaux de prise en charge de l'apprentissage 
+ Accompagner mes salariés 
+ Accéder à des études sectorielles 
+ Consulter les études et publications de France compétences
+ Ressources, Publications
+Bouton Icône
+Ressources 
+de la certification professionnelle
+ Guides et Vadémécum 
+ Notices d'aide et Notes d'analyse
+ Calendrier des commissions 
+ Rapport de référencement du cadre français au cadre européen des certifications
+Travaux 
+d’évaluation
+ Toutes les publications 
+ Notes d'études
+ Rapports d'études 
+Rapports
+annuels
+ Rapports d'activité
+ Rapport sur l'usage des fonds 
+ Rapports de la médiation
+ Rapports d'exécution de la feuille de route stratégique
+ Nos dernières publications
+Bouton Icône
+Calendrier des commissions de la certification professionnelle
+Bouton Icône
+Désignation modificative des membres des commissions Audit et Finances, Évaluation et Recommandations
+ Décisions, Textes juridiques 
+Bouton Icône
+Délibérations 
+du Conseil 
+d’administration
+ Délibérations du Conseil d’administration 
+Décisions d’enregistrement
+des certifications professionnelles 
+ Décisions d’enregistrements aux répertoires nationaux 
+Textes légaux
+et réglementaires
+ Textes de lois, décrets et arrêtés
+ Cadre normatif de la certification professionnelle
+Rechercher
+Ouvrir le menu de navigation
+Certification professionnelle
+ Accueil
+ Trouver une certification
+ Répertoire national des certifications professionnelles
+ Expert en ingénierie de l'intelligence artificielle et des applications
+Expert en ingénierie de l'intelligence artificielle et des applications
+Code de la fiche :
+RNCP42147
+Etat :
+Active
+ Télécharger la fiche
+ Aide en ligne
+Supplément Europass :
+FR
+-
+ EN
+Bouton Icône
+ Veuillez recopier les caractères :
+* Ce champ est obligatoire
+ Valider
+L'essentiel
+Nomenclature
+du niveau de qualification
+ Niveau 7
+Code(s) NSF
+ 326 : 
+ Informatique, traitement de l'information, réseaux de transmission
+Formacode(s)
+ 31094 : 
+ Gestion projet informatique
+ 31028 : 
+ Intelligence artificielle
+ 30854 : 
+ Langages informatiques
+ 31026 : 
+ Data science
+ 31011 : 
+ Cloud Computing
+Date d’échéance
+de l’enregistrement
+ 30-04-2029
+ Nomenclature
+du niveau de qualification
+Niveau 7
+ Code(s) NSF
+326 : 
+ Informatique, traitement de l'information, réseaux de transmission
+ Formacode(s)
+31094 : 
+ Gestion projet informatique
+31028 : 
+ Intelligence artificielle
+30854 : 
+ Langages informatiques
+31026 : 
+ Data science
+31011 : 
+ Cloud Computing
+ Date d’échéance
+de l’enregistrement
+30-04-2029
+Certificateur(s)
+Résumé de la certification
+Blocs de compétences
+Secteur d’activité et type d’emploi
+Voie d’accès
+Liens avec d’autres certifications professionnelles, certifications ou habilitations
+Base légale
+Pour plus d’informations
+ Certificateur(s)
+ Nom légal
+ Siret
+ Nom commercial
+ Site internet
+ ECOLE SUP INFORMATIQUE ELECTRON AUTOMAT
+ 31134913800017
+ ESIEA
+ https://www.esiea.fr/
+ Résumé de la certification
+ Objectifs et contexte de la certification :
+La certification "Expert en ingénierie de l'intelligence artificielle et des applications" vise à former des experts capables de concevoir, développer, intégrer et industrialiser des solutions d’intelligence artificielle dans des environnements logiciels complexes. Ces professionnels maîtrisent l’ensemble du cycle de vie d’un projet intégrant l'IA, depuis l’analyse du besoin jusqu’au déploiement en production, en passant par la modélisation, l’architecture logicielle, la gouvernance des données et la sécurisation des systèmes.
+ Activités visées :
+Analyse du besoin
+Conseil sur les technologies, outils, services
+Proposition d'une solution
+Analyse du retour sur investissement
+Priorisation des fonctionnalités à livrer
+Planification de l'exécution
+Suivi de l'avancement
+Animation de l'équipe
+Conception d'une solution d'intelligence artificielle
+Intégration et industrialisation d'une solution d'intelligence artificielle
+Conception de l'architecture et de la solution logicielle
+Déploiement continue de la solution logicielle
+Gestion des données massives (big data)
+Déploiement applicatif dans le cloud
+ Compétences attestées :
+Organiser et conduire une réunion en pratiquant l’écoute active et en identifiant la typologie du client pour affiner sa demande et construire un argumentaire adapté à ses besoins
+Analyser les besoins du client en réalisant un diagnostic de son écosystème interne et externe ; pour proposer une solution adaptée au contexte normatif et juridique de l’entreprise.
+Analyser l’environnement technologique en menant une étude comparative des moyens techniques et services existants de façon à identifier les pistes de solutions et répondre aux besoins du client en prenant en compte les impacts sociaux, sociétaux & environnementaux
+Concevoir une solution à partir des besoins et risques exprimés par la modélisation d’une architecture, afin de la présenter au client et de l’assister sur sa prise de décision
+Réaliser une estimation des coûts de la solution en prenant en compte les dépenses d’exploitation et les gains non quantifiables, afin d’évaluer le retour sur investissement du (des) projet(s) et déterminer la rentabilité de la solution envisagée.
+Établir une liste priorisée des fonctionnalités à livrer dans un cadre contractuel en tenant compte des exigences du projet afin de fournir le produit (ou le service) qui permet d’apporter une valeur ajoutée aux besoins du client.
+Planifier l’exécution du projet en déterminant le cadre méthodologique, les rôles des parties prenantes et le planning prévisionnel permettant de converger vers l’atteinte des objectifs du projet.
+Assurer le suivi du projet en mesurant régulièrement l’avancée du projet avec les outils et méthodes appropriés afin d’appliquer des mesures adaptatives et garantir la satisfaction du client et des utilisateurs.
+Faciliter l’organisation et l’environnement de travail de son espace et/ou celui de l’équipe en mettant en œuvre des actions d’amélioration, de communication et/ou de responsabilisation afin d’impliquer toutes les parties prenantes dans l’atteinte des objectifs du projet.
+ Identifier les enjeux scientifiques, technologiques, économiques, juridiques et éthiques de l’intelligence artificielle pour apporter une valeur ajoutée par l’utilisation des solutions d’intelligence artificielle dans une application et en mesurer la faisabilité.
+Concevoir une solution d’intelligence artificielle prenant en compte les données disponibles pour répondre à une problématique métier donnée et en mesurer la pertinence et efficacité
+Mettre en œuvre des modèles d’apprentissage automatique et d’intelligence artificielle selon une méthodologie MLOps pour automatiser les outils de production en prenant en compte les contraintes technologiques et économiques.
+Concevoir, modéliser et développer une architecture cross platform, secure by design et reposant sur des technologies et ressources disponibles (publiques, hybrides ou privées), à partir des exigences et attributs de qualité pour répondre à un cahier des charges d’une application
+Industrialiser le développement du logiciel à l’aide d’outils d’automatisation en décrivant le processus de déploiement de manière à faire évoluer les logiciels développés et minimiser les erreurs de manipulation par les tiers.
+Concevoir une infrastructure adaptée et gérer les données à toutes les étapes du cycle de vie : collecte, préparation, exploitation, modélisation, visualisation en  appliquant les règles de gouvernance des données (RGPD, DSA) et en assurant leur sécurisation.
+En appliquant les principes MLOps et DevOps à une architecture adaptée, déployer et maintenir une application dans un cloud privé, hybride ou public dont les aspects financiers, sécurité et scalabilité sont pris en compte
+ Modalités d'évaluation :
+Mises en situation professionnelle simulée individuelle
+Cas pratiques individuels 
+Études de cas individuelles 
+Mémoire rédigé individuellement et décrivant en détails les activités réalisées pendant le parcours réalisé en entreprise
+Soutenance finale individuelle devant un jury
+ Blocs de compétences
+ RNCP42147BC01 - Gérer la relation commanditaire
+ Liste de compétences
+ Modalités d'évaluation
+Organiser et conduire une réunion en pratiquant l’écoute active et en identifiant la typologie du client pour affiner sa demande et construire un argumentaire adapté à ses besoins
+Analyser les besoins du client en réalisant un diagnostic de son écosystème interne et externe ; pour proposer une solution adaptée au contexte normatif et juridique de l’entreprise.
+Analyser l’environnement technologique en menant une étude comparative des moyens techniques et services existants de façon à identifier les pistes de solutions et répondre aux besoins du client en prenant en compte les impacts sociaux, sociétaux & environnementaux
+Concevoir une solution à partir des besoins et risques exprimés par la modélisation d’une architecture, afin de la présenter au client et de l’assister sur sa prise de décision
+Réaliser une estimation des coûts de la solution en prenant en compte les dépenses d’exploitation et les gains non quantifiables, afin d’évaluer le retour sur investissement du (des) projet(s) et déterminer la rentabilité de la solution envisagée.
+Mise en situation professionnelle simulée individuelle en français et/ou en anglais
+Cas pratiques individuels en français et/ou en anglais
+Cas pratique en équipe de 2 à 3 personnes en français et/ou en anglais 
+ RNCP42147BC02 - Piloter des projets d'ingénierie logicielle
+ Liste de compétences
+ Modalités d'évaluation
+Établir une liste priorisée des fonctionnalités à livrer dans un cadre contractuel en tenant compte des exigences du projet afin de fournir le produit (ou le service) qui permet d’apporter une valeur ajoutée aux besoins du client.
+Planifier l’exécution du projet en déterminant le cadre méthodologique, les rôles des parties prenantes et le planning prévisionnel permettant de converger vers l’atteinte des objectifs du projet.
+Assurer le suivi du projet en mesurant régulièrement l’avancée du projet avec les outils et méthodes appropriés afin d’appliquer des mesures adaptatives et garantir la satisfaction du client et des utilisateurs.
+Faciliter l’organisation et l’environnement de travail de son espace et/ou celui de l’équipe en mettant en œuvre des actions d’amélioration, de communication et/ou de responsabilisation afin d’impliquer toutes les parties prenantes dans l’atteinte des objectifs du projet.
+Mise en situation professionnelle simulée individuelle
+Cas pratiques individuels
+Étude de cas individuelle
+ RNCP42147BC03 - Intégrer et industrialiser l'intelligence artificielle dans les logiciels
+ Liste de compétences
+ Modalités d'évaluation
+Identifier les enjeux scientifiques, technologiques, économiques, juridiques et éthiques de l’intelligence artificielle pour apporter une valeur ajoutée par l’utilisation des solutions d’intelligence artificielle dans une application et en mesurer la faisabilité.
+Concevoir une solution d’intelligence artificielle prenant en compte les données disponibles pour répondre à une problématique métier donnée et en mesurer la pertinence et efficacité
+Mettre en œuvre des modèles d’apprentissage automatique et d’intelligence artificielle selon une méthodologie MLOps pour automatiser les outils de production en prenant en compte les contraintes technologiques et économiques.
+Mise en situation professionnelle simulée individuelle
+Mise en situation professionnelle simulée en équipe de 2 à 3 personnes 
+ RNCP42147BC04 - Architecturer, développer et déployer des applications complexes intégrant des enjeux data, cloud computing, sécurité et multi plateformes 
+ Liste de compétences
+ Modalités d'évaluation
+Concevoir, modéliser et développer une architecture cross platform, secure by design et reposant sur des technologies et ressources disponibles (publiques, hybrides ou privées), à partir des exigences et attributs de qualité pour répondre à un cahier des charges d’une application
+Industrialiser le développement du logiciel à l’aide d’outils d’automatisation en décrivant le processus de déploiement de manière à faire évoluer les logiciels développés et minimiser les erreurs de manipulation par les tiers.
+Concevoir une infrastructure adaptée et gérer les données à toutes les étapes du cycle de vie : collecte, préparation, exploitation, modélisation, visualisation en  appliquant les règles de gouvernance des données (RGPD, DSA) et en assurant leur sécurisation.
+En appliquant les principes MLOps et DevOps à une architecture adaptée, déployer et maintenir une application dans un cloud privé, hybride ou public dont les aspects financiers, sécurité et scalabilité sont pris en compte
+Cas pratique individuel
+Cas pratique en équipe de 2 à 3 personnes
+ Description des modalités d'acquisition de la certification par capitalisation des blocs de compétences et/ou par correspondance :
+Pour les candidats ayant suivi les voies d’accès « Après un parcours de formation sous statut d’élève ou d’étudiant », « En contrat d’apprentissage » et « En contrat de professionnalisation », les modalités d’acquisition de la certification sont : 
+la validation de tous les modules de formation
+un mémoire décrivant en détail les activités réalisées durant le parcours en entreprise
+le livret de suivi du candidat en entreprise
+une soutenance finale individuelle à la fin du parcours de formation 
+Pour les candidats ayant suivi la voie d’accès « Par expérience », les modalités d’acquisition de la certification sont :
+la validation du livret de compétences justifiant d’une expérience démontrant pour chacune des 16 compétences du référentiel, leur maîtrise
+un entretien individuel à la fin du parcours de VAE
+ Secteur d’activité et type d’emploi
+ Secteurs d’activités :
+La certification s’adresse à des professionnels évoluant dans des secteurs où l’intelligence artificielle transforme les pratiques, les produits et les services. Elle répond aux besoins croissants en compétences techniques, organisationnelles et éthiques dans les domaines suivants :
+Technologies et numérique
+Éditeurs de logiciels
+Entreprises de services du numérique (ESN)
+Startups en IA, data science, cloud computing
+Industrie et ingénierie
+Industrie 4.0 : automatisation, robotique, maintenance prédictive
+Aéronautique, automobile, énergie : systèmes embarqués, IA embarquée
+Logistique & optimisation de ressources
+Banque et assurance
+Scoring, détection de fraude, automatisation des processus
+Analyse prédictive, gestion des risques
+Chatbots et assistants intelligents
+Commerce, marketing et relation client
+Personnalisation des offres, recommandation
+Analyse comportementale, segmentation
+Automatisation du support client
+Transport et logistique
+Optimisation des flux, prévision de la demande
+Véhicules autonomes, IA embarquée
+Gestion intelligente des entrepôts
+Secteur public et collectivités
+Smart cities, gestion intelligente des infrastructures
+IA pour l’aide à la décision publique
+Gestion des données publiques
+ Type d'emplois accessibles :
+Les titulaires de la certification peuvent exercer des fonctions à haute responsabilité dans des environnements techniques et innovants, notamment :
+Fonctions techniques :
+Data engineer
+Architecte de solutions IA
+Développeur Machine learning
+Ingénieur MLOps / DevOps
+Ingénieur cloud et déploiement applicatif
+Fonctions stratégiques et transversales :
+Consultant en transformation digitale et IA
+Chef de projet IA
+Chef de projet logiciel/IT
+Expert en gouvernance des données
+Directeur technique/CTO
+ Code(s) ROME :
+M1805 - 
+ Études et développement informatique
+M1803 - 
+ Direction des systèmes d''information
+M1806 - 
+ Conseil et maîtrise d''ouvrage en systèmes d''information
+M1810 - 
+ Production et exploitation de systèmes d''information
+M1802 - 
+ Expertise et support en systèmes d''information
+ Références juridiques des règlementations d’activité :
+Aucune
+ Voie d’accès
+ Le cas échant, prérequis à l’entrée en formation :
+Un diplôme de niveau 6 dans le domaine de l'informatique est requis pour l'entrée en formation.
+ Le cas échant, prérequis à la validation de la certification :
+ Pré-requis disctincts pour les blocs de compétences :
+Non
+Validité des composantes acquises
+ Voie d’accès à la certification
+ Oui
+ Non
+ Composition des jurys
+ Date de dernière modification
+ Après un parcours de formation sous statut d’élève ou d’étudiant
+ X
+Le jury de la délivrance de la certification est composé de 2 représentants professionnels dans le métier visé (idéalement 1 homme et 1 femme) et de la directrice qualité de l'esiea
+ -
+ En contrat d’apprentissage
+ X
+Le jury de la délivrance de la certification est composé de 2 représentants professionnels dans le métier visé (idéalement 1 homme et 1 femme) et de la directrice qualité de l'esiea
+ -
+ Après un parcours de formation continue
+ X
+ -
+ -
+ En contrat de professionnalisation
+ X
+Le jury de la délivrance de la certification est composé de 2 représentants professionnels dans le métier visé (idéalement 1 homme et 1 femme) et de la directrice qualité de l'esiea
+ -
+ Par candidature individuelle
+ X
+ -
+ -
+ Par expérience
+ X
+Le jury de la délivrance de la certification est composé de 2 représentants professionnels dans le métier visé (idéalement 1 homme et 1 femme), du responsable du programme et de la directrice qualité de l'esiea
+ -
+Validité des composantes acquises
+ Oui
+ Non
+ Inscrite au cadre de la Nouvelle Calédonie
+ X
+ Inscrite au cadre de la Polynésie française
+ X
+ Liens avec d’autres certifications professionnelles, certifications ou habilitations
+ Certifications professionnelles enregistrées au RNCP en correspondance partielle :
+Certifications professionnelles enregistrées au RNCP en correspondance partielle
+ Bloc(s) de compétences concernés
+ Code et intitulé de la certification professionnelle reconnue en correspondance partielle
+ Bloc(s) de compétences en correspondance partielle
+ RNCP42147BC01 - Gérer la relation commanditaire
+ET
+RNCP42147BC02 - Piloter des projets d'ingénierie logicielle
+ RNCP40875 - Expert en ingénierie de données
+ RNCP40875BC04 - Déployer une stratégie de management et de gouvernance de la donnée
+ET
+RNCP40875BC05 - Piloter et manager des équipes projet data dans une organisation 
+ RNCP42147BC02 - Piloter des projets d'ingénierie logicielle
+ET
+RNCP42147BC03 - Intégrer et industrialiser l'intelligence artificielle dans les logiciels
+ RNCP38584 - Chef de projet en développement de solutions d'intelligence artificielle
+ RNCP38584BC04 - Conduire le développement informatique d’un projet d’intelligence artificielle
+ET
+RNCP38584BC05 - Valoriser les résultats du projet d’intelligence artificielle
+ET
+RNCP38584BC06 - Gérer un projet IA
+ RNCP42147BC02 - Piloter des projets d'ingénierie logicielle
+ET
+RNCP42147BC03 - Intégrer et industrialiser l'intelligence artificielle dans les logiciels
+ET
+RNCP42147BC04 - Architecturer, développer et déployer des applications complexes intégrant des enjeux data, cloud computing, sécurité et multi plateformes 
+ RNCP40551 - Chef de projets en intelligence artificielle et sciences des données (MS)
+ RNCP40551BC03 - Gérer des projets intégrant l'Intelligence Artificielle et la valorisation des données
+ET
+RNCP40551BC04 - Organiser l'extraction, la mise en forme et le stockage en temps réel de données massives structurées ou non sur des plateformes Cloud
+ET
+RNCP40551BC06 - Industrialiser les processus à base d'Intelligence Artificielle en faveur de leur fiabilité et certificabilité
+ RNCP42147BC02 - Piloter des projets d'ingénierie logicielle
+ET
+RNCP42147BC04 - Architecturer, développer et déployer des applications complexes intégrant des enjeux data, cloud computing, sécurité et multi plateformes 
+ RNCP38587 - Expert en ingénierie de l'intelligence artificielle
+ RNCP38587BC03 - Concevoir et piloter une infrastructure d’acquisition, de stockage, de traitement et de restitution de données
+ET
+RNCP38587BC04 - Piloter un projet d’intelligence artificielle 
+ RNCP42147BC02 - Piloter des projets d'ingénierie logicielle
+ET
+RNCP42147BC04 - Architecturer, développer et déployer des applications complexes intégrant des enjeux data, cloud computing, sécurité et multi plateformes 
+ RNCP40167 - Expert en ingénierie de données massives et intelligence artificielle
+ RNCP40167BC02 - Manager un projet en ingénierie de données massives et/ou IA
+ET
+RNCP40167BC03 - Assurer la gouvernance, gestion des risques et de la conformité d’un projet en ingénierie de données massives et IA
+ Base légale
+ Date du dernier Journal Officiel ou Bulletin Officiel :
+17-03-2021
+ Date de décision
+ 30-04-2026
+ Durée de l'enregistrement en années
+ 3
+ Date d'échéance de l'enregistrement
+ 30-04-2029
+ Date de dernière délivrance possible de la certification
+ 30-04-2033
+ Pour plus d’informations
+ Statistiques :
+Statistiques
+ Année d'obtention de la certification
+ Nombre de certifiés
+ Nombre de certifiés à la suite d’un parcours vae
+ Taux d'insertion global à 6 mois (en %)
+ Taux d'insertion dans le métier visé à 6 mois (en %)
+ Taux d'insertion dans le métier visé à 2 ans (en %)
+ 2024
+ 37
+ 0
+ 96
+ 46
+ -
+ 2023
+ 59
+ 4
+ 100
+ 48
+ 48
+ 2022
+ 35
+ 0
+ 100
+ 61
+ 58
+ Lien internet vers le descriptif de la certification :
+https://www.esiea.fr/formations-experts-en-informatique/lia/mastere-expert-ingenierie-ia-applications-bac5/
+ Le certificateur n'habilite aucun organisme préparant à la certification
+ Certification(s) antérieure(s) :
+Certification(s) antérieure(s)
+ Code de la fiche
+ Intitulé de la certification remplacée
+RNCP35419
+ Expert en ingénierie du logiciel
+ Référentiel d'activité, de compétences et d'évaluation :
+Référentiel d’activité, de compétences et d’évaluation
+Lettre d'information
+ S'abonner
+ Suivez-nous sur
+les réseaux sociaux
+Autorité nationale de financement et de régulation de la formation professionnelle et de l’apprentissage
+Autorité nationale de financement et de régulation de la formation professionnelle et de l’apprentissage
+ gouvernement.fr
+ ministère du travail 
+ legifrance.gouv.fr
+ service-public.fr
+ data.gouv.fr
+ Offres d'emploi
+ Espace presse
+ Marchés publics
+ Gestion des données personnelles
+ Gestion des cookies
+ Plan du site
+ Accessibilité : partiellement conforme 
+ CGU
+ Mentions légales
+ Contactez-nous
+Bouton Icône
+Rechercher
+Rechercher
+Filtrer la recherche par type de contenu
+certifications
+certifications
+base documentaire
+base documentaire
+articles
+articles
+Bouton Icône
+ Qui sommes-nous
+ Nos missions 
+ Notre organisation
+ Certification professionnelle
+ Certification
+professionnelle
+ Formation, Apprentissage, Parcours professionnel
+ Comprendre
+l'écosystème
+ Je suis professionnel 
+du secteur
+ Je suis salarié, demandeur
+d’emploi, apprenti
+ Je suis 
+employeur
+ Ressources, Publications
+ Ressources 
+de la certification professionnelle
+ Travaux 
+d’évaluation
+ Rapports
+annuels
+ Décisions, Textes juridiques 
+ Délibérations 
+du Conseil 
+d’administration
+ Décisions d’enregistrement
+des certifications professionnelles 
+ Textes légaux
+et réglementaires
+ Médiation
+ International
+Fermer le menu de navigation
+Nos missions 
+Financer
+ Financement du système
+ Répartition des contributions
+ Pilotage de la péréquation interbranches
+ Veille sur la soutenabilité du système
+Réguler
+ Régulation du marché
+ Certification professionnelle
+ Niveaux de prise en charge des contrats d’apprentissage
+ Observation des coûts
+ Conseil en évolution professionnelle
+ Qualité de la formation
+ Transition professionnelle
+Améliorer
+ Amélioration de l'écosystème
+ Études et évaluations
+ Grande Bibliothèque
+ Trouver son OPCO
+ Médiation
+Fermer le menu de navigation
+Notre organisation
+Stratégie
+ Notre feuille de route stratégique
+Gouvernance
+ Conseil d'administration
+ Président du Conseil d'administration
+ Commissions thématiques
+Organisation interne
+ Nos équipes
+ Directeur général et délégations de signature
+ Nous rejoindre
+Publications institutionnelles
+ Rapports d'activité
+ Comptes annuels
+Fermer le menu de navigation
+Certification
+professionnelle
+ Trouver une certification professionnelle
+ Enregistrer une certification professionnelle
+ Qu'est-ce que la certification professionnelle
+ Documentation et aide
+ Décisions d'enregistrement
+Fermer le menu de navigation
+Comprendre
+l'écosystème
+ Qui fait quoi
+ Le rôle de France compétences
+Fermer le menu de navigation
+Je suis professionnel 
+du secteur
+Je souhaite
+ Enregistrer une certification professionnelle
+ Trouver une certification professionnelle
+ Déposer mes données comptables et analytiques
+ Télécharger le référentiel des niveaux de prise en charge
+ Trouver mon OPCO
+ Accéder à la Grande Bibliothèque
+ Consulter les études et publications de France compétences
+ Me reporter aux délibérations de France compétences
+ Parcourir l'espace tutoriel de la certification pofessionnelle
+Fermer le menu de navigation
+Je suis salarié, demandeur
+d’emploi, apprenti
+Je souhaite
+ Accéder à mon compte formation 
+ Trouver une certification professionnelle
+ Faire un point sur ma carrière
+ Connaitre les dispositifs de la formation 
+ Me renseigner sur l’apprentissage 
+ Engager une médiation (CEP ou PTP) 
+ Consulter les études et publications de France compétences 
+Fermer le menu de navigation
+Je suis 
+employeur
+Je souhaite
+ Trouver mon OPCO 
+ Trouver une certification professionnelle
+ Connaitre les niveaux de prise en charge de l'apprentissage 
+ Accompagner mes salariés 
+ Accéder à des études sectorielles 
+ Consulter les études et publications de France compétences
+Fermer le menu de navigation
+Ressources 
+de la certification professionnelle
+ Guides et Vadémécum 
+ Notices d'aide et Notes d'analyse
+ Calendrier des commissions 
+ Rapport de référencement du cadre français au cadre européen des certifications
+Fermer le menu de navigation
+Travaux 
+d’évaluation
+ Toutes les publications 
+ Notes d'études
+ Rapports d'études 
+Fermer le menu de navigation
+Rapports
+annuels
+ Rapports d'activité
+ Rapport sur l'usage des fonds 
+ Rapports de la médiation
+ Rapports d'exécution de la feuille de route stratégique
+Fermer le menu de navigation
+Délibérations 
+du Conseil 
+d’administration
+ Délibérations du Conseil d’administration 
+Fermer le menu de navigation
+Décisions d’enregistrement
+des certifications professionnelles 
+ Décisions d’enregistrements aux répertoires nationaux 
+Fermer le menu de navigation
+Textes légaux
+et réglementaires
+ Textes de lois, décrets et arrêtés
+ Cadre normatif de la certification professionnelle
+ Top

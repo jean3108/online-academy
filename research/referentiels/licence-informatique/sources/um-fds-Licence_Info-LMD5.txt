@@ -1,0 +1,82 @@
+                                                                       Faculté des Sciences Montpellier
+
+
+
+
+                                                                                                                           Licence
+                                                                           Informatique
+
+
+
+                                                La licence Informatique offre aux étudiants une formation générale en
+                                                informatique tant sur les aspects théoriques et fondamentaux que sur les
+                                                aspects appliqués et pratiques de cette discipline.
+
+                                                Elle s’adresse aux étudiants souhaitant s’orienter vers des études
+                                                d’informatique ou vers des études pluridisciplinaires mathématiques-
+                                                informatique ou bioinformatique.
+
+                                                L’objectif principal d’une licence est de préparer une entrée en Master
+                                                même si il est possible de s’orienter après la seconde année vers une licence
+Plus d’informations :                           professionnelle.
+
+Université de Montpellier
+Département Informatique
+Bt 16 - CC 12
+Place Eugène Bataillon
+34095 Montpellier Cedex 5
+
++33(0)4 67 14 49 57
+
+fds-info-secr@umontpellier.fr
+https://informatique-fds.edu.umontpellier.fr/
+Licence Informatique
+
+Parcours :                                                                                        Recommandations de spécialités pour le lycée :
+
+L’entrée en Licence Informatique se fait dès la L1 par le portail Informatique. Les pré-          Il est vivement recommandé d'avoir suivi les spécialités NSI et mathématiques en première et
+requis nécessaires sont des compétences en algorithmique et programmation ainsi qu’en             d'avoir gardé au minimum "maths complémentaires" en terminale.
+mathématiques. Les spécialités Numériques et Sciences Informatiques que Mathématiques sont
+ainsi recommandées au lycée. Pour les étudiants ne possédant pas les pré-requis, une remise
+à niveau en mathématiques et en programmation pourra être proposée. Pour les étudiants            Compétences :
+possédant les pré-requis recommandés, une coloration de la première année est à choisir
+entre électronique/informatique bas niveau et biologie/bioinformatique selon les affinités de     Les connaissances et compétences informatiques s’organisent autour de trois axes :
+l’étudiant.                                                                                               - analyse et modélisation de problèmes : utilisation des abstractions et des modèles
+                                                                                                          des mathématiques, utilisation des paradigmes classiques de modélisation (objet,
+Le département Informatique présente, en parallèle de ces parcours, un cursus CMI (Cursus                  logique) ;
+Master en Ingénierie) Informatique.                                                                       - mise en oeuvre d’applications : conception et analyse d’algorithmes, apprentissage
+                                                                                                          des différentes techniques de programmation, utilisation d’environnements de
+
+Organisation de la formation :                                                                            développement, technologie Web, utilisation de systèmes de gestion de bases de
+                                                                                                          données ;
+                                                                                                          - architecture des systèmes informatiques : architecture des ordinateurs et 		
+A partir de la seconde année, les étudiants suivent tous les mêmes enseignements. D’un point              assembleurs, architecture et protocoles des réseaux, informatique distribuée.
+
+
+
+
+                                                                                                                                                                                                 Service communication de la FdS - fds.communication@umontpellier.fr - Édition janvier 2021
+de vue disciplinaire, la répartition des enseignements est la suivante :
+                                                                                                  Plus particulièrement, l’offre de formation permet d’acquérir des compétences informatiques
+                                                                                                  en algorithmique et programmation, logique, système, réseaux, bases de données, architecture
+                                                                                                  et programmation du web, et langages et automates. Des compétences transversales viennent
+                                                                                                  compléter la formation informatique : anglais technique, techniques de communication,
+                                                                                                  conduite de projet.
+
+
+                                                                                                  Poursuite d’études :
+                                                                                                  Master Informatique / Master MEEF parcours NSI-SNT / Master Bioinformatique / Master
+                                                                                                  Géomatique / Licence professionnelle (à l’issue du L2) / Écoles d’ingénieurs (sur dossier)
+
+
+                                                                                                  Insertion professionnelle :
+                                                                                                  En tant que technicien - assistant ingénieur, de très nombreux emplois sont proposés comme
+D'un point de vue organisationnel, une répartition équitable se fait entre cours magistral,       par exemple développeur analyste, administrateur de bases de données, expert en technologie
+séances de travaux dirigés et séances de travaux pratiques.                                       Internet/Intranet, intégrateur d’applications.
+
+Conditions d’accès :                                                                              Responsable pédagogique :
+En L1 : baccalauréat français ou diplôme équivalent. Suivre la procédure d’admission parcoursup   Responsable Licence Informatique : fds-info-resplicence@umontpellier.fr
+sur internet : www.parcoursup.fr/                                                                 Responsable L1 : fds-info-respL1@umontpellier.fr
+En L2 ou L3 : sur dossier après avis de la commission pédagogique pour les étudiants provenant    Responsable L2 : fds-info-respL2@umontpellier.fr
+de DUT, BTS, des CPGE ou d’autres licences.                                                       Responsable L3 : fds-info-respL3@umontpellier.fr
+

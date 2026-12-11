@@ -1,0 +1,899 @@
+   SCIENCES, TECHNOLOGIES, SANTÉ
+
+   Master Informatique
+
+         Niveau d'étude           Composante                  Langue(s)
+ visé                     UFR Sciences et  d'enseignement
+         BAC +5                   techniques, site            Français
+                                  de Besançon
+
+
+
+                                                                        la déﬁnition précise des tâches, des qualiﬁcations et des
+  Parcours proposés                                                     métiers du test. Par exemple, le métier de Testeur vient d'être
+                                                                        intégré au référentiel métier du Cigref (Club informatique
+     Master Informatique Développement et validation                   des grandes entreprises françaises) dans sa dernière version
+      logiciel, SUP-FC                                                  parue en 2009 et repris par le CFTL (Comité Français des
+   Master Informatique Informatique avancée et                         Tests Logiciels) en 2012. On trouve aussi en formation
+    applications, SUP-FC                                                continue professionnelle (par exemple proposée sous l'égide
+   Master Informatique Ingénierie du test et de la                     du FAFIEC2) des formations dédiées à la professionnalisation
+    validation logiciels et systèmes, SUP-FC                            dans les métiers du test. Cette formation a été habilitée en
+   Master Informatique Ingénierie système et logiciel,                 2012 et démarré en septembre 2013. Les étudiants sortiront
+    UFR ST                                                              avec une co-diplômation des trois universités partenaires.
+
+                                                                         Liens pédagogiques avec d'autres universités, écoles et
+
+Présentation
+                                                                        instituts
+
+
+
+
+La licence et le master informatique sont des formations
+                                                                        Dimension internationale
+dispensées également en EAD. L'une des spécialités, intitulée
+                                                                        Nous offrons la possibilité d'effectuer un stage à l'étranger et
+« Développement et Validation du Logiciel » est issue de
+                                                                        un semestre ou une année à l'étranger.
+la dynamique de recherche entre trois Universités (Genève,
+Luxembourg et Franche-Comté) sur la thématique du test
+logiciel. Cette spécialité est co-encadrée par des enseignants-
+chercheurs des trois Universités. Nous avons conçu cette
+                                                                        Admission
+formation pour répondre à une demande internationale
+dans ce domaine. Les réflexions sont issues du projet
+intitulé Test_indus soutenu par le programme Européen                   Conditions d'admission
+Interreg IV. Dans le cadre de ce projet, nous avons pu
+élaborer une première version d'une offre de formation en               Recrutement sélectif sur dossier de candidats extérieurs, en
+adéquation avec la demande réelle des industriels. Ce travail           particulier via Campus France.
+s'est appuyé sur l'expérience des différents partenaires du             Consultez la rubrique  Demande d'admission et
+projet. Le constat est que la professionnalisation du métier            d'inscription sur le site de l'Université de Franche-Comté.
+du test constitue un enjeu majeur dans le secteur du
+développement logiciel. Cela se traduit en particulier par
+
+
+
+
+1 / 18                                      Informations non contractuelles.
+                                         Dernière mise à jour le 17 octobre 2025
+Modalités d'inscription
+Consultez    la   rubrique       Demande      d'admission     et
+d'inscription sur le site de l'Université de Franche-Comté.
+
+
+
+Droits de scolarité
+Il n'y a pas de droit d'entrée pour les étudiants boursiers.
+
+Le montant des droits pour les étudiants en formation initiale
+(hors CVEC) est déﬁni selon l' Arrêté du 19 avril 2019
+relatif aux droits d'inscription dans les établissements publics
+d'enseignement supérieur relevant du ministre chargé de
+l'enseignement supérieur - Légifrance
+
+Selon les orientations stratégiques de l’UMLP, les étudiants
+extracommunautaires assujettis aux droits différenciés,
+quelle que soit leur situation ﬁnancière, bénéﬁcient
+systématiquement d’une exonération partielle ramenant le
+paiement des droits au montant acquitté par les étudiants
+communautaires pour le même diplôme (délibération du
+Conseil d’administration du 22 octobre 2024).
+
+Pour connaitre les modalités et montants liés à la formation
+continue, vous pouvez consulter le site de Sefoc'Al : 
+Documents utiles - SeFoC'Al
+
+
+
+Infos pratiques
+
+Contacts
+Scolarité
+Scolarité Master ST
+ 0381666650
+ scolarite.master.ufr-st@univ-fcomte.fr
+
+Scolarité
+Scolarité SUP-FC (Informatique)
+ ctu-informatique@univ-fcomte.fr
+
+
+
+
+2 / 18                                       Informations non contractuelles.
+                                          Dernière mise à jour le 17 octobre 2025
+Programme
+
+Organisation
+Le master informatique et organisé en 5 parcours, 2 en présentiel et 3 en EAD (Enseignement à Distance). Les parcours en présentiel
+sont ISL (Ingénierie Système et Logiciel) et IoT (Internet des Objets). Le parcours ISL se décline en 3 parcours, ISL, ISL-CMI qui
+correspond au renforcement du parcours ISL par 6 ECTS par semestre pour les étudiants en CMI (Cursus Master en Ingénierie)
+et le parcours ISL en alternance dans le cadre de contrats de professionnalisation. Les 3 parcours en EAD sont le parcours I2A
+(Informatique et Applications Avancées) qui est généraliste, le parcours DVL (Développement et validation Logiciel) qui vise plus
+particulièrement les métiers de la validation logiciel et ITVL (Ingénierie du Test et Validation Logiciel) qui est un parcours en une
+année de master 2 en collaboration avec l'Université d'Angers et qui allie validation et qualité logiciel. Ce parcours vise un public
+formation continue. Ces différents parcours mutualisent beaucoup d'unités d'enseignement comme le montre le schéma ci-joint.
+Par exemple, le parcours ISL-en-alternance est entièrement mutualisé avec le parcours ISL et le parcours EAD I2A. Les parcours I2A
+et DVL mutualisent également beaucoup d'UE. C'est aussi le cas du parcours ITVL qui n'est constitué que d'UE mutualisées avec
+I2A, DVL et la formation Qualité d'Angers. Seul le parcours IoT délocalisé à Belfort-Montbéliard ne mutualise rien avec les autres
+parcours. Par contre il mutualise des UE avec les formations de l'UTBM (Université Technologique de Belfort et Montbéliard).
+
+
+
+
+Master Informatique Développement et validation logiciel, SUP-FC
+
+Master Informatique, parcours Développement et validation du logiciel 1re année, SUP-FC
+
+Semestre 7
+                                                                                        Nature     CM      TD     TP      Crédits
+Architectures Logicielles à Objet                                                        Unité     32h    21h            6 crédits
+                                                                                   d'enseignement
+
+Développement pour le Web Dynamique                                                     Unité   32h       21h            6 crédits
+                                                                                   d'enseignement
+
+Génie Logiciel                                                                          Unité                            6 crédits
+                                                                                   d'enseignement
+  Evaluation de Programmes                                                             Elément 16h        11h            3 crédits
+                                                                                      constitutif
+  Méthodes et Pratiques Agiles                                                         Elément 16h        11h            3 crédits
+                                                                                      constitutif
+Informatique Graphique                                                                  Unité   32h       21h            6 crédits
+                                                                                   d'enseignement
+
+Fondement du test                                                                       Unité                            6 crédits
+                                                                                   d'enseignement
+
+
+
+
+3 / 18                                      Informations non contractuelles.
+                                         Dernière mise à jour le 17 octobre 2025
+Semestre 7 ALT
+                                                                                       Nature   CM    TD    TP   Crédits
+Développement pour le Web Dynamique                                                     Unité   32h   21h        6 crédits
+                                                                                   d'enseignement
+
+Evaluation de Programmes                                                              Elément 16h     11h        3 crédits
+                                                                                     constitutif
+
+Anglais CTU                                                                             Unité         36h        6 crédits
+                                                                                   d'enseignement
+
+Ingénierie des Exigences                                                                Unité   32h   21h        6 crédits
+                                                                                   d'enseignement
+
+Préparation mémoire alternance M1                                                       Unité                    9 crédits
+                                                                                   d'enseignement
+
+
+Semestre 8
+                                                                                       Nature   CM    TD    TP   Crédits
+Spéciﬁcation et Preuve de Programmes                                                    Unité   32h   21h        6 crédits
+                                                                                   d'enseignement
+
+Algorithmes sur les Graphes et Combinatoire                                             Unité   32h   21h        6 crédits
+                                                                                   d'enseignement
+
+Anglais CTU                                                                             Unité         36h        6 crédits
+                                                                                   d'enseignement
+
+Ingénierie des Exigences                                                                Unité   32h   21h        6 crédits
+                                                                                   d'enseignement
+
+Méthodes et Outils pour l'Intelligence Artiﬁcielle                                      Unité   32h   21h        6 crédits
+                                                                                   d'enseignement
+
+
+Semestre 8 ALT
+                                                                                       Nature   CM    TD    TP   Crédits
+Développement pour le Web Dynamique                                                     Unité   32h   21h        6 crédits
+                                                                                   d'enseignement
+
+Spéciﬁcation et Preuve de Programmes                                                    Unité   32h   21h        6 crédits
+                                                                                   d'enseignement
+
+Méthodes et Pratiques Agiles                                                          Elément 16h     11h        3 crédits
+                                                                                     constitutif
+
+Stage Alternance                                                                       Stage                     9 crédits
+
+Anglais CTU                                                                             Unité         36h        6 crédits
+                                                                                   d'enseignement
+
+
+
+
+4 / 18                                      Informations non contractuelles.
+                                         Dernière mise à jour le 17 octobre 2025
+Master Informatique, parcours Développement et validation du logiciel 2e année, SUP-FC
+
+Semestre 09 ALT
+                                                                                     Nature      CM   TD    TP     Crédits
+Cyber Sécurité                                                                      Elément 16h       11h         3 crédits
+                                                                                   constitutif
+
+Démarche Avancée pour le test                                                         Unité   32h     21h         6 crédits
+                                                                                 d'enseignement
+
+Modélistation Logiel et Test                                                          Unité                       6 crédits
+                                                                                 d'enseignement
+  Conﬁguration du Logiciel                                                          Elément 16h       11h         3 crédits
+                                                                                   constitutif
+  Test à partir de modèles                                                          Elément 16h       11h         3 crédits
+                                                                                   constitutif
+Préparation mémoire alternance M2                                                     Unité                       15 crédits
+                                                                                 d'enseignement
+
+
+Semestre 10
+                                                                                     Nature      CM   TD    TP     Crédits
+Stage en entreprise                                                                  Stage                        30 crédits
+
+
+Semestre 10 ALT
+                                                                                     Nature      CM   TD    TP     Crédits
+Analyse et traitement responsable des données                                       Elément      9h   9h    9h    3 crédits
+                                                                                   constitutif
+
+Stage d'alternance                                                                   Stage                        15 crédits
+
+Automatisation et Infrastructure pour le Test                                         Unité   32h     21h   18h   6 crédits
+                                                                                 d'enseignement
+
+Test Non Fonctionnel                                                                  Unité   32h     21h         6 crédits
+                                                                                 d'enseignement
+
+
+Semestre 9
+                                                                                     Nature      CM   TD    TP     Crédits
+Automatisation et Infrastructure pour le Test                                         Unité   32h     21h   18h   6 crédits
+                                                                                 d'enseignement
+
+Démarche Avancée pour le test                                                         Unité   32h     21h         6 crédits
+                                                                                 d'enseignement
+
+
+
+
+5 / 18                                    Informations non contractuelles.
+                                       Dernière mise à jour le 17 octobre 2025
+Informatique Sécurisée et Responsable                                                  Unité                    6 crédits
+                                                                                  d'enseignement
+  Cyber Sécurité                                                                     Elément 16h     11h        3 crédits
+                                                                                    constitutif
+  Analyse et traitement responsable des données                                      Elément    9h   9h    9h   3 crédits
+                                                                                    constitutif
+Modélistation Logiel et Test                                                           Unité                    6 crédits
+                                                                                  d'enseignement
+  Conﬁguration du Logiciel                                                           Elément 16h     11h        3 crédits
+                                                                                    constitutif
+  Test à partir de modèles                                                           Elément 16h     11h        3 crédits
+                                                                                    constitutif
+Test Non Fonctionnel                                                                   Unité   32h   21h        6 crédits
+                                                                                  d'enseignement
+
+
+
+
+Master Informatique Informatique avancée et applications, SUP-FC
+
+Master Informatique, parcours Informatique avancée et applications 1re année, SUP-FC
+
+Semestre 07 ALT
+                                                                                      Nature   CM    TD    TP   Crédits
+Architectures Logicielles à Objet                                                      Unité   32h   21h        6 crédits
+                                                                                  d'enseignement
+
+Algorithmes sur les Graphes et Combinatoire                                            Unité   32h   21h        6 crédits
+                                                                                  d'enseignement
+
+Anglais CTU                                                                            Unité         36h        6 crédits
+                                                                                  d'enseignement
+
+PMA ALT M1                                                                             Unité                    9 crédits
+                                                                                  d'enseignement
+
+
+Semestre 08 ALT
+                                                                                      Nature   CM    TD    TP   Crédits
+Spéciﬁcation et Preuve de Programmes                                                   Unité   32h   21h        6 crédits
+                                                                                  d'enseignement
+
+Stage d'alternance M1                                                                 Stage                     9 crédits
+
+Anglais CTU                                                                            Unité         36h        6 crédits
+                                                                                  d'enseignement
+
+
+
+
+6 / 18                                     Informations non contractuelles.
+                                        Dernière mise à jour le 17 octobre 2025
+Méthodes et Outils pour l'Intelligence Artiﬁcielle                                      Unité   32h     21h        6 crédits
+                                                                                   d'enseignement
+
+
+Semestre 7
+                                                                                       Nature      CM   TD    TP   Crédits
+Architectures Logicielles à Objet                                                       Unité   32h     21h        6 crédits
+                                                                                   d'enseignement
+
+Développement pour le Web Dynamique                                                     Unité   32h     21h        6 crédits
+                                                                                   d'enseignement
+
+Génie Logiciel                                                                          Unité                      6 crédits
+                                                                                   d'enseignement
+  Evaluation de Programmes                                                            Elément 16h       11h        3 crédits
+                                                                                     constitutif
+  Méthodes et Pratiques Agiles                                                        Elément 16h       11h        3 crédits
+                                                                                     constitutif
+Informatique Graphique                                                                  Unité   32h     21h        6 crédits
+                                                                                   d'enseignement
+
+Communication et Synchronisation                                                        Unité   32h     21h        6 crédits
+                                                                                   d'enseignement
+  Communication                                                                       Elément                      3 crédits
+                                                                                     constitutif
+  Synchronisation                                                                     Elément                      3 crédits
+                                                                                     constitutif
+
+
+semestre 8
+                                                                                       Nature      CM   TD    TP   Crédits
+Spéciﬁcation et Preuve de Programmes                                                    Unité   32h     21h        6 crédits
+                                                                                   d'enseignement
+
+Algorithmes sur les Graphes et Combinatoire                                             Unité   32h     21h        6 crédits
+                                                                                   d'enseignement
+
+Anglais CTU                                                                             Unité           36h        6 crédits
+                                                                                   d'enseignement
+
+Méthodes et Outils pour l'Intelligence Artiﬁcielle                                      Unité   32h     21h        6 crédits
+                                                                                   d'enseignement
+
+Réseau                                                                                  Unité   32h     21h        6 crédits
+                                                                                   d'enseignement
+
+
+Master Informatique, parcours Informatique avancée et applications 2e année, SUP-FC
+
+
+
+
+7 / 18                                      Informations non contractuelles.
+                                         Dernière mise à jour le 17 octobre 2025
+Semestre 09
+                                                                                      Nature    CM   TD    TP    Crédits
+Architectures Logicielles                                                              Unité                    6 crédits
+                                                                                  d'enseignement
+  Conﬁguration du Logiciel                                                           Elément 16h     11h        3 crédits
+                                                                                    constitutif
+  Programmation d'Architecture Multi-tiers                                           Elément 16h     11h        3 crédits
+                                                                                    constitutif
+Informatique Sécurisée et Responsable                                                  Unité                    6 crédits
+                                                                                  d'enseignement
+  Cyber Sécurité                                                                     Elément 16h     11h        3 crédits
+                                                                                    constitutif
+  Analyse et traitement responsable des données                                      Elément    9h   9h    9h   3 crédits
+                                                                                    constitutif
+Machine Learning                                                                       Unité   32h   21h        6 crédits
+                                                                                  d'enseignement
+
+Systèmes et Algorithmique Distribués                                                   Unité   32h   21h        6 crédits
+                                                                                  d'enseignement
+
+
+Semestre 09 ALT
+                                                                                      Nature    CM   TD    TP    Crédits
+Cyber Sécurité                                                                       Elément 16h     11h        3 crédits
+                                                                                    constitutif
+
+Architectures Logicielles                                                              Unité                    6 crédits
+                                                                                  d'enseignement
+  Conﬁguration du Logiciel                                                           Elément 16h     11h        3 crédits
+                                                                                    constitutif
+  Programmation d'Architecture Multi-tiers                                           Elément 16h     11h        3 crédits
+                                                                                    constitutif
+Machine Learning                                                                       Unité   32h   21h        6 crédits
+                                                                                  d'enseignement
+
+Préparation mémoire alternance Master 2                                                Unité                    15 crédits
+                                                                                  d'enseignement
+
+
+Semestre 10
+                                                                                      Nature    CM   TD    TP    Crédits
+I2A parcours pro                                                                     Parcours                   30 crédits
+  Stage en Entreprise                                                                 Stage                     30 crédits
+I2A parcours recherche                                                               Parcours                   30 crédits
+
+
+
+
+8 / 18                                     Informations non contractuelles.
+                                        Dernière mise à jour le 17 octobre 2025
+  Projet d'Initiation à la Recherche                                                       Projet                      21 crédits
+  Etude de Documents Scientiﬁques                                                          Unité   15h     12h         9 crédits
+                                                                                      d'enseignement
+     Etat de l'art du Projet de Recherche                                                  Unité   32h     21h         6 crédits
+                                                                                      d'enseignement
+     Lecture d'Articles de Recherche                                                       Unité   16h     11h         3 crédits
+                                                                                      d'enseignement
+
+
+Semestre 10 ALT
+                                                                                         Nature       CM   TD    TP     Crédits
+Analyse et traitement responsable des données                                            Elément      9h   9h    9h    3 crédits
+                                                                                        constitutif
+
+Stage d'alternance                                                                        Stage                        15 crédits
+
+Systèmes et Algorithmique Distribués                                                       Unité   32h     21h         6 crédits
+                                                                                      d'enseignement
+
+Vériﬁcation à base d'Automates                                                             Unité   32h     21h         6 crédits
+                                                                                      d'enseignement
+
+
+
+
+Master Informatique Ingénierie du test et de la validation logiciels et systèmes,
+SUP-FC
+
+Master Informatique, parcours Ingénierie du test et de la validation logiciels et systèmes
+2e année, SUP-FC
+
+Semestre 09
+                                                                                         Nature       CM   TD    TP     Crédits
+Automatisation et Infrastructure pour le Test                                              Unité   32h     21h   18h   6 crédits
+                                                                                      d'enseignement
+
+Cycle de vie, qualité et performance                                                       Unité   18h     18h         4 crédits
+                                                                                      d'enseignement
+  Cycle de vie                                                                           Elément                       2 crédits
+                                                                                        constitutif
+  Qualité et performance                                                                 Elément                       2 crédits
+                                                                                        constitutif
+Fondement du Test                                                                          Unité   32h     21h         6 crédits
+                                                                                      d'enseignement
+
+Ingénierie des Exigences                                                                   Unité   32h     21h         6 crédits
+                                                                                      d'enseignement
+
+
+
+
+9 / 18                                         Informations non contractuelles.
+                                            Dernière mise à jour le 17 octobre 2025
+Méthodes et pratiques agiles                                                             Unité                      3 crédits
+                                                                                    d'enseignement
+
+Projet et Test agile                                                                     Unité                      5 crédits
+                                                                                    d'enseignement
+  Tester avec l'intelligence articielle générative                                     Elément 10h       6h         2 crédits
+                                                                                      constitutif
+  Projet                                                                                Projet                      3 crédits
+
+
+Semestre 09 ALT
+                                                                                        Nature      CM   TD    TP    Crédits
+Test à partir de modèles                                                               Elément 16h       11h        3 crédits
+                                                                                      constitutif
+
+Anglais CTU                                                                              Unité           36h        6 crédits
+                                                                                    d'enseignement
+
+Cycle de vie, qualité et performance                                                     Unité   18h     18h        4 crédits
+                                                                                    d'enseignement
+  Cycle de vie                                                                         Elément                      2 crédits
+                                                                                      constitutif
+  Qualité et performance                                                               Elément                      2 crédits
+                                                                                      constitutif
+Fondement du Test                                                                        Unité   32h     21h        6 crédits
+                                                                                    d'enseignement
+
+Ingénierie des Exigences                                                                 Unité   32h     21h        6 crédits
+                                                                                    d'enseignement
+
+Mémoire d'alternance                                                                     Unité
+                                                                                    d'enseignement
+
+Qualité logiciel et Qualimétrie                                                          Unité   18h     18h        5 crédits
+                                                                                    d'enseignement
+  Qualimétrie                                                                          Elément 10h       6h         2 crédits
+                                                                                      constitutif
+  Qualité logicielle                                                                   Elément 12h       10h        3 crédits
+                                                                                      constitutif
+
+
+Semestre 10
+                                                                                        Nature      CM   TD    TP    Crédits
+Test à partir de modèles                                                               Elément 16h       11h        3 crédits
+                                                                                      constitutif
+
+Stage                                                                                   Stage                       10 crédits
+
+
+
+
+10 /                                         Informations non contractuelles.
+                                          Dernière mise à jour le 17 octobre 2025
+18
+Anglais CTU                                                                              Unité         36h         6 crédits
+                                                                                    d'enseignement
+
+Qualité logiciel et Qualimétrie                                                          Unité   18h   18h         5 crédits
+                                                                                    d'enseignement
+  Qualimétrie                                                                          Elément 10h     6h          2 crédits
+                                                                                      constitutif
+  Qualité logicielle                                                                   Elément 12h     10h         3 crédits
+                                                                                      constitutif
+Test Non Fonctionnel                                                                     Unité   32h   21h         6 crédits
+                                                                                    d'enseignement
+
+
+Semestre 10 ALT
+                                                                                        Nature    CM   TD    TP     Crédits
+Stage d'alternance                                                                      Stage                      7 crédits
+
+Anglais CTU                                                                              Unité         36h         6 crédits
+                                                                                    d'enseignement
+
+Automatisation et Infrastructure pour le Test                                            Unité   32h   21h   18h   6 crédits
+                                                                                    d'enseignement
+
+IA et Agilité                                                                            Unité                     5 crédits
+                                                                                    d'enseignement
+  Test à partir de modèles                                                             Elément 16h     11h         3 crédits
+                                                                                      constitutif
+  Tester avec l'intelligence articielle générative                                     Elément 10h     6h          2 crédits
+                                                                                      constitutif
+Test Non Fonctionnel                                                                     Unité   32h   21h         6 crédits
+                                                                                    d'enseignement
+
+
+
+
+Master Informatique Ingénierie système et logiciel, UFR ST
+
+Master Informatique parcours Ingénierie Systèmes et Logiciels 1re année, UFR ST
+
+Semestre 7 Master Informatique
+                                                                                        Nature    CM   TD    TP     Crédits
+S7 Parcours Ingénierie Systèmes et Logiciels                                           Parcours                    30 crédits
+  Compilation et génie logiciel                                                          Unité                     12 crédits
+                                                                                    d'enseignement
+       Compilation cours                                                                Elément 18h    18h   18h   4 crédits
+                                                                                       constitutif
+
+
+
+
+11 /                                         Informations non contractuelles.
+                                          Dernière mise à jour le 17 octobre 2025
+18
+       Génie logiciel                                                                  Elément 18h      18h   18h   4 crédits
+                                                                                      constitutif
+       Projet développement Agile de machines virtuelles                               Elément                      4 crédits
+                                                                                      constitutif
+  Développement mobile                                                                  Unité      9h         18h   3 crédits
+                                                                                   d'enseignement
+  Fondements pour l'informatique, calculabilité                                         Unité      9h   9h    9h    3 crédits
+                                                                                   d'enseignement
+  Fondements pratiques/théoriques à l'internet des objets                               Unité     18h   18h   18h   6 crédits
+                                                                                   d'enseignement
+  Graph algorithms and combinatorics                                                    Unité     18h   18h   18h   6 crédits
+                                                                                   d'enseignement
+
+
+Semestre 8 Master Informatique
+                                                                                       Nature    CM     TD    TP     Crédits
+S8 Parcours Ingénierie Systèmes et Logiciels                                          Parcours                      30 crédits
+  Option                                                                              Groupe UE                     6 crédits
+    Option infographie                                                                  Unité     18h   18h   18h   6 crédits
+                                                                                   d'enseignement
+       Option programmation avancée                                                     Unité     18h   18h   18h   6 crédits
+                                                                                   d'enseignement
+       Option projet de recherche                                                       Unité                       6 crédits
+                                                                                   d'enseignement
+  Initiation à la recherche                                                             Unité      9h   9h    9h    3 crédits
+                                                                                   d'enseignement
+  Intelligence artiﬁcielle                                                              Unité                       6 crédits
+                                                                                   d'enseignement
+       Projet intelligence artiﬁcielle                                                 Elément                      2 crédits
+                                                                                      constitutif
+       Théorie de l'IA                                                                 Elément 18h      18h   18h   4 crédits
+                                                                                      constitutif
+  Projet personnel et professionnel                                                     Unité      3h         21h   3 crédits
+                                                                                   d'enseignement
+  Spéciﬁcation et preuve des programmes                                                 Unité     18h   18h   18h   6 crédits
+                                                                                   d'enseignement
+  Systèmes communicants et synchronisés                                                 Unité     18h   18h   18h   6 crédits
+                                                                                   d'enseignement
+
+
+Master Informatique parcours Ingénierie Systèmes et Logiciels 2e année, UFR ST
+
+Semestre 9 Master Informatique
+                                                                                       Nature    CM     TD    TP     Crédits
+S9 Parcours Ingénierie Systèmes et Logiciels                                          Parcours                      30 crédits
+
+
+
+
+12 /                                        Informations non contractuelles.
+                                         Dernière mise à jour le 17 octobre 2025
+18
+  Choix 1                                                                             Groupe UE                       6 crédits
+    DEODIS 1                                                                            Unité                         6 crédits
+                                                                                   d'enseignement
+         Calcul haute performance                                                      Elément    6h   9h     12h     3 crédits
+                                                                                      constitutif
+         IA Distribuée                                                                 Elément    9h          18h     3 crédits
+                                                                                      constitutif
+       DEODIS 2                                                                         Unité                         6 crédits
+                                                                                   d'enseignement
+         Synchronisation distribuée                                                    Elément    9h   9h      9h     3 crédits
+                                                                                      constitutif
+         Systèmes distribués                                                           Elément    9h   9h      9h     3 crédits
+                                                                                      constitutif
+       Vesontio 1                                                                       Unité                         6 crédits
+                                                                                   d'enseignement
+         Modèles et spéciﬁcations                                                      Elément    9h   9h      9h     3 crédits
+                                                                                      constitutif
+         Vériﬁcation à base de modèles                                                 Elément    9h   4,5h   13,5h   3 crédits
+                                                                                      constitutif
+       Vesontio 2                                                                       Unité                         6 crédits
+                                                                                   d'enseignement
+         Systèmes critiques                                                            Elément    9h   9h      9h     3 crédits
+                                                                                      constitutif
+         Systèmes cyber-physiques                                                      Elément    9h   9h      9h     3 crédits
+                                                                                      constitutif
+  Choix 2                                                                             Groupe UE                       6 crédits
+    DEODIS 1                                                                            Unité                         6 crédits
+                                                                                   d'enseignement
+         Calcul haute performance                                                      Elément    6h   9h     12h     3 crédits
+                                                                                      constitutif
+         IA Distribuée                                                                 Elément    9h          18h     3 crédits
+                                                                                      constitutif
+       DEODIS 2                                                                         Unité                         6 crédits
+                                                                                   d'enseignement
+         Synchronisation distribuée                                                    Elément    9h   9h      9h     3 crédits
+                                                                                      constitutif
+         Systèmes distribués                                                           Elément    9h   9h      9h     3 crédits
+                                                                                      constitutif
+       Vesontio 1                                                                       Unité                         6 crédits
+                                                                                   d'enseignement
+         Modèles et spéciﬁcations                                                      Elément    9h   9h      9h     3 crédits
+                                                                                      constitutif
+         Vériﬁcation à base de modèles                                                 Elément    9h   4,5h   13,5h   3 crédits
+                                                                                      constitutif
+       Vesontio 2                                                                       Unité                         6 crédits
+                                                                                   d'enseignement
+
+
+
+
+13 /                                        Informations non contractuelles.
+                                         Dernière mise à jour le 17 octobre 2025
+18
+         Systèmes critiques                                                               Elément    9h   9h     9h    3 crédits
+                                                                                         constitutif
+         Systèmes cyber-physiques                                                         Elément    9h   9h     9h    3 crédits
+                                                                                         constitutif
+  Ouverture                                                                              Groupe UE                     6 crédits
+    Anglais                                                                                Unité          18h          3 crédits
+                                                                                      d'enseignement
+       Informatique responsable                                                            Unité     9h   9h     9h    3 crédits
+                                                                                      d'enseignement
+  Ingénierie logicielle avancée                                                            Unité                       9 crédits
+                                                                                      d'enseignement
+       Programmation d'applications multi-tiers                                           Elément    9h   9h     9h    3 crédits
+                                                                                         constitutif
+       Projet d'ingénierie logicielle avancée                                             Elément                      3 crédits
+                                                                                         constitutif
+       Test fonctionnel                                                                   Elément 7,5h    7,5h   12h   3 crédits
+                                                                                         constitutif
+  Optimisation                                                                             Unité     9h   9h     9h    3 crédits
+                                                                                      d'enseignement
+
+
+Semestre 10 Master Informatique
+                                                                                          Nature   CM     TD     TP     Crédits
+S10 Parcours Ingénierie Systèmes et Logiciels                                           Parcours                       30 crédits
+  Option                                                                                 Groupe UE                     21 crédits
+    Stage en entreprise                                                                    Stage                       21 crédits
+    Initialisation à la recherche en laboratoire                                           Unité                       21 crédits
+                                                                                      d'enseignement
+  Atelier projet professionnel et conférences                                              Unité    9h    18h          3 crédits
+                                                                                      d'enseignement
+  Projet                                                                                   Unité                       6 crédits
+                                                                                      d'enseignement
+
+
+Master Informatique, parcours Ingénierie Systèmes et Logiciels en alternance, 1re année,
+UFR ST
+
+Semestre 7 Master Informatique
+                                                                                          Nature   CM     TD     TP     Crédits
+S7 Parcours Ingénierie Systèmes et Logiciels en alternance                              Parcours                       30 crédits
+  Compilation et génie logiciel                                                            Unité                       12 crédits
+                                                                                      d'enseignement
+       Compilation cours                                                                  Elément 18h     18h    18h   4 crédits
+                                                                                         constitutif
+
+
+
+
+14 /                                           Informations non contractuelles.
+                                            Dernière mise à jour le 17 octobre 2025
+18
+       Génie logiciel                                                                     Elément 18h      18h   18h   4 crédits
+                                                                                         constitutif
+       Projet développement Agile de machines virtuelles                                  Elément                      4 crédits
+                                                                                         constitutif
+  Développement mobile                                                                     Unité      9h         18h   3 crédits
+                                                                                      d'enseignement
+  Fondements pour l'informatique, calculabilité                                            Unité      9h   9h    9h    3 crédits
+                                                                                      d'enseignement
+  Fondements pratiques/théoriques à l'internet des objets                                  Unité     18h   18h   18h   6 crédits
+                                                                                      d'enseignement
+  Graph algorithms and combinatorics                                                       Unité     18h   18h   18h   6 crédits
+                                                                                      d'enseignement
+
+
+M1 INFO - SEM 8
+                                                                                          Nature    CM     TD    TP     Crédits
+S8 Parcours Ingénierie Systèmes et Logiciels en alternance                               Parcours                      30 crédits
+  choix1                                                                                 Groupe UE
+    Informatique Graphique                                                                 Unité                       6 crédits
+                                                                                      d'enseignement
+       Méthodes et outils pour l'intelligence artiﬁcielle                                  Unité   32h     21h         6 crédits
+                                                                                      d'enseignement
+       Spéciﬁcation et preuve de programmes                                                Unité   32h     21h         6 crédits
+                                                                                      d'enseignement
+  choix2                                                                                 Groupe UE
+    Informatique Graphique                                                                 Unité                       6 crédits
+                                                                                      d'enseignement
+       Méthodes et outils pour l'intelligence artiﬁcielle                                  Unité   32h     21h         6 crédits
+                                                                                      d'enseignement
+       Spéciﬁcation et preuve de programmes                                                Unité   32h     21h         6 crédits
+                                                                                      d'enseignement
+  Analyse et traitement de responsable de données                                          Unité   16h     11h         3 crédits
+                                                                                      d'enseignement
+  Mémoire M1                                                                               Unité                       15 crédits
+                                                                                      d'enseignement
+
+
+Master Informatique, parcours Ingénierie Systèmes et Logiciels en alternance, 2e année,
+UFR ST
+
+Semestre 10 Master Informatique
+                                                                                          Nature    CM     TD    TP     Crédits
+S10 Parcours Ingénierie Systèmes et Logiciels en alternance                              Parcours                      30 crédits
+  Choix 1                                                                               Groupe UE                      6 crédits
+
+
+
+
+15 /                                           Informations non contractuelles.
+                                            Dernière mise à jour le 17 octobre 2025
+18
+       Systèmes et Algorithmique Distribués                                            Unité                    6 crédits
+                                                                                  d'enseignement
+       Test non fonctionnel                                                            Unité                    6 crédits
+                                                                                  d'enseignement
+       Vériﬁcation à base d'automates                                                  Unité                    6 crédits
+                                                                                  d'enseignement
+  Choix 2                                                                            Groupe UE                  6 crédits
+    Systèmes et Algorithmique Distribués                                               Unité                    6 crédits
+                                                                                  d'enseignement
+       Test non fonctionnel                                                            Unité                    6 crédits
+                                                                                  d'enseignement
+       Vériﬁcation à base d'automates                                                  Unité                    6 crédits
+                                                                                  d'enseignement
+  Stage en entreprise                                                                  Stage                    15 crédits
+  Management des Ressources Humaines                                                   Unité                    3 crédits
+                                                                                  d'enseignement
+
+
+Semestre 9 Master Informatique
+                                                                                     Nature    CM    TD    TP    Crédits
+S9 Parcours Ingénierie Systèmes et Logiciels en alternance                          Parcours                    30 crédits
+  choix 2                                                                            Groupe UE
+    Conﬁguration du logiciel                                                           Unité                    3 crédits
+                                                                                  d'enseignement
+       Cybersécurité                                                                   Unité                    3 crédits
+                                                                                  d'enseignement
+       Model based testing                                                             Unité   16h   11h        3 crédits
+                                                                                  d'enseignement
+       Sychronisation                                                                  Unité   16h   11h        3 crédits
+                                                                                  d'enseignement
+  choix1                                                                             Groupe UE
+    Conﬁguration du logiciel                                                           Unité                    3 crédits
+                                                                                  d'enseignement
+       Cybersécurité                                                                   Unité                    3 crédits
+                                                                                  d'enseignement
+       Model based testing                                                             Unité   16h   11h        3 crédits
+                                                                                  d'enseignement
+       Sychronisation                                                                  Unité   16h   11h        3 crédits
+                                                                                  d'enseignement
+  Anglais                                                                              Unité         18h        3 crédits
+                                                                                  d'enseignement
+  Ingénierie des exigences                                                             Unité                    6 crédits
+                                                                                  d'enseignement
+  Ingénierie logicielle avancée                                                        Unité                    9 crédits
+                                                                                  d'enseignement
+
+
+
+
+16 /                                       Informations non contractuelles.
+                                        Dernière mise à jour le 17 octobre 2025
+18
+       Programmation d'applications multi-tiers                                           Elément     9h   9h     9h    3 crédits
+                                                                                         constitutif
+       Projet d'ingénierie logicielle avancée                                             Elément                       3 crédits
+                                                                                         constitutif
+       Test fonctionnel                                                                   Elément 7,5h     7,5h   12h   3 crédits
+                                                                                         constitutif
+  Machine learning                                                                         Unité     32h   21h          6 crédits
+                                                                                      d'enseignement
+
+
+Master Informatique, parcours international EIPHI, 1re année, UFR ST
+
+Semestre 7 Master Informatique
+                                                                                          Nature    CM     TD     TP     Crédits
+S7 Parcours EIPHI System and software engineering                                        Parcours                       30 crédits
+  Compilation et génie logiciel                                                            Unité                        12 crédits
+                                                                                      d'enseignement
+       Compilation cours                                                                  Elément 18h      18h    18h   4 crédits
+                                                                                         constitutif
+       Génie logiciel                                                                     Elément 18h      18h    18h   4 crédits
+                                                                                         constitutif
+       Projet développement Agile de machines virtuelles                                  Elément                       4 crédits
+                                                                                         constitutif
+  Graph algorithms and combinatorics                                                       Unité     18h   18h    18h   6 crédits
+                                                                                      d'enseignement
+  Research project 1                                                                       Unité                        6 crédits
+                                                                                      d'enseignement
+  Soft skills 1                                                                            Unité           54h          6 crédits
+                                                                                      d'enseignement
+
+
+Semestre 8 Master Informatique
+                                                                                          Nature    CM     TD     TP     Crédits
+S8 Parcours EIPHI System and software engineering                                        Parcours                       30 crédits
+  Option                                                                                 Groupe UE                      6 crédits
+    Méthodes et outils pour l'intelligence artiﬁcielle                                     Unité   32h     21h          6 crédits
+                                                                                      d'enseignement
+       Option programmation avancée                                                        Unité   18h     18h    18h   6 crédits
+                                                                                      d'enseignement
+       Vériﬁcation à base d'automates                                                      Unité   32h     21h          6 crédits
+                                                                                      d'enseignement
+  Crossdisciplinary courses 1                                                              Unité           54h          6 crédits
+                                                                                      d'enseignement
+  Mémoire M1                                                                               Unité                        15 crédits
+                                                                                      d'enseignement
+
+
+
+
+17 /                                           Informations non contractuelles.
+                                            Dernière mise à jour le 17 octobre 2025
+18
+  Soft skills 2                                                                     Unité       54h   6 crédits
+                                                                               d'enseignement
+  Synchronisation et communication                                                  Unité             6 crédits
+                                                                               d'enseignement
+
+
+
+
+18 / 18                                 Informations non contractuelles.
+                                     Dernière mise à jour le 17 octobre 2025
+

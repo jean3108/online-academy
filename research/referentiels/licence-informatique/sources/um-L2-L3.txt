@@ -1,0 +1,417 @@
+   LICENCE INFORMATIQUE
+   Informatique
+
+
+
+
+ Niveau
+  visé
+         d'étude
+                  ECTS
+                   180 crédits                      Durée
+                                                     3 ans                     Structure
+                                                                                formation
+                                                                                          de
+                                                                                                         Langue(s)
+                                                                                                          d'enseignement
+       BAC +3                                                                           Faculté des            Français
+                                                                                        Sciences
+
+
+
+
+  Parcours proposés                                                  Objectifs
+   Métiers de l'enseignement : Numérique et science                 La licence informatique a pour objectif principal de préparer
+    informatique                                                     l’accès à un master :
+   Informatique
+
+                                                                     • informatique,
+                                                                     • bio-informatique,
+                                                                     • MEEF : master des métiers de l'enseignement, de
+Présentation                                                            l'éducation et de la formation
+                                                                     • MIAGE : méthodes informatiques appliquées à la gestion
+                                                                        des entreprises,
+Mention Informatique : L1 dans le Portail Informatique
+                                                                     conduisant en particulier aux métiers de l’ingénieur en
+La licence informatique offre aux étudiants une formation            informatique.
+générale en informatique tant sur les aspects théoriques et
+                                                                     Elle permet aussi aux étudiants préférant des études plus
+fondamentaux que sur les aspects appliqués et pratiques
+                                                                     courtes et professionnalisantes d’entrer sur dossier en
+de cette discipline. Elle s'adresse aux étudiants souhaitant
+                                                                     licence professionnelle, après la 2e année validée.
+s'orienter vers des études longues en informatique en master
+ou vers des études plus courtes en licence professionnelle.
+
+Trois parcours sont accessibles en première année :                  Savoir-faire et compétences
+1. Parcours EEA : avec une coloration électronique de la             • Appliquer des approches raisonnées de résolution
+   première année,                                                     de problèmes complexes par décompositions et/ou
+2. Parcours SNV : avec une coloration bio-informatique de la           approximations successives et mettre en œuvre des
+   première année,                                                     méthodes d’analyse pour concevoir des applications et
+3. Parcours Remise à Niveau : incluant au premier semestre             algorithmes à partir d’un cahier des charges partiellement
+   des UEs de remise à niveau et fusionnant avec le parcours           donné.
+   EEA au second semestre.                                           • Se servir aisément de plusieurs styles/paradigmes
+A partir de la seconde année, tous les étudiants suivent les           algorithmiques et de programmation (approches
+mêmes enseignements.                                                   impérative, fonctionnelle, objet et multitâche) ainsi que
+                                                                       plusieurs langages de programmation.
+
+
+
+
+1/8                                              Informations non contractuelles.
+                                             Dernière mise à jour le 27 novembre 2026
+• Concevoir le traitement informatisé d’informations de
+  différentes natures, telles que des données, des images et            Contrôle des connaissances
+  des textes.
+• Choisir, sur des critères objectifs, les structures de                L’évaluation des connaissances d’une UE peut se faire, selon
+  données et construire les algorithmes les mieux adaptés à             les UE, sous forme de contrôle continu intégral (CCI) ou
+  un problème donné.                                                    de contrôle terminal (CT).
+• Caractériser le rôle des tests et des preuves de correction
+  dans le développement des logiciels et mettre en œuvre                • Dans le cas du contrôle continu, des évaluations
+  des tests élémentaires et des invariants de boucle.                     régulières, en cours et/ou TD et/ou TP sont organisées
+• Analyser et interpréter les résultats produits par l'exécution          pendant le semestre.
+  d'un programme.                                                       • En cas de contrôle terminal, l’évaluation a lieu sous forme
+• Expliquer et documenter la mise en œuvre d'une solution                 d’examen en fin de semestre.
+  technique.                                                            Un étudiant valide son semestre lorsque la moyenne des
+• Concevoir, implémenter et exploiter des bases de                      notes des UE composant le semestre est supérieure à 10 sur
+  données.                                                              20. Pour obtenir le diplôme de Licence, l’étudiant doit avoir
+• Identifier les concepts fondamentaux de complexité,                   validé les 6 semestres des 3 années de Licence.
+  calculabilité, décidabilité, vérification : apprécier la
+  complexité et les limites de validité d’une solution.
+• Caractériser les outils logiques et algébriques                       Admission
+  fondamentaux (théorie des langages et de la compilation,
+  logique et raisonnement, ordres, induction) et leurs
+  implications dans la programmation et la modélisation.
+                                                                        Conditions d'admission
+• Construire et rédiger une démonstration mathématique
+  synthétique et rigoureuse.
+                                                                        Peuvent entrer en première année en candidatant via la
+• Caractériser les techniques de gestion de l’aléatoire
+                                                                        plateforme parcoursup:
+  (probabilités et statistique) et leurs rôles dans le traitement
+  de certaines données.
+                                                                        • Les      candidats    titulaires   ou    en    préparation
+• Utiliser un logiciel de calcul formel ou scientifique.
+                                                                          d'un baccalauréat français des séries générales,
+• Identifier et caractériser les principaux éléments
+                                                                          technologiques ou professionnelles.
+  fonctionnels et l’architecture matérielle d’un ordinateur,
+                                                                        • Les candidats titulaires ou en préparation d'un DAEU.
+  interpréter les informations techniques fournies par les
+                                                                        • Les candidats titulaires ou en préparation d'un diplôme
+  constructeurs, écrire des routines simples en langage
+                                                                          français de niveau IV hors baccalauréat.
+  machine.
+                                                                        • Les candidats ressortissants de l'U.E, de l'EEE, de
+• Caractériser le fonctionnement des systèmes et des
+                                                                          la Confédération Suisse, de Monaco ou d'Andorre,
+  réseaux, ainsi que les pratiques, outils et techniques visant
+                                                                          titulaires ou en préparation d'un diplôme donnant accès à
+  à assurer la sécurité des systèmes informatiques pendant
+                                                                          l'enseignement supérieur européen.
+  leur développement et leur utilisation.
+                                                                        • Les candidats ressortissants de l'U.E, de l'EEE, de la
+Des compétences transversales viennent compléter
+                                                                          Confédération Suisse, de Monaco ou d'Andorre, titulaires
+la formation informatique : anglais, techniques de
+                                                                          ou en préparation d'un équivalent au baccalauréat français
+communications, conduite de projet.
+                                                                          (diplôme obtenu hors U.E).
+                                                                        En L2 ou L3 l'accès se fait sur dossier après avis de la
+
+Organisation                                                            commission pédagogique pour les étudiants provenant de
+                                                                        DUT, BTS, CPGE ou autres licences.
+
+
+
+
+2/8                                                 Informations non contractuelles.
+                                                Dernière mise à jour le 27 novembre 2026
+Les candidatures se font sur les plateformes suivantes :
+
+• Étudiants français & Européens : suivre la procédure
+  sur e-candidat de l'université de Montpellier :  https://
+  candidature.umontpellier.fr/candidature/
+• Étudiants internationaux hors UE : suivre la procédure «
+  Études en France » :  https://pastel.diplomatie.gouv.fr/
+  etudesenfrance/dyn/public/authentification/login.html
+
+
+
+
+Infos pratiques
+
+Contacts
+Responsable pédagogique
+Vincent BOUDET
+ vincent.boudet@umontpellier.fr
+
+
+
+Lieu(x)
+ Montpellier - Triolet
+
+
+En savoir plus
+Licence informatique sur le site du département
+informatique
+ https://informatique-fds.edu.umontpellier.fr/etudiants/
+offre-de-formation-licence/
+
+
+
+
+3/8                                               Informations non contractuelles.
+                                              Dernière mise à jour le 27 novembre 2026
+Programme
+
+Organisation
+Chaque unité d'enseignement (UE) valide des crédits ECTS. Le volume horaire d'une UE est d'autant plus important qu'elle
+rapporte des ECTS. Les UEs les plus importantes durent 45 heures, les plus petites 18 heures.
+
+Selon les UEs, l’enseignement est réparti entre des Cours Magistraux (CM), des Travaux Dirigés (TD) et des Travaux Pratiques
+(TP). Chaque séance d’enseignement dure 1h30.
+
+• Les CM se déroulent en amphithéâtre avec 150 étudiants environ. En général, des polycopiés reprennent l’essentiel des
+  documents présentés en CM.
+• Les TD sont une forme d’enseignement qui permet d’appliquer les connaissances apprises pendant les cours. Les étudiants
+  travaillent individuellement sur des exercices d’application, en présence de l’enseignant chargé de TD, qui intervient pour aider
+  et pour corriger les exercices. Les séances de TD se font dans un groupe de trente à quarante étudiants et se déroulent dans
+  des salles de TD, d’une quarantaine de places.
+• Pour certaines UE, les séances de CM et de TD sont complétées par des TP. Cet enseignement fondé sur l’apprentissage
+  pratique permet de vérifier et de renforcer les connaissances dispensées dans les cours et les TD. Les séances de TP pour les
+  UE d’informatique ont lieu dans les salles informatiques regroupant une vingtaine d’ordinateurs. Un groupe de TP est constitué
+  d'un demi groupe de TD et est encadré par un enseignant chargé de TP. Chaque groupe de TD se scinde en 2 groupes pour
+  les séances de TP.
+
+
+
+
+Métiers de l'enseignement : Numérique et science informatique
+
+
+L2 - Métiers de l'enseignement : Numérique et science informatique
+
+S3L2 INF-M2E : numérique & science informatique
+                                                                                         Nature   CM     TD     TP      Crédits
+Approches Scientifiques de la TRansition Écologique (ASTRE)                               UE                            2 crédits
+
+Web : Architecture 3-tiers                                                                UE                            5 crédits
+
+Système                                                                                   UE                            5 crédits
+
+Anglais L2 S3 Informatique                                                                UE                            2 crédits
+
+Mathématiques 3                                                                           UE                            4 crédits
+
+Modélisation et Programmation Avancée par Objets                                          UE                            6 crédits
+
+Algorithmique des structures arborescentes                                                UE                            6 crédits
+
+
+
+
+4/8                                               Informations non contractuelles.
+                                              Dernière mise à jour le 27 novembre 2026
+S4L2 INF-M2E : numérique & science informatique
+                                                                                        Nature   CM   TD   TP   Crédits
+Réseaux et programmation multitâches                                                     UE                     7 crédits
+
+Parcours d’Ouverture et de Responsabilisation Étudiante (POR                             UE                     1 crédits
+
+Anglais L2 S4 Informatique                                                               UE                     2 crédits
+
+Modèles de calculs                                                                       UE                     5 crédits
+
+Projet Personnel et Professionnel                                                        UE                     2 crédits
+
+Préparation écrit CAPES NSI 1                                                            UE                     3 crédits
+
+Programmation fonctionnelle                                                              UE                     4 crédits
+
+Projet de Programmation 1                                                                UE                     5 crédits
+
+Stage en établissement                                                                  Stage                   3 crédits
+
+
+
+
+L3 - Métiers de l'enseignement : Numérique et science informatique
+
+S5L3 INF-M2E : numérique & science informatique
+                                                                                        Nature   CM   TD   TP   Crédits
+Logique                                                                                  UE                     7 crédits
+
+Anglais L3 S5 Informatique                                                               UE                     2 crédits
+
+Ingénierie Logicielle                                                                    UE                     6 crédits
+
+Préparation écrits CAPES NSI 2                                                           UE                     4 crédits
+
+Didactique info (FDE)                                                                    UE                     3 crédits
+
+Base de Données 2                                                                        UE                     5 crédits
+
+Méthodes algorithmiques                                                                  UE                     6 crédits
+
+
+S6L3 INF-M2E : numérique & science informatique
+                                                                                        Nature   CM   TD   TP   Crédits
+Introduction à l'apprentissage automatique                                               UE                     3 crédits
+
+Anglais                                                                                  UE                     2 crédits
+
+Complexité et calculabilité                                                              UE                     5 crédits
+
+Projet de Programmation 2                                                               Projet                  5 crédits
+
+Liste UE à choix 2                                                                      Choix                   4 crédits
+  Bioinfo                                                                                UE                     4 crédits
+  Calcul formel et scientifique                                                          UE                     4 crédits
+
+
+
+
+5/8                                              Informations non contractuelles.
+                                             Dernière mise à jour le 27 novembre 2026
+Compilation                                                                              UE                     6 crédits
+
+Liste UE à choix 1                                                                      Choix                   4 crédits
+  Logique et systèmes intelligents                                                       UE                     4 crédits
+  Données Multimédia                                                                     UE                     4 crédits
+Parcours Ouverture et de Responsabilisation Étudiante (PORE)                             UE                     1 crédits
+
+Prépartion oral de CAPES NSI                                                             UE                     3 crédits
+
+
+
+
+Informatique
+
+
+L2 - Informatique
+
+S3L2 INF-Informatique
+                                                                                        Nature   CM   TD   TP   Crédits
+Approches Scientifiques de la TRansition Écologique (ASTRE)                              UE                     2 crédits
+
+Web : Architecture 3-tiers                                                               UE                     5 crédits
+
+Système                                                                                  UE                     5 crédits
+
+Anglais L2 S3 Informatique                                                               UE                     2 crédits
+
+Mathématiques 3                                                                          UE                     4 crédits
+
+Modélisation et Programmation Avancée par Objets                                         UE                     6 crédits
+
+Algorithmique des structures arborescentes                                               UE                     6 crédits
+
+
+S4L2 INF-Informatique
+                                                                                        Nature   CM   TD   TP   Crédits
+Réseaux et programmation multitâches                                                     UE                     7 crédits
+
+Mathématiques 4 - Algèbre Linéaire                                                       UE                     4 crédits
+
+Parcours d’Ouverture et de Responsabilisation Étudiante (POR                             UE                     1 crédits
+
+Anglais L2 S4 Informatique                                                               UE                     2 crédits
+
+Modèles de calculs                                                                       UE                     5 crédits
+
+Projet Personnel et Professionnel                                                        UE                     2 crédits
+
+Programmation fonctionnelle                                                              UE                     4 crédits
+
+Projet de Programmation 1                                                                UE                     5 crédits
+
+
+
+
+6/8                                              Informations non contractuelles.
+                                             Dernière mise à jour le 27 novembre 2026
+L3 - Informatique
+
+S5L3 INF-Informatique
+                                                                                       Nature   CM   TD   TP    Crédits
+Logique                                                                                 UE                     7 crédits
+
+Anglais L3 S5 Informatique                                                              UE                     2 crédits
+
+Ingénierie Logicielle                                                                   UE                     6 crédits
+
+Web avancé                                                                              UE                     4 crédits
+
+Base de Données 2                                                                       UE                     5 crédits
+
+Méthodes algorithmiques                                                                 UE                     6 crédits
+
+
+S6L3 INF-Informatique
+                                                                                       Nature   CM   TD   TP    Crédits
+Liste UE à choix 3                                                                     Choix                   10 crédits
+  Stage                                                                                Stage                   10 crédits
+  Liste UE obligatoire 1                                                               Choix                   10 crédits
+     Introduction à l'apprentissage automatique                                         UE                     3 crédits
+     Anglais                                                                            UE                     2 crédits
+     Projet de Programmation 2                                                         Projet                  5 crédits
+Complexité et calculabilité                                                             UE                     5 crédits
+
+Liste UE à choix 2                                                                     Choix                   4 crédits
+  Bioinfo                                                                               UE                     4 crédits
+  Calcul formel et scientifique                                                         UE                     4 crédits
+Liste UE à choix 1                                                                     Choix                   4 crédits
+  Logique et systèmes intelligents                                                      UE                     4 crédits
+  Données Multimédia                                                                    UE                     4 crédits
+Compilation                                                                             UE                     6 crédits
+
+Parcours Ouverture et de Responsabilisation Étudiante (PORE)                            UE                     1 crédits
+
+
+
+
+L3 - Informatique FA
+
+S5L3 INF-Informatique APP
+                                                                                       Nature   CM   TD   TP    Crédits
+Logique                                                                                 UE                     7 crédits
+
+Anglais L3 S5 Informatique                                                              UE                     2 crédits
+
+
+
+
+7/8                                             Informations non contractuelles.
+                                            Dernière mise à jour le 27 novembre 2026
+Ingénierie Logicielle                                                                 UE                     6 crédits
+
+Web avancé                                                                            UE                     4 crédits
+
+Base de Données 2                                                                     UE                     5 crédits
+
+Méthodes algorithmiques                                                               UE                     6 crédits
+
+
+S6L3 INF-Informatique APP
+                                                                                     Nature   CM   TD   TP    Crédits
+Liste UE à choix 2                                                                   Choix                   4 crédits
+  Bioinfo                                                                             UE                     4 crédits
+  Calcul formel et scientifique                                                       UE                     4 crédits
+Complexité et calculabilité                                                           UE                     5 crédits
+
+Liste UE à choix 1                                                                   Choix                   4 crédits
+  Logique et systèmes intelligents                                                    UE                     4 crédits
+  Données Multimédia                                                                  UE                     4 crédits
+Stage                                                                                Stage                   10 crédits
+
+Compilation                                                                           UE                     6 crédits
+
+Parcours Ouverture et de Responsabilisation Étudiante (PORE)                          UE                     1 crédits
+
+
+
+
+8/8                                           Informations non contractuelles.
+                                          Dernière mise à jour le 27 novembre 2026
+

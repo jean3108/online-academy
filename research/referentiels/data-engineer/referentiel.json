@@ -1,0 +1,409 @@
+{
+ "slug": "data-engineer",
+ "title": "Data engineer (DataScientest / Liora, niveau 7)",
+ "level": "Niveau 7",
+ "authority": "DATASCIENTEST",
+ "rncp": "RNCP42655",
+ "officialUrls": [
+  "https://www.francecompetences.fr/recherche/rncp/42655/",
+  "https://www.francecompetences.fr/wp-json/api/v1/activity/export/30553/658673 (référentiel)"
+ ],
+ "savedFiles": [
+  "research/referentiels/data-engineer/sources/activites-RNCP42655.pdf",
+  "research/referentiels/data-engineer/sources/activites-RNCP42655.txt",
+  "research/referentiels/data-engineer/sources/fiche-RNCP42655-francecompetences.html"
+ ],
+ "durationHours": null,
+ "rncpStatus": "Fiche active (consultée le 11/12/2026) ; dates relevées sur la fiche (début des parcours / échéance d'enregistrement / etc.) : 17-07-2031, 17-07-2026",
+ "certifier": "DATASCIENTEST",
+ "jobs": "Data Engineer - Ingénieur Data / big data - Machine learning engineer - Ingénieur en développement big data",
+ "rome": [
+  "M1802 -",
+  "M1806 -",
+  "M1803 -",
+  "M1805 -"
+ ],
+ "structure": [
+  {
+   "group": "RNCP42655BC01 — Concevoir un projet d’architecture technique de gestion de données",
+   "evaluation": "Mise en situation professionnelle : Dans le cadre d’un projet sur la base d’un dossier documentaire, le candidat devra identifier les besoins en architecture, élaborer un système de veille en lien avec le projet, formaliser son périmètre et émettre des recommandations d’architecture. Livrable écrit comprenant : rapport préliminaire - Système de veille, rapport d’analyse - Cahier des charges - Rapport explicitant les recommandations",
+   "units": [
+    {
+     "code": "C1",
+     "name": "Identifier les besoins en architecture de gestion de données en analysant la problématique métier, le fonctionnement de l’organisation et l’ensemble de ses flux de donnée",
+     "description": "Identifier les besoins en architecture de gestion de données en analysant la problématique métier, le fonctionnement de l’organisation et l’ensemble de ses flux de données afin de valider l’opportunité de développement d’un projet d’architecture.",
+     "topics": [
+      "Identifier les besoins en architecture de gestion de données",
+      "analysant la problématique métier, le fonctionnement de l’organisation et l’ensemble de ses flux de données"
+     ],
+     "competencies": [
+      "Identifier les besoins en architecture de gestion de données en analysant la problématique métier, le fonctionnement de l’organisation et l’ensemble de ses flux de données afin de valider l’opportunité de développement d’un projet d’architecture."
+     ],
+     "objective": "afin de valider l’opportunité de développement d’un projet d’architecture"
+    },
+    {
+     "code": "C2",
+     "name": "Élaborer et exercer un système de veille technologique et réglementaire dédié au domaine du numérique en recensant des sources vérifiées et en menant une analyse des info",
+     "description": "Élaborer et exercer un système de veille technologique et réglementaire dédié au domaine du numérique en recensant des sources vérifiées et en menant une analyse des informations récoltées en vue d’identifier les cas d’usages et les évolutions technologiques et réglementaires à intégrer dans son activité professionnelle.",
+     "topics": [
+      "Élaborer et exercer un système de veille technologique et réglementaire dédié au domaine du numérique",
+      "recensant des sources vérifiées et",
+      "menant une analyse des informations récoltées"
+     ],
+     "competencies": [
+      "Élaborer et exercer un système de veille technologique et réglementaire dédié au domaine du numérique en recensant des sources vérifiées et en menant une analyse des informations récoltées en vue d’identifier les cas d’usages et les évolutions technologiques et réglementaires à intégrer dans son activité professionnelle."
+     ],
+     "objective": "en vue d’identifier les cas d’usages et les évolutions technologiques et réglementaires à intégrer dans son activité professionnelle"
+    },
+    {
+     "code": "C3",
+     "name": "Exploiter la veille, au sein de son organisation, en remettant en cause ses pratiques à l'aune des évolutions et en diffusant les informations aux interlocuteurs adéquats",
+     "description": "Exploiter la veille, au sein de son organisation, en remettant en cause ses pratiques à l'aune des évolutions et en diffusant les informations aux interlocuteurs adéquats dans le but d’informer, de sensibiliser et de faire adhérer ses collaborateurs et sa hiérarchie aux bonnes pratiques et au respect des normes réglementaires.",
+     "topics": [
+      "Exploiter la veille, au sein de son organisation",
+      "remettant en cause ses pratiques à l'aune des évolutions et",
+      "diffusant les informations aux interlocuteurs adéquats"
+     ],
+     "competencies": [
+      "Exploiter la veille, au sein de son organisation, en remettant en cause ses pratiques à l'aune des évolutions et en diffusant les informations aux interlocuteurs adéquats dans le but d’informer, de sensibiliser et de faire adhérer ses collaborateurs et sa hiérarchie aux bonnes pratiques et au respect des normes réglementaires."
+     ],
+     "objective": "dans le but d’informer, de sensibiliser et de faire adhérer ses collaborateurs et sa hiérarchie aux bonnes pratiques et au respect des normes réglementaires"
+    },
+    {
+     "code": "C4",
+     "name": "Définir le périmètre du projet de gestion des données en formalisant les besoins, les objectifs, les contraintes et les risques ainsi qu’en identifiant les sources de don",
+     "description": "Définir le périmètre du projet de gestion des données en formalisant les besoins, les objectifs, les contraintes et les risques ainsi qu’en identifiant les sources de données, les spécifications techniques et fonctionnelles, et les enjeux d’accessibilité, réglementaires, écologiques et éthiques impliqués afin d’assurer son inclusivité, limiter son impact écologique et préparer sa mise en œuvre.",
+     "topics": [
+      "Définir le périmètre du projet de gestion des données",
+      "formalisant les besoins, les objectifs, les contraintes et les risques ainsi qu’en identifiant les sources de données, les spécifications techniques et fonctionnelles, et les enjeux d’accessibilité, réglementaires, écologiques et éthiques impliqués"
+     ],
+     "competencies": [
+      "Définir le périmètre du projet de gestion des données en formalisant les besoins, les objectifs, les contraintes et les risques ainsi qu’en identifiant les sources de données, les spécifications techniques et fonctionnelles, et les enjeux d’accessibilité, réglementaires, écologiques et éthiques impliqués afin d’assurer son inclusivité, limiter son impact écologique et préparer sa mise en œuvre."
+     ],
+     "objective": "afin d’assurer son inclusivité, limiter son impact écologique et préparer sa mise en œuvre"
+    },
+    {
+     "code": "C5",
+     "name": "Exploiter l’intelligence artificielle générative en identifiant l’opportunité de l’intégrer dans le projet en gestion de données puis, le cas échéant en sélectionnant les",
+     "description": "Exploiter l’intelligence artificielle générative en identifiant l’opportunité de l’intégrer dans le projet en gestion de données puis, le cas échéant en sélectionnant les outils et méthodes adaptés afin d’optimiser la solution.",
+     "topics": [
+      "Exploiter l’intelligence artificielle générative",
+      "identifiant l’opportunité de l’intégrer dans le projet en gestion de données puis, le cas échéant",
+      "sélectionnant les outils et méthodes adaptés"
+     ],
+     "competencies": [
+      "Exploiter l’intelligence artificielle générative en identifiant l’opportunité de l’intégrer dans le projet en gestion de données puis, le cas échéant en sélectionnant les outils et méthodes adaptés afin d’optimiser la solution."
+     ],
+     "objective": "afin d’optimiser la solution"
+    },
+    {
+     "code": "C6",
+     "name": "Émettre des recommandations et être force de propositions auprès de sa hiérarchie et de membres d’une équipe pluridisciplinaire, en présentant les axes de développement d",
+     "description": "Émettre des recommandations et être force de propositions auprès de sa hiérarchie et de membres d’une équipe pluridisciplinaire, en présentant les axes de développement de la solution, en défendant argumentant ses propositions et en adaptant sa communication à ses interlocuteurs afin que les propositions soient compréhensibles par l’ensemble des équipes et qu’elles puissent ainsi contribuer au projet.",
+     "topics": [
+      "Émettre des recommandations et être force de propositions auprès de sa hiérarchie et de membres d’une équipe pluridisciplinaire",
+      "présentant les axes de développement de la solution",
+      "défendant argumentant ses propositions et",
+      "adaptant sa communication à ses interlocuteurs afin que les propositions soient compréhensibles par l’ensemble des équipes et qu’elles puissent ainsi contribuer au projet"
+     ],
+     "competencies": [
+      "Émettre des recommandations et être force de propositions auprès de sa hiérarchie et de membres d’une équipe pluridisciplinaire, en présentant les axes de développement de la solution, en défendant argumentant ses propositions et en adaptant sa communication à ses interlocuteurs afin que les propositions soient compréhensibles par l’ensemble des équipes et qu’elles puissent ainsi contribuer au projet."
+     ],
+     "objective": null
+    }
+   ]
+  },
+  {
+   "group": "RNCP42655BC02 — Elaborer une architecture technique de gestion de données",
+   "evaluation": "Etude de cas : A partir d’un dossier documentaire, le candidat devra élaborer une architecture technique de gestion de données dans le respect de la réglementation et des exigences en termes de sécurité tout en limitant l’impact écologique de la solution. Livrable écrit comprenant : explicitation des procédures d’extraction, de traitement et de stockage - Base de données implémentée - Modélisation des données - ETL et rapport détaillant la configuration et les résultats - Présentation et justification des algorithmes d’intelligence artificielle intégrés à l’architecture",
+   "units": [
+    {
+     "code": "C1",
+     "name": "Concevoir les procédures d’extraction, de traitement et de stockage des données de l’architecture en schématisant les données de référence et les interactions attendues e",
+     "description": "Concevoir les procédures d’extraction, de traitement et de stockage des données de l’architecture en schématisant les données de référence et les interactions attendues entre elles puis en définissant chaque étape d’extraction, de transformation et de chargement tout en assurant l’application de protocoles garantissant la sécurité des données, des réseaux et des systèmes et limitant l’impact écologique de la solution.",
+     "topics": [
+      "Concevoir les procédures d’extraction, de traitement et de stockage des données de l’architecture",
+      "schématisant les données de référence et les interactions attendues entre elles puis",
+      "définissant chaque étape d’extraction, de transformation et de chargement tout",
+      "assurant l’application de protocoles garantissant la sécurité des données, des réseaux et des systèmes et limitant l’impact écologique de la solution"
+     ],
+     "competencies": [
+      "Concevoir les procédures d’extraction, de traitement et de stockage des données de l’architecture en schématisant les données de référence et les interactions attendues entre elles puis en définissant chaque étape d’extraction, de transformation et de chargement tout en assurant l’application de protocoles garantissant la sécurité des données, des réseaux et des systèmes et limitant l’impact écologique de la solution."
+     ],
+     "objective": null
+    },
+    {
+     "code": "C2",
+     "name": "Collecter les données structurées et non structurées de diverses sources utilisables",
+     "description": "Collecter les données structurées et non structurées de diverses sources utilisables pour le projet d’architecture via la programmation de scripts et dans le respect du cadre réglementaire et des procédures garantissant la sécurité des données, des réseaux et des systèmes afin de préparer les étapes de transformation et de stockage des données.",
+     "topics": [
+      "Collecter les données structurées et non structurées de diverses sources utilisables"
+     ],
+     "competencies": [
+      "Collecter les données structurées et non structurées de diverses sources utilisables pour le projet d’architecture via la programmation de scripts et dans le respect du cadre réglementaire et des procédures garantissant la sécurité des données, des réseaux et des systèmes afin de préparer les étapes de transformation et de stockage des données."
+     ],
+     "objective": "pour le projet d’architecture via la programmation de scripts et dans le respect du cadre réglementaire et des procédures garantissant la sécurité des données, des réseaux et des systèmes afin de préparer les étapes de transformation et de stockage des données"
+    },
+    {
+     "code": "C3",
+     "name": "Élaborer des solutions de stockage en créant et structurant les bases de données relationnelles et/ou non- relationnelles (SQL, noSQL) le tout, dans le respect des procéd",
+     "description": "Élaborer des solutions de stockage en créant et structurant les bases de données relationnelles et/ou non- relationnelles (SQL, noSQL) le tout, dans le respect des procédures garantissant la sécurité des données, des réseaux et des systèmes afin de consolider le processus de stockage des données de la solution.",
+     "topics": [
+      "Élaborer des solutions de stockage",
+      "créant et structurant les bases de données relationnelles et/ou non- relationnelles (SQL, noSQL) le tout",
+      "des procédures garantissant la sécurité des données, des réseaux et des systèmes"
+     ],
+     "competencies": [
+      "Élaborer des solutions de stockage en créant et structurant les bases de données relationnelles et/ou non- relationnelles (SQL, noSQL) le tout, dans le respect des procédures garantissant la sécurité des données, des réseaux et des systèmes afin de consolider le processus de stockage des données de la solution."
+     ],
+     "objective": "afin de consolider le processus de stockage des données de la solution"
+    },
+    {
+     "code": "C4",
+     "name": "Transformer les données en un format approprié",
+     "description": "Transformer les données en un format approprié pour l’analyse en nettoyant les jeux de données et en y appliquant des modifications à l’aide d’outils dédiés afin de rendre les données disponibles et exploitables dans leur forme et leur contenu.",
+     "topics": [
+      "Transformer les données en un format approprié"
+     ],
+     "competencies": [
+      "Transformer les données en un format approprié pour l’analyse en nettoyant les jeux de données et en y appliquant des modifications à l’aide d’outils dédiés afin de rendre les données disponibles et exploitables dans leur forme et leur contenu."
+     ],
+     "objective": "pour l’analyse en nettoyant les jeux de données et en y appliquant des modifications à l’aide d’outils dédiés afin de rendre les données disponibles et exploitables dans leur forme et leur contenu"
+    },
+    {
+     "code": "C5",
+     "name": "Analyser les données en s’appuyant sur des méthodes et outils d’analyse statistique et de visualisation de données",
+     "description": "Analyser les données en s’appuyant sur des méthodes et outils d’analyse statistique et de visualisation de données afin d'évaluer l’intégrité et la qualité des données et de présenter les résultats issus de l’analyse aux parties prenantes du projet et aux utilisateurs finaux de la solution.",
+     "topics": [
+      "Analyser les données en s’appuyant sur des méthodes et outils d’analyse statistique et de visualisation de données"
+     ],
+     "competencies": [
+      "Analyser les données en s’appuyant sur des méthodes et outils d’analyse statistique et de visualisation de données afin d'évaluer l’intégrité et la qualité des données et de présenter les résultats issus de l’analyse aux parties prenantes du projet et aux utilisateurs finaux de la solution."
+     ],
+     "objective": "afin d'évaluer l’intégrité et la qualité des données et de présenter les résultats issus de l’analyse aux parties prenantes du projet et aux utilisateurs finaux de la solution"
+    },
+    {
+     "code": "C6",
+     "name": "Automatiser les circuits de collecte, de traitement et de stockage des données en s’appuyant sur l’architecture élaborée, en exploitant des outils dédiés, et en testant l",
+     "description": "Automatiser les circuits de collecte, de traitement et de stockage des données en s’appuyant sur l’architecture élaborée, en exploitant des outils dédiés, et en testant le processus d’automatisation en vue d’assurer l’opérationnalité de la solution technique.",
+     "topics": [
+      "Automatiser les circuits de collecte, de traitement et de stockage des données en s’appuyant sur l’architecture élaborée",
+      "exploitant des outils dédiés, et",
+      "testant le processus d’automatisation"
+     ],
+     "competencies": [
+      "Automatiser les circuits de collecte, de traitement et de stockage des données en s’appuyant sur l’architecture élaborée, en exploitant des outils dédiés, et en testant le processus d’automatisation en vue d’assurer l’opérationnalité de la solution technique."
+     ],
+     "objective": "en vue d’assurer l’opérationnalité de la solution technique"
+    },
+    {
+     "code": "C7",
+     "name": "Développer un algorithme d’intelligence artificielle en s’appuyant sur les expertises métier nécessaires, en utilisant des méthodes et outils d’apprentissage supervisé et",
+     "description": "Développer un algorithme d’intelligence artificielle en s’appuyant sur les expertises métier nécessaires, en utilisant des méthodes et outils d’apprentissage supervisé et/ou non supervisé dans le respect des principes éthiques et de frugalité en vue d’intégrer des composants d’intelligence artificielle à la solution technique de gestion de données.",
+     "topics": [
+      "Développer un algorithme d’intelligence artificielle en s’appuyant sur les expertises métier nécessaires",
+      "utilisant des méthodes et outils d’apprentissage supervisé et/ou non supervisé",
+      "des principes éthiques et de frugalité"
+     ],
+     "competencies": [
+      "Développer un algorithme d’intelligence artificielle en s’appuyant sur les expertises métier nécessaires, en utilisant des méthodes et outils d’apprentissage supervisé et/ou non supervisé dans le respect des principes éthiques et de frugalité en vue d’intégrer des composants d’intelligence artificielle à la solution technique de gestion de données."
+     ],
+     "objective": "en vue d’intégrer des composants d’intelligence artificielle à la solution technique de gestion de données"
+    }
+   ]
+  },
+  {
+   "group": "RNCP42655BC03 — Déployer une solution d’analyse de données massives intégrant l’intelligence artificielle",
+   "evaluation": "Etude de cas : A partir d’un cas réel ou fictif, le candidat devra déployer une solution d’analyse de données massives intégrant l’intelligence artificielle. Le candidat devra ensuite orchestrer les services de la solution, contrôler la mise en production et automatiser le déploiement de nouvelles versions. Livrable écrit comprenant : présentation de chaque étape, justifiant les choix, technique et le respect du cadre réglementaire - Présentation de la configuration de l’interface de programmation - Image du conteneur par composant - Scripts de déploiement et d’orchestration - Scripts / configuration d’automatisation (CI/CD) - Script des tests unitaires - Solution configurée",
+   "units": [
+    {
+     "code": "C1",
+     "name": "Concevoir une interface de programmation entre les composants de la solution, en utilisant les API appropriées dans le respect des exigences de sécurité",
+     "description": "Concevoir une interface de programmation entre les composants de la solution, en utilisant les API appropriées dans le respect des exigences de sécurité afin de préparer le déploiement de la solution d'analyse de données intégrant l'intelligence artificielle.",
+     "topics": [
+      "Concevoir une interface de programmation entre les composants de la solution",
+      "utilisant les API appropriées",
+      "des exigences de sécurité"
+     ],
+     "competencies": [
+      "Concevoir une interface de programmation entre les composants de la solution, en utilisant les API appropriées dans le respect des exigences de sécurité afin de préparer le déploiement de la solution d'analyse de données intégrant l'intelligence artificielle."
+     ],
+     "objective": "afin de préparer le déploiement de la solution d'analyse de données intégrant l'intelligence artificielle"
+    },
+    {
+     "code": "C2",
+     "name": "Conteneuriser les composants de l'architecture en créant des images (virtualisation)",
+     "description": "Conteneuriser les composants de l'architecture en créant des images (virtualisation) pour chacun d’eux, en configurant les conteneurs en prévoyant des mécanismes de gestion d'erreur et les mesures de sécurité appropriées pour protéger les conteneurs contre les vulnérabilités et les accès non autorisés.",
+     "topics": [
+      "Conteneuriser les composants de l'architecture",
+      "créant des images (virtualisation)"
+     ],
+     "competencies": [
+      "Conteneuriser les composants de l'architecture en créant des images (virtualisation) pour chacun d’eux, en configurant les conteneurs en prévoyant des mécanismes de gestion d'erreur et les mesures de sécurité appropriées pour protéger les conteneurs contre les vulnérabilités et les accès non autorisés."
+     ],
+     "objective": "pour chacun d’eux, en configurant les conteneurs en prévoyant des mécanismes de gestion d'erreur et les mesures de sécurité appropriées pour protéger les conteneurs contre les vulnérabilités et les accès non autorisés"
+    },
+    {
+     "code": "C3",
+     "name": "Déployer le modèle dans un environnement de production en implémentant le modèle dans le système via des librairies dédiées dans l’optique de le rendre opérationnel dans ",
+     "description": "Déployer le modèle dans un environnement de production en implémentant le modèle dans le système via des librairies dédiées dans l’optique de le rendre opérationnel dans le respect des spécifications fonctionnelles et des bonnes pratiques du domaine.",
+     "topics": [
+      "Déployer le modèle dans un environnement de production",
+      "implémentant le modèle dans le système",
+      "des librairies dédiées"
+     ],
+     "competencies": [
+      "Déployer le modèle dans un environnement de production en implémentant le modèle dans le système via des librairies dédiées dans l’optique de le rendre opérationnel dans le respect des spécifications fonctionnelles et des bonnes pratiques du domaine."
+     ],
+     "objective": "dans l’optique de le rendre opérationnel dans le respect des spécifications fonctionnelles et des bonnes pratiques du domaine"
+    },
+    {
+     "code": "C4",
+     "name": "Orchestrer les services de la solution en implémentant un processus de gestion et de coordination des composants du système",
+     "description": "Orchestrer les services de la solution en implémentant un processus de gestion et de coordination des composants du système afin de garantir l’exécution fluide et efficace de l’ensemble de l’architecture et de créer une solution évolutive, capable de résoudre des problèmes complexes et de fournir des résultats fiables.",
+     "topics": [
+      "Orchestrer les services de la solution",
+      "implémentant un processus de gestion et de coordination des composants du système"
+     ],
+     "competencies": [
+      "Orchestrer les services de la solution en implémentant un processus de gestion et de coordination des composants du système afin de garantir l’exécution fluide et efficace de l’ensemble de l’architecture et de créer une solution évolutive, capable de résoudre des problèmes complexes et de fournir des résultats fiables."
+     ],
+     "objective": "afin de garantir l’exécution fluide et efficace de l’ensemble de l’architecture et de créer une solution évolutive, capable de résoudre des problèmes complexes et de fournir des résultats fiables"
+    },
+    {
+     "code": "C5",
+     "name": "Contrôler la mise en production de la solution grâce à des tests unitaires",
+     "description": "Contrôler la mise en production de la solution grâce à des tests unitaires afin d’assurer l’opérationnalité de la solution et vérifier sa conformité quant aux spécifications établies lors de la constitution du cahier des charges.",
+     "topics": [
+      "Contrôler la mise en production de la solution",
+      "des tests unitaires"
+     ],
+     "competencies": [
+      "Contrôler la mise en production de la solution grâce à des tests unitaires afin d’assurer l’opérationnalité de la solution et vérifier sa conformité quant aux spécifications établies lors de la constitution du cahier des charges."
+     ],
+     "objective": "afin d’assurer l’opérationnalité de la solution et vérifier sa conformité quant aux spécifications établies lors de la constitution du cahier des charges"
+    },
+    {
+     "code": "C6",
+     "name": "Automatiser le déploiement de nouvelles versions de la solution et son monitoring notamment concernant l'évolution de ses données à l'aide d’un outil de continuous Integr",
+     "description": "Automatiser le déploiement de nouvelles versions de la solution et son monitoring notamment concernant l'évolution de ses données à l'aide d’un outil de continuous Integration (CI/CD) permettant de surveiller efficacement l'ensemble du processus, de prévenir toute dégradation des performances et d’assurer la durabilité de la solution.",
+     "topics": [
+      "Automatiser le déploiement de nouvelles versions de la solution et son monitoring notamment concernant l'évolution de ses données",
+      "d’un outil de continuous Integration (CI/CD) permettant de surveiller efficacement l'ensemble du processus, de prévenir toute dégradation des performances et d’assurer la durabilité de la solution"
+     ],
+     "competencies": [
+      "Automatiser le déploiement de nouvelles versions de la solution et son monitoring notamment concernant l'évolution de ses données à l'aide d’un outil de continuous Integration (CI/CD) permettant de surveiller efficacement l'ensemble du processus, de prévenir toute dégradation des performances et d’assurer la durabilité de la solution."
+     ],
+     "objective": null
+    }
+   ]
+  },
+  {
+   "group": "RNCP42655BC04 — Piloter un projet d’architecture technique de gestion de données",
+   "evaluation": "Mise en situation professionnelle : Sur la base d’un projet d’architecture de données, le candidat devra définir la structure organisationnelle du projet. Le candidat coordonnera ses actions avec les autres membres de son équipe en vue de définir les modalités d’organisation. Le candidat devra présenter un livrable écrit comprenant : un rapport détaillant les modalités de mise en œuvre et d’optimisation du projet, et un plan d’accompagnement - Et effectuer une présentation orale dudit projet via la simulation d’un reporting, et auprès de sa hiérarchie Etude de cas : Sur la base de données d’un projet, le candidat devra mener une analyse des données en vue d’identifier les écarts budgétaires entre les dépenses réelles et le budget prévisionnel, en évaluant les raisons possibles de ces écarts. Il devra identifier et argumenter des mesures correctives permettant de réduire les écarts constatés. Le candidat devra présenter un livrable écrit comprenant une analyse financière et les mesures correctives proposées.",
+   "units": [
+    {
+     "code": "C1",
+     "name": "Définir la structure organisationnelle du projet d'architecture technique de gestion de données en planifiant les différentes étapes du projet et en identifiant les parti",
+     "description": "Définir la structure organisationnelle du projet d'architecture technique de gestion de données en planifiant les différentes étapes du projet et en identifiant les parties prenantes à intégrer, ceci en prenant en compte les situations de handicap afin que le projet bénéficie d’un mode de gouvernance rationalisé et d’un outil de pilotage répondant aux exigences du cahier des charges.",
+     "topics": [
+      "Définir la structure organisationnelle du projet d'architecture technique de gestion de données",
+      "planifiant les différentes étapes du projet et",
+      "identifiant les parties prenantes à intégrer, ceci",
+      "prenant en compte les situations de handicap afin que le projet bénéficie d’un mode de gouvernance rationalisé et d’un outil de pilotage répondant aux exigences du cahier des charges"
+     ],
+     "competencies": [
+      "Définir la structure organisationnelle du projet d'architecture technique de gestion de données en planifiant les différentes étapes du projet et en identifiant les parties prenantes à intégrer, ceci en prenant en compte les situations de handicap afin que le projet bénéficie d’un mode de gouvernance rationalisé et d’un outil de pilotage répondant aux exigences du cahier des charges."
+     ],
+     "objective": null
+    },
+    {
+     "code": "C2",
+     "name": "Encadrer le développement du projet d’architecture de données via des méthodes de gestion d’équipe et de projet agiles, en prenant en considération les situations de hand",
+     "description": "Encadrer le développement du projet d’architecture de données via des méthodes de gestion d’équipe et de projet agiles, en prenant en considération les situations de handicap afin de fédérer les acteurs du projet, d’assurer son inclusivité et de monitorer les avancées.",
+     "topics": [
+      "Encadrer le développement du projet d’architecture de données",
+      "des méthodes de gestion d’équipe et de projet agiles",
+      "prenant en considération les situations de handicap"
+     ],
+     "competencies": [
+      "Encadrer le développement du projet d’architecture de données via des méthodes de gestion d’équipe et de projet agiles, en prenant en considération les situations de handicap afin de fédérer les acteurs du projet, d’assurer son inclusivité et de monitorer les avancées."
+     ],
+     "objective": "afin de fédérer les acteurs du projet, d’assurer son inclusivité et de monitorer les avancées"
+    },
+    {
+     "code": "C3",
+     "name": "Gérer le budget du projet en contrôlant régulièrement les dépenses",
+     "description": "Gérer le budget du projet en contrôlant régulièrement les dépenses afin d’identifier les écarts avec le budget prévisionnel et, le cas échéant, de prendre des mesures correctives permettant de respecter les contraintes financières du projet.",
+     "topics": [
+      "Gérer le budget du projet",
+      "contrôlant régulièrement les dépenses"
+     ],
+     "competencies": [
+      "Gérer le budget du projet en contrôlant régulièrement les dépenses afin d’identifier les écarts avec le budget prévisionnel et, le cas échéant, de prendre des mesures correctives permettant de respecter les contraintes financières du projet."
+     ],
+     "objective": "afin d’identifier les écarts avec le budget prévisionnel et, le cas échéant, de prendre des mesures correctives permettant de respecter les contraintes financières du projet"
+    },
+    {
+     "code": "C4",
+     "name": "Réaliser des reportings auprès des parties prenantes et de sa hiérarchie en communiquant régulièrement les avancements et les résultats rs",
+     "description": "Réaliser des reportings auprès des parties prenantes et de sa hiérarchie en communiquant régulièrement les avancements et les résultats rs afin de diffuser l’information permettant la prise de décision et l’implication de l’ensemble des équipes.",
+     "topics": [
+      "Réaliser des reportings auprès des parties prenantes et de sa hiérarchie",
+      "communiquant régulièrement les avancements et les résultats rs"
+     ],
+     "competencies": [
+      "Réaliser des reportings auprès des parties prenantes et de sa hiérarchie en communiquant régulièrement les avancements et les résultats rs afin de diffuser l’information permettant la prise de décision et l’implication de l’ensemble des équipes."
+     ],
+     "objective": "afin de diffuser l’information permettant la prise de décision et l’implication de l’ensemble des équipes"
+    },
+    {
+     "code": "C5",
+     "name": "Evaluer la performance du projet de Data Engineering via des métriques adaptées au contexte et des outils d’analyse",
+     "description": "Evaluer la performance du projet de Data Engineering via des métriques adaptées au contexte et des outils d’analyse afin d’identifier des axes d’amélioration basés sur l’analyse des KPI, des retours d’expériences utilisateurs et de garantir ainsi une optimisation continue du projet.",
+     "topics": [
+      "Evaluer la performance du projet de Data Engineering",
+      "des métriques adaptées au contexte et des outils d’analyse"
+     ],
+     "competencies": [
+      "Evaluer la performance du projet de Data Engineering via des métriques adaptées au contexte et des outils d’analyse afin d’identifier des axes d’amélioration basés sur l’analyse des KPI, des retours d’expériences utilisateurs et de garantir ainsi une optimisation continue du projet."
+     ],
+     "objective": "afin d’identifier des axes d’amélioration basés sur l’analyse des KPI, des retours d’expériences utilisateurs et de garantir ainsi une optimisation continue du projet"
+    },
+    {
+     "code": "C6",
+     "name": "Former les utilisateurs finaux de la solution en concevant et déployant un plan d’accompagnement anticipant les chantiers de transformation",
+     "description": "Former les utilisateurs finaux de la solution en concevant et déployant un plan d’accompagnement anticipant les chantiers de transformation dans le but d'assurer la transition l’adoption et l’utilisation de la solution dans le respect des règles établies par tous les utilisateurs concernés.",
+     "topics": [
+      "Former les utilisateurs finaux de la solution",
+      "concevant et déployant un plan d’accompagnement anticipant les chantiers de transformation"
+     ],
+     "competencies": [
+      "Former les utilisateurs finaux de la solution en concevant et déployant un plan d’accompagnement anticipant les chantiers de transformation dans le but d'assurer la transition l’adoption et l’utilisation de la solution dans le respect des règles établies par tous les utilisateurs concernés."
+     ],
+     "objective": "dans le but d'assurer la transition l’adoption et l’utilisation de la solution dans le respect des règles établies par tous les utilisateurs concernés"
+    }
+   ]
+  }
+ ],
+ "summary": "Le métier de Data engineer constitue l’un des piliers de la transformation numérique des organisations. À l’ère du Big Data, les entreprises – quelle que soit leur taille ou leur secteur d’activité – dépendent d’infrastructures informatiques solides pour collecter, stocker, traiter et exploiter efficacement leurs données. Le Data engineer joue un rôle stratégique : il analyse les besoins métiers et conçoit des architectures adaptées pour gérer de grands volumes de données, tout en garantissant leur qualité, leur intégrité et leur sécurité. Il développe et optimise des flux de données, appelés « pipelines », afin d’assurer une circulation fiable et performante de l’information entre les différents systèmes. Au-delà de la mise en place des solutions, il en assure également la maintenance et l’évolution. Son expertise couvre les technologies du Big Data, les bases de données ainsi que les systèmes d’exploitation. Enfin, le Data engineer peut intervenir dans le champ de l’intelligence artificielle en industrialisant les modèles de machine learning et en intégrant des API d’IA générative au sein de leur processus métier. Ainsi, il occupe une position centrale dans les enjeux stratégiques liés à la donnée et s’impose comme un acteur clé de l’innovation et de la performance des organisations.",
+ "activitesVisees": [
+  "Analyse des besoins métier",
+  "Conception et exploitation d’un processus de veille technologique et réglementaire",
+  "Cadrage de la solution",
+  "Formalisation du processus d’extraction, de traitement et de stockage des données",
+  "Collecte de données structurées et non structurées",
+  "Transformation et analyse de données",
+  "Création de circuits de flux de données",
+  "Développement d’algorithmes d’intelligence artificielle",
+  "Mise en production de la solution pour l’ensemble des utilisateurs",
+  "Orchestration des différents services pour une solution complètement opérationnelle",
+  "Validation et automatisation de la mise en production",
+  "Détermination de l’organisation du projet",
+  "Supervision du projet",
+  "Amélioration continue"
+ ],
+ "note": "Pas de titre « Data engineer » de niveau 6 identifié dans le RNCP actif ; la certification retenue est RNCP42655 (niveau 7, remplace RNCP38919). Sur la même thématique, l'ancienne RNCP37638 « Expert en infrastructures de données massives » (Simplon, niveau 7) est inactive.",
+ "dataQuality": "Moyenne : compétences et modalités d’évaluation issues de la fiche France compétences et du référentiel du certificateur ; pas de liste de savoirs détaillée (\"topics\" dérivés des clauses de chaque compétence).",
+ "durationNote": "La durée de formation n'est pas fixée par le REAC / la fiche RNCP consultés (elle dépend de l'organisme de formation) ; non renseignée."
+}

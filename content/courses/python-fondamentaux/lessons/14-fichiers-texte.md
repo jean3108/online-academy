@@ -102,6 +102,12 @@ Tout ce qui sort d'un fichier est du **texte** : il faut convertir (`int`, `floa
 `"courses.txt"` est un **chemin relatif** : le fichier se trouve dans le dossier courant du programme. Un chemin peut aussi inclure des dossiers (`"donnees/ventes.csv"`). Si le fichier n'existe pas en lecture, Python lève une `FileNotFoundError` : la leçon suivante vous montre comment la gérer.
 :::
 
+## Chemins, existence et bonnes habitudes
+
+Pour vérifier qu'un fichier existe avant de le lire, le module `pathlib` offre une écriture moderne : `from pathlib import Path` puis `Path("notes.txt").exists()`. Il permet aussi de construire des chemins sans se soucier du séparateur du système (`Path("donnees") / "ventes.csv"`), et de lire un petit fichier d'un coup avec `Path("notes.txt").read_text(encoding="utf-8")`.
+
+Quelques habitudes à adopter : ne jamais ouvrir un fichier en écriture avec `"w"` sans avoir réfléchi à ce qu'il contient déjà ; fermer les fichiers (grâce à `with`) ; ne pas supposer que toutes les lignes sont bien formées (une ligne vide à la fin est fréquente) ; et conserver l'encodage UTF-8 de bout en bout, notamment quand vous échangez des fichiers entre plusieurs systèmes.
+
 ## Pratiquons
 
 ```exercise

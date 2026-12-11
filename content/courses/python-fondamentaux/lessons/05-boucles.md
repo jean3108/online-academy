@@ -127,6 +127,12 @@ print()
 
 Pour choisir : **`for`** quand on parcourt une suite connue ou qu'on répète un nombre fixé de fois ; **`while`** quand on répète jusqu'à ce qu'un événement survienne (une saisie valide, un seuil atteint).
 
+## Choisir et vérifier sa boucle
+
+Avant d'écrire une boucle, posez-vous trois questions. Quelle est la **première** valeur traitée ? Quelle est la **dernière** ? Qu'est-ce qui doit être gardé en mémoire d'un tour à l'autre ? Répondre par écrit à ces questions suffit à éviter la plupart des erreurs d'une unité et des accumulateurs mal initialisés.
+
+Une astuce de vérification : exécutez mentalement la boucle sur un très petit exemple (deux ou trois tours) en notant dans un tableau la valeur de chaque variable à la fin de chaque tour. C'est exactement ce que fait l'outil de suivi pas à pas d'un débogueur, et cela vous apprend à « voir » le programme comme Python le voit. Enfin, ne modifiez jamais une liste pendant que vous la parcourez avec `for` : construisez une nouvelle liste, ce que nous détaillerons dans le module suivant.
+
 ## Pratiquons
 
 ```exercise

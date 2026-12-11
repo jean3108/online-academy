@@ -1,0 +1,499 @@
+{
+ "title": "Master mention Informatique (M1-M2)",
+ "level": "Bac+5 (niveau 7, 120 ECTS)",
+ "authority": "MESR ; diplôme national (RNCP 39278, fiche nationale active, échéance 31-08-2029)",
+ "rncp": "RNCP39278",
+ "slug": "master-informatique",
+ "officialUrls": [
+  "https://www.francecompetences.fr/recherche/rncp/39278/",
+  "https://informatique-fds.edu.umontpellier.fr/etudiants/master-informatique-parcours/",
+  "https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/subprogram-parcours-genie-informatique-informatique-m1-classique_3/Parcours%20Informatique%20classique%201re%20ann%C3%A9e.pdf",
+  "https://formations.univ-angers.fr/plugins/odf-web/odf/_content/subprogram-m1-fr/M1%20_%20Informatique.pdf",
+  "https://formations.univ-fcomte.fr/plugins/odf-web/odf/_content/program-master-informatique-fr-2/Master%20Informatique.pdf"
+ ],
+ "savedFiles": [
+  "research/referentiels/master-informatique/sources/angers-M1-informatique.pdf",
+  "research/referentiels/master-informatique/sources/rncp39278-extrait.txt",
+  "research/referentiels/master-informatique/sources/rncp39278.html",
+  "research/referentiels/master-informatique/sources/ufc-master-informatique.pdf",
+  "research/referentiels/master-informatique/sources/ugaM1-classique.pdf",
+  "research/referentiels/master-informatique/sources/um-master-info-parcours.html"
+ ],
+ "dataQuality": "Compétences et activités : officielles (RNCP 39278 téléchargée). Maquettes : UGA, Angers, Franche-Comté téléchargées, donnant intitulés/ECTS/heures mais PAS le contenu des UE ; Montpellier : seules les descriptions de parcours. Les notions détaillées sont donc à compléter à partir des compétences nationales. Maquettes M2 non collectées.",
+ "structure": [
+  {
+   "group": "Référentiel national (RNCP 39278) – compétences spécifiques de la mention",
+   "units": [
+    {
+     "name": "Bloc 5 – Résoudre des problèmes complexes en mobilisant les concepts fondamentaux et avancés de l'informatique",
+     "description": "",
+     "topics": [
+      "Analyser et modéliser un problème dans toute son étendue",
+      "Évaluer et maîtriser la complexité du développement logiciel",
+      "Relier catégories de problèmes et algorithmes de résolution ; limites et efficacité",
+      "Architecture matérielle et logicielle",
+      "Plusieurs paradigmes de modélisation et de programmation, adaptation à de nouveaux langages",
+      "Parallélisation et répartition : choix du modèle de calcul",
+      "Enjeux de sécurité des systèmes et protection des données",
+      "Analyse d'un système du point de vue de la sécurité"
+     ]
+    },
+    {
+     "name": "Bloc 6 – Concevoir des systèmes complexes et conduire des projets collaboratifs avancés",
+     "description": "",
+     "topics": [
+      "Gestion de bases de données structurées ou non ; interfaces homme-machine",
+      "Applications sur machines parallèles, environnement distribué, Web",
+      "Développement d'un logiciel complexe, déploiement, tests, évolutions",
+      "Compilation et optimisation du code",
+      "Solutions sécurisées et sûres"
+     ]
+    },
+    {
+     "name": "Bloc 7 – Analyser, valider et vérifier des résultats complexes",
+     "description": "",
+     "topics": [
+      "Analyse de performance, scalabilité, sécurité, consommation d'énergie",
+      "Interprétation et synthèse des résultats de systèmes complexes",
+      "Validation par tests et analyse des résultats",
+      "Veille sur l'évolution des systèmes"
+     ]
+    },
+    {
+     "name": "Blocs 1 à 4 – compétences transversales (numérique avancé, savoirs spécialisés, communication spécialisée, transformation en contexte professionnel)",
+     "description": "",
+     "topics": [
+      "Usages numériques avancés",
+      "Savoirs hautement spécialisés et conscience critique",
+      "Communication à des fins de formation/transfert, en français et langue étrangère",
+      "Conduite de projet, éthique, accessibilité, démarche qualité"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Université Grenoble Alpes – Master Informatique, parcours classique M1 (maquette 2026, en attente CFVU)",
+   "units": [
+    {
+     "name": "Sémantique des langages de programmation",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "30h CM + 30h TD",
+     "ects": 6
+    },
+    {
+     "name": "Conception des systèmes d'exploitation et programmation concurrente",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "30h CM + 15h TD + 15h TP",
+     "ects": 6
+    },
+    {
+     "name": "Génie logiciel",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3
+    },
+    {
+     "name": "Conception et programmation par objets",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h CM + 3h TD + 12h TP",
+     "ects": 3
+    },
+    {
+     "name": "Base de données",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 7,5h + 7,5h",
+     "ects": 3
+    },
+    {
+     "name": "Introduction aux réseaux",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3
+    },
+    {
+     "name": "Technique des logiciels interactifs",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3
+    },
+    {
+     "name": "Introduction à l'intelligence artificielle et la science des données",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 4,5h + 10,5h",
+     "ects": 3
+    }
+   ]
+  },
+  {
+   "group": "UGA M1 – semestre 8 (options à 3 ECTS, une partie du catalogue)",
+   "units": [
+    {
+     "name": "Projet",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 3
+    },
+    {
+     "name": "Complexité algorithmique de problèmes",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 15h",
+     "ects": 3
+    },
+    {
+     "name": "Introduction to distributed systems",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 18h",
+     "ects": 3
+    },
+    {
+     "name": "Parallel Algorithms and Programming",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 6h + 12h",
+     "ects": 3
+    },
+    {
+     "name": "Planification automatique et techniques d'IA",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "15h + 6h + 9h",
+     "ects": 3
+    },
+    {
+     "name": "Introduction to Modeling and Verification of Digital Systems",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "18h + 15h",
+     "ects": 3
+    },
+    {
+     "name": "Introduction to cryptology / Introduction à la cybersécurité / Algebraic Algorithms for Cryptology",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 3
+    },
+    {
+     "name": "DevOps : méthodes et outils",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "12h + 18h",
+     "ects": 3
+    },
+    {
+     "name": "Synthèse d'images / Traitement d'images / Géométrie numérique / Ergonomie des IHM",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 3
+    },
+    {
+     "name": "Introduction à l'administration des réseaux",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "9h + 21h",
+     "ects": 3
+    },
+    {
+     "name": "Operations Research / Fundamental Computer Science / Introduction to mobile robotics / Histoire de l'informatique",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 3
+    },
+    {
+     "name": "Introduction à la recherche et stage (entreprise ou laboratoire)",
+     "description": "",
+     "topics": [
+      "stage obligatoire de 39 jours (16 de préparation + 23 de stage)"
+     ],
+     "ects": 3
+    }
+   ]
+  },
+  {
+   "group": "Université d'Angers – Master Informatique M1 (maquette 2026)",
+   "units": [
+    {
+     "name": "Design patterns",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "7h CM + 7h TD + 20h TP",
+     "ects": 4
+    },
+    {
+     "name": "Génie logiciel, organisation et conduite de projets",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "20h + 8h + 8h",
+     "ects": 4
+    },
+    {
+     "name": "Développement mobile",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "8h + 20h",
+     "ects": 3
+    },
+    {
+     "name": "Réseau",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "12h + 8h + 8h",
+     "ects": 3
+    },
+    {
+     "name": "Intelligence artificielle 1 / Introduction à la résolution de problèmes / Optimisation linéaire",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 9
+    },
+    {
+     "name": "Option : Docker ou Recherche automatique d'information",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 3
+    },
+    {
+     "name": "Programmation système et réseaux",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "16h + 24h",
+     "ects": 5
+    },
+    {
+     "name": "Web des données",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "12h + 20h",
+     "ects": 4
+    },
+    {
+     "name": "Web avancé",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "12h + 16h",
+     "ects": 3
+    },
+    {
+     "name": "Intelligence artificielle 2 / Optimisation combinatoire",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 6
+    },
+    {
+     "name": "Option : Apprentissage artificiel / TAL / Représentation des connaissances",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 3
+    },
+    {
+     "name": "Stage ou alternance",
+     "description": "",
+     "topics": [
+      "stage"
+     ],
+     "ects": 6
+    }
+   ]
+  },
+  {
+   "group": "Université de Franche-Comté – parcours Développement et validation du logiciel M1 (maquette)",
+   "units": [
+    {
+     "name": "Architectures logicielles à objet",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "32h + 21h",
+     "ects": 6
+    },
+    {
+     "name": "Développement pour le Web dynamique",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "32h + 21h",
+     "ects": 6
+    },
+    {
+     "name": "Génie logiciel : Évaluation de programmes / Méthodes et pratiques agiles",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 6
+    },
+    {
+     "name": "Informatique graphique",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "32h + 21h",
+     "ects": 6
+    },
+    {
+     "name": "Fondement du test",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "ects": 6
+    },
+    {
+     "name": "Spécification et preuve de programmes",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "32h + 21h",
+     "ects": 6
+    },
+    {
+     "name": "Algorithmes sur les graphes et combinatoire",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "32h + 21h",
+     "ects": 6
+    },
+    {
+     "name": "Ingénierie des exigences",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "32h + 21h",
+     "ects": 6
+    },
+    {
+     "name": "Méthodes et outils pour l'intelligence artificielle",
+     "description": "",
+     "topics": [
+      "intitulé seul"
+     ],
+     "hours": "32h + 21h",
+     "ects": 6
+    }
+   ]
+  },
+  {
+   "group": "Université de Montpellier – parcours du Master Informatique (présentation)",
+   "units": [
+    {
+     "name": "Parcours Algo (algorithmique)",
+     "description": "",
+     "topics": [
+      "algorithmique, recherche opérationnelle, informatique théorique"
+     ]
+    },
+    {
+     "name": "Parcours GL (génie logiciel)",
+     "description": "",
+     "topics": [
+      "automatisation des étapes du cycle de vie",
+      "qualité du produit logiciel",
+      "compilation et optimisation du code",
+      "test"
+     ]
+    },
+    {
+     "name": "Parcours IA-SD (intelligence artificielle et science des données)",
+     "description": "",
+     "topics": [
+      "systèmes d'information intelligents",
+      "analyse automatique des données"
+     ]
+    },
+    {
+     "name": "Parcours Imagine (image et jeux vidéo)",
+     "description": "",
+     "topics": [
+      "image et vision",
+      "informatique graphique",
+      "réalité virtuelle et augmentée",
+      "jeux vidéo et simulation interactive"
+     ]
+    },
+    {
+     "name": "Parcours ICo (intégration de compétences)",
+     "description": "",
+     "topics": [
+      "informatique généraliste en 2 ans pour étudiants issus d'une autre formation"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+
+ Certification Opquast en anglais : c’est parti – Opquast 
+ FR 
+ EN
+ English 
+ ES
+ Español 
+ FR
+ Français 
+ Aller au contenu
+ Aller au menu
+ Aller à la recherche
+ News
+FAQ
+Boutique
+Contact
+À propos
+ Chercher sur les sites Opquast
+ Panier (0)
+ Menu
+ Votre profil 
+ Opquast pour votre métierLes ressources, les formations et la certification Opquast sont utiles à de multiples métiers. Elles fournissent un socle de culture et de vocabulaire communs pour mieux travailler ensemble ou avec des outils d’intelligence artificielle. 
+ Votre profil
+ Entreprises et grands comptes
+ Agences et ESN
+ Acteurs publics et collectivités
+ Écoles et centres de formation
+Votre métier
+ Product Owner
+ Chefs de projets
+ Designer UX/UI
+ Développeur
+ Rédacteur web
+ Manager Commercial
+ Responsable formation
+ Delivery Manager
+Statuts spécifiques
+ Professionnels en poste
+ Fonctionnaires et agents publics
+ Demandeurs d’emploi
+ Freelances
+ Étudiants
+ Ressources 
+ Toutes nos ressourcesDepuis 25 ans, Opquast produit des contenus, des modèles, des articles, des référentiels qui contribuent à améliorer le numérique. 
+ Référentiel
+ Référentiel Qualité – 245 règles
+ Le modèle VPTCS
+ Le glossaire
+Contenus
+ Toutes les ressources Opquast
+ Opquast dans les appels d’offres
+ Mini-quiz : Qualité numérique et Opquast
+ Qualité et conformité numérique : le livre
+ Opquast : les fondamentaux
+ Annexe aux cahiers des charges
+ Newsletter Opquast – Qualité Numérique
+Outils
+ Application mobile : Compagnon Opquast
+ Extension navigateur : Opquast DevTools
+ E-services manager – Pilotage de parc de services numériques
+ MCP (Model Context Protocol)
+ API Opquast
+ Outils de l’écosystème
+ Certification 
+ CertificationOpquast, c’est plusieurs milliers de certifiés, des agences, des écoles, des sociétés, des outils, des canaux de communication, bref, une communauté décidée à rendre le web meilleur. 
+ Découvrir la certification
+ Formation gratuite : module Opquast start
+ Certification Opquast
+ Quel score viser ?
+ Comprendre le score
+ Quelques témoignages
+Se lancer
+ Financer votre formation
+ Conseil & formations 
+ À proposOpquast propose plusieurs formations avancées à la qualité et la conformité numérique et est en mesure d’effectuer des missions de conseil pour vous aider à piloter votre parc de services numériques. 
+ Formations avancées
+ Référent Qualité et Conformité Numérique
+ Formateur Qualité Numérique
+ Expert Qualité et conformité à l’ère de l’IA
+Conseil en qualité & conformité
+Demander un devis
+ Écosystème 
+ ÉcosystèmeOpquast c’est aussi un écosystème de partenaires entreprises, agences, ESN, écoles, certifiés. 
+ Annuaire de partenaires et certifiés
+Devenir partenaire Opquast
+Authentifier un certificat
+Formateurs officiels
+Jobs Qualité Numérique
+Discussions et échanges
+ Derniers billets🌐Flupa UX days 2026 - Conférence Qualité en replay10 décembre 2026
+🌐Edito newsletter N°133 : La valeur de l'humain30 novembre 2026
+📚Formation expert qualité et conformité à l'ère de l'IA - Bilan de la première session27 novembre 2026
+🎤Green IO Paris - Livre et formations à gagner - Décembre 202627 novembre 2026
+🌐Opquast café N°35, avec Boscop17 novembre 2026
+Tous les billets
+ Opquast
+News
+ Certification Opquast en anglais : c’est parti
+ Certification Opquast en anglais : c’est parti
+ Par Élie Sloïm,
+ le 24 novembre 2020,
+ dans Certification.
+ Depuis un an, Paul Houston et une bonne partie du reste de l’équipe ont travaillé d’arrache-pied à la création de la version anglaise de la formation Opquast. À première vue ça ressemble à une simple traduction, mais en fait, c’est un projet absolument énorme. Nous travaillons avec des contenus de référence, qui vont être utilisés et réutilisés par une communauté importante. Il faut donc que ce soit très solide et très rigoureux.
+Voici ce que nous avons dû traduire, améliorer, préparer, mettre en forme : la nouvelle checklist 2020, les objectifs, les solutions de mise en œuvre et de contrôles (déjà traduites mais encore en ligne), le guide de certification (200 pages), les vidéos de la formation, les questionnaires, les articles, les activités, les examens blancs, les questions d’examen, la plateforme d’administration, les mails envoyés aux stagiaires, les outils d’administration. Tout cela dans des conditions de qualité et d’accessibilité optimales. Ce n’est pas tout à fait fini, mais tout cela est assez solide pour qu’on parte en amélioration continue en compagnie des utilisateurs.
+Combien de temps cela a pris ? Un an. Une partie des bonnes pratiques a été traduite dès la fin 2019, et les vidéos ont été tournées en janvier 2020, et depuis ça n’arrête pas. Alors voilà, ça y est c’est prêt, il reste quelques erreurs et petites choses à traduire, mais si l’on compare ce qui a été fait et ce qui reste à faire, ce qui reste à faire est assez négligeable. 
+Maintenant, c’est une nouvelle aventure qui commence. 
+Sur le terrain francophone, Opquast est connu depuis au moins 15 ans ans, nous avons 10.000 certifiés, et 200 partenaires. Si vous faites du Web et que vous vous intéressez à la qualité et à l’accessibilité, vous nous connaissez probablement et si vous ne nous connaissez pas encore, vous n’allez sans doute pas tarder.
+En revanche, sur le terrain anglophone, nous sommes totalement inconnus. Nous n’avons pas de certifiés et pas spécialement de témoignages ou de retour d’expérience. Nous avons juste nos contenus, à savoir la checklist, le glossaire, le modèle VPTCS. Nous avons également la certitude que tous ces contenus ont une importance capitale pour l’avenir du Web en général. Nous allons faire en sorte que le socle de culture commune que nous portons devienne un des éléments de base pour les professionnels du monde entier. Le chemin va être long. 
+En pratique, dans les tous prochains mois, nous allons avoir besoin de la communauté francophone. Si vous pensez que ce que nous faisons est nécessaire, aidez nous à trouver des personnes anglophones qui pourraient être intéressés à faire partie des premiers certifiés. Nous n’avons pas besoin de personnes qui testent le produit, nous avons besoin de professionnels du Web qui se préoccupent de la qualité des sites Web et qui veulent faire partie des premiers certifiés Opquast anglophones. 
+Si vous connaissez des gens susceptibles de répondre à ce portrait-robot, contactez-nous ou dites-leur de nous contacter. Nous allons leur offrir la certification (dans la limite de 2 à 3 personnes maximum par entreprise et 50 coupons au total).
+Nous avons suffisamment confiance dans la qualité de la formation pour espérer avoir des témoignages intéressants qui nous serviront pour déployer la certification à grand échelle. Si vous avez des équipes anglophones qui ont besoin de se former et de passer la certification, vous pouvez aussi nous contactez directement, nous saurons vous accueillir dignement 🙂
+Le site Opquast.com sera traduit prochainement (juste après la sortie de la nouvelle version)-, mais d’ici là nous avons préparé une page en anglais pour donner quelques éléments à télécharger et présenter la formation.
+ SAS au capital de 180 380€
+ 18, rue Lucien Granet
+ 33150, Cenon, France
+ Tél :
+ +33 5 56 401 402
+ N° organisme de formation : 72.33.05637.33
+ La certification qualité a été délivrée au titre de la catégorie d'action suivante : actions
+ de formations
+ Plan du site
+À propos
+Mentions légales
+Données personnelles
+Conditions générales de vente (CGV)
+Newsletter
+Glossaire
+Contact
+ Suivez-nous
+ Facebook
+ LinkedIn

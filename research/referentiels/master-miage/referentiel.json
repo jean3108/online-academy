@@ -1,0 +1,220 @@
+{
+ "title": "Master MIAGE (Méthodes informatiques appliquées à la gestion des entreprises)",
+ "level": "Bac+5 (niveau 7, 120 ECTS)",
+ "authority": "MESR ; diplôme national (RNCP 39490, fiche nationale)",
+ "rncp": "RNCP39490",
+ "slug": "master-miage",
+ "officialUrls": [
+  "https://www.francecompetences.fr/recherche/rncp/39490/",
+  "https://www.u-picardie.fr/catalogue-formations/FC/co/master-miage/master-miage.pdf"
+ ],
+ "savedFiles": [
+  "research/referentiels/master-miage/sources/picardie-master-miage.pdf",
+  "research/referentiels/master-miage/sources/rncp39490-extrait.txt",
+  "research/referentiels/master-miage/sources/rncp39490.html"
+ ],
+ "dataQuality": "Compétences et activités : officielles (RNCP 39490 téléchargée). Maquette réelle : Picardie M1 (blocs, heures ; la colonne ECTS du PDF est tronquée donc non reportée). Les PDF de Toulouse Capitole (MCC) n'ont pas pu être récupérés (contenu JavaScript). Pas de maquette M2. Notions par UE limitées aux intitulés.",
+ "structure": [
+  {
+   "group": "Référentiel national (RNCP 39490) – compétences spécifiques",
+   "units": [
+    {
+     "name": "Bloc 5 – Analyser la situation d'une organisation en vue d'adapter et gérer son SI",
+     "description": "",
+     "topics": [
+      "Environnement économique, juridique, sociétal et structure de l'organisation",
+      "Outils mathématiques, informatiques et de gestion",
+      "Audit et cartographie des processus",
+      "Alignement stratégique du SI et gouvernance",
+      "Impact des défaillances et changements",
+      "Système décisionnel",
+      "Système d'élaboration et diffusion de l'information et de la connaissance"
+     ]
+    },
+    {
+     "name": "Bloc 6 – Adapter et gérer les infrastructures matérielles et logicielles",
+     "description": "",
+     "topics": [
+      "Administration de SGBD, annuaire, messagerie, serveur d'application, CMS, CRM",
+      "Services supports : flux applicatifs, stockage, partage, plateformes de développement",
+      "Architectures distribuées : cloud, machines virtuelles, conteneurs, middleware",
+      "Architecture orientée services, web, cloud"
+     ]
+    },
+    {
+     "name": "Bloc 7 – Conduire des projets d'ingénierie numérique",
+     "description": "",
+     "topics": [
+      "Méthodes de gestion de projet ; ressources humaines, financières, techniques",
+      "Exigences : définition, priorités, jalons, traçabilité",
+      "Stratégie de tests, recette",
+      "Normes de sécurité et de qualité",
+      "Pilotage quotidien : relation client, équipes, sous-traitance, conduite du changement",
+      "Maintien en condition opérationnelle et évolutions du SI"
+     ]
+    },
+    {
+     "name": "Bloc 8 – Concevoir, développer et tester des applications dans des environnements spécifiques",
+     "description": "",
+     "topics": [
+      "Modélisation fonctionnelle : exigences, processus métier, recette",
+      "Modélisation technique : architecture, IHM, gestion de données, composants",
+      "Outils de gestion du logiciel : performance, tests, CI/CD",
+      "Environnement de développement et documentation",
+      "Front-end multi-tiers (client lourd, web, mobile)",
+      "Back-end multi-tiers (BD, serveur d'application, API, web services)",
+      "Intégration dans un système existant (ERP, ESB)"
+     ]
+    },
+    {
+     "name": "Bloc 9 – Évaluer ou optimiser un processus/produit/service avec des modèles mathématiques",
+     "description": "",
+     "topics": [
+      "Méthodes combinatoires, probabilistes, concurrentielles",
+      "Statistiques et fouille de données",
+      "Composants d'intelligence artificielle",
+      "Logiques : propositions, premier ordre, description"
+     ]
+    },
+    {
+     "name": "Bloc 10 – Développer des projets d'innovation, de recherche ou entrepreneurial",
+     "description": "",
+     "topics": [
+      "Veille concurrentielle ou technologique",
+      "Projet d'innovation",
+      "Outils de créativité",
+      "Projet de recherche",
+      "Projet entrepreneurial, création d'activité"
+     ]
+    },
+    {
+     "name": "Blocs 1 à 4 – compétences transversales",
+     "description": "",
+     "topics": [
+      "Usages numériques avancés",
+      "Savoirs spécialisés",
+      "Communication spécialisée",
+      "Contribution à la transformation en contexte professionnel"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Université de Picardie – Master MIAGE M1 (catalogue du 11/12/2026, RNCP 39490)",
+   "units": [
+    {
+     "name": "BC04 Conduire des projets d'ingénierie numérique",
+     "description": "",
+     "topics": [
+      "Définition des exigences (8h) ; étude de cas SI : analyse du besoin",
+      "Définition des ressources (8h)",
+      "Pilotage d'un projet (8h) ; étude de cas SI : planification"
+     ]
+    },
+    {
+     "name": "BC05 – Applications back-end en architecture client-serveur",
+     "description": "",
+     "topics": [
+      "multi-tiers"
+     ],
+     "hours": "24h TP"
+    },
+    {
+     "name": "BC05 – Applications web front-end",
+     "description": "",
+     "topics": [
+      "web front-end"
+     ],
+     "hours": "24h TP"
+    },
+    {
+     "name": "BC05 – Ingénierie du logiciel : versionning",
+     "description": "",
+     "topics": [
+      "gestion de versions"
+     ],
+     "hours": "24h TP"
+    },
+    {
+     "name": "BC05 – Ingénierie du logiciel : qualité du code",
+     "description": "",
+     "topics": [
+      "qualité du code"
+     ],
+     "hours": "24h (6 CM + 18 TD)"
+    },
+    {
+     "name": "BC05 – Modélisation fonctionnelle d'une application",
+     "description": "",
+     "topics": [
+      "élaboration du cahier des charges"
+     ],
+     "hours": "24h (3 CM + 21 TD)"
+    },
+    {
+     "name": "BC05 – Bonnes pratiques de modélisation : SOLID",
+     "description": "",
+     "topics": [
+      "principes SOLID"
+     ],
+     "hours": "24h TD"
+    },
+    {
+     "name": "BC05 – Modéliser une IHM respectant les normes",
+     "description": "",
+     "topics": [
+      "IHM"
+     ],
+     "hours": "24h (6 + 18)"
+    },
+    {
+     "name": "BC05 – Modéliser, optimiser et requêter une base de données",
+     "description": "",
+     "topics": [
+      "BD"
+     ],
+     "hours": "24h (6 + 18)"
+    },
+    {
+     "name": "BC06 – Analyse et décision en entreprise",
+     "description": "",
+     "topics": [
+      "méthodes combinatoires, probabilistes"
+     ],
+     "hours": "24h (6 + 18)"
+    },
+    {
+     "name": "BC03 – Analyse de l'environnement : Droit du travail, Gestion de production, Économie politique, Théorie des organisations (choix)",
+     "description": "",
+     "topics": [
+      "économie, droit, organisation"
+     ],
+     "hours": "24h chacun"
+    },
+    {
+     "name": "BC01 – Anglais, Communication, Projet professionnel",
+     "description": "",
+     "topics": [
+      "communication"
+     ],
+     "hours": "24h + 24h"
+    },
+    {
+     "name": "BC07 – Mobiliser et produire des savoirs",
+     "description": "",
+     "topics": [
+      "savoirs spécialisés (niveau 1)"
+     ],
+     "hours": "19h"
+    },
+    {
+     "name": "BC08 – Projet professionnel / stage ou alternance",
+     "description": "",
+     "topics": [
+      "stage de 6 mois ou alternance"
+     ]
+    }
+   ]
+  }
+ ]
+}

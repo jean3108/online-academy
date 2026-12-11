@@ -1,0 +1,200 @@
+{
+ "title": "SNT - Sciences numériques et technologie, classe de seconde générale et technologique",
+ "level": "Lycée - Seconde générale et technologique (enseignement commun)",
+ "authority": "Ministère de l’Éducation nationale (BO spécial n°1 du 22 janvier 2019, arrêté NOR MENE1901641A et annexe)",
+ "officialUrls": [
+  "https://www.education.gouv.fr/bo/19/Special1/MENE1901641A.htm",
+  "https://eduscol.education.gouv.fr/5841/programmes-et-ressources-en-sciences-numeriques-et-technologie-voie-gt",
+  "https://eduscol.education.fr/document/52689/download",
+  "https://www.snes.edu/wp-content/uploads/snt_annexe_2e_bo.pdf (copie de l’annexe)",
+  "https://www.education.gouv.fr/le-conseil-superieur-des-programmes/revision-du-programme-de-sciences-numeriques-et-technologie-snt-de-seconde-505738"
+ ],
+ "savedFiles": [
+  "sources/snt_annexe_2e_bo.pdf",
+  "sources/snt.txt",
+  "sources/vademecum_snt_nsi_2023.pdf",
+  "sources/vademecum_snt_nsi_2023.txt"
+ ],
+ "dataQuality": "Complet pour le programme de 2019 (copie de l’annexe via le site du SNES, le serveur education.gouv.fr bloquant les téléchargements automatisés). ATTENTION : d’après les résultats de recherche (non lus en détail), une révision du programme SNT intégrant l’IA a été demandée au CSP par lettre de saisine du 20 juillet 2026, avec publication prévue au plus tard en décembre 2026 pour application à la rentrée 2027 : le programme de 2019 reste en vigueur en 2026-2027 mais est à revérifier.",
+ "slug": "snt-seconde",
+ "structure": [
+  {
+   "group": "Transversal - Notions transversales de programmation",
+   "units": [
+    {
+     "name": "Notions transversales de programmation",
+     "description": "Transversal ; en coordination avec le programme de mathématiques de seconde.",
+     "topics": [
+      "Affectations, variables, séquences",
+      "Instructions conditionnelles",
+      "Boucles bornées et non bornées",
+      "Définitions et appels de fonctions"
+     ],
+     "competencies": [
+      "Écrire et développer des programmes pour répondre à des problèmes et modéliser des phénomènes physiques, économiques et sociaux (Python 3)"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Thème 1 - Internet",
+   "units": [
+    {
+     "name": "Internet",
+     "description": "Environ 4 semaines.",
+     "topics": [
+      "Protocole TCP/IP : paquets, routage des paquets (routeurs, nombre maximal de routeurs traversés), fiabilité TCP, absence de garantie temporelle",
+      "Adresses symboliques et serveurs DNS ; adresses IP",
+      "Réseaux pair-à-pair",
+      "Indépendance d’Internet par rapport au réseau physique (4G, Ethernet, ADSL, Wi-Fi, Bluetooth) ; ordre de grandeur du trafic",
+      "Neutralité du Net ; déni de service ; VoIP ; protocoles HTTP/HTTPS et NTP"
+     ],
+     "competencies": [
+      "Distinguer le rôle des protocoles IP et TCP",
+      "Caractériser les principes du routage et ses limites",
+      "Distinguer fiabilité de transmission et absence de garantie temporelle",
+      "Retrouver une adresse IP à partir d’une adresse symbolique et inversement",
+      "Décrire l’intérêt des réseaux pair-à-pair et leurs usages illicites",
+      "Caractériser quelques types de réseaux physiques et l’ordre de grandeur du trafic"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Thème 2 - Le Web",
+   "units": [
+    {
+     "name": "Le Web",
+     "description": "Environ 4 semaines.",
+     "topics": [
+      "Repères historiques (hypertexte 1965, Web 1989, JavaScript/PHP 1995, DOM 2001)",
+      "Notions juridiques : licence, droit d’auteur, droit d’usage, valeur d’un bien",
+      "Hypertexte ; langages HTML et CSS (contenu vs style) ; URL ; requête HTTP et paramètres",
+      "Modèle client/serveur ; code exécuté côté client ou serveur",
+      "Moteurs de recherche : parcours par robots, indexation (annuaire inversé), classement (popularité, pertinence) ; référencement",
+      "Sécurité et confidentialité : cookies, historique, hameçonnage, paramètres de sécurité du navigateur"
+     ],
+     "competencies": [
+      "Connaître les étapes du développement du Web",
+      "Maîtriser les renvois d’un texte à différents contenus",
+      "Distinguer contenu et style ; étudier et modifier une page HTML simple",
+      "Décomposer l’URL ; reconnaître les pages sécurisées",
+      "Décomposer une requête HTTP et identifier les paramètres",
+      "Mener une analyse critique des résultats d’un moteur de recherche",
+      "Maîtriser les réglages de cookies, sécurité et confidentialité d’un navigateur"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Thème 3 - Les réseaux sociaux",
+   "units": [
+    {
+     "name": "Les réseaux sociaux",
+     "description": "Environ 4 semaines.",
+     "topics": [
+      "Identité numérique, e-réputation, identification, authentification",
+      "Réseaux sociaux existants ; ordres de grandeur d’abonnés",
+      "Modèle économique des réseaux sociaux",
+      "Rayon, diamètre et centre d’un graphe ; notion de « petit monde » ; expérience de Milgram",
+      "Cyberviolence : formes (harcèlement, discrimination, sexting), article 222-33-2-2 du code pénal, ressources"
+     ],
+     "competencies": [
+      "Connaître les principaux concepts liés à l’usage des réseaux sociaux",
+      "Paramétrer des abonnements pour assurer la confidentialité",
+      "Identifier les sources de revenus",
+      "Déterminer rayon, diamètre, centre sur des graphes simples",
+      "Décrire comment l’information est conditionnée par le choix de ses amis"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Thème 4 - Les données structurées et leur traitement",
+   "units": [
+    {
+     "name": "Les données structurées et leur traitement",
+     "description": "Environ 4 semaines.",
+     "topics": [
+      "Données, descripteurs, collections, tables ; données structurées ; format CSV ; métadonnées",
+      "Base de données : plusieurs collections reliées",
+      "Traitement de données structurées : recherche, filtre, tri, calcul, croisement de tables",
+      "Données personnelles, RGPD, données ouvertes (OpenData), Big Data",
+      "Données dans le nuage (cloud) : stockage, partage, synchronisation, consommation énergétique des centres de données"
+     ],
+     "competencies": [
+      "Définir une donnée personnelle ; identifier formats et représentations",
+      "Distinguer la valeur d’une donnée de son descripteur ; utiliser un site de données ouvertes",
+      "Réaliser des opérations de recherche, filtre, tri, calcul sur une ou plusieurs tables",
+      "Retrouver les métadonnées d’un fichier",
+      "Identifier les causes de la consommation énergétique des centres de données"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Thème 5 - Localisation, cartographie et mobilité",
+   "units": [
+    {
+     "name": "Localisation, cartographie et mobilité",
+     "description": "Environ 4 semaines.",
+     "topics": [
+      "GPS, Galileo : principe de la géolocalisation (horloges atomiques, distances aux satellites)",
+      "Cartes numériques : couches d’information de GeoPortail, OpenStreetMap collaboratif",
+      "Protocole NMEA 0183 : décodage d’une trame",
+      "Calculs d’itinéraires : problème sur un graphe",
+      "Confidentialité de la position"
+     ],
+     "competencies": [
+      "Décrire le principe de la géolocalisation",
+      "Identifier les couches d’information de GeoPortail ; contribuer à OpenStreetMap",
+      "Décoder une trame NMEA",
+      "Représenter un calcul d’itinéraire comme un problème sur un graphe",
+      "Régler les paramètres de confidentialité de la position"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Thème 6 - Informatique embarquée et objets connectés",
+   "units": [
+    {
+     "name": "Informatique embarquée et objets connectés",
+     "description": "Environ 4 semaines.",
+     "topics": [
+      "Systèmes informatiques embarqués : capteurs, actionneurs, algorithmes de contrôle, contraintes temps réel",
+      "Interface homme-machine (IHM) d’un objet connecté",
+      "Commande d’un actionneur, acquisition des données d’un capteur",
+      "Internet des objets ; repères historiques (Apollo 1967, Airbus A320 1984, métro Météor 1998)"
+     ],
+     "competencies": [
+      "Identifier des algorithmes de contrôle des comportements physiques à travers capteurs, IHM et actionneurs",
+      "Réaliser une IHM simple d’un objet connecté",
+      "Écrire des programmes simples d’acquisition de données ou de commande d’un actionneur"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "Thème 7 - La photographie numérique",
+   "units": [
+    {
+     "name": "La photographie numérique",
+     "description": "Environ 4 semaines.",
+     "topics": [
+      "Photosites, pixels, résolution (capteur, image), profondeur de couleur",
+      "Métadonnées EXIF",
+      "Traitement d’image par programme sur les trois composantes des pixels (niveaux de gris, négatif, extraction de contours par seuil)",
+      "Rôle des algorithmes dans les appareils photo numériques ; étapes de construction de l’image finale"
+     ],
+     "competencies": [
+      "Distinguer photosites et pixels, résolutions du capteur et de l’image",
+      "Retrouver les métadonnées d’une photographie",
+      "Traiter par programme une image en agissant sur les trois composantes de ses pixels",
+      "Expliciter des algorithmes associés à la prise de vue"
+     ]
+    }
+   ]
+  }
+ ]
+}

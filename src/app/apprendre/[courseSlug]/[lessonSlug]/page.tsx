@@ -148,7 +148,7 @@ export default async function LessonPage({ params, searchParams }: Props) {
         ) : enrolled ? (
           <p className="text-xs text-muted">Votre avis sur le cours sera possible à partir de 30 % de progression.</p>
         ) : (
-          <p className="text-xs text-muted">Mode aperçu enseignant : votre progression n'est pas enregistrée.</p>
+          <p className="text-xs text-muted">Mode aperçu enseignant : votre progression n&apos;est pas enregistrée.</p>
         )
       }
     >
@@ -164,7 +164,7 @@ export default async function LessonPage({ params, searchParams }: Props) {
         <div className="flex flex-wrap items-start justify-between gap-3">
           <h1 className="min-w-0 font-display text-2xl font-bold tracking-tight sm:text-3xl">{lesson.title}</h1>
           <div className="flex shrink-0 items-center gap-2">
-            <BookmarkButton lessonId={lesson.id} bookmarked={bookmark.length > 0} />
+            <BookmarkButton key={lesson.id} lessonId={lesson.id} bookmarked={bookmark.length > 0} />
             <CompleteButton lessonId={lesson.id} completed={completed} tracking={enrolled} />
           </div>
         </div>

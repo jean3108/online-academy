@@ -73,9 +73,9 @@ export function ReviewSession({ cards, total }: { cards: DueCard[]; total: numbe
           ))}
         </ul>
         <div className="flex flex-wrap justify-center gap-2">
-          <Link href="/revisions" className={buttonVariants()} onClick={() => window.location.reload()}>
+          <Button onClick={() => window.location.reload()}>
             <RotateCcw aria-hidden="true" className="size-4" /> Nouvelle session
-          </Link>
+          </Button>
           <Link href="/tableau-de-bord" className={buttonVariants({ variant: "outline" })}>
             Tableau de bord
           </Link>

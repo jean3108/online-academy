@@ -4,10 +4,12 @@
  */
 import {
   Award,
+  Bell,
   BarChart3,
   BookMarked,
   BookOpen,
   Brain,
+  ClipboardList,
   Dumbbell,
   FileText,
   GraduationCap,
@@ -80,6 +82,7 @@ export const SPACE_NAV: Record<Space, NavSection[]> = {
       items: [
         { label: "Révisions", href: "/revisions", icon: Brain },
         { label: "Entraînement", href: "/entrainement", icon: Dumbbell },
+        { label: "Devoirs", href: "/devoirs", icon: ClipboardList },
         { label: "Classement", href: "/classement", icon: Trophy },
       ],
     },
@@ -89,6 +92,8 @@ export const SPACE_NAV: Record<Space, NavSection[]> = {
         { label: "Mes questions", href: "/mes-questions", icon: MessageCircleQuestion },
         { label: "Mes notes", href: "/mes-notes", icon: StickyNote },
         { label: "Mes certificats", href: "/mes-certificats", icon: Award },
+        { label: "Mes classes", href: "/mes-classes", icon: UsersRound },
+        { label: "Notifications", href: "/notifications", icon: Bell },
       ],
     },
     {
@@ -134,13 +139,25 @@ export const SPACE_NAV: Record<Space, NavSection[]> = {
         { label: "Parcours", href: "/admin/parcours", icon: Route },
         { label: "Cours", href: "/admin/cours", icon: BookOpen },
         { label: "Contenu", href: "/admin/contenu", icon: Library },
+        { label: "Étude de marché", href: "/admin/etude-de-marche", icon: BarChart3 },
+      ],
+    },
+    {
+      title: "Site",
+      items: [
+        { label: "FAQ du site", href: "/admin/faq", icon: HelpCircle },
+        { label: "Annonces", href: "/admin/annonces", icon: Bell },
+        { label: "Modération", href: "/admin/moderation", icon: MessageCircleQuestion },
+        { label: "E-mails", href: "/admin/emails", icon: FileText },
+        { label: "Journal d'audit", href: "/admin/journal", icon: ClipboardList },
+        { label: "Paramètres", href: "/admin/parametres", icon: Settings },
       ],
     },
     {
       title: "Ressources",
       items: [
-        { label: "FAQ", href: "/faq", icon: HelpCircle },
-        { label: "Documentation", href: "/cours", icon: FileText },
+        { label: "FAQ publique", href: "/faq", icon: HelpCircle },
+        { label: "Catalogue public", href: "/cours", icon: BookOpen },
       ],
     },
   ],
