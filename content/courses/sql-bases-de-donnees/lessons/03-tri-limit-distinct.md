@@ -114,7 +114,7 @@ code: |-
   ORDER BY genre_id ASC, prix_cents DESC;
 ```
 
-Essayez de changer les directions, puis de trier sur `titre`. Les textes sont triés par ordre alphabétique, les nombres par valeur, et les dates au format `AAAA-MM-JJ` par ordre chronologique (c'est la raison de ce format).
+Dans le résultat, deux livres du même genre sont rangés du plus cher au moins cher : le second critère ne joue que pour les ex æquo du premier. Essayez de changer les directions, puis de trier sur `titre`. Les textes sont triés par ordre alphabétique, les nombres par valeur, et les dates au format `AAAA-MM-JJ` par ordre chronologique (c'est la raison de ce format).
 
 :::warning Les valeurs NULL et les accents
 Dans SQLite, `NULL` est considéré comme **plus petit** que toute autre valeur : il arrive en premier en tri croissant (essayez `ORDER BY annee`). De plus, le tri alphabétique se fait sur le code des caractères : « États-Unis » passe **après** « Royaume-Uni » car `É` a un code supérieur à `Z`. Les SGBD serveurs proposent des *collations* pour trier selon une langue.
@@ -225,6 +225,8 @@ code: |-
   ORDER BY id
   LIMIT 5 OFFSET 5;
 ```
+
+Pour afficher la page numéro `p` avec `t` éléments par page, on écrit `LIMIT t OFFSET (p - 1) * t`. La page 1 saute 0 ligne, la page 2 en saute `t`, la page 3 en saute `2 × t`, et ainsi de suite. Dans l'exemple ci-dessus, `t = 5` et `p = 2` donnent bien `OFFSET 5`. L'application calcule la valeur et la passe à la requête.
 
 :::danger LIMIT sans ORDER BY
 `LIMIT` sans tri renvoie « n lignes quelconques ». Le résultat peut changer d'une exécution à l'autre. Utilisez toujours `LIMIT` avec un `ORDER BY` qui départage complètement les lignes (ajoutez `id` en dernier critère s'il y a des ex æquo).
@@ -613,7 +615,7 @@ questions:
       - SELECT
       - ORDER BY
       - LIMIT
-    explanation: On lit d'abord la table, on filtre, on calcule les colonnes, on trie, puis on tronque. C'est pourquoi `ORDER BY` peut utiliser un alias du `SELECT` mais pas `WHERE`.
+    explanation: On lit d'abord la table, on filtre, on calcule les colonnes, on trie, puis on tronque. C'est pourquoi `ORDER BY` peut utiliser un alias du `SELECT`, alors que `WHERE`, évalué avant, ne le peut pas en SQL standard.
     difficulty: moyen
   - type: truefalse
     prompt: "`SELECT titre FROM livres LIMIT 5` renvoie toujours les 5 premiers livres insérés."

@@ -41,6 +41,6 @@ export async function resolveTutorAccess(user: s.User, courseId: string, lessonI
       .limit(1);
     if (!enrolled && !row.lesson.isPreview) return { ok: false, status: 403, error: "Inscrivez-vous au cours pour utiliser le tuteur." };
   }
-  const text = blocksToText(Array.isArray(row.lesson.blocks) ? row.lesson.blocks : []).slice(0, 14_000);
+  const text = blocksToText(Array.isArray(row.lesson.blocks) ? row.lesson.blocks : [], { hideSolutions: true }).slice(0, 14_000);
   return { ok: true, system: tutorSystemPrompt({ title: row.lesson.title, courseTitle: row.courseTitle, text }), courseId, lessonId };
 }

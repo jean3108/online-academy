@@ -115,6 +115,26 @@ print(tva(100, 0.055))
 print(tva.__doc__)
 ```
 
+## Faire appeler une fonction par une autre
+
+Une fonction peut en appeler une autre : c'est ainsi que l'on construit un programme complexe à partir de briques simples. Chaque brique reste petite, nommée et testable.
+
+```python run
+def est_majeur(age):
+    return age >= 18
+
+def a_un_billet(client):
+    return client["billet"]
+
+def peut_entrer(client):
+    return est_majeur(client["age"]) and a_un_billet(client)
+
+print(peut_entrer({"age": 20, "billet": True}))
+print(peut_entrer({"age": 15, "billet": True}))
+```
+
+Ici `client` est un dictionnaire, une structure que vous étudierez dans le module 3 : retenez simplement que `peut_entrer` se lit comme une phrase grâce aux fonctions qu'elle appelle.
+
 ## Pourquoi découper en fonctions ?
 
 Une fonction apporte trois bénéfices. D'abord la **réutilisation** : un code écrit une fois s'appelle partout. Ensuite la **lisibilité** : `if est_majeur(age) and a_un_billet(client):` se lit comme une phrase, alors que dix lignes de calculs dispersées obligent à tout déchiffrer. Enfin la **testabilité** : une petite fonction se vérifie isolément avec quelques `assert`, ce qui est impossible pour un bloc de code collé au milieu d'un programme.
@@ -271,7 +291,7 @@ questions:
   - type: truefalse
     prompt: Les instructions écrites après un `return` dans une fonction sont tout de même exécutées.
     answer: false
-    explanation: "`return` termine immédiatement la fonction : ce qui suit n'est jamais atteint (sauf si le return est dans une branche non exécutée)."
+    explanation: "`return` termine immédiatement la fonction : les lignes qui le suivent dans le même bloc ne sont jamais atteintes."
     difficulty: facile
   - type: ordering
     prompt: Remettez dans l'ordre ce qui se passe lors de `r = carre(3)`.

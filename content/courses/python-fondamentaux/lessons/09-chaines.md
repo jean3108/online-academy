@@ -133,6 +133,20 @@ Les chaînes servent à valider et nettoyer des données. Pour vérifier qu'un i
 
 Gardez en tête que comparer deux textes avec `==` distingue majuscules et minuscules et espaces : `"Oui" == "oui"` est faux. Normalisez toujours avant de comparer, c'est la source numéro un de bugs dans les programmes qui interrogent l'utilisateur.
 
+## Autres méthodes pratiques
+
+D'autres méthodes valent la peine d'être connues : `title()` met une majuscule à chaque mot, `isdigit()` teste si la chaîne ne contient que des chiffres (utile avant un `int()`), `zfill(n)` complète à gauche avec des zéros, et `partition(sep)` coupe en trois morceaux autour de la première occurrence du séparateur.
+
+```python run
+print("python est super".title())
+print("123".isdigit(), "12a".isdigit())
+print("7".zfill(3))
+print("cle=valeur".partition("="))
+print("ab" * 3, "  x ".lstrip())
+```
+
+La liste complète figure dans la documentation officielle (`help(str)` dans un terminal) : inutile de tout mémoriser, il suffit de savoir qu'un outil existe pour le retrouver.
+
 ## Pratiquons
 
 ```exercise

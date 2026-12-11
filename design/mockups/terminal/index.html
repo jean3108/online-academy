@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Academy — Apprenez l’informatique dans un vrai éditeur</title>
+<meta name="description" content="Parcours et cours d’informatique en français, quiz générés par IA, playground de code et entraide.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("oa-theme")||"dark")}catch(e){}</script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="Online Academy, accueil"><span class="glyph" aria-hidden="true">&gt;_</span><span>academy<span class="sub">/online</span></span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html#parcours" aria-current="page">parcours</a>
+      <a href="index.html#cours">cours</a>
+      <a href="index.html#ecoles">écoles</a>
+      <a href="course.html#faq">faq</a>
+      <a href="dashboard.html">tableau</a>
+    </nav>
+    <span class="spacer"></span>
+    <button class="cmdk" type="button" data-open-palette aria-haspopup="dialog"><span aria-hidden="true">&gt;</span><span class="lbl">Rechercher…</span><span class="kk"><kbd>Ctrl</kbd> <kbd>K</kbd></span></button>
+    <button class="iconbtn theme-toggle" type="button" data-theme-toggle aria-pressed="true"><span class="tt-glyph" aria-hidden="true">●</span><span class="tt-label">sombre</span></button>
+    <a class="btn btn-primary btn-sm" href="dashboard.html">Se connecter</a>
+    <button class="iconbtn menu-btn" type="button" aria-expanded="false" aria-label="Menu de navigation">≡</button>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow"><span class="p">~</span>/accueil — formation en informatique, en français</p>
+        <h1 id="h-hero">Apprenez le code dans un vrai éditeur.<span class="cursor" aria-hidden="true"></span></h1>
+        <p class="lede">Des parcours structurés comme un projet, des leçons que l’on lit <strong>et que l’on exécute</strong>, des quiz qui corrigent comme des tests. Vous apprenez dans l’outil que vous utiliserez demain.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg" href="dashboard.html"><span class="mono" aria-hidden="true">$</span> Commencer gratuitement</a>
+          <a class="btn btn-lg" href="#parcours">Voir les parcours</a>
+        </div>
+        <ul class="hero-meta">
+          <li>Sans carte bancaire</li>
+          <li>Clair ou sombre</li>
+          <li>100 % clavier</li>
+        </ul>
+      </div>
+
+      <figure class="win" style="margin:0" aria-label="Aperçu du lecteur de leçon : code Python et rapport de tests">
+        <div class="win-bar">
+          <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="win-tabs" aria-hidden="true"><span class="on">04-boucles.py</span><span>test_boucles.py</span></span>
+        </div>
+        <div class="win-body">
+          <div>
+            <pre aria-label="Code Python"><code><span class="c"># La moyenne d'une liste</span>
+<span class="k">def</span> <span class="f">moyenne</span>(notes):
+    total = <span class="n">0</span>
+    <span class="k">for</span> n <span class="k">in</span> notes:
+        total += n
+    <span class="k">return</span> total / <span class="f">len</span>(notes)
+
+<span class="f">print</span>(<span class="f">moyenne</span>([<span class="n">12</span>, <span class="n">15</span>, <span class="n">9</span>]))</code></pre>
+          </div>
+          <div>
+            <p class="lh">tests</p>
+<pre><code><span class="rep-ok">PASS</span> test_moyenne
+<span class="rep-ok">PASS</span> test_negatifs
+<span class="rep-bad">FAIL</span> test_liste_vide
+<span class="rep-bad">- ZeroDivisionError</span>
+<span class="rep-ok">+ renvoie 0</span>
+
+<span class="rep-ok">2 réussies</span>, <span class="rep-bad">1 échouée</span>
+<span class="rep-ok">[██████</span>░░░░] 66 %</code></pre>
+          </div>
+        </div>
+        <div class="win-status" aria-hidden="true"><span>python 3.12</span><span>Ln 5, Col 22</span><span>● enregistré</span></div>
+      </figure>
+    </div>
+
+    <dl class="stats">
+      <div><dt>Cours</dt><dd>48 <small>en français</small></dd></div>
+      <div><dt>Parcours</dt><dd>9 <small>métiers visés</small></dd></div>
+      <div><dt>Exercices</dt><dd>1 240 <small>corrigés auto</small></dd></div>
+      <div><dt>Écoles</dt><dd>14 <small>partenaires</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sect" id="parcours" aria-labelledby="h-parcours">
+  <div class="container">
+    <div class="sect-head">
+      <div>
+        <h2 class="sect-title" id="h-parcours"><span class="prompt" aria-hidden="true">$</span> ls parcours/</h2>
+        <p class="sect-lede">Un parcours assemble des cours dans l’ordre où un métier les demande. Chaque étape débloque la suivante.</p>
+      </div>
+      <a class="btn btn-sm" href="#parcours">Tous les parcours <span aria-hidden="true">→</span></a>
+    </div>
+
+    <article class="card feat-parcours">
+      <pre class="cover" data-cover="dev-web-full-stack" data-w="62" data-h="13" data-label="parcours/dev-web"></pre>
+      <div class="card-body">
+        <div class="tag-row"><span class="tag tag-primary">PARCOURS</span> <span class="tag">6 cours · 142 leçons · ~96 h</span></div>
+        <h3><a class="stretch" href="course.html">Développeur web full-stack</a></h3>
+        <p>De HTML à la mise en production : interfaces, API, bases de données et déploiement. Un portfolio de trois projets à la sortie.</p>
+        <pre class="mono" style="margin:0;font-size:.8125rem;line-height:1.6;color:var(--text-muted)" aria-label="Contenu du parcours">├── html-css/            <span class="ok">✓ terminé</span>
+├── javascript/          <span class="warn">● en cours</span>
+├── sql-bases-de-donnees/
+├── node-api/
+├── react/
+└── deploiement/</pre>
+        <div class="card-meta"><span class="tag">Débutant</span><span class="tag">Certificat</span><span class="tag tag-info">IA : quiz adaptatifs</span></div>
+      </div>
+    </article>
+
+    <div class="grid g2">
+      <article class="card">
+        <pre class="cover" data-cover="data-ia-fondamentaux" data-w="60" data-h="9" data-label="parcours/data-ia"></pre>
+        <div class="card-body">
+          <h3><a class="stretch" href="course.html">Data &amp; IA, les fondamentaux</a></h3>
+          <p>Python, statistiques, pandas puis un premier modèle d’apprentissage automatique, sans jargon inutile.</p>
+          <div class="card-meta"><span class="tag">4 cours</span><span class="tag">~60 h</span><span class="tag">Intermédiaire</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <pre class="cover" data-cover="cybersecurite-bases" data-w="60" data-h="9" data-label="parcours/cyber"></pre>
+        <div class="card-body">
+          <h3><a class="stretch" href="course.html">Cybersécurité — les bases</a></h3>
+          <p>Réseaux, systèmes Linux, cryptographie et hygiène applicative, avec des laboratoires isolés en ligne.</p>
+          <div class="card-meta"><span class="tag">5 cours</span><span class="tag">~72 h</span><span class="tag">Débutant</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sect" id="cours" aria-labelledby="h-cours">
+  <div class="container">
+    <div class="sect-head">
+      <div>
+        <h2 class="sect-title" id="h-cours"><span class="prompt" aria-hidden="true">$</span> ls cours/ --populaires</h2>
+        <p class="sect-lede">Des cours courts, denses, avec des exercices à chaque leçon. Filtrez par thème.</p>
+      </div>
+      <div class="tabs-lite" role="group" aria-label="Filtrer par thème">
+        <button class="chip" type="button" data-filter="tous" aria-pressed="true">tous</button>
+        <button class="chip" type="button" data-filter="code" aria-pressed="false">code</button>
+        <button class="chip" type="button" data-filter="donnees" aria-pressed="false">données</button>
+        <button class="chip" type="button" data-filter="infra" aria-pressed="false">infra</button>
+      </div>
+    </div>
+    <p class="sr-only" id="filter-status" role="status" aria-live="polite">6 cours affichés</p>
+
+    <div class="grid g3">
+      <article class="card" data-cat="code">
+        <pre class="cover" data-cover="python-fondamentaux" data-w="46" data-h="9" data-label="python"></pre>
+        <div class="card-body">
+          <h3><a class="stretch" href="course.html">Python — les fondamentaux</a></h3>
+          <p>Variables, boucles, fonctions, fichiers : le premier langage idéal, pas à pas.</p>
+          <div class="card-meta"><span class="tag">12 leçons</span><span class="tag">~14 h</span><span class="tag tag-ok">Débutant</span></div>
+        </div>
+        <div class="card-foot"><span class="cbar" data-v="33" data-n="10"></span><span>★ 4,8</span></div>
+      </article>
+      <article class="card" data-cat="donnees">
+        <pre class="cover" data-cover="sql-bases-de-donnees" data-w="46" data-h="9" data-label="sql"></pre>
+        <div class="card-body">
+          <h3><a class="stretch" href="course.html">SQL et bases de données</a></h3>
+          <p>SELECT, jointures, agrégats, index : interrogez et modélisez des données réelles.</p>
+          <div class="card-meta"><span class="tag">18 leçons</span><span class="tag">~16 h</span><span class="tag tag-warn">Intermédiaire</span></div>
+        </div>
+        <div class="card-foot"><span class="cbar" data-v="0" data-n="10"></span><span>★ 4,7</span></div>
+      </article>
+      <article class="card" data-cat="infra">
+        <pre class="cover" data-cover="reseaux-tcp-ip" data-w="46" data-h="9" data-label="reseaux"></pre>
+        <div class="card-body">
+          <h3><a class="stretch" href="course.html">Réseaux &amp; TCP/IP</a></h3>
+          <p>Modèle en couches, adressage, DNS, HTTP : comprenez ce qui circule vraiment sur le câble.</p>
+          <div class="card-meta"><span class="tag">14 leçons</span><span class="tag">~12 h</span><span class="tag tag-ok">Débutant</span></div>
+        </div>
+        <div class="card-foot"><span class="cbar" data-v="0" data-n="10"></span><span>★ 4,6</span></div>
+      </article>
+      <article class="card" data-cat="code">
+        <pre class="cover" data-cover="javascript-moderne" data-w="46" data-h="9" data-label="javascript"></pre>
+        <div class="card-body">
+          <h3><a class="stretch" href="course.html">JavaScript moderne</a></h3>
+          <p>ES2024, DOM, asynchrone et modules : le langage du navigateur sans zones d’ombre.</p>
+          <div class="card-meta"><span class="tag">20 leçons</span><span class="tag">~18 h</span><span class="tag tag-warn">Intermédiaire</span></div>
+        </div>
+        <div class="card-foot"><span class="cbar" data-v="60" data-n="10"></span><span>★ 4,8</span></div>
+      </article>
+      <article class="card" data-cat="infra">
+        <pre class="cover" data-cover="git-et-github" data-w="46" data-h="9" data-label="git"></pre>
+        <div class="card-body">
+          <h3><a class="stretch" href="course.html">Git et GitHub au quotidien</a></h3>
+          <p>Branches, fusions, revues de code : travaillez en équipe sans jamais perdre une ligne.</p>
+          <div class="card-meta"><span class="tag">9 leçons</span><span class="tag">~6 h</span><span class="tag tag-ok">Débutant</span></div>
+        </div>
+        <div class="card-foot"><span class="cbar" data-v="100" data-n="10"></span><span>★ 4,9</span></div>
+      </article>
+      <article class="card" data-cat="donnees">
+        <pre class="cover" data-cover="pandas-analyse" data-w="46" data-h="9" data-label="pandas"></pre>
+        <div class="card-body">
+          <h3><a class="stretch" href="course.html">Analyse de données avec pandas</a></h3>
+          <p>Nettoyer, regrouper, visualiser : des jeux de données ouverts et des questions concrètes.</p>
+          <div class="card-meta"><span class="tag">16 leçons</span><span class="tag">~15 h</span><span class="tag tag-bad">Avancé</span></div>
+        </div>
+        <div class="card-foot"><span class="cbar" data-v="0" data-n="10"></span><span>★ 4,7</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sect" id="ecoles" aria-labelledby="h-ecoles">
+  <div class="container">
+    <div class="sect-head">
+      <div>
+        <h2 class="sect-title" id="h-ecoles"><span class="prompt" aria-hidden="true">$</span> cat ecoles/*.yaml</h2>
+        <p class="sect-lede">Chaque établissement a sa plateforme à ses couleurs : un thème, un logo, un domaine. L’interface reste la même, seul le jeton <code class="mono">--primary</code> change.</p>
+      </div>
+    </div>
+    <div class="grid g3">
+      <article class="school" data-school="nova">
+        <div class="school-top"><span class="school-logo" aria-hidden="true">N</span><div><h3>École Nova</h3><p class="where">nova.online-academy.fr · Lyon</p></div></div>
+        <div class="school-prev" aria-label="Aperçu du thème École Nova">
+          <div class="row"><button class="btn btn-primary btn-sm" type="button">Continuer</button><span class="tag tag-primary">En cours</span></div>
+          <span class="cbar" data-v="70" data-n="12"></span>
+          <div class="school-swatches" aria-hidden="true"><i class="sw-p"></i><i class="sw-h"></i><i class="sw-s"></i><i class="sw-a"></i></div>
+        </div>
+        <p>Bootcamp de développement, 320 apprenants. Violet relevé automatiquement en mode sombre.</p>
+      </article>
+      <article class="school" data-school="pasteur">
+        <div class="school-top"><span class="school-logo" aria-hidden="true">LP</span><div><h3>Lycée Pasteur Numérique</h3><p class="where">pasteur.online-academy.fr · Lille</p></div></div>
+        <div class="school-prev" aria-label="Aperçu du thème Lycée Pasteur Numérique">
+          <div class="row"><button class="btn btn-primary btn-sm" type="button">Continuer</button><span class="tag tag-primary">En cours</span></div>
+          <span class="cbar" data-v="40" data-n="12"></span>
+          <div class="school-swatches" aria-hidden="true"><i class="sw-p"></i><i class="sw-h"></i><i class="sw-s"></i><i class="sw-a"></i></div>
+        </div>
+        <p>Marine institutionnel : en sombre, la primaire passe à L OKLCH ≥ 0,60 et le logo bascule en variante claire.</p>
+      </article>
+      <article class="school" data-school="cobalt">
+        <div class="school-top"><span class="school-logo" aria-hidden="true">AC</span><div><h3>Atelier Cobalt</h3><p class="where">cobalt.online-academy.fr · Nantes</p></div></div>
+        <div class="school-prev" aria-label="Aperçu du thème Atelier Cobalt">
+          <div class="row"><button class="btn btn-primary btn-sm" type="button">Continuer</button><span class="tag tag-primary">En cours</span></div>
+          <span class="cbar" data-v="90" data-n="12"></span>
+          <div class="school-swatches" aria-hidden="true"><i class="sw-p"></i><i class="sw-h"></i><i class="sw-s"></i><i class="sw-a"></i></div>
+        </div>
+        <p>Formation continue pour adultes en reconversion, 12 classes. Thème terre cuite, mode clair par défaut.</p>
+      </article>
+    </div>
+    <div class="token-note">
+      <div>
+        <h3>Une marque, trente-trois variables</h3>
+        <p style="margin-top:.5rem">Couleurs, rayons, ombres, polices : une école redéfinit quelques jetons CSS, tout le reste suit. Les contrastes AA sont recalculés à chaque changement.</p>
+      </div>
+      <div class="codeblock" style="margin:0">
+        <div class="cb-bar"><span class="file">ecoles/nova.yaml</span><span>yaml</span></div>
+        <pre><code><span class="c"># thème de l'école</span>
+<span class="f">name</span>: École Nova
+<span class="f">theme</span>:
+  <span class="f">primary</span>: <span class="s">"#5B3FD1"</span>
+  <span class="f">primaryDark</span>: <span class="s">"#A894FF"</span>
+  <span class="f">radius</span>: <span class="n">4</span></code></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sect" id="fonctionnalites" aria-labelledby="h-feat">
+  <div class="container">
+    <div class="sect-head">
+      <div>
+        <h2 class="sect-title" id="h-feat"><span class="prompt" aria-hidden="true">$</span> man academy</h2>
+        <p class="sect-lede">Trois outils qui font la différence, intégrés à chaque leçon.</p>
+      </div>
+    </div>
+
+    <div class="feat">
+      <div>
+        <span class="num">01 / quiz-ia</span>
+        <h3>Des quiz générés par l’IA, corrigés comme des tests</h3>
+        <p>À la fin de chaque leçon, l’IA propose des questions sur ce que vous venez de lire, avec sept types d’exercices. Le résultat s’affiche en rapport de tests, la correction en diff.</p>
+        <ul><li>QCM, vrai/faux, code à trous, appariement…</li><li>Difficulté adaptée à vos erreurs passées</li><li>Révisions espacées des questions ratées</li></ul>
+      </div>
+      <figure class="win" style="margin:0" aria-label="Exemple de rapport de quiz">
+        <div class="win-bar"><span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>quiz · 04-boucles</span></div>
+        <div style="padding:1rem 1.125rem">
+<pre><code><span class="rep-ok">PASS</span> q1 · Combien de fois la boucle s'exécute-t-elle ?
+<span class="rep-ok">PASS</span> q2 · Quel mot-clé interrompt une boucle ?
+<span class="rep-bad">FAIL</span> q3 · Que renvoie range(2, 6) ?
+<span class="rep-bad">- [2, 3, 4, 5, 6]</span>
+<span class="rep-ok">+ [2, 3, 4, 5]</span>
+
+Tests : <span class="rep-ok">2 réussies</span>, <span class="rep-bad">1 échouée</span>
+[██████░░░░] 66 % · +20 XP</code></pre>
+        </div>
+      </figure>
+    </div>
+
+    <div class="feat rev">
+      <div>
+        <span class="num">02 / playground</span>
+        <h3>Un playground de code, sans rien installer</h3>
+        <p>Exécutez Python, SQL ou JavaScript dans la leçon, modifiez l’exemple, relancez. Les exercices sont validés par des tests invisibles : vous voyez tout de suite ce qui manque.</p>
+        <ul><li>Éditeur avec coloration et raccourcis</li><li>Sorties et erreurs lisibles, en français</li><li>Bac à sable isolé, aucune donnée perdue</li></ul>
+      </div>
+      <figure class="win" style="margin:0" aria-label="Exemple de requête SQL et son résultat">
+        <div class="win-bar"><span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="win-tabs"><span class="on">requete.sql</span></span></div>
+        <div style="padding:1rem 1.125rem">
+<pre><code><span class="k">SELECT</span> ville, <span class="f">COUNT</span>(*) <span class="k">AS</span> n
+<span class="k">FROM</span> apprenants
+<span class="k">GROUP BY</span> ville
+<span class="k">ORDER BY</span> n <span class="k">DESC</span>;
+
+<span class="c">┌──────────┬─────┐
+│ ville    │ n   │
+├──────────┼─────┤
+│ Lyon     │ 128 │
+│ Lille    │  94 │
+│ Nantes   │  61 │
+└──────────┴─────┘</span></code></pre>
+        </div>
+        <div class="win-status" aria-hidden="true"><span>3 lignes</span><span>12 ms</span></div>
+      </figure>
+    </div>
+
+    <div class="feat">
+      <div>
+        <span class="num">03 / questions</span>
+        <h3>Une question ? Posez-la à la bonne ligne</h3>
+        <p>Chaque leçon a son fil d’entraide. Posez votre question en public pour que tous en profitent, ou en privé à l’enseignant. Les meilleures réponses nourrissent la FAQ du cours.</p>
+        <ul><li>Questions publiques ou privées</li><li>Réponses d’enseignants identifiées</li><li>Notification dès qu’on vous répond</li></ul>
+      </div>
+      <div class="qa-mock" role="img" aria-label="Exemple de fil de questions et réponses">
+        <div class="q">
+          <div class="who"><span class="tag tag-info">public</span> Inès M. · leçon 04 · il y a 2 h</div>
+          <p>Pourquoi <code class="mono">range(5)</code> s’arrête-t-il à 4 et pas à 5 ?</p>
+          <div class="ans"><strong>M. Lefèvre, enseignant :</strong> la borne de fin est exclue, comme dans les tranches de listes.</div>
+        </div>
+        <div class="q">
+          <div class="who"><span class="tag tag-warn">privé</span> Vous · leçon 03 · hier</div>
+          <p>Je n’arrive pas à faire passer l’exercice sur les chaînes, pouvez-vous regarder ?</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sect" aria-labelledby="h-cta">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2 id="h-cta">Votre première leçon commence dans 30 secondes.</h2>
+        <p>Créez un compte, choisissez un cours, ouvrez l’éditeur. Pas d’installation, pas de carte bancaire.</p>
+        <div class="cta-row" style="margin:0">
+          <a class="btn btn-primary btn-lg" href="dashboard.html"><span class="mono" aria-hidden="true">$</span> Créer mon compte</a>
+          <button class="btn btn-lg" type="button" data-open-palette>Ouvrir la palette <kbd>Ctrl</kbd> <kbd>K</kbd></button>
+        </div>
+      </div>
+<pre aria-label="Exemple de session de terminal"><code><span class="c"># Vos 30 premières secondes</span>
+<span class="rep-ok">$</span> academy init --cours python
+<span class="s">✓</span> compte créé
+<span class="s">✓</span> cours « Python — les fondamentaux »
+<span class="s">✓</span> éditeur prêt
+<span class="rep-ok">$</span> academy start<span class="cursor" aria-hidden="true" style="background:var(--code-ok)"></span></code></pre>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="about">
+        <a class="brand" href="index.html"><span class="glyph" aria-hidden="true">&gt;_</span><span>academy<span class="sub">/online</span></span></a>
+        <p>La plateforme de formation en informatique qui se lit comme un éditeur de code. Faite en France, en français.</p>
+      </div>
+      <div><h2>Apprendre</h2><ul><li><a href="index.html#parcours">Parcours</a></li><li><a href="index.html#cours">Cours</a></li><li><a href="dashboard.html">Tableau de bord</a></li><li><a href="course.html">Lecteur de leçon</a></li></ul></div>
+      <div><h2>Organisations</h2><ul><li><a href="index.html#ecoles">Écoles partenaires</a></li><li><a href="index.html#ecoles">Marque blanche</a></li><li><a href="#">Espace enseignant</a></li></ul></div>
+      <div><h2>Ressources</h2><ul><li><a href="course.html#faq">FAQ</a></li><li><a href="#">Mentions légales</a></li><li><a href="#">Confidentialité</a></li><li><a href="#">Accessibilité</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Online Academy</span><span>Appuyez sur <kbd>Ctrl</kbd> <kbd>K</kbd> pour naviguer</span></div>
+  </div>
+</footer>
+<dialog id="palette" class="palette" aria-label="Palette de commandes">
+  <div class="pal-head"><span aria-hidden="true">&gt;</span><input type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-label="Rechercher une commande" placeholder="Taper une commande ou un cours…" autocomplete="off"><kbd>Échap</kbd></div>
+  <ul class="pal-list" id="pal-list" role="listbox" aria-label="Résultats"></ul>
+  <div class="pal-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> naviguer</span><span><kbd>↵</kbd> ouvrir</span><span><kbd>Échap</kbd> fermer</span></div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>

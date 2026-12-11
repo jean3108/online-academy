@@ -1,11 +1,11 @@
 ---
 title: Quiz final — Python, les fondamentaux
-summary: 15 questions pour valider l'ensemble du cours, des variables aux fichiers et aux exceptions.
+summary: 18 questions pour valider l'ensemble du cours, des variables aux fichiers et aux exceptions.
 duration: 25
 kind: quiz
 ---
 
-Voici le quiz final du cours. Il couvre tout le programme : variables et types, conditions et boucles, fonctions, chaînes et collections, fichiers, exceptions, bibliothèque standard, tests et débogage. Les questions vont des plus accessibles aux plus subtiles. Dérouler le code **à la main**, sur papier, est la meilleure stratégie. Un score de 70 % valide le cours.
+Voici le quiz final du cours (18 questions). Il couvre tout le programme : variables et types, conditions et boucles, fonctions, chaînes et collections, fichiers, exceptions, bibliothèque standard, tests et débogage. Les questions vont des plus accessibles aux plus subtiles. Dérouler le code **à la main**, sur papier, est la meilleure stratégie. Un score de 70 % valide le cours.
 
 ````quiz
 id: quiz-final
@@ -47,6 +47,17 @@ questions:
       - "yt"
     placeholder: Deux lettres
     explanation: "La tranche `[1:3]` prend les indices 1 et 2 (la borne 3 est exclue) : « y » et « t »."
+    difficulty: facile
+  - type: single
+    prompt: Selon les conventions PEP 8, quel nom convient pour une constante qui contient le taux de TVA ?
+    choices:
+      - text: "`TauxTva`"
+        feedback: Le CamelCase est réservé aux noms de classes.
+      - text: "`taux-tva`"
+        feedback: Le tiret est lu comme une soustraction ; ce n'est pas un nom valide.
+      - text: "`TAUX_TVA`"
+        correct: true
+    explanation: Les constantes s'écrivent en majuscules séparées par des tirets bas ; les variables et fonctions en minuscules avec tirets bas.
     difficulty: facile
   - type: multiple
     prompt: Quels noms sont des noms de variables valides en Python ?
@@ -150,6 +161,24 @@ questions:
     answer: true
     explanation: Le mode `"w"` tronque le fichier à l'ouverture ; le mode `"a"` ajouterait à la fin.
     difficulty: moyen
+  - type: short
+    prompt: |-
+      Qu'affiche ce programme ?
+
+      ```python
+      def convertir(texte):
+          try:
+              return int(texte)
+          except ValueError:
+              return -1
+
+      print(convertir("12"), convertir("douze"), convertir("3.5"))
+      ```
+    answers:
+      - "12 -1 -1"
+    placeholder: Trois valeurs séparées par des espaces
+    explanation: "`int(\"12\")` vaut 12. `int(\"douze\")` et `int(\"3.5\")` lèvent une `ValueError`, attrapée : la fonction renvoie -1 dans les deux cas."
+    difficulty: moyen
   - type: single
     prompt: |-
       Que se passe-t-il à l'exécution ?
@@ -205,5 +234,21 @@ questions:
       - text: "`assert round(2.5) == 3`"
         feedback: "`round(2.5)` renvoie 2 : Python arrondit les valeurs à égale distance vers l'entier pair."
     explanation: "Seules la tranche inversée et le tri d'un ensemble réussissent. Les flottants ne se comparent pas avec `==`, et `round` arrondit 2.5 à 2."
+    difficulty: difficile
+  - type: single
+    prompt: |-
+      Que renvoie `Counter("banane").most_common(1)` ?
+
+      ```python
+      from collections import Counter
+      ```
+    choices:
+      - text: "`[('n', 2)]`"
+        feedback: "« a » et « n » apparaissent chacun deux fois, mais « a » est rencontré en premier."
+      - text: "`[('a', 2), ('n', 2)]`"
+        feedback: "`most_common(1)` ne renvoie qu'un seul couple."
+      - text: "`[('a', 2)]`"
+        correct: true
+    explanation: "« a » et « n » sont à égalité avec 2 occurrences. `Counter` classe les éléments à égalité dans leur ordre de première apparition : « a » vient avant « n », et `most_common(1)` ne garde qu'un couple."
     difficulty: difficile
 ````

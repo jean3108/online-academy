@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python — les boucles · Online Academy</title>
+<meta name="description" content="Leçon 4 : les boucles for et while, Python — les fondamentaux.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("oa-theme")||"dark")}catch(e){}</script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="reader">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar">
+  <div class="container">
+    <button class="iconbtn plan-btn" type="button" aria-expanded="false" aria-controls="plan" aria-label="Plan du cours">≡ <span class="sr-only">Plan</span></button><a class="brand" href="index.html" aria-label="Online Academy, accueil"><span class="glyph" aria-hidden="true">&gt;_</span><span>academy<span class="sub">/online</span></span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html#parcours">parcours</a>
+      <a href="index.html#cours">cours</a>
+      <a href="index.html#ecoles">écoles</a>
+      <a href="course.html#faq">faq</a>
+      <a href="dashboard.html">tableau</a>
+    </nav>
+    <span class="spacer"></span>
+    <button class="cmdk" type="button" data-open-palette aria-haspopup="dialog"><span aria-hidden="true">&gt;</span><span class="lbl">Rechercher…</span><span class="kk"><kbd>Ctrl</kbd> <kbd>K</kbd></span></button>
+    <button class="iconbtn theme-toggle" type="button" data-theme-toggle aria-pressed="true"><span class="tt-glyph" aria-hidden="true">●</span><span class="tt-label">sombre</span></button>
+    <a class="avatar" href="dashboard.html" aria-label="Profil de Camille Durand">CD</a>
+    <button class="iconbtn menu-btn" type="button" aria-expanded="false" aria-label="Menu de navigation">≡</button>
+  </div>
+</header>
+<div class="workspace">
+  <aside class="side" id="plan" aria-label="Plan du cours">
+    <div class="side-head">
+      <span class="lbl">explorateur</span>
+      <h2>Python — les fondamentaux</h2>
+      <span class="cbar" data-v="25" data-n="12"></span>
+      <span class="subtle mono" style="font-size:.75rem">3 leçons sur 12 terminées</span>
+    </div>
+    <nav aria-label="Leçons du cours">
+      <ul class="tree">
+        <li><details open><summary>01-bases/ <span class="cnt">3/3</span></summary><ul>
+          <li><a class="done" href="#"><span class="br" aria-hidden="true">├── </span><span class="nm">01-variables.md</span><span class="st" aria-hidden="true">✓</span><span class="sr-only">terminée</span></a></li>
+          <li><a class="done" href="#"><span class="br" aria-hidden="true">├── </span><span class="nm">02-types-conversions.md</span><span class="st" aria-hidden="true">✓</span><span class="sr-only">terminée</span></a></li>
+          <li><a class="done" href="#"><span class="br" aria-hidden="true">└── </span><span class="nm">03-conditions.md</span><span class="st" aria-hidden="true">✓</span><span class="sr-only">terminée</span></a></li>
+        </ul></details></li>
+        <li><details open><summary>02-boucles-listes/ <span class="cnt">0/3</span></summary><ul>
+          <li><a href="#" aria-current="page"><span class="br" aria-hidden="true">├── </span><span class="nm">04-boucles.md</span><span class="st" aria-hidden="true">●</span><span class="sr-only">leçon en cours</span></a></li>
+          <li><a href="#"><span class="br" aria-hidden="true">├── </span><span class="nm">05-listes.md</span><span class="st" aria-hidden="true">○</span></a></li>
+          <li><a href="#"><span class="br" aria-hidden="true">└── </span><span class="nm">06-dictionnaires.md</span><span class="st" aria-hidden="true">○</span></a></li>
+        </ul></details></li>
+        <li><details><summary>03-fonctions/ <span class="cnt">0/3</span></summary><ul>
+          <li><a href="#"><span class="br" aria-hidden="true">├── </span><span class="nm">07-fonctions.md</span><span class="st" aria-hidden="true">○</span></a></li>
+          <li><a href="#"><span class="br" aria-hidden="true">├── </span><span class="nm">08-parametres.md</span><span class="st" aria-hidden="true">○</span></a></li>
+          <li><a href="#"><span class="br" aria-hidden="true">└── </span><span class="nm">09-portee.md</span><span class="st" aria-hidden="true">○</span></a></li>
+        </ul></details></li>
+        <li><details><summary>04-fichiers-erreurs/ <span class="cnt">0/3</span></summary><ul>
+          <li><a href="#"><span class="br" aria-hidden="true">├── </span><span class="nm">10-lire-ecrire.md</span><span class="st" aria-hidden="true">○</span></a></li>
+          <li><a href="#"><span class="br" aria-hidden="true">├── </span><span class="nm">11-exceptions.md</span><span class="st" aria-hidden="true">○</span></a></li>
+          <li><a class="lock" href="#"><span class="br" aria-hidden="true">└── </span><span class="nm">12-projet-final.py</span><span class="st" aria-hidden="true">◆</span><span class="sr-only">projet final</span></a></li>
+        </ul></details></li>
+      </ul>
+    </nav>
+  </aside>
+  <div class="splitter" role="separator" tabindex="0" aria-orientation="vertical" aria-label="Redimensionner le plan du cours" aria-valuemin="240" aria-valuemax="480" aria-valuenow="312"></div>
+
+  <main class="main" id="contenu">
+    <div class="filetabs" aria-label="Fichiers ouverts">
+      <a href="#" aria-current="page">04-boucles.md <span class="x" aria-hidden="true">×</span></a>
+      <a href="#">03-conditions.md <span class="x" aria-hidden="true">×</span></a>
+      <a href="#">exercices.py <span class="x" aria-hidden="true">×</span></a>
+    </div>
+
+    <div class="reader-pane">
+      <nav aria-label="Fil d’Ariane" style="margin-bottom:1.25rem"><ol class="crumb">
+        <li><a href="dashboard.html">~</a></li><li><a href="index.html#parcours">parcours</a></li><li><a href="index.html#parcours">dev-web</a></li><li><a href="index.html#cours">python-fondamentaux</a></li><li aria-current="page">04-boucles</li>
+      </ol></nav>
+
+      <header class="lesson-head">
+        <p class="eyebrow"><span class="p">$</span> cat 02-boucles-listes/04-boucles.md</p>
+        <h1>Répéter sans se répéter : les boucles</h1>
+        <div class="lesson-meta"><span class="tag">Leçon 4 / 12</span><span class="tag">~14 min</span><span class="tag tag-info">Quiz inclus</span><span class="tag tag-primary">+30 XP</span></div>
+      </header>
+
+      <div class="tablist" role="tablist" aria-label="Sections de la leçon">
+        <button role="tab" id="tab-lecon" aria-selected="true" aria-controls="panel-lecon">Leçon</button>
+        <button role="tab" id="tab-questions" aria-selected="false" tabindex="-1" aria-controls="panel-questions">Questions <span class="count">3</span></button>
+        <button role="tab" id="tab-faq" aria-selected="false" tabindex="-1" aria-controls="panel-faq">FAQ</button>
+        <button role="tab" id="tab-notes" aria-selected="false" tabindex="-1" aria-controls="panel-notes">Notes</button>
+      </div>
+
+      <!-- LEÇON -->
+      <div role="tabpanel" id="panel-lecon" aria-labelledby="tab-lecon" tabindex="0">
+        <div class="prose">
+          <p>Vous savez déjà tester une condition. Mais que faire quand il faut traiter <strong>cent</strong> notes, ou relire chaque ligne d’un fichier ? Recopier cent fois la même instruction n’est ni raisonnable, ni maintenable. C’est le rôle des <strong>boucles</strong> : exécuter un bloc d’instructions autant de fois que nécessaire.</p>
+
+          <h2 id="for"><span class="prompt" aria-hidden="true">#</span> La boucle <code>for</code></h2>
+          <p>La boucle <code>for</code> parcourt une séquence élément par élément. À chaque tour, la variable de boucle prend la valeur suivante. Elle s’arrête toute seule à la fin de la liste : impossible de « dépasser ».</p>
+
+          <div class="codeblock">
+            <div class="cb-bar"><span class="file">fruits.py</span><span class="lang">python 3.12</span><button class="cb-btn" type="button" data-copy>Copier</button><button class="cb-btn run" type="button" data-run aria-expanded="true"><span aria-hidden="true">▶</span> Exécuter</button></div>
+<pre><code><span class="ln">1</span><span class="c"># Une liste de trois fruits</span>
+<span class="ln">2</span>fruits = [<span class="s">"pomme"</span>, <span class="s">"poire"</span>, <span class="s">"cerise"</span>]
+<span class="ln">3</span>
+<span class="hl"><span class="ln">4</span><span class="k">for</span> fruit <span class="k">in</span> fruits:</span>
+<span class="hl"><span class="ln">5</span>    <span class="f">print</span>(<span class="s">f"J'aime les </span>{fruit}<span class="s">s"</span>)</span>
+<span class="ln">6</span>
+<span class="ln">7</span><span class="f">print</span>(<span class="s">"Fin de la boucle"</span>, <span class="f">len</span>(fruits), <span class="s">"tours"</span>)</code></pre>
+            <div class="out"><p class="lh">sortie</p><pre>J'aime les pommes
+J'aime les poires
+J'aime les cerises
+Fin de la boucle 3 tours</pre></div>
+          </div>
+
+          <figure class="diagram">
+<pre aria-label="Schéma : à chaque tour, la variable fruit prend la valeur suivante de la liste"><code>liste     [ "pomme" , "poire" , "cerise" ]
+              │         │         │
+              ▼         ▼         ▼
+tour          <span class="hi">1</span>         <span class="hi">2</span>         <span class="hi">3</span>
+fruit      "pomme"   "poire"   "cerise"</code></pre>
+            <figcaption>fig. 1 — la variable de boucle prend une valeur par tour</figcaption>
+          </figure>
+
+          <p>Pour répéter un nombre précis de fois, on s’appuie sur <code>range()</code>. Attention : la borne de fin est <strong>exclue</strong>.</p>
+
+          <div class="codeblock">
+            <div class="cb-bar"><span class="file">compteur.py</span><span class="lang">python 3.12</span><button class="cb-btn" type="button" data-copy>Copier</button></div>
+<pre><code><span class="ln">1</span><span class="k">for</span> i <span class="k">in</span> <span class="f">range</span>(<span class="n">1</span>, <span class="n">4</span>):
+<span class="ln">2</span>    <span class="f">print</span>(<span class="s">"Tour numéro"</span>, i)   <span class="c"># 1, 2, 3 — pas 4</span></code></pre>
+          </div>
+
+          <div class="callout" role="note">
+            <span class="ico" aria-hidden="true">!</span><span class="ttl">Astuce</span>
+            <div>Besoin de l’indice <em>et</em> de la valeur ? Utilisez <code>for i, fruit in enumerate(fruits):</code> plutôt que <code>range(len(fruits))</code> : c’est plus court et on évite les erreurs d’indice.</div>
+          </div>
+
+          <h2 id="while"><span class="prompt" aria-hidden="true">#</span> La boucle <code>while</code></h2>
+          <p>Quand on ne sait pas à l’avance combien de tours seront nécessaires, on utilise <code>while</code> : elle répète tant que la condition reste vraie. Deux règles : initialiser la variable testée, et la modifier dans la boucle, sinon elle ne s’arrête jamais.</p>
+
+          <div class="codeblock">
+            <div class="cb-bar"><span class="file">essais.py</span><span class="lang">python 3.12</span><button class="cb-btn" type="button" data-copy>Copier</button></div>
+<pre><code><span class="ln">1</span>essais = <span class="n">0</span>
+<span class="ln">2</span><span class="k">while</span> essais &lt; <span class="n">3</span>:
+<span class="ln">3</span>    mot = <span class="f">input</span>(<span class="s">"Mot de passe : "</span>)
+<span class="ln">4</span>    <span class="k">if</span> mot == <span class="s">"python"</span>:
+<span class="ln">5</span>        <span class="f">print</span>(<span class="s">"Bienvenue !"</span>)
+<span class="ln">6</span>        <span class="k">break</span>          <span class="c"># sortie anticipée</span>
+<span class="ln">7</span>    essais += <span class="n">1</span>
+<span class="ln">8</span><span class="k">else</span>:
+<span class="ln">9</span>    <span class="f">print</span>(<span class="s">"Compte bloqué"</span>)</code></pre>
+          </div>
+
+          <div class="callout info" role="note">
+            <span class="ico" aria-hidden="true">i</span><span class="ttl">À retenir</span>
+            <div><code>for</code> pour parcourir, <code>while</code> pour attendre une condition. <code>break</code> sort de la boucle, <code>continue</code> passe au tour suivant.</div>
+          </div>
+        </div>
+
+        <section class="quiz" aria-labelledby="h-quiz">
+          <div class="quiz-head">
+            <h2 id="h-quiz"><span class="prompt" aria-hidden="true">&gt;</span> pytest quiz_04.py</h2>
+            <span class="tag tag-info">généré par IA · 3 questions</span>
+          </div>
+          <form id="quiz-form" novalidate data-answers='{"q1":"b","q2":"c","q3":"a"}' data-why='{"q1":"Trois éléments dans la liste, donc trois tours.","q2":"range(2, 6) produit 2, 3, 4, 5 : la borne de fin est exclue.","q3":"break interrompt immédiatement la boucle ; continue ne fait que sauter au tour suivant."}'>
+            <fieldset data-q="q1">
+              <legend><span class="qn">q1</span><span class="qt">Combien de fois s’exécute <code class="mono">for fruit in ["pomme", "poire", "cerise"]</code> ?</span></legend>
+              <label class="opt"><input type="radio" name="q1" value="a"><span class="box" aria-hidden="true"></span><span class="txt">2 fois</span></label>
+              <label class="opt"><input type="radio" name="q1" value="b"><span class="box" aria-hidden="true"></span><span class="txt">3 fois</span></label>
+              <label class="opt"><input type="radio" name="q1" value="c"><span class="box" aria-hidden="true"></span><span class="txt">Une infinité de fois</span></label>
+            </fieldset>
+            <fieldset data-q="q2">
+              <legend><span class="qn">q2</span><span class="qt">Que produit <code class="mono">range(2, 6)</code> ?</span></legend>
+              <label class="opt"><input type="radio" name="q2" value="a"><span class="box" aria-hidden="true"></span><span class="txt">2, 3, 4, 5, 6</span></label>
+              <label class="opt"><input type="radio" name="q2" value="b"><span class="box" aria-hidden="true"></span><span class="txt">3, 4, 5, 6</span></label>
+              <label class="opt"><input type="radio" name="q2" value="c"><span class="box" aria-hidden="true"></span><span class="txt">2, 3, 4, 5</span></label>
+            </fieldset>
+            <fieldset data-q="q3">
+              <legend><span class="qn">q3</span><span class="qt">Quelle instruction interrompt complètement une boucle ?</span></legend>
+              <label class="opt"><input type="radio" name="q3" value="a"><span class="box" aria-hidden="true"></span><span class="txt"><code class="mono">break</code></span></label>
+              <label class="opt"><input type="radio" name="q3" value="b"><span class="box" aria-hidden="true"></span><span class="txt"><code class="mono">continue</code></span></label>
+              <label class="opt"><input type="radio" name="q3" value="c"><span class="box" aria-hidden="true"></span><span class="txt"><code class="mono">pass</code></span></label>
+            </fieldset>
+            <div class="quiz-actions">
+              <button class="btn btn-primary" type="submit"><span class="mono" aria-hidden="true">▶</span> Lancer les tests</button>
+              <button class="btn btn-ghost" type="reset">Réinitialiser</button>
+              <span class="hint" id="quiz-state" role="status">3 questions · 1 tentative par minute</span>
+            </div>
+          </form>
+          <div class="report" id="quiz-report" hidden aria-live="polite" aria-label="Rapport de tests"></div>
+        </section>
+
+        <nav class="pager" aria-label="Navigation entre les leçons">
+          <a href="#" rel="prev"><span class="dir">← précédent</span><span class="ttl">03 · Les conditions</span></a>
+          <a href="#" rel="next" class="next"><span class="dir">suivant →</span><span class="ttl">05 · Les listes</span></a>
+        </nav>
+      </div>
+
+      <!-- QUESTIONS -->
+      <div role="tabpanel" id="panel-questions" aria-labelledby="tab-questions" tabindex="0" hidden>
+        <div class="qa-tools">
+          <div class="seg" data-seg role="group" aria-label="Visibilité des questions">
+            <button type="button" data-v="tout" aria-pressed="true">toutes</button>
+            <button type="button" data-v="public" aria-pressed="false">publiques</button>
+            <button type="button" data-v="prive" aria-pressed="false">privées</button>
+          </div>
+          <span class="subtle mono" id="qa-status" role="status" style="font-size:.8125rem">3 fils affichés</span>
+        </div>
+        <ul class="thread">
+          <li class="msg" data-vis="public">
+            <div class="msg-head"><span class="avatar" aria-hidden="true">IM</span><strong>Inès M.</strong><span class="tag tag-info">public</span><span>il y a 2 h</span></div>
+            <h3>Pourquoi range(5) s’arrête-t-il à 4 ?</h3>
+            <p>Je m’attendais à voir le 5 dans la sortie. Est-ce une exception ou une règle générale ?</p>
+            <div class="reply"><div class="msg-head"><strong>M. Lefèvre</strong><span class="tag tag-primary">enseignant</span><span>il y a 1 h</span></div><p>Règle générale : la borne de fin est toujours exclue, comme dans les tranches <code class="mono">liste[0:5]</code>. Cela permet d’écrire <code class="mono">range(len(x))</code> sans dépasser.</p></div>
+          </li>
+          <li class="msg" data-vis="public">
+            <div class="msg-head"><span class="avatar" aria-hidden="true">TB</span><strong>Thomas B.</strong><span class="tag tag-info">public</span><span>hier</span></div>
+            <h3>Différence entre break et continue ?</h3>
+            <p>Je confonds les deux. Un exemple concret avec une liste de notes ?</p>
+          </li>
+          <li class="msg" data-vis="prive">
+            <div class="msg-head"><span class="avatar" aria-hidden="true">CD</span><strong>Vous</strong><span class="tag tag-warn">privé</span><span>lundi</span></div>
+            <h3>Mon exercice « somme » ne passe pas le test 2</h3>
+            <p>Seul l’enseignant voit cette question. Ma boucle additionne bien, mais le test attend un entier.</p>
+          </li>
+        </ul>
+        <form class="askform" id="ask-form">
+          <div class="label" id="ask-t">$ poser une question</div>
+          <label for="ask-q" class="sr-only">Votre question</label>
+          <textarea class="field" id="ask-q" required placeholder="Décrivez ce que vous avez essayé et ce que vous attendiez…"></textarea>
+          <div class="field-note">
+            <div class="radio-line" role="radiogroup" aria-labelledby="ask-t">
+              <label><input type="radio" name="vis" checked> Publique (tout le cours)</label>
+              <label><input type="radio" name="vis"> Privée (enseignant seul)</label>
+            </div>
+            <button class="btn btn-primary" type="submit">Envoyer</button>
+          </div>
+          <p class="notes-state" id="ask-status" role="status"></p>
+        </form>
+      </div>
+
+      <!-- FAQ -->
+      <div role="tabpanel" id="panel-faq" aria-labelledby="tab-faq" tabindex="0" hidden>
+        <div class="faq">
+          <details open><summary>Quand utiliser for plutôt que while ?</summary><div>Dès que vous connaissez la séquence à parcourir (liste, texte, intervalle), préférez <code class="mono">for</code> : plus court et sans risque de boucle infinie. Gardez <code class="mono">while</code> pour les répétitions pilotées par une condition.</div></details>
+          <details><summary>Comment arrêter un programme coincé dans une boucle infinie ?</summary><div>Dans un terminal, <kbd>Ctrl</kbd> <kbd>C</kbd> envoie une interruption. Dans le playground, le bouton « Arrêter » coupe l’exécution après 5 secondes.</div></details>
+          <details><summary>Peut-on modifier une liste pendant qu’on la parcourt ?</summary><div>C’est déconseillé : les éléments sautent. Construisez plutôt une nouvelle liste, ou parcourez une copie avec <code class="mono">for x in liste[:]</code>.</div></details>
+          <details><summary>Pourquoi ma variable de boucle existe-t-elle encore après le for ?</summary><div>En Python, une boucle ne crée pas de portée : la variable garde sa dernière valeur. Nous y reviendrons en leçon 09.</div></details>
+        </div>
+      </div>
+
+      <!-- NOTES -->
+      <div role="tabpanel" id="panel-notes" aria-labelledby="tab-notes" tabindex="0" hidden>
+        <div class="notes-wrap">
+          <label for="notes">Mes notes sur 04-boucles.md</label>
+          <textarea class="field" id="notes" placeholder="# Ce que je retiens&#10;- for = parcourir&#10;- while = tant que…"></textarea>
+          <p class="notes-state" id="notes-state"><span class="dot">●</span> enregistré automatiquement sur cet appareil</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="side-scrim" hidden></div>
+
+<div class="statusbar" role="status" aria-label="État du lecteur">
+  <span>python-fondamentaux</span>
+  <span>leçon 4/12</span>
+  <span class="hide-s">≈ 9 min restantes</span>
+  <span class="hide-s"><span class="cbar" data-v="25" data-n="8" data-bare></span></span>
+  <span class="sp"></span>
+  <span class="hide-s">UTF-8</span>
+  <span class="saved" id="sb-save">enregistré</span>
+</div>
+<dialog id="palette" class="palette" aria-label="Palette de commandes">
+  <div class="pal-head"><span aria-hidden="true">&gt;</span><input type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-label="Rechercher une commande" placeholder="Taper une commande ou un cours…" autocomplete="off"><kbd>Échap</kbd></div>
+  <ul class="pal-list" id="pal-list" role="listbox" aria-label="Résultats"></ul>
+  <div class="pal-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> naviguer</span><span><kbd>↵</kbd> ouvrir</span><span><kbd>Échap</kbd> fermer</span></div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>

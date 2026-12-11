@@ -1,0 +1,98 @@
+/* ==========================================================================
+   Grille — tokens (seul fichier autorisé à contenir des couleurs en dur)
+   Style typographique international : encre, papier, un seul rouge.
+   ========================================================================== */
+@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500..700;1,500..700&family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap");
+
+:root {
+  color-scheme: light;
+
+  --bg: #FFFFFF;
+  --bg-subtle: #F4F4F2;
+  --surface: #FFFFFF;
+  --surface-2: #F4F4F2;
+  --border: #E2E2DE;
+  --border-strong: #8A8A86;
+
+  --text: #0A0A0A;
+  --text-muted: #5C5C5C;
+  --text-subtle: #6B6B6B;
+
+  --primary: #0A0A0A;
+  --primary-hover: #2E2E2E;
+  --primary-fg: #FFFFFF;
+  --primary-soft: #EDEDEA;
+  --accent: #D21E08;
+  --accent-fg: #FFFFFF;
+  --accent-soft: #FDE7E3;
+
+  --success: #11703F;
+  --success-soft: #DFF1E6;
+  --warning: #8A5A00;
+  --warning-soft: #F7ECCB;
+  --danger: #B3140A;
+  --danger-soft: #FBE0DD;
+  --info: #2B4A8C;
+  --info-soft: #E3EAF7;
+
+  --radius-sm: 0;
+  --radius: 0;
+  --radius-lg: 0;
+  --radius-full: 9999px;
+  --shadow-sm: none;
+  --shadow: none;
+  --shadow-lg: 0 0 0 1px var(--text);
+
+  --font-display: "Inter Tight", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --ring: #0A0A0A;
+
+  /* Extensions propres à cette DA (code) */
+  --code-bg: #F4F4F2;
+  --code-kw: #0A0A0A;
+  --code-str: #C81E0A;
+  --code-com: #5C5C5C;
+  --code-fg: #0A0A0A;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0C0C0C;
+  --bg-subtle: #161616;
+  --surface: #0C0C0C;
+  --surface-2: #1C1C1B;
+  --border: #2A2A28;
+  --border-strong: #7A7A76;
+
+  --text: #F2F2EE;
+  --text-muted: #A3A39E;
+  --text-subtle: #8C8C87;
+
+  --primary: #F2F2EE;
+  --primary-hover: #FFFFFF;
+  --primary-fg: #0A0A0A;
+  --primary-soft: #242422;
+  --accent: #FF4B33;
+  --accent-fg: #0A0A0A;
+  --accent-soft: #3A1510;
+
+  --success: #5BD08B;
+  --success-soft: #12301F;
+  --warning: #E5B45A;
+  --warning-soft: #33270F;
+  --danger: #FF8A78;
+  --danger-soft: #3A1612;
+  --info: #8FB0F0;
+  --info-soft: #16233D;
+
+  --ring: #F2F2EE;
+
+  --code-bg: #161616;
+  --code-kw: #FFFFFF;
+  --code-str: #FF6A55;
+  --code-com: #A3A39E;
+  --code-fg: #F2F2EE;
+}

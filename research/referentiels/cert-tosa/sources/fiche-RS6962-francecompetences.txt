@@ -1,0 +1,526 @@
+
+Rechercher une certification - France compétences
+Contenu
+Recherche
+Menu
+Pied de page
+ Médiation
+ International
+Rechercher
+certifications
+certifications
+base documentaire
+base documentaire
+articles
+articles
+Rechercher
+ Qui sommes-nous
+Bouton Icône
+Nos missions 
+Financer
+ Financement du système
+ Répartition des contributions
+ Pilotage de la péréquation interbranches
+ Veille sur la soutenabilité du système
+Réguler
+ Régulation du marché
+ Certification professionnelle
+ Niveaux de prise en charge des contrats d’apprentissage
+ Observation des coûts
+ Conseil en évolution professionnelle
+ Qualité de la formation
+ Transition professionnelle
+Améliorer
+ Amélioration de l'écosystème
+ Études et évaluations
+ Grande Bibliothèque
+ Trouver son OPCO
+ Médiation
+Notre organisation
+Stratégie
+ Notre feuille de route stratégique
+Gouvernance
+ Conseil d'administration
+ Président du Conseil d'administration
+ Commissions thématiques
+Organisation interne
+ Nos équipes
+ Directeur général et délégations de signature
+ Nous rejoindre
+Publications institutionnelles
+ Rapports d'activité
+ Comptes annuels
+ Certification professionnelle
+Bouton Icône
+Certification
+professionnelle
+ Trouver une certification professionnelle
+ Enregistrer une certification professionnelle
+ Qu'est-ce que la certification professionnelle
+ Documentation et aide
+ Décisions d'enregistrement
+Les articles les plus récents sur la certification professionnelle
+ Certification professionnelle : le calendrier des séances de la Commission pour 2027
+ Décisions d’enregistrement aux répertoires nationaux – Novembre 2026
+ Métiers en particulière évolution ou en émergence : la liste est actualisée
+ Formation, Apprentissage, Parcours professionnel
+Bouton Icône
+Comprendre
+l'écosystème
+ Qui fait quoi
+ Le rôle de France compétences
+Je suis professionnel 
+du secteur
+Je souhaite
+ Enregistrer une certification professionnelle
+ Trouver une certification professionnelle
+ Déposer mes données comptables et analytiques
+ Télécharger le référentiel des niveaux de prise en charge
+ Trouver mon OPCO
+ Accéder à la Grande Bibliothèque
+ Consulter les études et publications de France compétences
+ Me reporter aux délibérations de France compétences
+ Parcourir l'espace tutoriel de la certification pofessionnelle
+Je suis salarié, demandeur
+d’emploi, apprenti
+Je souhaite
+ Accéder à mon compte formation 
+ Trouver une certification professionnelle
+ Faire un point sur ma carrière
+ Connaitre les dispositifs de la formation 
+ Me renseigner sur l’apprentissage 
+ Engager une médiation (CEP ou PTP) 
+ Consulter les études et publications de France compétences 
+Je suis 
+employeur
+Je souhaite
+ Trouver mon OPCO 
+ Trouver une certification professionnelle
+ Connaitre les niveaux de prise en charge de l'apprentissage 
+ Accompagner mes salariés 
+ Accéder à des études sectorielles 
+ Consulter les études et publications de France compétences
+ Ressources, Publications
+Bouton Icône
+Ressources 
+de la certification professionnelle
+ Guides et Vadémécum 
+ Notices d'aide et Notes d'analyse
+ Calendrier des commissions 
+ Rapport de référencement du cadre français au cadre européen des certifications
+Travaux 
+d’évaluation
+ Toutes les publications 
+ Notes d'études
+ Rapports d'études 
+Rapports
+annuels
+ Rapports d'activité
+ Rapport sur l'usage des fonds 
+ Rapports de la médiation
+ Rapports d'exécution de la feuille de route stratégique
+ Nos dernières publications
+Bouton Icône
+Calendrier des commissions de la certification professionnelle
+Bouton Icône
+Désignation modificative des membres des commissions Audit et Finances, Évaluation et Recommandations
+ Décisions, Textes juridiques 
+Bouton Icône
+Délibérations 
+du Conseil 
+d’administration
+ Délibérations du Conseil d’administration 
+Décisions d’enregistrement
+des certifications professionnelles 
+ Décisions d’enregistrements aux répertoires nationaux 
+Textes légaux
+et réglementaires
+ Textes de lois, décrets et arrêtés
+ Cadre normatif de la certification professionnelle
+Rechercher
+Ouvrir le menu de navigation
+Certification professionnelle
+ Accueil
+ Trouver une certification
+ Répertoire spécifique
+ Programmer et automatiser des tâches avec Python (Tosa)
+Programmer et automatiser des tâches avec Python (Tosa)
+Code de la fiche :
+RS6962
+Etat :
+Active
+ Télécharger la fiche
+ Aide en ligne
+Bouton Icône
+ Veuillez recopier les caractères :
+* Ce champ est obligatoire
+ Valider
+L'essentiel
+Code(s) NSF
+ 326 : 
+ Informatique, traitement de l'information, réseaux de transmission
+ 326t : 
+ Programmation, mise en place de logiciels
+Formacode(s)
+ 31067 : 
+ Développement informatique
+ 30812 : 
+ Langage Python
+Date d’échéance
+de l’enregistrement
+ 18-12-2027
+ Code(s) NSF
+326 : 
+ Informatique, traitement de l'information, réseaux de transmission
+326t : 
+ Programmation, mise en place de logiciels
+ Formacode(s)
+31067 : 
+ Développement informatique
+30812 : 
+ Langage Python
+ Date d’échéance
+de l’enregistrement
+18-12-2027
+Certificateur(s)
+Résumé de la certification
+Secteur d’activité
+Voie d’accès
+Liens avec d’autres certifications professionnelles, certifications ou habilitations
+Base légale
+Pour plus d’informations
+ Certificateur(s)
+ Nom légal
+ Siret
+ Nom commercial
+ Site internet
+ ISOGRAD
+ 52528061600034
+ -
+ https://www.tosa.org/FR/certification-python?sbj_id=101
+ Résumé de la certification
+ Objectifs et contexte de la certification :
+La polyvalence et la puissance du langage de programmation Python en font un outil transversal indispensable dans une multitude de métiers, allant bien au-delà du développement logiciel. Il est utilisé dans une multitude de métiers, de l'analyse de données à l'intelligence artificielle, en passant par l'automatisation des processus et le développement web. Sa polyvalence et sa facilité d'utilisation en font un atout précieux pour tous les professionnels qui souhaitent automatiser des tâches, analyser des données de manière efficace et développer des solutions technologiques avancées.
+L'objectif de la certification « Programmer et automatiser des tâches avec Python » (Tosa) est double : 
+Création d’un standard des compétences : faciliter pour les employeurs et les demandeurs d’emploi l’identification des compétences professionnelles nécessaires pour le développement informatique malgré la très grande variété de postes 
+Certification des compétences professionnelles : mettre en valeur des compétences professionnelles réelles de l’individu et faire correspondre postes et candidats efficacement, pour simplifier et accélérer l’embauche.
+La certification « Programmer et automatiser des tâches avec Python » (Tosa) repose sur un test en ligne précis et fiable qui permet l’évaluation complète des compétences des candidat(e)s sur le langage Python. A l’issue du test, le candidat se voit attribuer un score (0 à 1000), correspondant à un niveau (Initial, Basique, Opérationnel, Avancé ou Expert). 
+En deçà du score de 551 points, le candidat se verra attribuer une attestation de passage de la certification. Ce niveau ne valide cependant pas l'obtention de la certification.
+Les niveaux Opérationnel, Avancé et Expert permettent quant à eux au titulaire de la certification de faire valoir ses compétences et d'attester de son opérationnalité selon son profil et l'emploi qu'il exerce. 
+ Compétences attestées :
+Les domaines du test « Programmer et automatiser des tâches avec Python (Tosa) » évalués sont :  
+Domaine 1 : Langage et syntaxe  
+Les compétences évaluées : 
+1.1 Maîtriser la syntaxe de base et les structures de contrôle : maîtriser la syntaxe de base de Python, incluant les boucles, les conditionnels et la gestion des erreurs, pour développer des programmes robustes et efficaces.
+1.2 Définir et utiliser des fonctions : créer des fonctions en Python, comprendre la portée des variables, gérer les arguments et retours, et utiliser les fonctions lambda pour simplifier le code et améliorer sa lisibilité.
+1.3 Appliquer des concepts avancés de programmation : utiliser les décorateurs, générateurs, compréhensions de listes et techniques asynchrones pour écrire un code Python plus performant et concis.
+Domaine 2 : Structures de données et objets 
+Les compétences évaluées : 
+2.1 Manipuler des types de données primitifs et composés : utiliser les listes, tuples, dictionnaires et ensembles, ainsi que les opérations courantes sur ces structures pour organiser et manipuler efficacement les données en Python.
+2.2 Utiliser la programmation orientée objet : créer des classes, utiliser l'héritage et le polymorphisme, et appliquer des principes de conception avancée tels que les classes abstraites et les interfaces pour structurer des programmes orientés objet, facilitant la réutilisation et la maintenance du code.
+2.3 Gérer et optimiser les données : manipuler les données de manière avancée avec des bibliothèques comme pandas et optimiser les structures de données pour améliorer les performances des programmes Python.
+Domaine 3 : Modules et packages  
+Les compétences évaluées  : 
+3.1 Utilisation et création de modules : importer des modules existants, créer de nouveaux modules et structurer le code en modules réutilisables pour favoriser la modularité et la maintenabilité en Python.
+3.2 Développer et distribuer des packages : créer et configurer des packages avec setuptools pour assurer leur distribution efficace.
+3.3 Gérer les environnements et les dépendances : utiliser des environnements virtuels, gérer les dépendances avec pip et automatiser les configurations via Docker pour garantir des environnements de développement cohérents et reproductibles.
+Domaine 4 : Optimisation de code 
+Les compétences évaluées  : 
+4.1 Analyser et profiler le code : utiliser des outils de mesure pour analyser la performance du code, identifier les goulots d'étranglement, et appliquer des méthodologies afin d'optimiser l'efficacité du programme.
+4.2 Améliorer l'efficacité du code : appliquer des techniques pour réduire la complexité du code, optimiser les boucles et utiliser efficacement les ressources afin d'améliorer la performance globale des programmes.
+4.3 Tester et déboguer : écrire des tests unitaires et d'intégration, utiliser des frameworks comme 'pytest' et appliquer des stratégies avancées de débogage pour garantir la qualité et la fiabilité du code.
+ Modalités d'évaluation :
+Algorithme adaptatif : le niveau des questions s’adapte au niveau du candidat tout au long du déroulement du test
+Scoring mathématique IRT (Item Response Theory) : score sur 1000
+Typologies de questions : activités interactives 
+Format du test : 35 questions – 90 minutes 
+ Secteur d’activité
+ Références juridiques des règlementations d’activité :
+ Voie d’accès
+ Le cas échant, prérequis à l’entrée en formation :
+Public visé : Professionnels ou futurs professionnels devant utiliser Python dans le cadre de son activité
+ Le cas échant, prérequis à la validation de la certification :
+La certification est délivrée uniquement si le candidat valide au minima le niveau opérationnel, en deçà, le candidat se verra délivrer une attestation de passage uniquement.
+Validité des composantes acquises
+ Voie d’accès à la certification
+ Oui
+ Non
+ Composition des jurys
+ Date de dernière modification
+ Après un parcours de formation sous statut d’élève ou d’étudiant
+ X
+La certification est un test informatisé, réalisé soit en présentiel sous la surveillance d'un examinateur, soit à distance grâce à un système de proctoring (e-surveillance). Les épreuves se déroulent sur la plateforme d’Isograd SAS.  
+La certification est adaptative ce qui permet de générer un test de certification personnalisé pour le candidat. En effet, la série de questions que voit chaque candidat est unique à chaque test et s’adapte à son niveau.  
+Isograd a choisi une méthode scientifique basée sur la Théorie de Réponse à l’Item afin de convertir automatiquement les réponses au test en un score pour l'ensemble des candidats. La notation IRT est un modèle mathématique qui permet de calculer un résultat non pas sur la base du nombre de bonnes réponses, mais par le biais d’un maximum de vraisemblance.  
+Ces règles de calcul permettent de générer automatiquement les résultats des candidats. 
+Isograd a développé un process interne pour traiter de manière fiable les signalements d’incidents remontés par les centres de certification ou par notre équipe support : 
+Détection par notre équipe support :
+d’incidents techniques liés à la connexion internet dans le centre de certification. Notre équipe peut agir en direct en supprimant les questions qui prennent le plus de bande passante (questions de manipulation)
+d’un horaire suspicieux de passage de la certification, ou de non-respect des conditions d’examen (notamment sortie du mode « plein écran). La certification n’est pas validée par notre équipe tant que le surveillant n’aura pas justifier l’incident
+Remontée par le surveillant d’incidents liés au passage de la certification (question qui se fige, qui s’affiche mal.). Notre équipe peut agir directement sur le test en cours sans pénaliser le candidat.  
+Des process clairs et des critères d’aide à la décision, listant les différentes situations possibles, ont été établis, qui permettent ainsi à l’équipe d’agir en conséquence en fonction de chaque situation. 
+La nécessité de réunir un jury n’est donc nécessaire uniquement en cas de nouveau cas de fraude ou d’incident jamais encore rencontré. Le jury est composé de 3 membres de l’équipe Tosa. Dans chaque cas, le centre de certification sera contacté par Tosa pour échanger avec le jury afin de l’aider à trancher.
+ 19-12-2024
+ En contrat d’apprentissage
+ X
+ -
+ -
+ Après un parcours de formation continue
+ X
+La certification est un test informatisé, réalisé soit en présentiel sous la surveillance d'un examinateur, soit à distance grâce à un système de proctoring (e-surveillance). Les épreuves se déroulent sur la plateforme d’Isograd SAS.  
+La certification est adaptative ce qui permet de générer un test de certification personnalisé pour le candidat. En effet, la série de questions que voit chaque candidat est unique à chaque test et s’adapte à son niveau.  
+Isograd a choisi une méthode scientifique basée sur la Théorie de Réponse à l’Item afin de convertir automatiquement les réponses au test en un score pour l'ensemble des candidats. La notation IRT est un modèle mathématique qui permet de calculer un résultat non pas sur la base du nombre de bonnes réponses, mais par le biais d’un maximum de vraisemblance.  
+Ces règles de calcul permettent de générer automatiquement les résultats des candidats. 
+Isograd a développé un process interne pour traiter de manière fiable les signalements d’incidents remontés par les centres de certification ou par notre équipe support : 
+Détection par notre équipe support :
+d’incidents techniques liés à la connexion internet dans le centre de certification. Notre équipe peut agir en direct en supprimant les questions qui prennent le plus de bande passante (questions de manipulation)
+d’un horaire suspicieux de passage de la certification, ou de non-respect des conditions d’examen (notamment sortie du mode « plein écran). La certification n’est pas validée par notre équipe tant que le surveillant n’aura pas justifier l’incident
+Remontée par le surveillant d’incidents liés au passage de la certification (question qui se fige, qui s’affiche mal.). Notre équipe peut agir directement sur le test en cours sans pénaliser le candidat.  
+Des process clairs et des critères d’aide à la décision, listant les différentes situations possibles, ont été établis, qui permettent ainsi à l’équipe d’agir en conséquence en fonction de chaque situation. 
+La nécessité de réunir un jury n’est donc nécessaire uniquement en cas de nouveau cas de fraude ou d’incident jamais encore rencontré. Le jury est composé de 3 membres de l’équipe Tosa. Dans chaque cas, le centre de certification sera contacté par Tosa pour échanger avec le jury afin de l’aider à trancher.
+ 19-12-2024
+ En contrat de professionnalisation
+ X
+ -
+ -
+ Par candidature individuelle
+ X
+La certification est un test informatisé, réalisé soit en présentiel sous la surveillance d'un examinateur, soit à distance grâce à un système de proctoring (e-surveillance). Les épreuves se déroulent sur la plateforme d’Isograd SAS.  
+La certification est adaptative ce qui permet de générer un test de certification personnalisé pour le candidat. En effet, la série de questions que voit chaque candidat est unique à chaque test et s’adapte à son niveau.  
+Isograd a choisi une méthode scientifique basée sur la Théorie de Réponse à l’Item afin de convertir automatiquement les réponses au test en un score pour l'ensemble des candidats. La notation IRT est un modèle mathématique qui permet de calculer un résultat non pas sur la base du nombre de bonnes réponses, mais par le biais d’un maximum de vraisemblance.  
+Ces règles de calcul permettent de générer automatiquement les résultats des candidats. 
+Isograd a développé un process interne pour traiter de manière fiable les signalements d’incidents remontés par les centres de certification ou par notre équipe support : 
+Détection par notre équipe support :
+d’incidents techniques liés à la connexion internet dans le centre de certification. Notre équipe peut agir en direct en supprimant les questions qui prennent le plus de bande passante (questions de manipulation)
+d’un horaire suspicieux de passage de la certification, ou de non-respect des conditions d’examen (notamment sortie du mode « plein écran). La certification n’est pas validée par notre équipe tant que le surveillant n’aura pas justifier l’incident
+Remontée par le surveillant d’incidents liés au passage de la certification (question qui se fige, qui s’affiche mal.). Notre équipe peut agir directement sur le test en cours sans pénaliser le candidat.  
+Des process clairs et des critères d’aide à la décision, listant les différentes situations possibles, ont été établis, qui permettent ainsi à l’équipe d’agir en conséquence en fonction de chaque situation. 
+La nécessité de réunir un jury n’est donc nécessaire uniquement en cas de nouveau cas de fraude ou d’incident jamais encore rencontré. Le jury est composé de 3 membres de l’équipe Tosa. Dans chaque cas, le centre de certification sera contacté par Tosa pour échanger avec le jury afin de l’aider à trancher.
+ 19-12-2024
+ Par expérience
+ X
+ -
+ -
+ Liens avec d’autres certifications professionnelles, certifications ou habilitations
+ Aucune correspondance
+ Base légale
+ Date de décision
+ 18-12-2024
+ Durée de l'enregistrement en années
+ 3
+ Date d'échéance de l'enregistrement
+ 18-12-2027
+ Date de dernière délivrance possible de la certification
+ 17-06-2028
+ Pour plus d’informations
+ Statistiques :
+Statistiques
+ Année d'obtention de la certification
+ Nombre de certifiés
+ Nombre de certifiés par reconnaissance de l'expérience professionnelle
+ 2024
+ 151
+ -
+ 2023
+ 292
+ -
+ 2022
+ 366
+ -
+ 2021
+ 1949
+ -
+ Lien internet vers le descriptif de la certification :
+https://www.tosa.org/FR/certification?brand=code
+ Liste des organismes préparant à la certification :
+ Liste des organismes préparant à la certification
+ Certification(s) antérieure(s) :
+Certification(s) antérieure(s)
+ Code de la fiche
+ Intitulé de la certification remplacée
+RS6202
+ Tosa Python
+ Référentiel d'activité, de compétences et d'évaluation :
+Référentiel d’activité, de compétences et d’évaluation
+Lettre d'information
+ S'abonner
+ Suivez-nous sur
+les réseaux sociaux
+Autorité nationale de financement et de régulation de la formation professionnelle et de l’apprentissage
+Autorité nationale de financement et de régulation de la formation professionnelle et de l’apprentissage
+ gouvernement.fr
+ ministère du travail 
+ legifrance.gouv.fr
+ service-public.fr
+ data.gouv.fr
+ Offres d'emploi
+ Espace presse
+ Marchés publics
+ Gestion des données personnelles
+ Gestion des cookies
+ Plan du site
+ Accessibilité : partiellement conforme 
+ CGU
+ Mentions légales
+ Contactez-nous
+Bouton Icône
+Rechercher
+Rechercher
+Filtrer la recherche par type de contenu
+certifications
+certifications
+base documentaire
+base documentaire
+articles
+articles
+Bouton Icône
+ Qui sommes-nous
+ Nos missions 
+ Notre organisation
+ Certification professionnelle
+ Certification
+professionnelle
+ Formation, Apprentissage, Parcours professionnel
+ Comprendre
+l'écosystème
+ Je suis professionnel 
+du secteur
+ Je suis salarié, demandeur
+d’emploi, apprenti
+ Je suis 
+employeur
+ Ressources, Publications
+ Ressources 
+de la certification professionnelle
+ Travaux 
+d’évaluation
+ Rapports
+annuels
+ Décisions, Textes juridiques 
+ Délibérations 
+du Conseil 
+d’administration
+ Décisions d’enregistrement
+des certifications professionnelles 
+ Textes légaux
+et réglementaires
+ Médiation
+ International
+Fermer le menu de navigation
+Nos missions 
+Financer
+ Financement du système
+ Répartition des contributions
+ Pilotage de la péréquation interbranches
+ Veille sur la soutenabilité du système
+Réguler
+ Régulation du marché
+ Certification professionnelle
+ Niveaux de prise en charge des contrats d’apprentissage
+ Observation des coûts
+ Conseil en évolution professionnelle
+ Qualité de la formation
+ Transition professionnelle
+Améliorer
+ Amélioration de l'écosystème
+ Études et évaluations
+ Grande Bibliothèque
+ Trouver son OPCO
+ Médiation
+Fermer le menu de navigation
+Notre organisation
+Stratégie
+ Notre feuille de route stratégique
+Gouvernance
+ Conseil d'administration
+ Président du Conseil d'administration
+ Commissions thématiques
+Organisation interne
+ Nos équipes
+ Directeur général et délégations de signature
+ Nous rejoindre
+Publications institutionnelles
+ Rapports d'activité
+ Comptes annuels
+Fermer le menu de navigation
+Certification
+professionnelle
+ Trouver une certification professionnelle
+ Enregistrer une certification professionnelle
+ Qu'est-ce que la certification professionnelle
+ Documentation et aide
+ Décisions d'enregistrement
+Fermer le menu de navigation
+Comprendre
+l'écosystème
+ Qui fait quoi
+ Le rôle de France compétences
+Fermer le menu de navigation
+Je suis professionnel 
+du secteur
+Je souhaite
+ Enregistrer une certification professionnelle
+ Trouver une certification professionnelle
+ Déposer mes données comptables et analytiques
+ Télécharger le référentiel des niveaux de prise en charge
+ Trouver mon OPCO
+ Accéder à la Grande Bibliothèque
+ Consulter les études et publications de France compétences
+ Me reporter aux délibérations de France compétences
+ Parcourir l'espace tutoriel de la certification pofessionnelle
+Fermer le menu de navigation
+Je suis salarié, demandeur
+d’emploi, apprenti
+Je souhaite
+ Accéder à mon compte formation 
+ Trouver une certification professionnelle
+ Faire un point sur ma carrière
+ Connaitre les dispositifs de la formation 
+ Me renseigner sur l’apprentissage 
+ Engager une médiation (CEP ou PTP) 
+ Consulter les études et publications de France compétences 
+Fermer le menu de navigation
+Je suis 
+employeur
+Je souhaite
+ Trouver mon OPCO 
+ Trouver une certification professionnelle
+ Connaitre les niveaux de prise en charge de l'apprentissage 
+ Accompagner mes salariés 
+ Accéder à des études sectorielles 
+ Consulter les études et publications de France compétences
+Fermer le menu de navigation
+Ressources 
+de la certification professionnelle
+ Guides et Vadémécum 
+ Notices d'aide et Notes d'analyse
+ Calendrier des commissions 
+ Rapport de référencement du cadre français au cadre européen des certifications
+Fermer le menu de navigation
+Travaux 
+d’évaluation
+ Toutes les publications 
+ Notes d'études
+ Rapports d'études 
+Fermer le menu de navigation
+Rapports
+annuels
+ Rapports d'activité
+ Rapport sur l'usage des fonds 
+ Rapports de la médiation
+ Rapports d'exécution de la feuille de route stratégique
+Fermer le menu de navigation
+Délibérations 
+du Conseil 
+d’administration
+ Délibérations du Conseil d’administration 
+Fermer le menu de navigation
+Décisions d’enregistrement
+des certifications professionnelles 
+ Décisions d’enregistrements aux répertoires nationaux 
+Fermer le menu de navigation
+Textes légaux
+et réglementaires
+ Textes de lois, décrets et arrêtés
+ Cadre normatif de la certification professionnelle
+ Top

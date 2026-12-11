@@ -554,6 +554,12 @@ code: |-
   WHERE ville <> 'Paris' OR ville IS NULL;
 ```
 
+:::warning NULL contamine les calculs et les textes
+Une concaténation avec `NULL` donne `NULL` : `'Client de ' || ville` vaut `NULL` pour Hugo Faure, dont la ville est inconnue. De même, `prix_cents * NULL` vaut `NULL`. Quand une colonne peut être vide, protégez-la avec `COALESCE` avant de la combiner : `'Client de ' || COALESCE(ville, 'ville inconnue')`.
+:::
+
+Notez la différence avec le texte vide `''`, qui est une vraie valeur connue (« rien du tout ») et non une absence de valeur : `'' IS NULL` est faux. Une base propre choisit une convention (en général `NULL` pour « inconnu ») et s'y tient.
+
 ```match
 title: Le résultat de chaque expression
 instructions: Associez chaque expression SQLite à sa valeur.

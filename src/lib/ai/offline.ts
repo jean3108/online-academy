@@ -128,7 +128,7 @@ function extractFacts(lessons: readonly SourceLesson[]): Facts {
             else codeLines.push(line);
           }
           let output: string | null = outLines.length ? outLines.join("\n") : null;
-          let code = codeLines.join("\n").trim();
+          const code = codeLines.join("\n").trim();
           const next = blocks[idx + 1];
           if (!output && next?.type === "code" && OUTPUT_LANGS.has(next.language.toLowerCase())) output = next.code.trim();
           if (output && code && output.length <= 80 && code.split("\n").length <= 12) {

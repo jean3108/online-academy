@@ -125,6 +125,20 @@ parite = "pair" if 8 % 2 == 0 else "impair"   # expression conditionnelle
 print(parite)
 ```
 
+## Évaluation paresseuse de and et or
+
+Python évalue `and` et `or` de gauche à droite et **s'arrête dès que le résultat est connu**. Si la première partie d'un `and` est fausse, la seconde n'est jamais examinée. On en profite pour se protéger d'une erreur.
+
+```python run
+a, b = 8, 0
+if b != 0 and a / b > 1:      # a / b n'est pas évalué quand b vaut 0
+    print("rapport supérieur à 1")
+else:
+    print("division évitée")
+```
+
+Inverser les deux parties (`a / b > 1 and b != 0`) provoquerait une `ZeroDivisionError`. L'ordre des conditions n'est donc pas qu'une question de style.
+
 ## Simplifier ses conditions
 
 Une condition qui renvoie déjà un booléen n'a pas besoin d'être comparée à `True`. Écrivez `if est_majeur:` plutôt que `if est_majeur == True:`, et `if not liste:` pour tester une liste vide. De même, évitez les `if` qui ne font que renvoyer `True` ou `False` : `return age >= 18` remplace avantageusement `if age >= 18: return True else: return False`.
@@ -139,14 +153,14 @@ language: python
 instructions: |-
   Un musée applique ces tarifs : **gratuit** pour les moins de 6 ans, **réduit** de 6 à 17 ans inclus, **normal** de 18 à 64 ans, **senior** à partir de 65 ans.
 
-  La variable `age` vaut 70. Écrivez une structure conditionnelle qui range dans `tarif` le texte `"gratuit"`, `"reduit"`, `"normal"` ou `"senior"`. Changez `age` vous-même pour vérifier les autres cas.
+  La variable `age` vaut 65, une valeur frontière qui piège les seuils mal écrits. Écrivez une structure conditionnelle qui range dans `tarif` le texte `"gratuit"`, `"reduit"`, `"normal"` ou `"senior"`. Changez `age` vous-même pour vérifier les autres cas.
 starter: |-
-  age = 70
+  age = 65
   tarif = ""
 
   # À compléter : if / elif / else
 solution: |-
-  age = 70
+  age = 65
   tarif = ""
 
   if age < 6:
@@ -158,7 +172,7 @@ solution: |-
   else:
       tarif = "senior"
 tests: |-
-  assert age == 70
+  assert age == 65
   assert tarif == "senior"
 hints:
   - "Testez les seuils dans l'ordre croissant : `age < 6`, puis `age < 18`, puis `age < 65`."

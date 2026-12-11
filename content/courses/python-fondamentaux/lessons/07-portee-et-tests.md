@@ -74,6 +74,12 @@ c = incrementer(c)
 print(c)
 ```
 
+## Constantes globales : une exception acceptable
+
+Toutes les variables globales ne sont pas à bannir. Une **constante**, c'est-à-dire une valeur que le programme ne modifie jamais, peut très bien vivre au niveau du fichier : un taux de TVA, un nombre maximal d'essais, un nom de fichier. Par convention, on l'écrit en majuscules (`TAUX_TVA = 0.20`) et les fonctions se contentent de la **lire**. Le danger vient des globales que les fonctions **modifient** : on ne sait plus qui a changé la valeur, ni quand.
+
+Une façon simple de vous tester : si vous pouvez déduire le résultat d'une fonction uniquement à partir de ses arguments (et éventuellement de constantes), elle est « propre ». Si le résultat dépend d'une variable que d'autres parties du programme peuvent changer, elle est fragile et difficile à vérifier.
+
 ## Vérifier avec assert
 
 Comment être sûr qu'une fonction est correcte ? En la testant avec des cas dont on connaît la réponse. L'instruction `assert condition` ne fait rien si la condition est vraie, et arrête le programme avec une `AssertionError` si elle est fausse.

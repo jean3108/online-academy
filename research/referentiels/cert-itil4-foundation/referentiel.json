@@ -1,0 +1,93 @@
+{
+ "slug": "cert-itil4-foundation",
+ "title": "ITIL 4 Foundation — Candidate Syllabus (AXELOS / PeopleCert, v1.4)",
+ "level": "Certification industrie (PeopleCert / AXELOS), foundation",
+ "authority": "PeopleCert (ex-AXELOS)",
+ "officialUrls": [
+  "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565",
+  "https://www.microteklearning.com/newadmin/app/webroot/pdf/courses/pdf-testing-pdf.pdf (copie hébergée du Candidate Syllabus AXELOS sept. 2019, EN_ITIL4_FND_2019_CandidateSyll_v1.4)"
+ ],
+ "savedFiles": [
+  "research/referentiels/cert-itil4-foundation/sources/itil4-foundation-candidate-syllabus-copy.pdf",
+  "research/referentiels/cert-itil4-foundation/sources/peoplecert-itil4-foundation.html",
+  "research/referentiels/cert-itil4-foundation/sources/peoplecert-itil4-foundation.txt",
+  "research/referentiels/cert-itil4-foundation/sources/syllabus.txt"
+ ],
+ "examFormat": "QCM, 40 questions, 60 minutes, livre fermé, 65 % (26/40) pour réussir",
+ "note": "Le PDF officiel PeopleCert n'a pas pu être téléchargé ; le syllabus est une copie hébergée par un tiers (copyright AXELOS 2019). Vérifier toute évolution postérieure sur peoplecert.org.",
+ "structure": [
+  {
+   "group": "Objectifs d'apprentissage du syllabus",
+   "units": [
+    {
+     "code": "LO1",
+     "name": "Comprendre les concepts clés de la gestion des services",
+     "weight": "5 points",
+     "description": "Objectif d'apprentissage du syllabus ITIL 4 Foundation (AXELOS, sept. 2019, v1.4). BL1 = rappel, BL2 = compréhension.",
+     "topics": [
+      "1.1 Rappeler la définition de : service, utilité (utility), garantie (warranty), client (customer), utilisateur (user), gestion des services (service management), sponsor (BL1)",
+      "1.2 Décrire les concepts clés de la création de valeur avec les services : coût, valeur, organisation, résultat (outcome), produit livrable (output), risque, utilité, garantie (BL2)",
+      "1.3 Décrire les concepts clés des relations de service : offre de service, gestion de la relation de service, fourniture de service, consommation de service (BL2)"
+     ]
+    },
+    {
+     "code": "LO2",
+     "name": "Comprendre comment les principes directeurs d'ITIL aident une organisation à adopter et adapter la gestion des services",
+     "weight": "6 points",
+     "description": "Objectif d'apprentissage du syllabus ITIL 4 Foundation (AXELOS, sept. 2019, v1.4). BL1 = rappel, BL2 = compréhension.",
+     "topics": [
+      "2.1 Décrire la nature, l'usage et l'interaction des principes directeurs (BL2)",
+      "2.2 Expliquer l'usage des principes directeurs : se concentrer sur la valeur ; commencer là où vous êtes ; progresser par itérations avec retour d'expérience ; collaborer et promouvoir la visibilité ; penser et travailler de façon holistique ; rester simple et pratique ; optimiser et automatiser (BL2)"
+     ]
+    },
+    {
+     "code": "LO3",
+     "name": "Comprendre les quatre dimensions de la gestion des services",
+     "weight": "2 points",
+     "description": "Objectif d'apprentissage du syllabus ITIL 4 Foundation (AXELOS, sept. 2019, v1.4). BL1 = rappel, BL2 = compréhension.",
+     "topics": [
+      "3.1 Décrire les quatre dimensions : organisations et personnes ; information et technologie ; partenaires et fournisseurs ; flux de valeur et processus (BL2)"
+     ]
+    },
+    {
+     "code": "LO4",
+     "name": "Comprendre l'objectif et les composants du système de valeur des services (SVS) ITIL",
+     "weight": "1 point",
+     "description": "Objectif d'apprentissage du syllabus ITIL 4 Foundation (AXELOS, sept. 2019, v1.4). BL1 = rappel, BL2 = compréhension.",
+     "topics": [
+      "4.1 Décrire le système de valeur des services ITIL (BL2)"
+     ]
+    },
+    {
+     "code": "LO5",
+     "name": "Comprendre les activités de la chaîne de valeur des services et leurs interconnexions",
+     "weight": "2 points",
+     "description": "Objectif d'apprentissage du syllabus ITIL 4 Foundation (AXELOS, sept. 2019, v1.4). BL1 = rappel, BL2 = compréhension.",
+     "topics": [
+      "5.1 Décrire la nature interconnectée de la chaîne de valeur des services et son soutien aux flux de valeur (BL2)",
+      "5.2 Décrire l'objectif de chaque activité de la chaîne de valeur : planifier (plan) ; améliorer (improve) ; impliquer (engage) ; concevoir et faire la transition (design & transition) ; obtenir/construire (obtain/build) ; fournir et soutenir (deliver & support) (BL2)"
+     ]
+    },
+    {
+     "code": "LO6",
+     "name": "Connaître l'objectif et les termes clés de 15 pratiques ITIL",
+     "weight": "7 points",
+     "description": "Objectif d'apprentissage du syllabus ITIL 4 Foundation (AXELOS, sept. 2019, v1.4). BL1 = rappel, BL2 = compréhension.",
+     "topics": [
+      "6.1 Rappeler l'objectif des pratiques : gestion de la sécurité de l'information ; gestion des relations ; gestion des fournisseurs ; gestion des actifs informatiques ; gestion de la surveillance et des événements ; gestion des mises en production (release) ; gestion de la configuration des services ; gestion des déploiements ; amélioration continue ; habilitation des changements (change enablement) ; gestion des incidents ; gestion des problèmes ; gestion des demandes de service ; centre de services (service desk) ; gestion des niveaux de service (BL1)",
+      "6.2 Rappeler les définitions des termes : actif informatique, événement, élément de configuration, changement, incident, problème, erreur connue (BL1)"
+     ]
+    },
+    {
+     "code": "LO7",
+     "name": "Comprendre sept pratiques ITIL en détail",
+     "weight": "17 points",
+     "description": "Objectif d'apprentissage du syllabus ITIL 4 Foundation (AXELOS, sept. 2019, v1.4). BL1 = rappel, BL2 = compréhension.",
+     "topics": [
+      "7.1 Expliquer en détail : amélioration continue (incluant le modèle d'amélioration continue) ; habilitation des changements ; gestion des incidents ; gestion des problèmes ; gestion des demandes de service ; centre de services ; gestion des niveaux de service (BL2)"
+     ]
+    }
+   ]
+  }
+ ]
+}

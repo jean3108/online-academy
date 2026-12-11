@@ -66,7 +66,11 @@ Les nombres à virgule sont stockés en binaire : `0.1 + 0.2` donne `0.300000000
 ```python run
 print(0.1 + 0.2)
 print(round(0.1 + 0.2, 2))
+print(0.1 + 0.2 == 0.3)                  # False !
+print(abs((0.1 + 0.2) - 0.3) < 1e-9)     # True : on compare avec une tolérance
 ```
+
+Pour tester l'égalité de deux décimaux, on vérifie donc que leur écart est minuscule. Les fonctions natives `abs` (valeur absolue), `round`, `min` et `max` sont de précieuses alliées pour ces calculs.
 
 ## Convertir d'un type à l'autre
 
@@ -118,6 +122,18 @@ print(f"Un billet coûte {prix:.2f} €, soit {prix * 3:.2f} € pour 3.")
 :::example Un reste utile
 Convertir 135 minutes en heures et minutes : `135 // 60` donne 2 heures, `135 % 60` donne 15 minutes. Le programme affiche « 2 h 15 ».
 :::
+
+## Mettre à jour une variable
+
+Modifier une variable à partir de sa valeur actuelle est si fréquent que Python propose des raccourcis : `x += 2` équivaut à `x = x + 2`, et de même pour `-=`, `*=`, `/=`, `//=`, `%=` et `**=`.
+
+```python run
+x = 5
+x += 2        # 7
+x *= 3        # 21
+print(x)
+print(abs(-7), round(2.567, 1), min(3, 1, 2), max(3, 1, 2))
+```
 
 ## Trois erreurs qui reviennent tout le temps
 

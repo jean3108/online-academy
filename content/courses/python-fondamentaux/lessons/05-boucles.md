@@ -38,7 +38,7 @@ for n in range(1, 4):
     print(f"7 x {n} = {7 * n}")
 ```
 
-La boucle `for` sait aussi parcourir directement les caractères d'un texte, sans passer par `range`.
+La boucle `for` sait aussi parcourir directement les caractères d'un texte, sans passer par `range`. Ici, `end=" "` remplace le retour à la ligne de `print` par une espace, ce qui garde tous les caractères sur une même ligne ; le `print()` final termine la ligne.
 
 ```python run
 for lettre in "Python":
@@ -126,6 +126,19 @@ print()
 ```
 
 Pour choisir : **`for`** quand on parcourt une suite connue ou qu'on répète un nombre fixé de fois ; **`while`** quand on répète jusqu'à ce qu'un événement survienne (une saisie valide, un seuil atteint).
+
+## Boucles imbriquées
+
+Le corps d'une boucle peut contenir une autre boucle. La boucle interne s'exécute **en entier** à chaque tour de la boucle externe. C'est ainsi que l'on construit une table de multiplication complète.
+
+```python run
+for i in range(1, 4):
+    for j in range(1, 4):
+        print(i * j, end="\t")     # \t : une tabulation
+    print()                        # retour à la ligne après chaque ligne
+```
+
+Avec 3 tours externes et 3 tours internes, le corps de la boucle interne s'exécute 9 fois. Le nombre d'opérations se multiplie : méfiez-vous des boucles imbriquées sur de très grandes quantités de données.
 
 ## Choisir et vérifier sa boucle
 

@@ -43,6 +43,14 @@ print("Ligne 1")  # un commentaire peut aussi suivre une instruction
 print("Ligne 2")
 ```
 
+Par défaut, `print` sépare ses arguments par une espace et termine par un retour à la ligne. Deux options nommées changent ce comportement : `sep` (le séparateur) et `end` (ce qui est écrit à la fin).
+
+```python run
+print("a", "b", "c", sep="-")        # a-b-c
+print("Chargement", end="...")       # pas de retour à la ligne
+print(" terminé")
+```
+
 ## Mémoriser avec des variables
 
 Afficher une valeur, c'est bien. La garder pour s'en resservir, c'est mieux. Une **variable** est un nom associé à une valeur en mémoire. On la crée avec le signe `=`, qu'on appelle l'**affectation**.
@@ -106,6 +114,8 @@ Lisez le message **de bas en haut**. La dernière ligne donne le type d'erreur e
 :::
 
 Les deux erreurs les plus fréquentes chez les débutants sont une faute de frappe dans un nom de variable et un guillemet ou une parenthèse oubliés.
+
+Gardez aussi en tête une règle de fonctionnement : Python exécute le code **de haut en bas**. Une variable doit donc être créée *avant* la ligne qui s'en sert. Quand un programme plante, ne cherchez pas la faute dans tout le fichier : la dernière ligne du message désigne le type d'erreur, et la ligne juste au-dessus indique l'instruction fautive. Prenez l'habitude de lire ce message calmement, mot à mot, avant de modifier quoi que ce soit.
 
 ## Pratiquons
 

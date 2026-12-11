@@ -129,7 +129,7 @@ Un mot-clé par ligne (`SELECT`, `FROM`, `WHERE`…) et les mots-clés en majusc
 
 | Opérateur | Sens | Exemple |
 | --- | --- | --- |
-| `=` | égal (un seul signe `=`, pas `==`) | `genre_id = 2` |
+| `=` | égal (un seul signe `=` en SQL standard, contrairement à Python ou JavaScript) | `genre_id = 2` |
 | `<>` (ou `!=`) | différent | `genre_id <> 1` |
 | `<` `<=` `>` `>=` | comparaisons | `prix_cents <= 800` |
 
@@ -352,7 +352,7 @@ lines:
   - "WHERE genre_id = 2"
   - "  AND prix_cents < 800;"
 distractors:
-  - "WHERE genre_id == 2"
+  - "  OR prix_cents < 800;"
 ```
 
 ## Les raccourcis : BETWEEN, IN, LIKE
@@ -731,7 +731,6 @@ questions:
     prompt: "Quel motif `LIKE` sélectionne les titres qui commencent par « La » suivi d'un espace ? (Écrivez le motif avec ses apostrophes.)"
     answers:
       - "'La %'"
-      - "'La%'"
     placeholder: "'...'"
     explanation: "`%` remplace n'importe quelle suite de caractères. `'La %'` impose l'espace et exclut donc « Labyrinthe » ; `'La%'` serait un peu plus large."
     difficulty: moyen

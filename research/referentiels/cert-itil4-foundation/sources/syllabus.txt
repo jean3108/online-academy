@@ -1,0 +1,248 @@
+                                                                                                                  1
+
+
+
+
+ITIL® 4 Foundation
+Candidate Syllabus
+
+
+
+
+September 2019
+
+
+
+
+  Copyright © AXELOS Limited 2019.
+  AXELOS®, the AXELOS logo®, the AXELOS swirl logo® and ITIL® are all registered trade marks of AXELOS Limited.
+  Reproduction of this material requires the permission of AXELOS Limited.
+  All rights reserved.
+  EN_ITIL4_FND_2019_CandidateSyll_v1.4
+                                                                                                                                   2
+
+
+
+
+ Introduction
+ The ITIL 4 Foundation qualification is intended to introduce candidates to the management of modern IT-enabled
+ services, to provide them with an understanding of the common language and key concepts, and to show them
+ how they can improve their work and the work of their organization with ITIL 4 guidance. Furthermore, the
+ qualification will provide the candidate with an understanding of the ITIL 4 service management framework and
+ how it has evolved to adopt modern technologies and ways of working.
+
+ The ITIL 4 Foundation examination is intended to assess whether the candidate can demonstrate sufficient recall
+ and understanding of the ITIL 4 service management framework, as described in the syllabus below, to be
+ awarded the ITIL 4 Foundation qualification. The ITIL 4 Foundation qualification is a prerequisite for the ITIL 4
+ higher level qualifications, which assess the candidate’s ability to apply their understanding of the relevant parts
+ of the ITIL framework in context.
+
+
+ Exam Overview
+
+   Material                None                        This is a ‘closed book’ exam. The ITIL Foundation publication, ITIL 4
+   allowed                                             edition, should be used for study, but is NOT permitted to be used in the
+                                                       exam.
+   Exam                    60 minutes                  Candidates taking the exam in a language that is not their native or
+   duration                                            working language may be awarded 25% extra time, i.e. 75 minutes in
+                                                       total.
+   Number of               40 marks                    There are 40 questions, each worth 1 mark. There is no negative marking.
+   marks
+   Provisional             26 marks                    You will need to get 26 questions correct (65%) to pass the exam.
+   Pass mark
+   Level of                Bloom’s                     “Bloom’s level” describes the type of thinking needed to answer the
+   thinking                levels 1 & 2                question. For Bloom’s level 1 questions, you need to recall information
+                                                       about the ITIL 4 service management framework. For Bloom’s 2 questions,
+                                                       you need to show understanding of these concepts.
+   Question                Classic,                    The questions are all ‘multiple choice’.
+   types                   Negative,                   For the ‘standard’ questions, you have a question and four answer
+                           Missing word,               options.
+                           & List                      ‘Negative’ questions are ‘standard’ question in which the stem is
+                                                       negatively worded.
+                                                       For the ‘missing word’ questions, there is a sentence with a word missing
+                                                       and you have to select the missing word from four options.
+                                                       For the ‘list’ questions, there is a list of four statements and you have to
+                                                       select two correct statements from the list.
+
+
+
+
+Copyright © AXELOS Limited 2019.
+AXELOS®, the AXELOS logo®, the AXELOS swirl logo® and ITIL® are all registered trade marks of AXELOS Limited.
+Reproduction of this material requires the permission of AXELOS Limited.
+All rights reserved.
+EN_ITIL4_FND_2019_CandidateSyll_v1.4
+                                                                                                                                       3
+Question Types
+
+
+Example ‘standard’ OTQ:                                                            Example ‘missing word’ OTQ
+
+Which is a source of best practice?                                                Identify the missing word(s) in the following
+                                                                                   sentence.
+      a)   Q
+      b)   P                                                                       A [?] defines requirements for services and takes
+      c)   R                                                                       responsibility for outcomes from service
+      d)   S                                                                       consumption.
+
+                                                                                         a)   Role Q
+Example ‘list’ OTQ:                                                                      b)   Role P
+                                                                                         c)   Role R
+Which statement about service asset and                                                  d)   Role S
+configuration management is CORRECT?
+
+1.    It does Q                                                                    Example ‘negative’ standard OTQ:
+2.    It does P
+                                                                                   Which is NOT a defined area of value?
+3.    It does R
+4.    It does S                                                                          a)   Q
+                                                                                         b)   P
+      a)   1 and 2                                                                       c)   R
+      b)   2 and 3                                                                       d)   S
+      c)   3 and 4
+      d)   1 and 4                                                                 NOTE: Negative questions are only used as an
+                                                                                   exception, where part of the learning outcome is to
+NOTE: Two of the list items are correct. List style
+                                                                                   know that something is not done or should not
+questions are never negative.
+                                                                                   occur.
+
+Please see the sample paper for an example of the exam
+format and content.
+
+
+
+
+     Copyright © AXELOS Limited 2019.
+     AXELOS®, the AXELOS logo®, the AXELOS swirl logo® and ITIL® are all registered trade marks of AXELOS Limited.
+     Reproduction of this material requires the permission of AXELOS Limited.
+     All rights reserved.
+     EN_ITIL4_FND_2019_CandidateSyll_v1.4
+                                                                                                                                          4
+
+   Syllabus
+   The table below gives a summary of the concepts that are tested in the exam, and the main parts of the
+   manual in which these are described. The book references refer to the section stated, but not the
+   subsections within that section, unless stated. The verb for each assessment criterion indicates the Bloom’s
+   level (BL): ‘Recall’/‘Define’ indicates Level 1 basic recall and recognition, ‘Describe’/‘Explain’, indicates
+   Level 2 understanding/comprehension.
+
+Learning                Assessment Criteria                                                                  Book           Bloom’s   No.
+Outcome                                                                                                      References     Level     marks
+
+1. Understand           1.1 Recall the definition of:                                                        2.0, 2.2.2,    BL1       2
+the key concepts            a) Service                                                                       2.3.1, 2.5.4
+of service                  b) Utility
+management                  c) Warranty
+                            d) Customer
+                            e) User
+                            f) Service management
+                            g) Sponsor
+                        1.2 Describe the key concepts of creating value with services:                       2.1, 2.1.1,    BL2       2
+                            a) Cost                                                                          2.2 and all
+                            b) Value                                                                         subsections
+                            c) Organization                                                                  of 2.5
+                            d) Outcome
+                            e) Output
+                            f) Risk
+                            g) Utility
+                            h) Warranty
+
+                        1.3 Describe the key concepts of service relationships:                              2.3.2, 2.4,    BL2       1
+                            a) Service offering                                                              2.4.1
+                            b) Service relationship management
+                            c) Service provision
+                            d) Service consumption
+
+2. Understand           2.1 Describe the nature, use and interaction of the guiding                          4.3, 4.3.8     BL2       1
+how the ITIL            principles
+guiding principles
+can help an             2.2 Explain the use of the guiding principles (4.3):                                 4.3, 4.3.1-    BL2       5
+organization                 a) Focus on value (4.3.1 – 4.3.1.4)                                             4.3.7.3
+adopt and adapt              b) Start where you are (4.3.2 – 4.3.2.3)
+service                      c) Progress iteratively with feedback (4.3.3 – 4.3.3.3)
+management                   d) Collaborate and promote visibility (4.3.4 – 4.3.4.4)
+                             e) Think and work holistically (4.3.5 – 4.3.5.1)
+                             f) Keep it simple and practical (4.3.6 – 4.3.6.3)
+                             g) Optimize and automate (4.3.7 – 4.3.7.3)
+3. Understand           3.1 Describe the four dimensions of service management (3):                          3, 3.1-3.4.2   BL2       2
+the four                    a) Organizations and people (3.1)
+dimensions of               b) Information and technology (3.2)
+service                     c) Partners and suppliers (3.3)
+management                  d) Value streams and processes (3.4-3.4.2)
+4. Understand           4.1 Describe the ITIL service value system (4.1)                                     4.1            BL2       1
+the purpose and
+components of
+the ITIL service
+value system
+5. Understand           5.1 Describe the interconnected nature of the service value chain                    4.5            BL2       1
+the activities of       and how this supports value streams (4.5)
+the service value
+chain, and how
+they interconnect
+
+
+
+
+  Copyright © AXELOS Limited 2019.
+  AXELOS®, the AXELOS logo®, the AXELOS swirl logo® and ITIL® are all registered trade marks of AXELOS Limited.
+  Reproduction of this material requires the permission of AXELOS Limited.
+  All rights reserved.
+  EN_ITIL4_FND_2019_CandidateSyll_v1.4
+                                                                                                                                            5
+Learning                Assessment Criteria                                                                  Book            Bloom’s   No.
+Outcome                                                                                                      References      Level     marks
+
+                        5.2 Describe the purpose of each value chain activity:                               4.5.1-4.5.6     BL2       1
+                            a) Plan
+                            b) Improve
+                            c) Engage
+                            d) Design & transition
+                            e) Obtain/build
+                            f) Deliver & support
+6. Know the             6.1 Recall the purpose of the following ITIL practices:                              5.1.2, 5.1.3,   BL1       5
+purpose and key             a) Information security management (5.1.3)                                       5.1.9,
+terms of 15 ITIL            b) Relationship management (5.1.9)                                               5.1.13,
+practices                   c) Supplier management (5.1.13)                                                  5.2.4, 5.2.5,
+                            d) IT asset management (5.2.6)                                                   5.2.6, 5.2.7,
+                            e) Monitoring and event management (5.2.7)                                       5.2.8, 5.2.9,
+                            f) Release management (5.2.9)                                                    5.2.11,
+                            g) Service configuration management (5.2.11)                                     5.2.14,
+                            h) Deployment management (5.3.1)                                                 5.2.15,
+                            i) Continual improvement (5.1.2)                                                 5.2.16,
+                            j) Change enablement (5.2.4)                                                     5.3.1,
+                            k) Incident management (5.2.5)
+                            l) Problem management (5.2.8)
+                            m) Service request management (5.2.16)
+                            n) Service desk (5.2.14)
+                            o) Service level management (5.2.15)
+
+                        6.2 Recall definitions of the following ITIL terms:                                  5.2.4, 5.2.5,   BL1       2
+                            a) IT asset                                                                      5.2.6, 5.2.7,
+                            b) Event                                                                         5.2.8, 5.2.11
+                            c) Configuration item
+                            d) Change
+                            e) Incident
+                            f) Problem
+                            g) Known error
+
+7. Understand 7         7.1 Explain the following ITIL practices in detail, excluding how                    4.6, fig 4.3,   BL2       17
+ITIL practices          they fit within the service value chain:                                             5.1.2, 5.2.4,
+                             a) Continual improvement (5.1.2) including:                                     5.2.5, 5.2.8,
+                                 -    The continual improvement model (4.6, fig 4.3)                         5.2.16,
+                             b) Change enablement (5.2.4)                                                    5.2.14,
+                             c) Incident management (5.2.5)                                                  5.2.15,
+                             d) Problem management (5.2.8)                                                   5.2.15.1
+                             e) Service request management (5.2.16)
+                             f) Service desk (5.2.14)
+                             g) Service level management (5.2.15 – 5.2.15.1)
+
+
+
+
+  Copyright © AXELOS Limited 2019.
+  AXELOS®, the AXELOS logo®, the AXELOS swirl logo® and ITIL® are all registered trade marks of AXELOS Limited.
+  Reproduction of this material requires the permission of AXELOS Limited.
+  All rights reserved.
+  EN_ITIL4_FND_2019_CandidateSyll_v1.4
+

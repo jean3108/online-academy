@@ -117,6 +117,25 @@ print(all(n >= 10 for n in notes))          # toutes les notes sont-elles au moi
 print(any([]), all([]))                     # cas de la collection vide
 ```
 
+## Un exemple complet : du parcours à la compréhension
+
+Voici un cas réaliste. On dispose de deux listes (noms et notes) et l'on veut un dictionnaire qui donne le résultat de chaque personne. `zip` associe les deux listes, `dict` fabrique le dictionnaire, et une compréhension le transforme.
+
+```python run
+noms = ["Ada", "Alan", "Grace"]
+notes = [17, 9, 14]
+
+par_nom = dict(zip(noms, notes))
+print(par_nom)
+
+resultats = {n: ("reçu" if v >= 10 else "ajourné") for n, v in par_nom.items()}
+print(resultats)
+print([n for n, v in par_nom.items() if v >= 14])
+print(list(zip("ab", [1, 2, 3])))       # zip s'arrête à la plus courte
+```
+
+Remarquez que `zip` s'arrête dès que la plus courte des séquences est épuisée : aucune erreur, mais des éléments peuvent être ignorés sans prévenir. Vérifiez donc que vos listes ont bien la même longueur quand c'est important.
+
 ## Lire une compréhension complexe
 
 Face à une compréhension qui vous semble obscure, décomposez-la. `[(x, y) for x in range(3) for y in range(2)]` contient deux boucles `for` : la première est la boucle **externe**, la seconde la boucle **interne**, exactement dans le même ordre que si vous les écriviez sur plusieurs lignes. Le résultat est la liste de tous les couples possibles.

@@ -159,7 +159,7 @@ export function QuestionForm({ question: q, onChange, errors, idPrefix }: Questi
           <legend className="mb-1 text-sm font-medium">
             Éléments dans le bon ordre <span className="text-danger">*</span>
           </legend>
-          <p className="mb-2 text-xs text-muted">Saisissez-les dans l'ordre correct : l'étudiant les verra mélangés.</p>
+          <p className="mb-2 text-xs text-muted">Saisissez-les dans l&apos;ordre correct : l&apos;étudiant les verra mélangés.</p>
           <ol className="space-y-2">
             {q.items.map((item, i) => (
               <li key={i} className="flex items-center gap-1">

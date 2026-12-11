@@ -131,6 +131,19 @@ point[0] = 9               # TypeError : un tuple est immuable
 Utilisez une **liste** pour une collection qui évolue (panier, notes). Utilisez un **tuple** pour un groupe fixe de valeurs de nature différente (coordonnées, couple nom/âge, résultat multiple d'une fonction). L'immuabilité protège contre les modifications accidentelles.
 :::
 
+## Chercher et assembler des listes
+
+Trois outils complètent les méthodes précédentes : `l.index(x)` donne la position de la première occurrence (et lève une `ValueError` si `x` est absent), `l.count(x)` compte les occurrences, et `l.extend(autre)` ajoute **tous** les éléments d'une autre liste, là où `append` ajoute un objet unique. On peut aussi concaténer deux listes avec `+`, qui crée une nouvelle liste.
+
+```python run
+l = [1, 2]
+l.extend([3, 4])
+l.append([5])             # append ajoute UN élément : ici une liste entière
+print(l)
+print([1, 2, 3, 2].index(2), [1, 2, 3, 2].count(2))
+print([1, 2] + [3])
+```
+
 ## Listes de listes et erreurs courantes
 
 Une liste peut contenir d'autres listes : c'est ainsi qu'on représente un tableau à deux dimensions. `grille = [[1, 2, 3], [4, 5, 6]]` possède deux lignes ; `grille[1][2]` vaut `6` (ligne d'indice 1, colonne d'indice 2). On la parcourt avec deux boucles imbriquées : une pour les lignes, une pour les valeurs de chaque ligne.

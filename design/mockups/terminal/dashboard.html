@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord · Online Academy</title>
+<meta name="description" content="Votre progression, votre série et vos prochaines échéances.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("oa-theme")||"dark")}catch(e){}</script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="Online Academy, accueil"><span class="glyph" aria-hidden="true">&gt;_</span><span>academy<span class="sub">/online</span></span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html#parcours">parcours</a>
+      <a href="index.html#cours">cours</a>
+      <a href="index.html#ecoles">écoles</a>
+      <a href="course.html#faq">faq</a>
+      <a href="dashboard.html" aria-current="page">tableau</a>
+    </nav>
+    <span class="spacer"></span>
+    <button class="cmdk" type="button" data-open-palette aria-haspopup="dialog"><span aria-hidden="true">&gt;</span><span class="lbl">Rechercher…</span><span class="kk"><kbd>Ctrl</kbd> <kbd>K</kbd></span></button>
+    <button class="iconbtn theme-toggle" type="button" data-theme-toggle aria-pressed="true"><span class="tt-glyph" aria-hidden="true">●</span><span class="tt-label">sombre</span></button>
+    <a class="avatar" href="dashboard.html" aria-label="Profil de Camille Durand">CD</a>
+    <button class="iconbtn menu-btn" type="button" aria-expanded="false" aria-label="Menu de navigation">≡</button>
+  </div>
+</header>
+<main id="contenu" class="dash">
+  <div class="container">
+    <div class="dash-head">
+      <div>
+        <p class="eyebrow"><span class="p">~</span>/tableau-de-bord</p>
+        <h1><span class="prompt" aria-hidden="true">&gt;</span> Bonjour Camille<span class="cursor" aria-hidden="true"></span></h1>
+        <p>Série de <strong>12 jours</strong> : une leçon aujourd’hui et vous passez à 13. Il vous reste environ 9 minutes sur la leçon en cours.</p>
+      </div>
+      <div class="cta-row" style="margin:0">
+        <a class="btn btn-primary" href="course.html"><span class="mono" aria-hidden="true">▶</span> Reprendre la leçon 4</a>
+        <button class="btn" type="button" data-open-palette>Aller à… <kbd>Ctrl</kbd> <kbd>K</kbd></button>
+      </div>
+    </div>
+
+    <div class="dash-grid">
+      <div class="stack">
+
+        <section class="panel resume" aria-labelledby="h-resume">
+          <pre class="cover" data-cover="python-fondamentaux" data-w="34" data-h="17" data-label="python"></pre>
+          <div class="resume-body">
+            <p class="path">~/parcours/dev-web/python-fondamentaux/04-boucles</p>
+            <h2 id="h-resume">Répéter sans se répéter : les boucles</h2>
+            <p class="muted">Vous étiez à la boucle <code class="mono">while</code>. Il reste un exemple et le quiz de trois questions.</p>
+            <div class="row">
+              <a class="btn btn-primary btn-sm" href="course.html">Reprendre</a>
+              <span class="cbar" data-v="33" data-n="10"></span>
+            </div>
+            <div class="card-meta" style="margin-top:.25rem"><span class="tag">Leçon 4 / 12</span><span class="tag">≈ 9 min</span></div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="h-prog">
+          <div class="panel-head"><h2 id="h-prog"><span class="prompt" aria-hidden="true">$</span> progression --parcours</h2><a href="index.html#parcours">Tout voir</a></div>
+          <ul class="plist">
+            <li>
+              <div><h3>Développeur web full-stack</h3><p class="sub">2 cours terminés sur 6 · prochain : JavaScript moderne</p></div>
+              <span class="tag tag-primary">en cours</span>
+              <span class="cbar" data-v="42" data-n="20"></span>
+            </li>
+            <li>
+              <div><h3>Python — les fondamentaux</h3><p class="sub">leçon 4 sur 12 · 14 h estimées</p></div>
+              <span class="tag tag-info">en cours</span>
+              <span class="cbar" data-v="33" data-n="20"></span>
+            </li>
+            <li>
+              <div><h3>Git et GitHub au quotidien</h3><p class="sub">9 leçons sur 9 · certificat obtenu</p></div>
+              <span class="tag tag-ok">✓ terminé</span>
+              <span class="cbar" data-v="100" data-n="20"></span>
+            </li>
+            <li>
+              <div><h3>SQL et bases de données</h3><p class="sub">non commencé · 18 leçons</p></div>
+              <span class="tag">à venir</span>
+              <span class="cbar" data-v="0" data-n="20"></span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="panel" aria-labelledby="h-qa">
+          <div class="panel-head"><h2 id="h-qa"><span class="prompt" aria-hidden="true">$</span> tail -f questions.log</h2><a href="course.html#questions">Mes questions</a></div>
+          <ul class="activity">
+            <li><span class="ic" aria-hidden="true">↳</span><div><p><strong>M. Lefèvre</strong> a répondu à votre question privée « Mon exercice somme ne passe pas le test 2 ».</p><time datetime="2026-12-11T09:12">aujourd’hui, 09:12 · Python — leçon 03</time></div></li>
+            <li><span class="ic" aria-hidden="true">?</span><div><p><strong>Inès M.</strong> demande « Pourquoi range(5) s’arrête-t-il à 4 ? » — 1 réponse.</p><time datetime="2026-12-11T07:40">aujourd’hui, 07:40 · Python — leçon 04</time></div></li>
+            <li><span class="ic" aria-hidden="true">+</span><div><p>Votre réponse à <strong>Thomas B.</strong> a été marquée utile par 3 apprenants.</p><time datetime="2026-12-10T18:05">hier, 18:05 · Git — leçon 06</time></div></li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="stack">
+        <section class="panel" aria-labelledby="h-serie">
+          <div class="panel-head"><h2 id="h-serie"><span class="prompt" aria-hidden="true">$</span> stats --moi</h2><span class="tag tag-ok">niveau 7</span></div>
+          <dl class="kpis">
+            <div><dt>Série</dt><dd class="acc">12 j<small>record : 21 j</small></dd></div>
+            <div><dt>XP</dt><dd>2 840<small>+120 cette semaine</small></dd></div>
+            <div><dt>Rang</dt><dd>#18<small>classe Nova-B</small></dd></div>
+          </dl>
+          <div class="panel-body">
+            <div class="heat" data-heat role="img" aria-label="Activité des 12 dernières semaines : régulière, 12 jours consécutifs"></div>
+            <div class="heat-legend"><span>12 semaines</span><span>moins <span aria-hidden="true">░▒▓█</span> plus</span></div>
+          </div>
+          <div class="xp-line"><span>niveau 8 dans 160 XP</span><span class="cbar" data-v="82" data-n="10"></span></div>
+        </section>
+
+        <section class="panel" aria-labelledby="h-badges">
+          <div class="panel-head"><h2 id="h-badges"><span class="prompt" aria-hidden="true">$</span> ls badges/</h2><span class="tag">5 / 12</span></div>
+          <ul class="badges">
+            <li><span class="g" aria-hidden="true">01</span>Première leçon</li>
+            <li class="acc"><span class="g" aria-hidden="true">7j</span>Série de 7 jours</li>
+            <li><span class="g" aria-hidden="true">✓✓</span>Quiz parfait</li>
+            <li class="acc"><span class="g" aria-hidden="true">git</span>Certifié Git</li>
+            <li class="off"><span class="g" aria-hidden="true">30</span>Série de 30 jours</li>
+            <li class="off"><span class="g" aria-hidden="true">?!</span>Entraide : 10 réponses</li>
+            <li class="off"><span class="g" aria-hidden="true">sql</span>Maître SQL</li>
+            <li class="off"><span class="g" aria-hidden="true">100</span>100 exercices</li>
+          </ul>
+        </section>
+
+        <section class="panel" aria-labelledby="h-due">
+          <div class="panel-head"><h2 id="h-due"><span class="prompt" aria-hidden="true">$</span> crontab -l</h2><a href="#">Agenda</a></div>
+          <ul class="deadlines">
+            <li><div class="date"><small>déc</small>14</div><div><h3>Quiz de module : bases</h3><p class="sub">Python — fondamentaux</p></div><span class="tag tag-warn">dans 3 j</span></li>
+            <li><div class="date"><small>déc</small>16</div><div><h3>Projet : convertisseur de notes</h3><p class="sub">Remise à M. Lefèvre</p></div><span class="tag tag-bad">dans 5 j</span></li>
+            <li><div class="date"><small>déc</small>19</div><div><h3>Révisions espacées (8 cartes)</h3><p class="sub">Entraînement</p></div><span class="tag tag-info">dans 8 j</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+<dialog id="palette" class="palette" aria-label="Palette de commandes">
+  <div class="pal-head"><span aria-hidden="true">&gt;</span><input type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-label="Rechercher une commande" placeholder="Taper une commande ou un cours…" autocomplete="off"><kbd>Échap</kbd></div>
+  <ul class="pal-list" id="pal-list" role="listbox" aria-label="Résultats"></ul>
+  <div class="pal-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> naviguer</span><span><kbd>↵</kbd> ouvrir</span><span><kbd>Échap</kbd> fermer</span></div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>

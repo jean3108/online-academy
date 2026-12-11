@@ -123,6 +123,23 @@ print(sorted(python ^ sql))      # différence symétrique : dans un seul des de
 Un ordre ou des doublons à conserver : **liste**. Un accès par nom : **dictionnaire**. Une appartenance rapide, des doublons à éliminer, des comparaisons de groupes : **ensemble**. Une valeur fixe : **tuple**.
 :::
 
+## Fusionner, retirer, compléter
+
+Trois méthodes complètent la boîte à outils : `update` fusionne un autre dictionnaire (les clés communes sont remplacées), `pop(cle, defaut)` retire une entrée **et** renvoie sa valeur, et `setdefault(cle, valeur)` crée l'entrée seulement si la clé est absente. Cette dernière est pratique pour regrouper des éléments dans des listes.
+
+```python run
+d = {"a": 1}
+d.update({"b": 2, "a": 10})
+print(d)
+print(d.pop("b"), d)
+print(d.pop("zzz", None))            # pas d'erreur grâce à la valeur par défaut
+
+groupes = {}
+for mot in ["avion", "arbre", "bus"]:
+    groupes.setdefault(mot[0], []).append(mot)
+print(groupes)
+```
+
 ## Choisir ses clés et éviter les pièges
 
 Les clés d'un dictionnaire doivent être **immuables** : des chaînes, des nombres ou des tuples conviennent, une liste est refusée (`TypeError`). Pour représenter des coordonnées, une clé `(2, 3)` fonctionne donc parfaitement. Choisissez des clés stables et explicites : l'identifiant d'un étudiant plutôt que son nom, qui peut changer ou se répéter.

@@ -10,7 +10,7 @@ Vous demandez un nombre à l'utilisateur, il tape « douze ». Vous ouvrez un fi
 À la fin de cette leçon, vous saurez :
 
 - reconnaître les exceptions les plus courantes ;
-- intercepter une erreur avec `try` / `except` (et la bonne portée de `except`) ;
+- intercepter une erreur avec `try` / `except`, en visant un type d'exception précis ;
 - utiliser `else` et `finally` ;
 - signaler vous-même une erreur avec `raise`.
 
@@ -65,10 +65,10 @@ print(f"Vous avez {age} ans.")
 ```
 
 :::warning Ne jamais écrire except tout court
-`except:` (ou `except Exception:`) sans préciser le type avale **toutes** les erreurs, y compris vos propres fautes de frappe, et rend les bugs invisibles. Attrapez uniquement les exceptions que vous savez traiter, avec le moins de code possible dans le `try`.
+`except:` sans préciser le type (ou un `except Exception:` posé trop largement) avale **toutes** les erreurs, y compris vos propres fautes de frappe, et rend les bugs invisibles. Attrapez uniquement les exceptions que vous savez traiter, avec le moins de code possible dans le `try`.
 :::
 
-On peut gérer plusieurs types d'erreurs, avec un `except` par type, ou en les groupant dans un tuple. Le mot-clé `as` donne accès à l'objet exception, utile pour afficher le message.
+On peut gérer plusieurs types d'erreurs, avec un `except` par type, ou en les groupant dans un tuple : `except (ValueError, TypeError):`. Le mot-clé `as` donne accès à l'objet exception, utile pour afficher le message.
 
 ```python run
 def diviser(a, b):
@@ -82,6 +82,16 @@ def diviser(a, b):
 print(diviser(10, 4))
 print(diviser(10, 0))
 print(diviser(10, "2"))
+```
+
+```python run
+def convertir(valeur):
+    try:
+        return int(valeur)
+    except (ValueError, TypeError):      # plusieurs types dans un tuple
+        return None
+
+print(convertir("3"), convertir("abc"), convertir(None))
 ```
 
 ## else et finally

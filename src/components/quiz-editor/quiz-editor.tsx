@@ -50,7 +50,9 @@ export function QuizEditor({ quizId, initial, lessons, stats, assistant }: QuizE
   const [assistantOpen, setAssistantOpen] = React.useState(false);
   const [tab, setTab] = React.useState("questions");
   const quizRef = React.useRef(quiz);
-  quizRef.current = quiz;
+  React.useEffect(() => {
+    quizRef.current = quiz;
+  }, [quiz]);
 
   const dirty = snapshot(quiz) !== saved;
   const errors = React.useMemo(() => quiz.questions.map((q) => checkQuestion(q)), [quiz.questions]);
@@ -117,6 +119,7 @@ export function QuizEditor({ quizId, initial, lessons, stats, assistant }: QuizE
   async function acceptProposal(q: QuizQuestion) {
     const current = quizRef.current;
     const next = { ...current, questions: [...current.questions, { ...q, id: newId() }] };
+    quizRef.current = next;
     setQuiz(next);
     toast.success("Question ajoutée au quiz");
     if (await persist(next, { silent: true })) void markQuizAiGeneratedAction(quizId);

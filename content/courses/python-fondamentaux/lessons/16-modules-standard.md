@@ -102,6 +102,21 @@ print(relu["notes"][0], type(relu))
 **JSON** (*JavaScript Object Notation*) est un format texte qui représente des dictionnaires, listes, chaînes, nombres et booléens. Il est lisible par les humains et compris par presque tous les langages : c'est le format le plus courant des échanges de données entre applications.
 :::
 
+Pour lire un CSV plus sérieusement que par un simple `split`, le module `csv` gère les guillemets et les virgules contenues dans les valeurs. `DictReader` renvoie chaque ligne sous forme de dictionnaire, en utilisant l'en-tête comme clés.
+
+```python run
+import csv
+
+with open("catalogue.csv", "w", encoding="utf-8", newline="") as f:
+    f.write('produit,prix\n"stylo, bleu",1.5\nrègle,2.0\n')
+
+with open("catalogue.csv", encoding="utf-8", newline="") as f:
+    for ligne in csv.DictReader(f):
+        print(ligne["produit"], float(ligne["prix"]))
+```
+
+Notez que `"stylo, bleu"` contient une virgule sans être coupé en deux : c'est précisément ce que `split(",")` ne saurait pas faire.
+
 ## Un script réutilisable
 
 Quand un fichier Python est **exécuté directement**, la variable spéciale `__name__` vaut `"__main__"` ; quand il est **importé** par un autre fichier, elle vaut le nom du module. On en profite pour séparer les fonctions réutilisables du code qui ne doit s'exécuter qu'en lançant le script.

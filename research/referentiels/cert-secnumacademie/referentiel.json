@@ -1,0 +1,77 @@
+{
+ "slug": "cert-secnumacademie",
+ "title": "SecNumacadémie (ANSSI) — MOOC de sensibilisation à la cybersécurité (attestation de réussite)",
+ "level": "Attestation de réussite MOOC (ANSSI), sensibilisation",
+ "authority": "ANSSI (Agence nationale de la sécurité des systèmes d'information)",
+ "officialUrls": [
+  "https://cyber.gouv.fr/offre-de-service/formations-entrainement-et-decouverte-des-metiers/formations/formations-delivrees-par-lanssi/mooc-secnumacademie/",
+  "https://ressi2017.sciencesconf.org/129596/Soumission_RESSI_V2.pdf",
+  "https://secnumacademie.gouv.fr/"
+ ],
+ "savedFiles": [
+  "research/referentiels/cert-secnumacademie/sources/ressi.pdf",
+  "research/referentiels/cert-secnumacademie/sources/ressi.txt",
+  "research/referentiels/cert-secnumacademie/sources/secnum.html",
+  "research/referentiels/cert-secnumacademie/sources/secnum.txt"
+ ],
+ "note": "Plateforme fermée en 2026 pour refonte (nouveau parcours en 3 niveaux : Découverte, Intermédiaire, Approfondissement, annoncé courant 2026). Les intitulés d'unités proviennent de la communication ANSSI de 2017 (RESSI) ; détail des contenus non disponible.",
+ "structure": [
+  {
+   "group": "Modules (version 2017)",
+   "units": [
+    {
+     "code": "M1",
+     "name": "Panorama de la SSI",
+     "hours": "400 min par module (6 h 40) ; 1 h à 1 h 30 par unité",
+     "description": "Module du MOOC SecNumacadémie (ANSSI), version 2017 : 4 modules de 5 unités ; validation d'une unité à 75 % de bonnes réponses au quiz ; attestation de réussite.",
+     "topics": [
+      "Unité 1 : Un monde numérique hyper connecté",
+      "Unité 2 : Un monde à hauts risques",
+      "Unité 3 : Les acteurs de la cybersécurité",
+      "Unité 4 : Mon rôle dans la sécurité de l'entreprise",
+      "Unité 5 : Les règles d'or de la sécurité"
+     ]
+    },
+    {
+     "code": "M2",
+     "name": "Sécurité de l'authentification",
+     "hours": "400 min par module (6 h 40) ; 1 h à 1 h 30 par unité",
+     "description": "Module du MOOC SecNumacadémie (ANSSI), version 2017 : 4 modules de 5 unités ; validation d'une unité à 75 % de bonnes réponses au quiz ; attestation de réussite.",
+     "topics": [
+      "Unité 1 : Authentification",
+      "Unité 2 : Attaques sur les mots de passe",
+      "Unité 3 : Sécuriser son mot de passe",
+      "Unité 4 : Pour aller plus loin",
+      "Unité 5 : Notions de cryptographie"
+     ]
+    },
+    {
+     "code": "M3",
+     "name": "Sécurité sur Internet",
+     "hours": "400 min par module (6 h 40) ; 1 h à 1 h 30 par unité",
+     "description": "Module du MOOC SecNumacadémie (ANSSI), version 2017 : 4 modules de 5 unités ; validation d'une unité à 75 % de bonnes réponses au quiz ; attestation de réussite.",
+     "topics": [
+      "Unité 1 : Internet, de quoi s'agit-il ?",
+      "Unité 2 : Les fichiers en provenance d'Internet",
+      "Unité 3 : La navigation web",
+      "Unité 4 : La messagerie électronique",
+      "Unité 5 : Sécuriser son site web"
+     ]
+    },
+    {
+     "code": "M4",
+     "name": "Sécurité du poste de travail et nomadisme",
+     "hours": "400 min par module (6 h 40) ; 1 h à 1 h 30 par unité",
+     "description": "Module du MOOC SecNumacadémie (ANSSI), version 2017 : 4 modules de 5 unités ; validation d'une unité à 75 % de bonnes réponses au quiz ; attestation de réussite.",
+     "topics": [
+      "Unité 1 : Sécurité du poste de travail",
+      "Unité 2 : Le réseau domestique",
+      "Unité 3 : Les objets connectés dans la maison",
+      "Unité 4 : Mobilité",
+      "Unité 5 : Bring your own device (BYOD)"
+     ]
+    }
+   ]
+  }
+ ]
+}

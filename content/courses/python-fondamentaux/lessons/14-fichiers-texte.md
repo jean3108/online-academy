@@ -96,11 +96,24 @@ with open("ventes.csv", encoding="utf-8") as f:
 print(f"Total : {total:.2f}")
 ```
 
-Tout ce qui sort d'un fichier est du **texte** : il faut convertir (`int`, `float`) les champs numériques, exactement comme pour `input()`. Pour des CSV plus complexes (champs entre guillemets, virgules dans les valeurs), la bibliothèque standard fournit le module `csv`, que vous verrez dans une leçon ultérieure.
+Tout ce qui sort d'un fichier est du **texte** : il faut convertir (`int`, `float`) les champs numériques, exactement comme pour `input()`. Pour des CSV plus complexes (champs entre guillemets, virgules dans les valeurs), la bibliothèque standard fournit le module `csv`, que vous découvrirez dans la leçon sur la bibliothèque standard.
 
 :::definition Chemin relatif
 `"courses.txt"` est un **chemin relatif** : le fichier se trouve dans le dossier courant du programme. Un chemin peut aussi inclure des dossiers (`"donnees/ventes.csv"`). Si le fichier n'existe pas en lecture, Python lève une `FileNotFoundError` : la leçon suivante vous montre comment la gérer.
 :::
+
+## Écrire avec print
+
+Vous pouvez aussi écrire dans un fichier avec `print`, grâce à l'option `file=`. Avantage : le retour à la ligne est ajouté automatiquement, comme à l'écran.
+
+```python run
+with open("journal.txt", "w", encoding="utf-8") as f:
+    print("Premier message", file=f)
+    print("Second message", file=f)
+
+with open("journal.txt", encoding="utf-8") as f:
+    print(f.read(), end="")
+```
 
 ## Chemins, existence et bonnes habitudes
 
@@ -224,7 +237,7 @@ questions:
     difficulty: facile
   - type: single
     prompt: |-
-      Qu'affiche ce code, pour un fichier contenant « a », « b » sur deux lignes ?
+      Qu'affiche ce code, pour un fichier contenant deux lignes, `a` et `b`, chacune terminée par un retour à la ligne ?
 
       ```python
       with open("f.txt", encoding="utf-8") as f:

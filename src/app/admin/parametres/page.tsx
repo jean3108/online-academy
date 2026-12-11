@@ -4,7 +4,7 @@ import { ActionForm, AField } from "@/components/admin/action-form";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { PageHeader } from "@/components/ui/page-header";
-import { filterControl } from "@/components/admin/bits";
+import { NativeSelect } from "@/components/admin/native-select";
 import { db } from "@/db";
 import * as s from "@/db/schema";
 import { saveAiSettings, saveFeaturedSettings, saveGeneralSettings, saveLegalSettings } from "@/lib/admin/settings-actions";
@@ -42,11 +42,7 @@ export default async function SettingsPage() {
                 <Input type="email" defaultValue={general.contactEmail} />
               </AField>
               <AField name="defaultPreset" label="Thème par défaut" hint="Préréglage de départ proposé pour le site et les nouvelles écoles.">
-                <select defaultValue={general.defaultPreset} className={`${filterControl} w-full`}>
-                  {THEME_PRESET_LIST.map((x) => (
-                    <option key={x.id} value={x.id}>{x.name}</option>
-                  ))}
-                </select>
+                <NativeSelect defaultValue={general.defaultPreset} options={THEME_PRESET_LIST.map((x) => ({ value: x.id, label: x.name }))} />
               </AField>
               <label className="flex items-center gap-2 text-sm">
                 <input type="checkbox" name="registrationOpen" defaultChecked={general.registrationOpen} className={check} />
@@ -132,3 +128,4 @@ export default async function SettingsPage() {
     </>
   );
 }
+

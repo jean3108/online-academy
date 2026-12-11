@@ -8,7 +8,7 @@ import type { SourceLesson, SourceSpec } from "./types";
 
 
 /** Texte brut (Markdown conservé) d'une liste de blocs, pour servir de contexte à un modèle. */
-export function blocksToText(blocks: readonly Block[]): string {
+export function blocksToText(blocks: readonly Block[], opts: { hideSolutions?: boolean } = {}): string {
   const out: string[] = [];
   for (const b of blocks) {
     switch (b.type) {
@@ -22,13 +22,19 @@ export function blocksToText(blocks: readonly Block[]): string {
         out.push("```" + b.language + "\n" + b.code + "\n```");
         break;
       case "exercise":
+        // Ni la solution ni les tests ne sont jamais inclus.
         out.push(`Exercice « ${b.title} » : ${b.instructions}`);
         break;
       case "flashcards":
         out.push(b.cards.map((c) => `- ${c.front} → ${c.back}`).join("\n"));
         break;
       case "accordion":
-        out.push(b.items.map((i) => `${i.title} : ${i.md}`).join("\n"));
+        out.push(
+          b.items
+            .filter((i) => !(opts.hideSolutions && /solution|corrig|r[ée]ponse/i.test(i.title)))
+            .map((i) => `${i.title} : ${i.md}`)
+            .join("\n"),
+        );
         break;
       case "match":
         out.push(b.pairs.map(([l, r]) => `- ${l} ↔ ${r}`).join("\n"));

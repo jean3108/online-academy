@@ -1,0 +1,142 @@
+/* Récré — tokens (contrat Online Academy) — seul fichier autorisé à contenir des couleurs en dur */
+@import url("https://fonts.googleapis.com/css2?family=Gabarito:wght@500..900&family=Figtree:ital,wght@0,400..800;1,400..800&family=Fira+Code:wght@400..600&display=swap");
+
+:root {
+  color-scheme: light;
+  --bg: #FFFCF7;
+  --bg-subtle: #F4EFFA;
+  --surface: #FFFFFF;
+  --surface-2: #FAF7FF;
+  --border: #E4DDF2;
+  --border-strong: #857DA5;
+  --text: #2A2440;
+  --text-muted: #625B7A;
+  --text-subtle: #6F6888;
+  --primary: #6B4DF5;
+  --primary-hover: #5A3DE0;
+  --primary-fg: #FFFFFF;
+  --primary-soft: #F1ECFF;
+  --accent: #FF8A5B;
+  --accent-fg: #2A1206;
+  --accent-soft: #FFE6D9;
+  --success: #127249;
+  --success-soft: #DDF6E8;
+  --warning: #8A5A00;
+  --warning-soft: #FFF3C4;
+  --danger: #C42B4B;
+  --danger-soft: #FFE1E7;
+  --info: #1766B5;
+  --info-soft: #DCEFFF;
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 2px 0 var(--border);
+  --shadow: 0 4px 0 var(--border);
+  --shadow-lg: 0 4px 0 var(--border), 0 24px 48px -24px rgb(42 36 64 / 0.28);
+  --font-display: "Gabarito", "Trebuchet MS", system-ui, sans-serif;
+  --font-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Fira Code", ui-monospace, "SF Mono", Menlo, monospace;
+  --ring: #6B4DF5;
+
+  /* Extensions Récré (décoratives / dérivées) */
+  --primary-press: #4A2FC4;          /* ombre du bouton enfonçable */
+  --on-solid-shadow: rgb(42 36 64 / 0.28);
+  --tint-lilac: #EBE5FF;
+  --tint-mint: #DDF6E8;
+  --tint-peach: #FFE6D9;
+  --tint-sky: #DCEFFF;
+  --tint-lemon: #FFF3C4;
+  --tint-lilac-ink: #4A2FC4;         /* encre lisible sur chaque teinte */
+  --tint-mint-ink: #0C5535;
+  --tint-peach-ink: #8F3A12;
+  --tint-sky-ink: #0F4C8C;
+  --tint-lemon-ink: #6E4600;
+  --shape-lilac: #CFC3FF;            /* formes en aplat, un cran plus soutenu */
+  --shape-mint: #A9E8C6;
+  --shape-peach: #FFC3A6;
+  --shape-sky: #A9D6FA;
+  --shape-lemon: #FFE48A;
+  --code-bg: #F4EFFA;
+  --code-fg: #2A2440;
+  --code-keyword: #5A3DE0;
+  --code-string: #127249;
+  --code-function: #1766B5;
+  --code-number: #A8440F;
+  --code-comment: #6A6385;
+  --scrim: rgb(42 36 64 / 0.45);
+  --white: #FFFFFF;
+  --ink: #2A2440;
+  --mascot-ink: #2A2440;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #17142A;
+  --bg-subtle: #110F21;
+  --surface: #201C38;
+  --surface-2: #2A2547;
+  --border: #3A345C;
+  --border-strong: #8179A8;
+  --text: #F1EEFF;
+  --text-muted: #B4ADD4;
+  --text-subtle: #9C95BF;
+  --primary: #A594FF;
+  --primary-hover: #B8AAFF;
+  --primary-fg: #150F33;
+  --primary-soft: #2D2559;
+  --accent: #FF9E75;
+  --accent-fg: #2A1206;
+  --accent-soft: #3D2418;
+  --success: #6BE3A0;
+  --success-soft: #153324;
+  --warning: #FFD166;
+  --warning-soft: #3A2E10;
+  --danger: #FF8FA3;
+  --danger-soft: #40192A;
+  --info: #7CC4FF;
+  --info-soft: #162C45;
+  --shadow-lg: 0 4px 0 var(--border), 0 24px 48px -24px rgb(0 0 0 / 0.6);
+  --ring: #A594FF;
+
+  --primary-press: #6C58D6;
+  --on-solid-shadow: rgb(0 0 0 / 0.4);
+  --tint-lilac: #2D2559;
+  --tint-mint: #153324;
+  --tint-peach: #3D2418;
+  --tint-sky: #162C45;
+  --tint-lemon: #3A2E10;
+  --tint-lilac-ink: #C9BFFF;
+  --tint-mint-ink: #6BE3A0;
+  --tint-peach-ink: #FFB28F;
+  --tint-sky-ink: #9ED3FF;
+  --tint-lemon-ink: #FFD166;
+  --shape-lilac: #4A3E8F;
+  --shape-mint: #235C3F;
+  --shape-peach: #6B3F26;
+  --shape-sky: #285183;
+  --shape-lemon: #6B5518;
+  --code-bg: #110F21;
+  --code-fg: #F1EEFF;
+  --code-keyword: #A594FF;
+  --code-string: #6BE3A0;
+  --code-function: #7CC4FF;
+  --code-number: #FF9E75;
+  --code-comment: #958EB8;
+  --scrim: rgb(0 0 0 / 0.6);
+  --white: #FFFFFF;
+  --ink: #F1EEFF;
+  --mascot-ink: #150F33;
+}
+
+/* ------------------------------------------------------------------
+   Exemples de marque blanche : une école ne redéfinit que sa primaire ;
+   les teintes de panneaux sont dérivées (ou neutralisées) pour éviter
+   le « pastel sur pastel » signalé dans les risques de la DA.
+   ------------------------------------------------------------------ */
+.school-lagune { --primary: #0F766E; --primary-hover: #0B5F58; --primary-fg: #FFFFFF; --primary-soft: #DAF3EF; --primary-press: #084A44; --ring: #0F766E; }
+.school-ardoise { --primary: #2F5D9E; --primary-hover: #254B80; --primary-fg: #FFFFFF; --primary-soft: #E3EBF8; --primary-press: #1A365F; --ring: #2F5D9E; }
+.school-brique { --primary: #B23A1E; --primary-hover: #94301A; --primary-fg: #FFFFFF; --primary-soft: #FBE6DE; --primary-press: #6E2210; --ring: #B23A1E; }
+[data-theme="dark"] .school-lagune { --primary: #5FD3C5; --primary-hover: #86E2D6; --primary-fg: #06302C; --primary-soft: #12403B; --primary-press: #2E8A80; --ring: #5FD3C5; }
+[data-theme="dark"] .school-ardoise { --primary: #8DB4F0; --primary-hover: #AAC8F6; --primary-fg: #0C1E38; --primary-soft: #1C2E4D; --primary-press: #4F78B8; --ring: #8DB4F0; }
+[data-theme="dark"] .school-brique { --primary: #FF9A82; --primary-hover: #FFB3A0; --primary-fg: #3A1007; --primary-soft: #43211A; --primary-press: #B95A44; --ring: #FF9A82; }
