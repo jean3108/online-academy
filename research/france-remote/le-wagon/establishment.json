@@ -1,0 +1,337 @@
+{
+  "slug": "le-wagon",
+  "name": "Le Wagon",
+  "kind": "bootcamp",
+  "sector": "privé",
+  "city": "Paris / online",
+  "website": "https://www.lewagon.com/fr",
+  "summary": "Bootcamp international de reconversion tech (28+ campus, formats en ligne temps plein/partiel). Formations en 9 semaines (web dev & IA, data science & IA). Recrutement de teachers via page carrières Teamtailor et missions freelance relayées (Collective, Studi).",
+  "programs": [
+    {
+      "name": "Bootcamp Data Science & IA",
+      "level": "non précisé sur la page",
+      "certification": "Concepteur développeur en Intelligence Artificielle et analyse big data (option data science) – RNCP38616",
+      "nationalReference": null,
+      "modality": "en ligne ou campus, temps plein ou partiel",
+      "duration": "9 semaines ; 30h prépa + 40h intro Python + ~360h modules + 80h projet",
+      "url": "https://www.lewagon.com/fr/data-science-course",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/data-science-ia-programme.md"
+      ],
+      "courses": [
+        {
+          "name": "Travail préparatoire",
+          "semesterOrBlock": "prépa",
+          "hours": 30,
+          "ects": null,
+          "description": "Bases programmation et maths, en ligne",
+          "topics": [
+            "Python",
+            "Git",
+            "SQL"
+          ]
+        },
+        {
+          "name": "Introduction à Python",
+          "semesterOrBlock": "intro",
+          "hours": 40,
+          "ects": null,
+          "description": "Fondamentaux Python et POO (semaine d'intro recommandée, min. 10h)",
+          "topics": [
+            "Python",
+            "SQL",
+            "POO"
+          ]
+        },
+        {
+          "name": "Analyse de données",
+          "semesterOrBlock": "1",
+          "hours": 56,
+          "ects": null,
+          "description": "SQL, matrices, visualisation, stats et algèbre linéaire",
+          "topics": [
+            "SQL",
+            "Pandas",
+            "Numpy",
+            "Matplotlib",
+            "Seaborn",
+            "BigQuery",
+            "Jupyter",
+            "scraping",
+            "API boursières"
+          ]
+        },
+        {
+          "name": "Decision Science",
+          "semesterOrBlock": "2",
+          "hours": 32,
+          "ects": null,
+          "description": "Préparation de gros datasets, régressions multivariées, tests d'hypothèse, intervalles de confiance",
+          "topics": [
+            "Statsmodel",
+            "Plotly",
+            "tableau de bord interactif",
+            "défi data consulting"
+          ]
+        },
+        {
+          "name": "Machine Learning",
+          "semesterOrBlock": "3",
+          "hours": 88,
+          "ects": null,
+          "description": "Workflow ML avec Scikit-Learn : préparation, feature engineering, sélection, évaluation, fine-tuning",
+          "topics": [
+            "Scikit-Learn",
+            "XGBoost",
+            "LangChain",
+            "pipelines",
+            "clustering",
+            "détection de spam",
+            "prédiction prix immobilier"
+          ]
+        },
+        {
+          "name": "Deep Learning",
+          "semesterOrBlock": "4",
+          "hours": 64,
+          "ects": null,
+          "description": "Réseaux neuronaux images, séquences, texte ; transformer codé from scratch ; LLM, RAG, agents, GAN",
+          "topics": [
+            "Tensorflow",
+            "Keras",
+            "Hugging Face",
+            "transfert learning",
+            "réseaux récurrents",
+            "transformer",
+            "GenAI",
+            "RAG",
+            "agents"
+          ]
+        },
+        {
+          "name": "Machine Learning Engineering",
+          "semesterOrBlock": "5",
+          "hours": 40,
+          "ects": null,
+          "description": "Package Python reproductible, entraînement cloud, monitoring",
+          "topics": [
+            "Google Compute",
+            "Cloud storage",
+            "BigQuery",
+            "MLflow",
+            "Docker",
+            "FastAPI",
+            "Prefect",
+            "Streamlit"
+          ]
+        },
+        {
+          "name": "Apprentissage complémentaire",
+          "semesterOrBlock": "parallèle projet",
+          "hours": null,
+          "ects": null,
+          "description": "Agile, éthique de l'IA, explicabilité, CI/CD ML",
+          "topics": [
+            "Agile",
+            "éthique IA",
+            "explicabilité",
+            "CI/CD ML"
+          ]
+        },
+        {
+          "name": "Semaines Projet",
+          "semesterOrBlock": "projet",
+          "hours": 80,
+          "ects": null,
+          "description": "Projet data en équipe de 3-4, Demo day",
+          "topics": [
+            "application avec prédictions live",
+            "analyse de données d'entreprise",
+            "reproduction d'articles de recherche IA"
+          ]
+        }
+      ],
+      "detailed": true
+    },
+    {
+      "name": "Bootcamp Développeur Web & IA full-stack",
+      "level": "non précisé sur la page",
+      "certification": "Concepteur & développeur d'application web – RNCP39261",
+      "nationalReference": null,
+      "modality": "en ligne ou campus",
+      "duration": "9 semaines ; 400h + 40h prépa",
+      "url": "https://www.lewagon.com/fr/web-development-course",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/web-dev-ia-programme.md"
+      ],
+      "courses": [
+        {
+          "name": "Travail préparatoire",
+          "semesterOrBlock": "prépa",
+          "hours": 40,
+          "ects": null,
+          "description": "Fondamentaux web, quiz de validation",
+          "topics": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Git"
+          ]
+        },
+        {
+          "name": "Architecture logicielle (Fondamentaux & Programmation)",
+          "semesterOrBlock": "2",
+          "hours": 96,
+          "ects": null,
+          "description": "Ruby, POO, MVC, scripts, scrapers, APIs",
+          "topics": [
+            "Ruby",
+            "Terminal",
+            "Git",
+            "MVC",
+            "POO",
+            "web scraping",
+            "APIs"
+          ]
+        },
+        {
+          "name": "Base de données et SQL",
+          "semesterOrBlock": "3",
+          "hours": 24,
+          "ects": null,
+          "description": "Du CRUD aux JOIN avancés, conception de BDD",
+          "topics": [
+            "SQL",
+            "CRUD",
+            "JOIN",
+            "intégrité des données"
+          ]
+        },
+        {
+          "name": "Développement front-end",
+          "semesterOrBlock": "4",
+          "hours": 80,
+          "ects": null,
+          "description": "Sites dynamiques et responsives",
+          "topics": [
+            "HTML",
+            "CSS",
+            "Bootstrap 5",
+            "JavaScript",
+            "design sprints",
+            "composants UI"
+          ]
+        },
+        {
+          "name": "Développement Web Full-Stack",
+          "semesterOrBlock": "5",
+          "hours": 40,
+          "ects": null,
+          "description": "Applications complètes avec Rails",
+          "topics": [
+            "Ruby on Rails",
+            "authentification",
+            "services externes",
+            "déploiement Heroku",
+            "Figma",
+            "GitHub"
+          ]
+        },
+        {
+          "name": "Semaine IA (AI building blocks)",
+          "semesterOrBlock": "6",
+          "hours": 40,
+          "ects": null,
+          "description": "Applications LLM : assistants IA, systèmes autonomes, temps réel",
+          "topics": [
+            "OpenAI",
+            "Ruby on Rails",
+            "WebSocket",
+            "LLM"
+          ]
+        },
+        {
+          "name": "AI-Assisted Coding",
+          "semesterOrBlock": "7",
+          "hours": 8,
+          "ects": null,
+          "description": "Collaborer avec les assistants de code IA, revue et sécurité",
+          "topics": [
+            "Claude Code",
+            "revue de code généré",
+            "sécurité"
+          ]
+        },
+        {
+          "name": "Projet Final",
+          "semesterOrBlock": "8",
+          "hours": 80,
+          "ects": null,
+          "description": "Application web IA en équipe de 3-4",
+          "topics": [
+            "recherche avancée",
+            "tâches en arrière-plan",
+            "bases de connaissances",
+            "embeddings"
+          ]
+        }
+      ],
+      "detailed": true
+    },
+    {
+      "name": "Data Analytics, Cybersecurity Analyst, Cloud & DevOps Engineer, AI Product Manager",
+      "level": "",
+      "certification": "",
+      "url": "https://www.lewagon.com/fr",
+      "courses": [],
+      "detailed": false
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Teaching & Teaching Assistants (page carrières)",
+      "url": "https://lewagon.teamtailor.com/departments/teaching-teaching-assistants",
+      "date": "consultée 2026-12-11",
+      "contract": "teachers (aucune offre ouverte)",
+      "remote": "oui possible (« also remotely »)",
+      "subjects": [
+        "Data Science",
+        "Data Analytics",
+        "Software Engineering"
+      ],
+      "savedFile": "offers/1-teaching-assistants-page-carrieres.md"
+    },
+    {
+      "title": "AI Product Builder specialist - Teacher",
+      "url": "https://www.collective.work/jobs/fr/ai-product-builder-specialist-teacher-an0q",
+      "date": "2026-05 (incertain), expirée",
+      "contract": "Freelance via organisme de formation",
+      "remote": "remote / hybride",
+      "subjects": [
+        "IA",
+        "AI Product Builder"
+      ],
+      "savedFile": "offers/2-ai-product-builder-teacher.md"
+    },
+    {
+      "title": "Freelance - Program Manager Online (poste non enseignant, contact recrutement teachers)",
+      "url": "https://career.studi.com/jobs/8176193-freelance-program-manager-online-f-h-le-wagon",
+      "date": "2026-08-19",
+      "contract": "Freelance sept-déc 2026",
+      "remote": "100 % remote",
+      "subjects": [],
+      "savedFile": "offers/3-freelance-program-manager-online.md"
+    }
+  ],
+  "teachingOpportunities": "Page « Become a teacher » : https://lewagon.teamtailor.com/departments/teaching-teaching-assistants (aucune offre ouverte ; s'inscrire pour être prévenu / candidature). Profil : expertise Data Science, Data Analytics, Software Engineering ; formation de teacher fournie ; missions courtes freelance (2-4 semaines), organisme de formation exigé pour l'offre IA online (démarche gratuite). Le Wagon appartient au groupe Studi (d'après le texte de l'offre Program Manager).",
+  "sources": [
+    "https://www.lewagon.com/fr/data-science-course",
+    "https://www.lewagon.com/fr/web-development-course",
+    "https://lewagon.teamtailor.com/departments/teaching-teaching-assistants",
+    "https://www.collective.work/jobs/fr/ai-product-builder-specialist-teacher-an0q",
+    "https://career.studi.com/jobs/8176193-freelance-program-manager-online-f-h-le-wagon"
+  ],
+  "dataQuality": "bonne pour les deux cursus détaillés (pages officielles ouvertes, heures par module) ; moyenne pour les offres (Collective bloquée, extraits de recherche)"
+}

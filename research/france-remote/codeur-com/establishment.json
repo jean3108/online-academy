@@ -1,0 +1,53 @@
+{
+ "slug": "codeur-com",
+ "name": "Codeur.com",
+ "kind": "place de marché freelance",
+ "sector": "privé",
+ "city": "En ligne",
+ "website": "https://www.codeur.com",
+ "summary": "Marketplace française de freelances (350 000 freelances, 650 000 membres selon le site). Des entreprises y publient des missions de formation informatique à distance ; pas un établissement avec cursus.",
+ "programs": [],
+ "jobOffers": [
+  {
+   "title": "Formateur développeur SharePoint en distanciel",
+   "url": "https://www.codeur.com/projects/490042-formateur-developpeur-sharepoint-en-distanciel",
+   "date": "2026-09-21",
+   "contract": "Mission freelance (500-1000 €), fermée",
+   "remote": "100 % distanciel",
+   "subjects": [
+    "SharePoint Online",
+    "SPFx",
+    "CSOM",
+    "REST",
+    "Power Automate",
+    "PowerShell"
+   ],
+   "savedFile": "offers/1-formateur-sharepoint-distanciel.md"
+  },
+  {
+   "title": "Formateur bootcamp Agents IA / RAG / MCP / Claude / Mistral",
+   "url": "https://www.codeur.com/projects/488039-recherche-formateur-bootcamp-agents-ia-rag-mcp-claude-mistral",
+   "date": "2026-08",
+   "contract": "Mission freelance (1000-10000 €), fermée",
+   "remote": "distanciel",
+   "subjects": [
+    "agents IA",
+    "RAG",
+    "MCP",
+    "Node.js/TypeScript",
+    "Claude",
+    "Mistral"
+   ],
+   "savedFile": "offers/2-formateur-bootcamp-agents-ia-rag-mcp.md"
+  }
+ ],
+ "teachingOpportunities": "Créer un compte formateur freelance gratuit sur https://www.codeur.com/formateur, puis répondre aux missions publiées (offre + tarif journalier). Statut indépendant ; TJM moyen publié 175 € (oct. 2026) ; un statut d'organisme de formation (CalioPi) est un plus pour le financement. Veille régulière des projets « formateur ».",
+ "sources": [
+  "https://www.codeur.com/formateur",
+  "https://www.codeur.com/formation-web",
+  "https://www.codeur.com/formateur/tarif",
+  "https://www.codeur.com/projects/490042-formateur-developpeur-sharepoint-en-distanciel",
+  "https://www.codeur.com/projects/488039-recherche-formateur-bootcamp-agents-ia-rag-mcp-claude-mistral"
+ ],
+ "dataQuality": "moyenne : deux offres lues en entier mais fermées ; pas de cursus (marketplace) ; veille d'autres missions via extraits de recherche seulement"
+}

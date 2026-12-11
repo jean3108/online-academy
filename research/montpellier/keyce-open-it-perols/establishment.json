@@ -1,0 +1,136 @@
+{
+  "slug": "keyce-open-it-perols",
+  "name": "Keyce Academy / Open IT Montpellier (Pérols)",
+  "kind": "école privée",
+  "sector": "privé",
+  "city": "Pérols",
+  "website": "https://www.orientation.com/etablissements/keyce-informatique",
+  "summary": "École d'informatique privée (99 impasse Adam Smith, Pérols), réseau Keyce Academy - Collège de Paris. Formations post-bac jusqu'à Bac+3/Bac+5, >75 % d'informatique dès la 1re année, 300 h de cybersécurité sur 5 ans (dont certifications CEH, ECIH, CISSP), alternance possible dès la 2e année. Site officiel inaccessible (erreur 500) ; données issues d'annuaires.",
+  "programs": [
+    {
+      "name": "Bachelor informatique – OPEN IT (cursus 5 ans, années 1 et 2 détaillées en UE)",
+      "level": "Bac+5 (niveau visé indiqué)",
+      "certification": "RNCP, code non vérifié",
+      "nationalReference": "",
+      "modality": "Présentiel ; temps alterné / temps complet",
+      "duration": "non précisée (contacter)",
+      "url": "https://www.maformation.fr/detailformation/bachelor-informatique-open-it-540132",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bachelor-informatique-open-it-maformation.md",
+        "sources/open-it-orientation.md"
+      ],
+      "courses": [
+        {
+          "name": "1re année – UE Développement",
+          "semesterOrBlock": "Année 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Algo",
+            "Langage C",
+            "Python",
+            "Maths",
+            "Web"
+          ]
+        },
+        {
+          "name": "1re année – UE Systèmes-Réseaux",
+          "semesterOrBlock": "Année 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Cisco",
+            "Linux",
+            "Microsoft"
+          ]
+        },
+        {
+          "name": "1re année – UE Technologies transverses",
+          "semesterOrBlock": "Année 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "BDD",
+            "Cloud",
+            "CyberSec"
+          ]
+        },
+        {
+          "name": "1re année – UE Management, Professionnalisation, Soft skills",
+          "semesterOrBlock": "Année 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Droit",
+            "Management",
+            "E-business 1 et 2",
+            "Projet",
+            "Anglais",
+            "Certifications 1 et 2",
+            "Développement personnel"
+          ]
+        },
+        {
+          "name": "2e année – UE Développement",
+          "semesterOrBlock": "Année 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "ASP",
+            "Java",
+            "PHP",
+            "Programmation jeu vidéo",
+            "React",
+            "UI/UX"
+          ]
+        },
+        {
+          "name": "2e année – UE Management, Professionnalisation, Soft skills",
+          "semesterOrBlock": "Année 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Droit",
+            "Management",
+            "E-business 1 et 2",
+            "Projet",
+            "Anglais",
+            "Certifications 1 et 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BTS SIO option A SISR",
+      "level": "Bac+2",
+      "certification": "BTS SIO",
+      "nationalReference": "BTS SIO SISR",
+      "url": "https://www.maformation.fr/detailformation/bts-services-informatiques-aux-organisations-option-a-solutions-d-infrastructure-systemes-et-reseaux-531451",
+      "courses": []
+    },
+    {
+      "name": "Bachelor informatique Administrateur des systèmes d'information",
+      "level": "Bac+3",
+      "certification": "non vérifiée",
+      "url": "https://www.maformation.fr/detailformation/bachelor-informatique-administrateur-des-systemes-d-information-540177",
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre de formateur/intervenant trouvée. Seule annonce repérée : Coordinateur pédagogique (H/F), Pérols, CDI, 2200-2500 € brut/mois (France Travail, actualisée 2025-04-23, probablement expirée) https://candidat.francetravail.fr/offres/recherche/detail/191FTQG — non enseignante. Piste : candidature spontanée via France Travail / site Keyce (inaccessible).",
+  "sources": [
+    "https://www.orientation.com/etablissements/keyce-informatique",
+    "https://www.maformation.fr/detailformation/bachelor-informatique-open-it-540132",
+    "https://www.maformation.fr/detailformation/bts-services-informatiques-aux-organisations-option-a-solutions-d-infrastructure-systemes-et-reseaux-531451",
+    "https://www.keyce-informatique.fr (HTTP 500)",
+    "https://candidat.francetravail.fr/offres/recherche/detail/191FTQG"
+  ],
+  "dataQuality": "faible à moyenne : site officiel en erreur 500 ; liste d'UE d'un annuaire (années 1-2 seulement, sans heures ni contenus) ; page marquée 'formation temporairement suspendue' ; la présence du BTS SIO à Pérols vient d'un listing MaFormation."
+}

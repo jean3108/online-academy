@@ -1,0 +1,239 @@
+{
+  "slug": "cesi-montpellier",
+  "name": "CESI campus de Montpellier",
+  "kind": "école d'ingénieurs",
+  "sector": "privé (association à but non lucratif)",
+  "city": "Mauguio (Montpellier)",
+  "website": "https://montpellier.cesi.fr",
+  "summary": "Campus CESI de Montpellier (Mauguio selon Onisep) : cycle ingénieur informatique en apprentissage, cycle préparatoire, bac+2 maintenance/support, bachelor et mastères systèmes-réseaux-cyber et développement. Programme détaillé par cours non publié pour Montpellier : seuls les blocs de contenu nationaux du cursus ingénieur sont disponibles.",
+  "programs": [
+    {
+      "name": "Ingénieur informatique, cursus en 3 ans par l'apprentissage",
+      "level": "bac+5 (diplôme d'ingénieur)",
+      "certification": "Diplôme d'ingénieur CESI spécialité informatique, CTI, RNCP 40612",
+      "nationalReference": null,
+      "modality": "présentiel sur campus, apprentissage (rythme moyen 1 semaine/mois en formation selon brochure CESI)",
+      "duration": "36 mois, 257 jours, 180 ECTS (60/an)",
+      "url": "https://www.cesi.fr/formation/ingenieur-e-informatique-cursus-en-3-ans-par-lapprentissage-2513617/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/ingenieur-informatique-apprentissage.md"
+      ],
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Sciences de base de l'ingénieur",
+          "semesterOrBlock": "Bloc de contenu (non rattaché aux années)",
+          "hours": null,
+          "ects": null,
+          "description": "Socle scientifique du cycle ingénieur.",
+          "topics": [
+            "mathématiques",
+            "algorithmique avancée",
+            "statistiques et probabilités",
+            "théorie des graphes",
+            "recherche opérationnelle",
+            "méthodologie de recherche",
+            "analyse de problèmes complexes",
+            "cryptographie appliquée aux SI"
+          ]
+        },
+        {
+          "name": "Sciences et méthodes de l'ingénieur",
+          "semesterOrBlock": "Bloc de contenu",
+          "hours": null,
+          "ects": null,
+          "description": "Méthodes et outils transverses.",
+          "topics": [
+            "modélisation",
+            "big data",
+            "génie logiciel",
+            "Internet des objets",
+            "sécurité informatique",
+            "innovation",
+            "gouvernance",
+            "Green IT",
+            "veille technologique",
+            "plans d'expériences",
+            "management de projet"
+          ]
+        },
+        {
+          "name": "Sciences et techniques de la spécialité (informatique)",
+          "semesterOrBlock": "Bloc de contenu",
+          "hours": null,
+          "ects": null,
+          "description": "Techniques propres à la spécialité.",
+          "topics": [
+            "administration de systèmes d'exploitation",
+            "intelligence artificielle appliquée",
+            "traitement de données",
+            "programmation système",
+            "robotique et automatique",
+            "cloud"
+          ]
+        },
+        {
+          "name": "Sciences humaines, économiques, juridiques et sociales",
+          "semesterOrBlock": "Bloc de contenu",
+          "hours": null,
+          "ects": null,
+          "description": "Management et environnement de l'entreprise.",
+          "topics": [
+            "management d'équipe",
+            "économie et gestion",
+            "droit du travail",
+            "interculturalité",
+            "éthique",
+            "entrepreneuriat",
+            "RSE"
+          ]
+        },
+        {
+          "name": "International",
+          "semesterOrBlock": "Bloc de contenu",
+          "hours": null,
+          "ects": null,
+          "description": "Anglais B2 minimum exigé, mobilité >= 12 semaines.",
+          "topics": [
+            "anglais écrit et oral",
+            "préparation TOEIC",
+            "interculturalité"
+          ]
+        },
+        {
+          "name": "Projet professionnel",
+          "semesterOrBlock": "Bloc de contenu",
+          "hours": null,
+          "ects": null,
+          "description": "Projet de formation individuel.",
+          "topics": [
+            "identification des compétences visées",
+            "autoévaluation",
+            "plan de progrès"
+          ]
+        },
+        {
+          "name": "Options de 3e année (selon campus)",
+          "semesterOrBlock": "Année 3",
+          "hours": null,
+          "ects": null,
+          "description": "Chaque campus propose des options locales, non détaillées pour Montpellier.",
+          "topics": [
+            "3D / réalité augmentée / réalité virtuelle",
+            "robotique",
+            "Business Unit Manager",
+            "innovation",
+            "entrepreneuriat",
+            "data sciences"
+          ]
+        }
+      ],
+      "localSpecifics": "Rentrée Montpellier mentionnée au 30/09/2027 ; options 3e année adaptées aux besoins locaux (non détaillées) ; programme par année/volumes horaires non publié."
+    },
+    {
+      "name": "Ingénieur en sciences du numérique, majeure Data science et IA",
+      "level": "bac+5",
+      "certification": "diplôme d'ingénieur (RNCP non indiqué)",
+      "modality": "statut étudiant",
+      "duration": "3 ans",
+      "url": "https://montpellier.cesi.fr/formations-informatique-montpellier/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Cycle préparatoire intégré (mineure informatique)",
+      "level": "post-bac",
+      "certification": "non indiqué",
+      "url": "https://montpellier.cesi.fr/formations-informatique-montpellier/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Gestionnaire en maintenance et support informatique (systèmes et réseaux)",
+      "level": "bac+2",
+      "certification": "RNCP niveau 5",
+      "modality": "alternance",
+      "duration": "2 ans",
+      "url": "https://montpellier.cesi.fr/formations-informatique-montpellier/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Bachelor administrateur systèmes, réseaux et cybersécurité",
+      "level": "bac+3",
+      "certification": "RNCP niveau 6",
+      "modality": "alternance",
+      "duration": "1 an",
+      "url": "https://montpellier.cesi.fr/formations-informatique-montpellier/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Mastère pro manager en infrastructures et cybersécurité des SI",
+      "level": "bac+5",
+      "certification": "RNCP niveau 7",
+      "modality": "alternance",
+      "duration": "2 ans",
+      "url": "https://montpellier.cesi.fr/formations-informatique-montpellier/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Mastère pro manager en architecture et applications logicielles des SI",
+      "level": "bac+5",
+      "certification": "RNCP niveau 7",
+      "modality": "alternance",
+      "duration": "2 ans",
+      "url": "https://montpellier.cesi.fr/formations-informatique-montpellier/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Concepteur développeur d'applications (fiche Onisep, 1 an bac+2 entrée)",
+      "level": "bac+3 (niveau 6)",
+      "certification": "Titre CDA (RNCP niveau 6)",
+      "nationalReference": "TP CDA",
+      "url": "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/cesi-campus-de-montpellier/concepteur-developpeur-d-applications",
+      "detailed": false,
+      "courses": [],
+      "note": "vu dans les résultats de recherche Onisep, page non ouverte (403) ; absente de la page campus"
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Intervenant occasionnel (appel permanent)",
+      "url": "https://www.cesi.fr/carrieres/devenir-intervenant-cesi/",
+      "date": "consulté 2026-12-11",
+      "contract": "formateur occasionnel (convention de formation ou portage salarial), 30 interventions/an max",
+      "remote": "non précisé (sur campus)",
+      "subjects": [
+        "informatique et autres domaines"
+      ],
+      "savedFile": "offers/1-intervenant-occasionnel-cesi.md"
+    },
+    {
+      "title": "Enseignant – Ingénieur Informatique (H/F), Aix-en-Provence",
+      "url": "https://www.jobijoba.com/fr/annonce/54/68a5d1f74dc030951116fcc80e08fa33",
+      "date": "inconnue (annonce expirée)",
+      "contract": "inconnu",
+      "remote": "non",
+      "subjects": [
+        "informatique"
+      ],
+      "savedFile": "offers/2-enseignant-ingenieur-informatique-aix.md"
+    }
+  ],
+  "teachingOpportunities": "Formulaire « Proposition d'interventions à CESI » via https://cesi.recruitee.com (lien depuis https://www.cesi.fr/carrieres/devenir-intervenant-cesi/). Profil : expert avec >= 10 ans d'expérience, statut intervenant occasionnel (convention de formation) ou portage salarial, facturation, max 30 interventions/an, tarif non publié. Offres CESI : https://www.cesi.fr/recrutement/ (API recruitee consultée le 2026-12-11 : 17 offres, aucune d'enseignant/intervenant à Montpellier). Téléphone campus : 04 67 15 01 55 ; service candidats 0 800 054 568.",
+  "sources": [
+    "https://montpellier.cesi.fr",
+    "https://montpellier.cesi.fr/formations-informatique-montpellier/",
+    "https://www.cesi.fr/formation/ingenieur-e-informatique-cursus-en-3-ans-par-lapprentissage-2513617/",
+    "https://www.cesi.fr/carrieres/devenir-intervenant-cesi/",
+    "https://cesi.recruitee.com/api/offers/",
+    "https://www.cesi.fr/wp-content/uploads/2026/04/Brochure_Bachelor_passerelle_ingenieur_CESI_2026.pdf",
+    "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/cesi-campus-de-montpellier",
+    "https://www.jobijoba.com/fr/annonce/54/68a5d1f74dc030951116fcc80e08fa33"
+  ],
+  "dataQuality": "moyenne : liste des cursus Montpellier fiable (page campus) ; contenu du cursus ingénieur = blocs thématiques nationaux (page CESI), sans volumes horaires, ECTS par cours ni découpage par année ; aucun syllabus PDF propre à Montpellier trouvé (les fiches métier PDF renvoient du HTML) ; brochure bachelor passerelle sauvegardée mais hors Montpellier (Aix, Lyon)."
+}

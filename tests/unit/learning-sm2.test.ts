@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { INITIAL_CARD_STATE, nextCardState, dueDate } from "@/lib/learning/sm2";
+import { INITIAL_CARD_STATE, nextCardState, dueDate } from "../../src/lib/learning/sm2";
 
 describe("nextCardState (SM-2)", () => {
   it("good : 1 j, 3 j puis ×facilité", () => {

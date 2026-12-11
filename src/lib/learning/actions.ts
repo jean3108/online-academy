@@ -96,7 +96,7 @@ export async function submitQuizAttempt(
   };
   if (feedback === "never") {
     const scoreOnly = toScoreOnly(grade);
-    return { ...base, score: scoreOnly.score, correctCount: scoreOnly.correctCount };
+    return { ...base, score: scoreOnly.score };
   }
   return { ...base, results: grade.results };
 }

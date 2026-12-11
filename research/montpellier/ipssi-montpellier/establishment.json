@@ -1,0 +1,183 @@
+{
+ "slug": "ipssi-montpellier",
+ "name": "IPSSI Montpellier",
+ "kind": "école privée",
+ "sector": "privé",
+ "city": "Montpellier",
+ "website": "https://diplomeo.com/etablissement-ipssi_montpellier-12936",
+ "summary": "École privée d'informatique et cybersécurité (alternance). Preuves uniquement par fiches Diplomeo ; site officiel ipssi.fr inaccessible.",
+ "programs": [
+  {
+   "name": "BTS SIO (SISR ou SLAM)",
+   "level": "bac+2",
+   "certification": "BTS Services informatiques aux organisations (RNCP non précisé sur la fiche)",
+   "nationalReference": "BTS SIO SISR/SLAM",
+   "modality": "1re année temps plein, 2e en alternance",
+   "duration": "2 ans",
+   "url": "https://diplomeo.com/diplomes/176621",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/diplomeo-bts-sio.md"
+   ],
+   "detailed": true,
+   "courses": [
+    {
+     "name": "Culture générale et expression",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Module listé par la fiche",
+     "topics": []
+    },
+    {
+     "name": "Expression en langue anglaise",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Module listé par la fiche",
+     "topics": []
+    },
+    {
+     "name": "Mathématiques pour l'informatique",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Module listé par la fiche",
+     "topics": []
+    },
+    {
+     "name": "Algorithmique appliquée",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Module listé par la fiche",
+     "topics": []
+    },
+    {
+     "name": "Analyse économique, managériale et juridique des services informatiques",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Module listé par la fiche",
+     "topics": []
+    },
+    {
+     "name": "Méthodes et techniques informatiques",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Module listé par la fiche",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "name": "Bachelor 1 & 2 Informatique et Cybersécurité",
+   "level": "bac+3 (niveau 6 visé)",
+   "certification": "Titre FC-RNCP (code non indiqué)",
+   "nationalReference": null,
+   "modality": "présentiel temps plein",
+   "duration": "2 ans",
+   "url": "https://diplomeo.com/diplomes/125308",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/diplomeo-bachelor-1-2.md"
+   ],
+   "detailed": true,
+   "courses": [
+    {
+     "name": "Fondamentaux de l'informatique et programmation",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "Python",
+      "Java",
+      "algorithmique"
+     ]
+    },
+    {
+     "name": "Réseaux et systèmes",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "architecture réseau",
+      "protocoles",
+      "administration Windows/Linux"
+     ]
+    },
+    {
+     "name": "Cybersécurité",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "cryptographie",
+      "gestion des risques et incidents",
+      "outils de protection"
+     ]
+    },
+    {
+     "name": "Développement web et mobile",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "frameworks front-end et back-end",
+      "bases de données"
+     ]
+    },
+    {
+     "name": "Projet professionnel et veille technologique",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "name": "Bachelor 3 IA Développement, Fullstack & DevOps",
+   "level": "bac+3",
+   "certification": "",
+   "nationalReference": null,
+   "modality": null,
+   "duration": null,
+   "url": "https://diplomeo.com/diplomes/172935",
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Bachelor 3 Administrateur réseaux, SecOps",
+   "level": "bac+3",
+   "certification": "",
+   "nationalReference": null,
+   "modality": null,
+   "duration": null,
+   "url": "https://diplomeo.com/diplomes/172934",
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [],
+ "teachingOpportunities": "Aucune page de recrutement d'intervenant trouvée ; statut inconnu. Pistes : https://fr.indeed.com/cmp/Ipssi, contact direct du campus (290 avenue Nina Simone, 34000 Montpellier ; tél. non vérifié 04 48 48 04 69).",
+ "sources": [
+  "https://diplomeo.com/etablissement-ipssi_montpellier-12936",
+  "https://diplomeo.com/diplomes/176621",
+  "https://diplomeo.com/diplomes/125308",
+  "https://diplomeo.com/diplomes/172935",
+  "https://diplomeo.com/diplomes/172934",
+  "https://www.ipssi.fr (injoignable)"
+ ],
+ "dataQuality": "faible : uniquement fiches tierces, intitulés de modules sans contenu ni volumes horaires ; site officiel inaccessible ; aucune offre."
+}

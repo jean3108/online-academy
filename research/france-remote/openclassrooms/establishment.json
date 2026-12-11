@@ -1,0 +1,184 @@
+{
+  "slug": "openclassrooms",
+  "name": "OpenClassrooms",
+  "kind": "école en ligne",
+  "sector": "privé",
+  "city": "En ligne (siège Paris)",
+  "website": "https://openclassrooms.com",
+  "summary": "École 100 % en ligne (formations diplômantes et certifiantes, mentorat individuel hebdomadaire par des professionnels freelance). Pédagogie par projets professionnalisants ; accréditation américaine WSCUC. Les intervenants (mentors) sont des indépendants rémunérés à l'heure par étudiant, 100 % en visio.",
+  "programs": [
+    {
+      "name": "Développeur full-stack front-end avancé",
+      "level": "bac+3/+4 (niveau 6)",
+      "certification": "Titre RNCP42641 « Développeur full stack » niveau 6 (NSF 326), décision France compétences du 17 juillet 2026 ; double diplôme US Bachelor's degree in Computer Software Development sous conditions",
+      "nationalReference": null,
+      "modality": "100 % en ligne avec mentorat individuel hebdomadaire ; période d'immersion professionnelle de 3 mois hors alternance",
+      "duration": "non précisée sur la page (8 projets) ; immersion pro 3 mois",
+      "url": "https://openclassrooms.com/fr/paths/2631-developpeur-d-application-full-stack",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/parcours-fullstack.md"
+      ],
+      "description": "Deux stacks au choix : full React (JavaScript) ou React + back-end PHP ; accent sur l'interface et l'expérience utilisateur. Prérequis : certification niveau 5 en informatique, ou bac/niveau 4 + 1 an d'expérience en informatique. Chaque candidat doit disposer d'un agent IA de développement agentique (Cursor, VS Code + Copilot agent, Claude Code, Codex CLI...).",
+      "courses": [
+        {
+          "name": "Projet 1 - Démarrez votre formation de Développeur full-stack front-end avancé",
+          "semesterOrBlock": "RNCP42641BC02 Développer une solution informatique",
+          "hours": null,
+          "ects": null,
+          "description": "Projet professionnalisant du parcours (intitulé issu de la correspondance projets/blocs de la page)",
+          "topics": []
+        },
+        {
+          "name": "Projet 2 - Développez des sites complexes avec React",
+          "semesterOrBlock": "RNCP42641BC02 Développer une solution informatique",
+          "hours": null,
+          "ects": null,
+          "description": "Projet professionnalisant du parcours (intitulé issu de la correspondance projets/blocs de la page)",
+          "topics": []
+        },
+        {
+          "name": "Projet 3 - Créez une plateforme de photographes avec React",
+          "semesterOrBlock": "RNCP42641BC02 Développer une solution informatique",
+          "hours": null,
+          "ects": null,
+          "description": "Projet professionnalisant du parcours (intitulé issu de la correspondance projets/blocs de la page)",
+          "topics": []
+        },
+        {
+          "name": "Projet 4 - Développez un SaaS de gestion de tâches",
+          "semesterOrBlock": "RNCP42641BC02 Développer une solution informatique",
+          "hours": null,
+          "ects": null,
+          "description": "Projet professionnalisant du parcours (intitulé issu de la correspondance projets/blocs de la page)",
+          "topics": []
+        },
+        {
+          "name": "Projet 5 - Pilotez un projet de développement",
+          "semesterOrBlock": "RNCP42641BC04 Gérer le cycle de vie d'une solution informatique",
+          "hours": null,
+          "ects": null,
+          "description": "Projet professionnalisant du parcours (intitulé issu de la correspondance projets/blocs de la page)",
+          "topics": []
+        },
+        {
+          "name": "Projet 6 - Testez et déployez une application full-stack React",
+          "semesterOrBlock": "RNCP42641BC03 Sécuriser, déployer et maintenir une solution informatique",
+          "hours": null,
+          "ects": null,
+          "description": "Projet professionnalisant du parcours (intitulé issu de la correspondance projets/blocs de la page)",
+          "topics": []
+        },
+        {
+          "name": "Projet 7 - Développez une plateforme de réservation avec React",
+          "semesterOrBlock": "RNCP42641BC03 Sécuriser, déployer et maintenir une solution informatique",
+          "hours": null,
+          "ects": null,
+          "description": "Projet professionnalisant du parcours (intitulé issu de la correspondance projets/blocs de la page)",
+          "topics": []
+        },
+        {
+          "name": "Projet 8 - Concevez une application full-stack répondant aux besoins métier",
+          "semesterOrBlock": "RNCP42641BC01 Concevoir une solution informatique",
+          "hours": null,
+          "ects": null,
+          "description": "Projet professionnalisant du parcours (intitulé issu de la correspondance projets/blocs de la page)",
+          "topics": []
+        }
+      ],
+      "cursusTopics": [
+        "PHP",
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS",
+        "POO",
+        "MVC",
+        "Git",
+        "API"
+      ],
+      "detailed": true
+    },
+    {
+      "name": "Développeur web",
+      "level": "bac+2 (niveau 5)",
+      "certification": "RNCP38145 (niveau 5, d'après France Compétences via recherche web)",
+      "url": "https://openclassrooms.com/fr/paths/185-developpeur-web",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "DevOps",
+      "level": "non vérifié",
+      "certification": "non vérifié",
+      "url": "https://openclassrooms.com/fr/paths/717-devops",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Développeur d'application iOS",
+      "level": "non vérifié",
+      "certification": "non vérifié",
+      "url": "https://openclassrooms.com/fr/paths/69-developpeur-dapplication-ios",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Data / IA, cybersécurité (dont EU Cybersecurity Skills Bootcamp), systèmes et réseaux",
+      "level": "variable",
+      "certification": "voir catalogue",
+      "url": "https://openclassrooms.com",
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Programme Mentors : candidature permanente (CV + vidéo), séances en visio",
+      "url": "https://mentors.openclassrooms.com/en",
+      "date": "permanente (vu 2026-12-11)",
+      "contract": "freelance / prestataire indépendant, 25-40 EUR/h par étudiant",
+      "remote": "100 % distanciel",
+      "subjects": [
+        "développement",
+        "data",
+        "IA",
+        "cybersécurité",
+        "systèmes et réseaux"
+      ],
+      "savedFile": "offers/1-programme-mentors-candidature-permanente.md"
+    },
+    {
+      "title": "Mentor EU Cybersecurity Skills Bootcamp",
+      "url": "https://mentors.openclassrooms.com/jobs/6063453-eu-cybersecurity-skills-bootcamp",
+      "date": "clôturée",
+      "contract": "prestataire indépendant",
+      "remote": "100 % distanciel",
+      "subjects": [
+        "cybersécurité"
+      ],
+      "savedFile": "offers/2-mentor-eu-cybersecurity-skills-bootcamp.md"
+    },
+    {
+      "title": "Missions ouvertes au 11/12/2026 (2 missions santé US, aucune en informatique)",
+      "url": "https://mentors.openclassrooms.com/en-GB/jobs",
+      "date": "2026-12-11",
+      "contract": "freelance",
+      "remote": "100 % distanciel",
+      "subjects": [],
+      "savedFile": "offers/3-missions-ouvertes-2026-12.md"
+    }
+  ],
+  "teachingOpportunities": "Devenir mentor : candidature via https://mentors.openclassrooms.com/en (CV, courte vidéo, sélection, contrat). Statut freelance/société obligatoire (justificatif d'immatriculation), diplômes, casier vierge ; 4-7 ans d'expérience, dont au moins 2 ans dans le domaine du parcours. 25-40 EUR/h par étudiant, 1 séance hebdo de 30-60 min par étudiant, horaires libres. Candidature spontanée possible si aucune mission ne correspond. Mentor et non concepteur de contenu : les cours et projets sont fournis par OpenClassrooms.",
+  "sources": [
+    "https://mentors.openclassrooms.com/en",
+    "https://mentors.openclassrooms.com/en-GB/jobs",
+    "https://mentors.openclassrooms.com/jobs/6063453-eu-cybersecurity-skills-bootcamp",
+    "https://openclassrooms.com/fr/courses/5154936-devenez-mentor-chez-openclassrooms",
+    "https://openclassrooms.com/fr/paths/2631-developpeur-d-application-full-stack",
+    "https://openclassrooms.com/fr/paths/185-developpeur-web (contenu non rendu)",
+    "https://openclassrooms.com/fr/paths/717-devops (contenu non rendu)",
+    "https://www.francecompetences.fr/recherche/rncp/38145/ (via résultats de recherche)"
+  ],
+  "dataQuality": "moyenne : mentorat et cursus full-stack front-end avancé bien documentés (page officielle) ; le détail pédagogique (modules, notions) n'est pas publié, seuls les intitulés de projets le sont ; autres parcours non rendus (JS)"
+}

@@ -1,0 +1,189 @@
+{
+  "slug": "connect-ynov-campus",
+  "name": "Connect Ynov Campus (Ynov)",
+  "kind": "école privée",
+  "sector": "privé",
+  "city": "En ligne (siège Mérignac)",
+  "website": "https://www.ynov.com/campus/connect",
+  "summary": "Campus 100 % en ligne du groupe Ynov : cours en direct avec intervenants professionnels, alternance 4 jours entreprise / 1 jour de cours (+7 semaines/an), titres RNCP niveaux 6 et 7.",
+  "programs": [
+    {
+      "name": "Mastère Expert développement Full Stack",
+      "level": "Bac+5 (M1-M2)",
+      "certification": "Titre Expert en développement logiciel RNCP 39583 (niveau 7)",
+      "nationalReference": "",
+      "modality": "alternance, formation à distance possible (Connect)",
+      "duration": "2 ans, 476 h par année",
+      "url": "https://www.ynov.com/formations/informatique/mastere-expert-developpement-full-stack",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/mastere-expert-developpement-full-stack.md"
+      ],
+      "courses": [
+        {
+          "name": "Veille, cadrage et architecture de projets",
+          "semesterOrBlock": "Mastère 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Analyse des besoins et faisabilité technique",
+            "Estimation et chiffrage",
+            "Veille technologique",
+            "Domain-Driven Design",
+            "Fil rouge Full Stack (cadrage)"
+          ]
+        },
+        {
+          "name": "Développement Full Stack expert",
+          "semesterOrBlock": "Mastère 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Frontend moderne (React)",
+            "Clean Architecture et API REST en microservices",
+            "Optimisation bases de données et NoSQL",
+            "Performance applicative",
+            "Stratégie de tests et TDD"
+          ]
+        },
+        {
+          "name": "Gestion de projet agile",
+          "semesterOrBlock": "Mastère 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Agile et Scrum",
+            "Communication projet et reporting"
+          ]
+        },
+        {
+          "name": "DevOps et maintenance opérationnelle",
+          "semesterOrBlock": "Mastère 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "CI/CD",
+            "Sécurité applicative OWASP",
+            "Docker et Kubernetes",
+            "Infrastructure as Code et monitoring"
+          ]
+        },
+        {
+          "name": "Développement professionnel et projection métier",
+          "semesterOrBlock": "Mastère 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Soft skills",
+            "Objectif Pro",
+            "Impact et RSE",
+            "Ydays",
+            "Concours national"
+          ]
+        },
+        {
+          "name": "Architecture avancée et refactoring",
+          "semesterOrBlock": "Mastère 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Architecture logicielle avancée",
+            "Refactoring architectural",
+            "Microservices et architectures orientées événements"
+          ]
+        },
+        {
+          "name": "Expertise développement et IA",
+          "semesterOrBlock": "Mastère 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Frontend avancé et performance (Next.js, SSR)",
+            "GraphQL avancé",
+            "IA générative et RAG",
+            "Optimisation mémoire et caching",
+            "Documentation technique et traçabilité",
+            "Fil rouge Full Stack (livraison)"
+          ]
+        },
+        {
+          "name": "Leadership et pilotage de projet",
+          "semesterOrBlock": "Mastère 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Leadership technique et mentoring",
+            "Pilotage stratégique et gouvernance SI"
+          ]
+        },
+        {
+          "name": "Platform engineering et cloud natif",
+          "semesterOrBlock": "Mastère 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Kubernetes avancé et service mesh",
+            "GitOps et Internal Developer Platforms",
+            "DevSecOps et cloud natif",
+            "Monitoring et observabilité avancée"
+          ]
+        },
+        {
+          "name": "Développement professionnel et certification",
+          "semesterOrBlock": "Mastère 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Soft skills",
+            "Objectif Pro",
+            "Impact et RSE",
+            "Ydays",
+            "Concours national",
+            "Épreuves certificatives"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mastère Expert développement mobile & IoT",
+      "level": "Bac+5",
+      "certification": "Titre Chef de projet systèmes embarqués RNCP 39766 (niveau 7)",
+      "url": "https://www.ynov.com/campus/connect/formations/informatique",
+      "courses": []
+    },
+    {
+      "name": "Mastères Cybersécurité",
+      "level": "Bac+5",
+      "certification": "",
+      "url": "https://www.ynov.com/campus/connect/formations/cybersecurite",
+      "courses": []
+    },
+    {
+      "name": "Mastères Intelligence artificielle & Data",
+      "level": "Bac+5",
+      "certification": "",
+      "url": "https://www.ynov.com/campus/connect/formations/intelligence-artificielle-data",
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre ni page d'intervenant : https://www.ynov.com/ynov-recrute est générique (liste de campus dont Connect). Contact : 0 800 600 633 ou https://www.ynov.com/contact ; enseignement par intervenants professionnels en activité (statut non précisé).",
+  "sources": [
+    "https://www.ynov.com/ynov-recrute",
+    "https://www.ynov.com/campus/connect",
+    "https://www.ynov.com/campus/connect/formations/informatique",
+    "https://www.ynov.com/campus/connect/formations/cybersecurite",
+    "https://www.ynov.com/formations/informatique/mastere-expert-developpement-full-stack"
+  ],
+  "dataQuality": "moyenne : mastère Full Stack détaillé par blocs (sujets, 476 h/an) mais ni heures par module ni ECTS ; autres cursus listés seulement ; aucune offre."
+}

@@ -1,0 +1,424 @@
+{
+  "slug": "dawan-montpellier",
+  "name": "Dawan - centre de Montpellier",
+  "kind": "organisme de formation continue / CFA (Pardawan)",
+  "sector": "privé",
+  "city": "Montpellier",
+  "website": "https://www.dawan.fr",
+  "summary": "Organisme nantais créé en 2000, CFA Pardawan (15 cursus en alternance Bac+2 à Bac+5). Centre de Montpellier, 26 allée de Mycènes (Antigone). Formations courtes et titres RNCP, en présentiel ou à distance. Recrute des formateurs indépendants.",
+  "programs": [
+    {
+      "maquetteUrls": [
+        "https://www.dawan.fr/media/livret-dawan-2026.pdf"
+      ],
+      "savedFiles": [
+        "sources/cda-java-alternance.md",
+        "sources/livret-dawan-2026.pdf"
+      ],
+      "modality": "alternance ; présentiel ou distanciel",
+      "duration": "80 jours (~560 h)",
+      "name": "Concepteur Développeur d'Applications (CDA) Java, Bac+3 en alternance (aussi .NET, PHP, Python)",
+      "level": "bac+3 (niveau 6)",
+      "certification": "TP Concepteur Développeur d'Applications, RNCP37873",
+      "nationalReference": "TP CDA",
+      "url": "https://www.dawan.fr/titres-diplomants/concepteurs-et-developpeurs/concepteur-developpeur-d'applications-cda/bac-3-concepteur-developpeur-d-applications-java-en-alternance",
+      "detailed": true,
+      "courses": [
+        {
+          "name": "JavaScript/ECMAScript",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "5 jour(s)",
+          "topics": [
+            "bases",
+            "DOM",
+            "Ajax"
+          ]
+        },
+        {
+          "name": "React.js + Redux",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "5 jour(s)",
+          "topics": [
+            "React",
+            "Redux"
+          ]
+        },
+        {
+          "name": "Java : programmer en objet",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "5 jour(s)",
+          "topics": [
+            "POO",
+            "première application"
+          ]
+        },
+        {
+          "name": "Git",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "2 jour(s)",
+          "topics": [
+            "gestion de versions"
+          ]
+        },
+        {
+          "name": "SQL initiation",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "3 jour(s)",
+          "topics": [
+            "structure de base",
+            "requêtes simples"
+          ]
+        },
+        {
+          "name": "Java SE intermédiaire : conception objet et design patterns",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "5 jour(s)",
+          "topics": [
+            "SOLID",
+            "Repository",
+            "Factory",
+            "DTO",
+            "DDD",
+            "Clean Architecture"
+          ]
+        },
+        {
+          "name": "JPA Hibernate",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "5 jour(s)",
+          "topics": [
+            "persistance"
+          ]
+        },
+        {
+          "name": "Spring",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "5 jour(s)",
+          "topics": [
+            "MVC",
+            "Spring Boot",
+            "Spring Data JPA"
+          ]
+        },
+        {
+          "name": "Maven",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "2 jour(s)",
+          "topics": [
+            "projets multiples"
+          ]
+        },
+        {
+          "name": "TDD en Java SE/EE",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "3 jour(s)",
+          "topics": [
+            "tests"
+          ]
+        },
+        {
+          "name": "Sécurité applicative Java",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "2 jour(s)",
+          "topics": [
+            "OWASP",
+            "ANSSI",
+            "Spring Security",
+            "secrets"
+          ]
+        },
+        {
+          "name": "Agile Scrum",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "2 jour(s)",
+          "topics": [
+            "gestion de projet agile"
+          ]
+        },
+        {
+          "name": "Actualiser et partager ses compétences",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "1 jour(s)",
+          "topics": [
+            "veille"
+          ]
+        },
+        {
+          "name": "UX Design fondamentaux",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "3 jour(s)",
+          "topics": [
+            "méthodologie UX"
+          ]
+        },
+        {
+          "name": "Accessibilité",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "2 jour(s)",
+          "topics": [
+            "WCAG",
+            "RGAA"
+          ]
+        },
+        {
+          "name": "UML 2 initiation",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "2 jour(s)",
+          "topics": [
+            "analyse",
+            "conception"
+          ]
+        },
+        {
+          "name": "Architecture logicielle fondamentaux",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "3 jour(s)",
+          "topics": [
+            "architectures"
+          ]
+        },
+        {
+          "name": "MongoDB initiation",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "3 jour(s)",
+          "topics": [
+            "modélisation",
+            "index"
+          ]
+        },
+        {
+          "name": "RGPD pour les sites web",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "1 jour(s)",
+          "topics": [
+            "RGPD"
+          ]
+        },
+        {
+          "name": "Mise en situation développeur Java",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "9 jour(s)",
+          "topics": [
+            "projet d'envergure (1+3+5 jours)"
+          ]
+        },
+        {
+          "name": "Intégration continue GitLab CI",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "5 jour(s)",
+          "topics": [
+            "build",
+            "tests",
+            "déploiement",
+            "conteneurisation"
+          ]
+        },
+        {
+          "name": "Anglais pour l'IT",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "2 jour(s)",
+          "topics": [
+            "vocabulaire professionnel"
+          ]
+        },
+        {
+          "name": "Examen final",
+          "semesterOrBlock": "modules",
+          "hours": null,
+          "ects": null,
+          "description": "1 jour(s)",
+          "topics": [
+            "passage du titre"
+          ]
+        }
+      ]
+    },
+    {
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/tssr-montpellier.md"
+      ],
+      "modality": "continu ou alternance ; présentiel/distanciel",
+      "duration": "96 jours + stage (~8 mois)",
+      "name": "Technicien Supérieur Systèmes et Réseaux (TSSR), Bac+2 en continu",
+      "level": "bac+2 (niveau 5)",
+      "certification": "TP TSSR (code RNCP non confirmé sur la page ; RNCP42463 cité dans le menu du site)",
+      "nationalReference": "TP TSSR",
+      "url": "https://www.dawan.fr/recrutements/offres/montpellier-formation-technicien-superieur-systemes-et-reseaux-bac-2-en-continu-2",
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Vue d'ensemble du programme (pas de découpage par module publié)",
+          "semesterOrBlock": "global",
+          "hours": null,
+          "ects": null,
+          "description": "Spécificités locales : >=75 % de pratique, prépa CCNA, Veeam, Proxmox, Nagios",
+          "topics": [
+            "maintenance PC et helpdesk",
+            "TCP/IP, routage, VLAN, Wi-Fi, CCNA",
+            "Linux et Bash",
+            "Windows Server, AD, DNS, DHCP, GPO",
+            "PowerShell",
+            "GLPI, ITIL",
+            "cybersécurité, EDR, sauvegarde, PRA Veeam",
+            "Hyper-V, Proxmox, bases Azure",
+            "supervision Nagios"
+          ]
+        }
+      ]
+    },
+    {
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "modality": "",
+      "duration": "",
+      "name": "Administrateur d'Infrastructures Sécurisées, Bac+3 en continu",
+      "level": "bac+3",
+      "certification": "TP AIS",
+      "nationalReference": "TP AIS",
+      "url": "https://www.dawan.fr/recrutements/offres/montpellier-formation-administrateur-d-infrastructures-securisees-bac-3-en-continu",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "modality": "",
+      "duration": "",
+      "name": "Concepteur Développeur d'Applications Python, Bac+3 en continu",
+      "level": "bac+3",
+      "certification": "TP CDA",
+      "nationalReference": "TP CDA",
+      "url": "https://www.dawan.fr/recrutements/offres/montpellier-formation-concepteur-developpeur-d-applications-python-bac-3-en-continu-1",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "modality": "",
+      "duration": "",
+      "name": "Développeur Web et Web Mobile, Bac+2 en continu",
+      "level": "bac+2",
+      "certification": "TP DWWM (RNCP niveau 5)",
+      "nationalReference": "TP DWWM",
+      "url": "https://www.dawan.fr/recrutements/offres/montpellier-formation-developpeur-web-et-web-mobile-bac-2-en-continu",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "modality": "",
+      "duration": "",
+      "name": "Mastère européen Expert IT Applications intelligentes et Big Data (cité dans le livret)",
+      "level": "bac+5 (niveau 7)",
+      "certification": "RNCP niveau 7",
+      "nationalReference": "",
+      "url": "https://www.dawan.fr/media/livret-dawan-2026.pdf",
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Indépendant - Formateurs Windows Server / Active Directory / PowerShell (Occitanie) - Montpellier",
+      "url": "https://www.dawan.fr/recrutements/offres/independant-formateurs-windows-server-active-directory-powershell-occitanie-11",
+      "date": null,
+      "contract": "indépendant (freelance)",
+      "remote": false,
+      "subjects": [
+        "Windows Server",
+        "Active Directory",
+        "PowerShell",
+        "Hyper-V",
+        "Azure"
+      ],
+      "savedFile": "offers/1-formateur-windows-server-ad-powershell.md"
+    },
+    {
+      "title": "Indépendant - Formateurs PHP / Symfony (Occitanie) - Toulouse",
+      "url": "https://www.dawan.fr/recrutements/offres/independant-formateurs-php-symfony-occitanie-11",
+      "date": null,
+      "contract": "indépendant",
+      "remote": false,
+      "subjects": [
+        "PHP",
+        "Symfony",
+        "Laravel",
+        "Drupal"
+      ],
+      "savedFile": "offers/2-formateur-php-symfony-occitanie.md"
+    },
+    {
+      "title": "Page recrutement formateurs indépendants",
+      "url": "https://www.dawan.fr/recrutements/independants",
+      "date": null,
+      "contract": "indépendant",
+      "remote": false,
+      "subjects": [
+        "Linux/Ansible/Docker",
+        "front-end",
+        "Python/Django",
+        "Java/.NET",
+        "Cloud"
+      ],
+      "savedFile": "offers/3-recrutements-independants-page.md"
+    }
+  ],
+  "teachingOpportunities": "Formateurs indépendants (freelance), >=10 ans d'expérience et expérience pédagogique, CV via https://www.dawan.fr/recrutements/independants ; candidature spontanée CDD/CDI https://www.dawan.fr/recrutements/candidats ; contact commercial@dawan.fr, 09 72 37 73 73. Interventions en centre ou chez le client ; formation interne « Formateur : notions fondamentales » (2 j).",
+  "sources": [
+    "https://www.dawan.fr/recrutements",
+    "https://www.dawan.fr/media/livret-dawan-2026.pdf",
+    "https://www.dawan.fr/formations/formateurs/premiers-pas-en-formation/formateur-notions-fondamentales.pdf",
+    "https://www.dawan.fr/titres-diplomants/concepteurs-et-developpeurs/concepteur-developpeur-d'applications-cda/bac-3-concepteur-developpeur-d-applications-java-en-alternance",
+    "https://www.dawan.fr/recrutements/offres/montpellier-formation-technicien-superieur-systemes-et-reseaux-bac-2-en-continu-2",
+    "https://www.dawan.fr/recrutements/offres/independant-formateurs-windows-server-active-directory-powershell-occitanie-11",
+    "https://www.dawan.fr/recrutements/offres/independant-formateurs-php-symfony-occitanie-11"
+  ],
+  "dataQuality": "bonne : CDA Java (modules et jours) et offre formateur lues sur pages réelles ; TSSR seulement en vue d'ensemble ; le CDA Java est le programme générique national Dawan, proposé à Montpellier."
+}

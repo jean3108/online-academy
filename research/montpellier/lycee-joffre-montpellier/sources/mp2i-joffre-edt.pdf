@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <title>Documents à télécharger</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.min.css?v=1300">
+  <link rel="stylesheet" href="css/icones.min.css?v=1300">
+  <script type="text/javascript" src="js/jquery.min.js"></script>
+  <script type="text/javascript" src="js/commun.min.js?v=1300"></script>
+  <link rel="alternate" type="application/rss+xml" title="Flux RSS" href="rss/9c8ed7ff18c62629dc39/rss.xml">
+</head>
+<body>
+
+<header><h1>Documents à télécharger</h1></header>
+
+<nav>
+  <div id="iconesmenu">
+    <a class="icon-menu" title="Afficher le menu"></a>
+    <a class="icon-accueil" href="." title="Revenir à la page d'accueil"></a>
+    <a class="icon-recent" href="recent" title="Voir les  nouveaux contenus"></a>
+    <a class="icon-agenda" href="agenda" title="Voir l'agenda"></a>
+    <a class="icon-connexion" title="Se connecter"></a>
+  </div>
+  <div id="menu">
+    <hr>
+    <a href="docs"><span class="icon-rep"></span>&nbsp;Documents généraux</a>
+    <a class="menurep" href="docs?rep=30">Colloscope et groupes</a>
+    <a class="menurep" href="docs?rep=46">Emploi du temps et plannings</a>
+    <h3>Anglais</h3>
+    <a href="docs?anglais"><span class="icon-rep"></span>&nbsp;Documents à télécharger</a>
+    <h3>Chimie</h3>
+    <a href=".?chimie/liensC">Liens de cours</a>
+    <a href="docs?chimie"><span class="icon-rep"></span>&nbsp;Documents à télécharger</a>
+    <h3>Informatique</h3>
+    <a href="progcolles?info"><span class="icon-progcolles"></span>&nbsp;Programme de colles</a>
+    <a href="docs?info"><span class="icon-rep"></span>&nbsp;Documents à télécharger</a>
+    <h3>Mathématiques</h3>
+    <a href="docs?maths"><span class="icon-rep"></span>&nbsp;Documents à télécharger</a>
+    <h3>Physique</h3>
+    <a href=".?phys/python">Python</a>
+    <a href=".?phys/savphy">SAV du cours</a>
+    <a href=".?phys/liens-phys">Vidéos et animations</a>
+    <a href="progcolles?phys"><span class="icon-progcolles"></span>&nbsp;Programme de colles</a>
+    <a href="docs?phys"><span class="icon-rep"></span>&nbsp;Documents à télécharger</a>
+    <a class="menurep" href="docs?rep=10">Cours</a>
+    <a class="menurep" href="docs?rep=16">Devoirs surveillés</a>
+    <a class="menurep" href="docs?rep=12">Exercices</a>
+    <a class="menurep" href="docs?rep=13">Travaux pratiques</a>
+    <h3>Sciences de l'Ingénieur(e)</h3>
+    <a href="docs?SII"><span class="icon-rep"></span>&nbsp;Documents à télécharger</a>
+    <a class="menurep" href="docs?rep=246">Annales_DS_2025_2026</a>
+    <a class="menurep" href="docs?rep=213">Cycle 1: Analyse des systèmes complexes</a>
+    <a class="menurep" href="docs?rep=217">Cycle 2: Cinématique</a>
+    <a class="menurep" href="docs?rep=250">Cycle 3: SLCI</a>
+    <a class="menurep" href="docs?rep=333">Cycle 4: Résolution Statique</a>
+    <a class="menurep" href="docs?rep=283">DM</a>
+    <a class="menurep" href="docs?rep=253">DS</a>
+    <a class="menurep" href="docs?rep=321">Fiches Auto-Evaluation</a>
+    <a class="menurep" href="docs?rep=303">Informatique Python</a>
+    <h3>TIPE</h3>
+    <a href="docs?tipe"><span class="icon-rep"></span>&nbsp;Documents à télécharger</a>
+  </div>
+</nav>
+
+<section>
+  <div class="warning">Mauvais paramètre d'accès à cette page.</div>
+
+</section>
+
+<footer>Ce site est réalisé par le logiciel <a href="https://cahier-de-prepa.fr">Cahier de prépa</a>, publié sous <a href="Licence_CeCILL_V2-fr.html">licence libre</a>.&nbsp;<span class="icon-theme" title="Changer le thème lumineux/sombre"></span>&nbsp;<a class="icon-python" href="/basthon" title="Coder en Python directement dans votre navigateur"></a></footer>
+
+<div id="load"><img src="js/ajax-loader.gif"></div>
+<script type="text/javascript" src="js/lecture.min.js?v=1210"></script>
+
+<!-- script type="text/javascript" src="/zfiles/mtm.min.js"></script -->
+</body>
+</html>

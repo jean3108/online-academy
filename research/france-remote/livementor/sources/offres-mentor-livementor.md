@@ -1,0 +1,5 @@
+https://welovedevs.com/app/job/intervenant-formateur-developpeur-freelance
+
+Intervenant formateur - Développeur Freelance, LiveMentor, Paris 11e. Freelance. Programme destiné aux développeurs voulant lancer/développer une activité freelance ; 5 thématiques : marché du freelance et attentes clients, positionnement, recherche de missions, réussite en mission, gestion de l'activité long terme. Profil : développeurs freelances expérimentés, toute spécialité (React, Vue, Angular...). Rémunération non précisée. Publiée il y a ~8 mois, indiquée aujourd'hui non publiée (lecture 2026-12-11).
+
+Autre : https://www.welcometothejungle.com/fr/companies/livementor/jobs/mentor-encadrement-a-la-creation-d-agents-ia_paris (HTTP 403 au téléchargement direct ; contenu connu par l'index et un résumé de recherche) : Mentor - encadrement à la création d'agents IA (n8n, Make), freelance, 100 % distanciel, candidatures dès le 19/10/2026, clôturée ; recrute d'anciens entrepreneurs ou freelances, mentor libre de son organisation ; accompagnement individuel de 3, 6 ou 12 mois.

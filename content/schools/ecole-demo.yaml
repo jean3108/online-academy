@@ -1,0 +1,26 @@
+name: École Démo du Numérique
+shortName: Démo
+kind: École privée d'informatique
+sector: Numérique
+city: Montpellier
+website: https://example.com
+tagline: Apprendre le code par la pratique, à votre rythme.
+description: |-
+  École fictive servant d'exemple pour le format de contenu et le branding par école.
+
+  Elle illustre le thème personnalisé (couleurs, polices) appliqué aux pages de l'école et de ses parcours.
+isPublic: true
+theme:
+  preset: atelier
+  light:
+    primary: "#0f766e"
+    primary-hover: "#115e59"
+    primary-fg: "#ffffff"
+    primary-soft: "#ccfbf1"
+  dark:
+    primary: "#2dd4bf"
+    primary-hover: "#5eead4"
+    primary-fg: "#042f2e"
+    primary-soft: "#134e4a"
+  googleFonts:
+    - Inter:wght@400;600;700

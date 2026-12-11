@@ -1,0 +1,218 @@
+{
+  "slug": "alyra",
+  "name": "Alyra (école Blockchain & IA)",
+  "kind": "école en ligne",
+  "sector": "privé",
+  "city": "En ligne",
+  "website": "https://www.alyra.fr",
+  "summary": "École 100 % en ligne (blockchain et IA), cohortes de 3 mois avec lives d'experts du secteur, Qualiopi. Formats Focus 24 h, Focus+ 36 h, Session 90 h, Premium 120 h.",
+  "programs": [
+    {
+      "name": "Développement d'applications Blockchain",
+      "level": "formation professionnelle (non diplômante)",
+      "certification": "Bloc BC02 du RNCP39717 « Créer une application financière décentralisée » (AD Education)",
+      "nationalReference": null,
+      "modality": "100 % en ligne (e-learning + lives)",
+      "duration": "90 h en 3 mois (40 h e-learning, 40 h lives, 10 h accompagnement) ; 4 250 € ; Premium 120 h",
+      "url": "https://www.alyra.fr/formations/developpement-blockchain-crypto-session",
+      "maquetteUrls": [
+        "https://www.maformation.fr/formation/developpement-blockchain-196917"
+      ],
+      "savedFiles": [
+        "sources/developpement-blockchain-session.md",
+        "sources/programme-blockchain-maformation.md"
+      ],
+      "courses": [
+        {
+          "name": "Intro théorique",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "Fondements",
+          "topics": [
+            "cryptographie",
+            "théorie des jeux économiques",
+            "Bitcoin et Ethereum"
+          ]
+        },
+        {
+          "name": "Intro pratique",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "Prise en main",
+          "topics": [
+            "wallet",
+            "client blockchain",
+            "Remix"
+          ]
+        },
+        {
+          "name": "Solidity",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "Langage des smart contracts",
+          "topics": [
+            "apprentissage du langage",
+            "premiers projets"
+          ]
+        },
+        {
+          "name": "Outils",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "Environnements pro",
+          "topics": [
+            "Hardhat",
+            "Foundry",
+            "déploiement sur blockchain locale et publique"
+          ]
+        },
+        {
+          "name": "Tests unitaires",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "Qualité",
+          "topics": [
+            "méthodologie de test",
+            "coverage pertinent"
+          ]
+        },
+        {
+          "name": "Sécurité et optimisations",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "Bonnes pratiques",
+          "topics": [
+            "failles courantes",
+            "normes de développement",
+            "gestion mémoire et coût des transactions"
+          ]
+        },
+        {
+          "name": "Dapps : les bases",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "Front web",
+          "topics": [
+            "bibliothèques de communication avec la blockchain",
+            "lier contrats et site web",
+            "gestion des données d'une dapp"
+          ]
+        },
+        {
+          "name": "Dapps : approfondissements",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "Production",
+          "topics": [
+            "front-end avec frameworks leaders",
+            "application décentralisée optimisée",
+            "déploiement en production"
+          ]
+        },
+        {
+          "name": "Finance décentralisée (DeFi)",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "DeFi",
+          "topics": [
+            "théorie DeFi",
+            "code en production",
+            "interaction avec protocoles"
+          ]
+        },
+        {
+          "name": "Les NFTs",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "NFT",
+          "topics": [
+            "technologies associées",
+            "librairies",
+            "produit NFT complexe"
+          ]
+        },
+        {
+          "name": "Projet final et soutenances",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "Certification",
+          "topics": [
+            "cahier des charges",
+            "prototype de bout en bout",
+            "soutenance devant jury"
+          ]
+        }
+      ],
+      "detailed": true
+    },
+    {
+      "name": "Développement IA",
+      "level": "formation professionnelle",
+      "certification": "non précisée sur la page ouverte",
+      "nationalReference": null,
+      "modality": "100 % en ligne",
+      "duration": "90 h en 3 mois",
+      "url": "https://www.alyra.fr/formations/developpement-ia-session",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/developpement-ia-session.md"
+      ],
+      "courses": [],
+      "detailed": false
+    },
+    {
+      "name": "Expertise blockchain et crypto-actifs",
+      "level": "",
+      "certification": "",
+      "modality": "en ligne",
+      "duration": "",
+      "url": "https://www.alyra.fr/formations/technologie-ecosysteme-blockchain-session",
+      "courses": [],
+      "detailed": false
+    },
+    {
+      "name": "Finance décentralisée",
+      "level": "",
+      "modality": "en ligne",
+      "url": "https://www.alyra.fr/formations/finance-decentralisee-session",
+      "courses": [],
+      "detailed": false
+    },
+    {
+      "name": "Expertise IA",
+      "level": "",
+      "modality": "en ligne",
+      "url": "https://www.alyra.fr/formations/deploiement-ia-entreprise-session",
+      "courses": [],
+      "detailed": false
+    },
+    {
+      "name": "Outils IA (agents, automatisation)",
+      "level": "",
+      "modality": "en ligne",
+      "url": "https://www.alyra.fr/formations/outils-ia-agents-automatisation-focus",
+      "courses": [],
+      "detailed": false
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre ni page de recrutement trouvée. Intervenants = experts de l'écosystème (lives 2 à 3 par semaine). Contact : bonjour@alyra.fr, 01 76 42 11 91, https://www.alyra.fr/rendez-vous. Candidature spontanée en tant qu'expert/formateur (statut non précisé).",
+  "sources": [
+    "https://www.alyra.fr",
+    "https://www.alyra.fr/formations/developpement-blockchain-crypto-session",
+    "https://www.alyra.fr/formations/developpement-ia-session",
+    "https://www.maformation.fr/formation/developpement-blockchain-196917"
+  ],
+  "dataQuality": "moyenne : programme blockchain bien documenté (heures par module absentes) ; programme IA non détaillé ; aucune offre d'emploi."
+}

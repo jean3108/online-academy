@@ -1,0 +1,98 @@
+{
+ "slug": "epsi-montpellier",
+ "name": "EPSI Montpellier",
+ "kind": "école privée",
+ "sector": "privé",
+ "city": "Montpellier",
+ "website": "https://www.epsi.fr/campus/montpellier/",
+ "summary": "Campus EPSI (alternance) : BTS SIO, bachelors dev/IA et sys/réseaux/cybersécurité, bac+5 experts ; 150+ intervenants professionnels.",
+ "programs": [
+  {
+   "name": "BTS SIO (SLAM / SISR)",
+   "level": "bac+2",
+   "certification": "BTS SIO, RNCP40792",
+   "nationalReference": "BTS SIO SLAM / SISR",
+   "modality": "initial/alternance (non précisé)",
+   "duration": "2 ans",
+   "url": "https://www.epsi.fr/programmes/bts-sio-services-informatiques-aux-organisations",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/bts-sio.md"
+   ],
+   "detailed": false,
+   "localNotes": "Aucun programme détaillé publié en ligne (brochure sur demande) ; scolarité 7 590 € année 1 ; spécialité choisie en 2e année.",
+   "courses": []
+  },
+  {
+   "name": "Développeur IA Full Stack",
+   "level": "non précisé",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "url": "https://www.epsi.fr/programmes/bachelor-dev-ops",
+   "courses": []
+  },
+  {
+   "name": "Administrateur Systèmes, Réseaux et Cybersécurité",
+   "level": "non précisé",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "url": "https://www.epsi.fr/programmes/bachelor-sys-ops",
+   "courses": []
+  },
+  {
+   "name": "Expert Cybersécurité",
+   "level": "non précisé",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "url": "https://www.epsi.fr/programmes/msc-expert-en-cybersecurite-niveau-bac-5",
+   "courses": []
+  },
+  {
+   "name": "Expert IA et Data Sciences",
+   "level": "non précisé",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "url": "https://www.epsi.fr/programmes/expert-ia",
+   "courses": []
+  },
+  {
+   "name": "Expert DevOps",
+   "level": "non précisé",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "url": "https://www.epsi.fr/programmes/ingenierie-informatique",
+   "courses": []
+  },
+  {
+   "name": "Expert Architecte Virtualisation Cloud",
+   "level": "non précisé",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "url": "https://www.epsi.fr/programmes/ingenierie-informatique-cloud",
+   "courses": []
+  },
+  {
+   "name": "Les fondamentaux de l'IT",
+   "level": "non précisé",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "url": "https://www.epsi.fr/programmes/informatique-les-fondamentaux-bac-1-et-2",
+   "courses": []
+  },
+  {
+   "name": "Préparation Opérationnelle à l'Emploi (POE)",
+   "level": "non précisé",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "url": "https://www.epsi.fr/programmes/poe-preparation-operationnelle-emploi-informatique-epsi",
+   "courses": []
+  }
+ ],
+ "jobOffers": [],
+ "teachingOpportunities": "Aucune offre publique ; l'école recourt à 150+ intervenants professionnels. Voie : contact du campus (349 rue de la Cavalade) ou onglet Carrières d'epsi.fr (non consulté en détail). Statut probable vacataire ; distanciel inconnu.",
+ "sources": [
+  "https://www.epsi.fr/campus/montpellier/",
+  "https://www.epsi.fr/programmes/bts-sio-services-informatiques-aux-organisations"
+ ],
+ "dataQuality": "faible : aucun cours détaillé (programmes non publiés en ligne), liste vide ; aucune offre."
+}

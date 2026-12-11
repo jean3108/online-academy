@@ -1,0 +1,12 @@
+{
+ "slug":"livementor","name":"LiveMentor","kind":"plateforme e-learning (formations entrepreneuriat/freelance avec mentors)","sector":"privé","city":"Paris (missions 100 % télétravail)","website":"https://www.welcometothejungle.com/fr/companies/livementor",
+ "summary":"Plateforme de formations en ligne pour lancer une activité, avec accompagnement individuel par un mentor (3, 6 ou 12 mois). Recrute des mentors/intervenants freelance à distance, y compris sur l'IA (n8n, Make) et pour des développeurs freelances. Site propre non consulté (seulement pages d'offres et résumés de recherche).",
+ "programs":[],
+ "jobOffers":[
+  {"title":"Mentor - Encadrement à la création d'agents IA","url":"https://www.welcometothejungle.com/fr/companies/livementor/jobs/mentor-encadrement-a-la-creation-d-agents-ia_paris","date":"candidatures dès 19/10/2026, clôturée","contract":"Freelance","remote":"100 % distanciel","subjects":["agents IA","n8n","Make"],"savedFile":"offers/1-mentor-agents-ia.md"},
+  {"title":"Intervenant formateur - Développeur Freelance","url":"https://welovedevs.com/app/job/intervenant-formateur-developpeur-freelance","date":"~avril 2026 (il y a 8 mois), non publiée désormais","contract":"Freelance","remote":"non précisé (Paris 11e)","subjects":["activité freelance de développeur","React","Vue","Angular"],"savedFile":"offers/2-intervenant-formateur-developpeur-freelance.md"}
+ ],
+ "teachingOpportunities":"Mentors freelance recrutés ponctuellement via Welcome to the Jungle et WeLoveDevs (candidature express). Profil : anciens entrepreneurs / freelances expérimentés ; mentor libre de son organisation ; rémunération non publiée. Aucune offre ouverte confirmée au 2026-12-11.",
+ "sources":["https://www.welcometothejungle.com/fr/companies/livementor/jobs/mentor-encadrement-a-la-creation-d-agents-ia_paris","https://welovedevs.com/app/job/intervenant-formateur-developpeur-freelance"],
+ "dataQuality":"faible : aucun programme ni cours (LiveMentor ne propose pas de cursus informatique diplômant sur les pages lues) ; offres connues par l'index et un résumé, page WTTJ en 403."
+}

@@ -1,0 +1,215 @@
+{
+ "slug": "epitech-montpellier",
+ "name": "Epitech Montpellier (IONIS)",
+ "kind": "école privée",
+ "sector": "privé",
+ "city": "Montpellier",
+ "website": "https://www.epitech.eu/ecole-informatique-montpellier/",
+ "summary": "École d'informatique en pédagogie par projets (sans cours magistraux), Programme Grande École bac+5, Bachelors, MSc/MBA en alternance.",
+ "programs": [
+  {
+   "name": "Programme Grande École",
+   "level": "bac+5",
+   "certification": "Diplôme d'Expert(e) en technologies de l'information visé ; titre Expert(e) en ingénierie logicielle RNCP niveau 7 (code non précisé dans la brochure)",
+   "nationalReference": null,
+   "modality": "présentiel, stages/temps partiel en entreprise",
+   "duration": "5 ans",
+   "url": "https://www.epitech.eu/programme-grande-ecole-informatique/",
+   "maquetteUrls": [
+    "https://www.epitech.eu/wp-content/uploads/PGE-31-03-2026.pdf"
+   ],
+   "savedFiles": [
+    "sources/PGE-31-03-2026.pdf",
+    "sources/PGE-31-03-2026.txt",
+    "sources/pge-programme-web.md"
+   ],
+   "detailed": true,
+   "courses": [
+    {
+     "name": "Programmation système",
+     "semesterOrBlock": "A1",
+     "hours": null,
+     "ects": null,
+     "description": "Linux : processus, périphériques, système de fichiers",
+     "topics": [
+      "processus",
+      "accès aux périphériques",
+      "système de fichiers"
+     ]
+    },
+    {
+     "name": "Programmation graphique",
+     "semesterOrBlock": "A1",
+     "hours": null,
+     "ects": null,
+     "description": "Programmes exploitant les capacités graphiques (jeux, interfaces)",
+     "topics": [
+      "bibliothèques graphiques tierces",
+      "interactions utilisateur"
+     ]
+    },
+    {
+     "name": "Mathématiques appliquées",
+     "semesterOrBlock": "A1",
+     "hours": null,
+     "ects": null,
+     "description": "Géométrie et algèbre linéaire en programmes",
+     "topics": [
+      "géométrie",
+      "algèbre linéaire",
+      "jeu vidéo / image de synthèse"
+     ]
+    },
+    {
+     "name": "Algorithmie",
+     "semesterOrBlock": "A1",
+     "hours": null,
+     "ects": null,
+     "description": "Fondamentaux de l'algorithmie",
+     "topics": [
+      "tri",
+      "structures de données",
+      "complexité"
+     ]
+    },
+    {
+     "name": "Programmation orientée objet",
+     "semesterOrBlock": "A2",
+     "hours": null,
+     "ects": null,
+     "description": "Architecture logicielle, abstraction et modularité",
+     "topics": [
+      "abstraction",
+      "modularité"
+     ]
+    },
+    {
+     "name": "Programmation système : réseau et mémoire",
+     "semesterOrBlock": "A2",
+     "hours": null,
+     "ects": null,
+     "description": "Client/serveur, protocoles, mémoire",
+     "topics": [
+      "architecture client/serveur",
+      "protocoles de communication",
+      "allocation mémoire",
+      "programmation bas niveau"
+     ]
+    },
+    {
+     "name": "Programmation concurrente",
+     "semesterOrBlock": "A2",
+     "hours": null,
+     "ects": null,
+     "description": "Parallélisation et accès concurrent",
+     "topics": [
+      "parallélisation",
+      "multi-pipeline",
+      "race condition"
+     ]
+    },
+    {
+     "name": "Électifs A2 : Big Data Analytics, DevOps, Instrumentation, Programmation fonctionnelle, Mathématiques et probabilités, Sécurité internet",
+     "semesterOrBlock": "A2",
+     "hours": null,
+     "ects": null,
+     "description": "Modules électifs",
+     "topics": [
+      "analyse de données massives (finance)",
+      "automatisation DevOps",
+      "rétroingénierie ELF",
+      "paradigme fonctionnel",
+      "statistiques/probabilités",
+      "tests d'intrusion web"
+     ]
+    },
+    {
+     "name": "Programmation orientée objet avancée",
+     "semesterOrBlock": "A3",
+     "hours": null,
+     "ects": null,
+     "description": "Généricité, modularité, scalabilité",
+     "topics": [
+      "généricité",
+      "scalabilité",
+      "multi-OS"
+     ]
+    },
+    {
+     "name": "Architectures web et mobile",
+     "semesterOrBlock": "A3",
+     "hours": null,
+     "ects": null,
+     "description": "Applications web complexes, API",
+     "topics": [
+      "API",
+      "interconnexion de SI"
+     ]
+    },
+    {
+     "name": "Programmation fonctionnelle avancée",
+     "semesterOrBlock": "A3",
+     "hours": null,
+     "ects": null,
+     "description": "Concepts avancés",
+     "topics": [
+      "modélisation et interprétation de données"
+     ]
+    },
+    {
+     "name": "Électifs A3 : Intelligence Artificielle, Mathématique et calcul scientifique, Cybersécurité avancée, DevOps et Containers",
+     "semesterOrBlock": "A3",
+     "hours": null,
+     "ects": null,
+     "description": "Modules électifs",
+     "topics": [
+      "système de décision (Gomoku)",
+      "cryptographie, réseaux de neurones, graphes",
+      "pen test infra/cloud, élévation de privilège",
+      "pipelines CI/CD"
+     ]
+    }
+   ],
+   "localNotes": "Année 1 : piscine C 5 semaines ; A2 : piscine paradigmes C++/Haskell/Rust, stage 4-6 mois ; A3 : piscine Survivor, EIP ; A4 international ; A5 majeures à Paris. Heures et ECTS non publiés."
+  },
+  {
+   "name": "Bachelor (IA, Cybersécurité, Concepteur Développeur d'Applications Web)",
+   "level": "bac+3",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "modality": "présentiel",
+   "duration": "3 ans",
+   "url": "https://www.epitech.eu/formation-bachelor-ecole-informatique/",
+   "courses": []
+  },
+  {
+   "name": "Master of Science (Cybersécurité, Cloud, Big Data, VR, IA, Robotique & IoT)",
+   "level": "bac+5",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "modality": "alternance",
+   "duration": "non précisée",
+   "url": "https://www.epitech.eu/formation-alternance/master-of-science-post-bac3/",
+   "courses": []
+  },
+  {
+   "name": "MBA (spécialisations métiers du numérique)",
+   "level": "bac+5",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "modality": "alternance",
+   "duration": "non précisée",
+   "url": "https://www.epitech.eu/formation-alternance/",
+   "courses": []
+  }
+ ],
+ "jobOffers": [],
+ "teachingOpportunities": "Aucune offre publique. Epitech revendique une pédagogie sans « professeurs » ; ~150 entreprises partenaires interviennent sur le campus. Voie : contact du campus (3 place Paul Bec) / rdv https://www.epitech.eu/rdv-personnalise/ ; statut probable vacataire/intervenant pro. Recrutement 100 % distanciel : inconnu.",
+ "sources": [
+  "https://www.epitech.eu/ecole-informatique-montpellier/",
+  "https://www.epitech.eu/programme-grande-ecole-informatique/",
+  "https://www.epitech.eu/wp-content/uploads/PGE-31-03-2026.pdf",
+  "https://www.epitech.eu/documentation-ecole-informatique/"
+ ],
+ "dataQuality": "moyenne : brochure PGE officielle avec modules (sans heures/ECTS/code RNCP) ; aucune offre."
+}

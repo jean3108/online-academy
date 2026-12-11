@@ -1,0 +1,139 @@
+{
+ "slug": "lycee-joffre-montpellier",
+ "name": "Lycée Joffre",
+ "kind": "lycée",
+ "sector": "public",
+ "city": "Montpellier",
+ "website": "https://lycee-joffre-montpellier.mon-ent-occitanie.fr/",
+ "summary": "Grand lycée public de Montpellier avec un pôle informatique : spécialité NSI, classes préparatoires MP2I/MPSI/MP option info/MPI et CPES avec l'UM. Recrutement Éducation nationale.",
+ "programs": [
+  {
+   "name": "Prépa MP2I 1re année",
+   "level": "bac+1 (CPGE)",
+   "certification": "Pas de diplôme ; accès aux concours des grandes écoles",
+   "nationalReference": "Programme national MP2I (CPGE)",
+   "modality": "présentiel temps plein",
+   "duration": "1 an",
+   "url": "https://diplomeo.com/diplomes/186394",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/mp2i-diplomeo.md",
+    "sources/cahier-de-prepa-mp2i-joffre.md"
+   ],
+   "detailed": true,
+   "courses": [
+    {
+     "name": "Mathématiques",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Analyse, algèbre, probabilités",
+     "topics": [
+      "analyse (fonctions, suites, limites)",
+      "algèbre (matrices, espaces vectoriels)",
+      "probabilités et statistiques"
+     ]
+    },
+    {
+     "name": "Physique",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Mécanique, thermodynamique, électromagnétisme",
+     "topics": [
+      "cinématique",
+      "dynamique",
+      "thermodynamique",
+      "électromagnétisme"
+     ]
+    },
+    {
+     "name": "Informatique",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Informatique de la MP2I (cours, TD/TP, Python)",
+     "topics": [
+      "algorithmique",
+      "programmation Python",
+      "programmation C",
+      "structures de données"
+     ]
+    },
+    {
+     "name": "Ingénierie (Sciences de l'ingénieur)",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Modélisation et systèmes",
+     "topics": [
+      "modélisation",
+      "méthodes numériques",
+      "introduction aux systèmes automatisés",
+      "cycles: analyse des systèmes complexes, cinématique, SLCI, résolution statique"
+     ]
+    },
+    {
+     "name": "Anglais et communication",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Langues et transversal",
+     "topics": [
+      "anglais scientifique",
+      "communication écrite et orale",
+      "méthodologie"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spécialité NSI (lycée)",
+   "level": "bac (cycle terminal)",
+   "certification": "Baccalauréat général",
+   "nationalReference": "NSI Première/Terminale (programme national)",
+   "modality": "présentiel",
+   "duration": "2 ans",
+   "url": null,
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "MPSI / MP option informatique, MPI 2e année",
+   "level": "bac+2 (CPGE)",
+   "certification": "Pas de diplôme",
+   "nationalReference": "Programmes nationaux CPGE",
+   "modality": "présentiel",
+   "duration": "1-2 ans",
+   "url": "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-joffre",
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "CPES Modélisation et numérique (avec l'UM)",
+   "level": "bac+3 (CPES)",
+   "certification": null,
+   "nationalReference": null,
+   "modality": "présentiel",
+   "duration": null,
+   "url": null,
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [],
+ "teachingOpportunities": "Lycée public : enseignants titulaires (CAPES/agrégation) ou contractuels recrutés via le rectorat de Montpellier ; pas de vacation distancielle repérée. Aucune offre trouvée.",
+ "sources": [
+  "https://www.cahier-de-prepa.fr/mp2i-joffre/download?id=1137",
+  "https://diplomeo.com/diplomes/186394",
+  "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-joffre (403)",
+  "https://cpes.edu.umontpellier.fr/files/2026/01/2026CpesJoffre_Immersion.pdf (hors sujet informatique)"
+ ],
+ "dataQuality": "moyenne : cours MP2I issus d'une fiche tierce (diplomeo) à granularité thématique, pas de maquette officielle horaire ; ONISEP bloqué ; aucune offre."
+}

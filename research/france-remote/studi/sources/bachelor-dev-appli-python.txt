@@ -1,0 +1,793 @@
+                                     Bachelor Développeur d'application
+                                     Python
+        Eligible CPF
+                                     En partenariat académique avec
+
+                                     Le développeur Python qui code aussi bien le web que la data, c'est vous.
+            Bac+3
+
+                                     Partez d’un besoin client et transformez le en solution concrète. Analysez le besoin,
+      100% en ligne                  benchmarkez, rédigez un cahier des charges, concevez vos maquettes sur Figma et
+                                     Adobe XD et posez une architecture logicielle adaptée.
+         IA intégrée
+
+                                     Le pilotage fait aussi partie du métier. Travaillez avec Scrum, Kanban, JIRA, Trello et
+          Durée estimée*:            UML, puis maîtrisez les tests, l’intégration et le déploiement continus.
+
+          450h
+          10 mois                    Passez ensuite au cœur du parcours avec Python : scripting, programmation orientée
+                                     objet, développement web avec Flask, Jinja et Django, conception d’API REST,
+          Tarif pour les
+                                     manipulation de données avec pandas et numpy, visualisation avec matplotlib, Seaborn
+          particuliers :
+                                     et Bokeh, tableaux de bord avec Streamlit tout en intégrant l’IA dans vos pratiques
+          À partir de                de développement, d’analyse et d’automatisation. Complétez cette pratique avec
+          5 390 € TTC                HTML, CSS, JavaScript, React Native, les bases SQL et NoSQL et Git.
+
+          Lieu :
+          100% en ligne              Vous développez ainsi un profil capable de concevoir, piloter et construire une
+                                     application Python, du back end à la data.
+          Démarrage :
+          A tout moment
+          de l'année
+                                     Vous serez capable de :
+                                        Traduire un besoin client en cahier des charges, maquettes et architecture logicielle
+          Certification :               Piloter un projet en agile, du backlog aux tests et au déploiement continu
+          Titre RNCP                    Développer en Python, du web back-end avec Django et Flask aux API REST
+                                        Manipuler et visualiser des données avec pandas, matplotlib, Seaborn et Streamlit
+          Niveau 6                      Piloter l’adoption de l’IA dans les projets de développement
+          (Bac+3)
+
+
+                                        Vous obtiendrez à l’issue de la formation :
+
+
+                                               Titre RNCP
+
+                                               Titre RNCP “Concepteur développeur de solutions digitales” de HETIC,
+                                               niveau 6 enregistré au RNCP sous le numéro RNCP 36146 par décision de
+                                               France Compétences du 26/01/2022
+
+                                               Diplôme                                   &
+
+                                               Diplôme Développeur d'application Python délivré par Studi en partenariat
+                                               avec Le Wagon
+
+                                        (?) : Sous réserve de réussite aux épreuves finales.
+                                        Le Diplôme Studi est un Diplôme d'école, il ne s'agit pas d'un Diplôme d'Etat, d'un Titre RNCP ou d'un Titre
+                                        Professionnel reconnu par l'Etat.
+
+
+
+
+*La durée en heures et en mois
+est une durée moyenne estimée
+pour la réalisation de la
+formation. La durée de réalisation
+effective peut être, selon chaque
+apprenant, inférieure ou
+supérieure à la durée estimée,
+sans incidence sur le tarif de la
+formation. La durée indiquée est
+donnée à titre indicatif et n’est
+pas contractuelle. Elle sera
+précisée lors de votre entretien
+avec votre conseiller en
+formation.
+** Voir les CGV Studi                                                      Programme en vigueur le 11/12/2026 | 01 85 53 44 92 | contact@studi.fr
+                                          Programme détaillé
+
+                                                                    Conception avancée : menu déroulant, incrustation
+Conception et spécification d'une                                   d'écran, personnaliser le design
+solution digitale                                                   Créer un prototype, partager et exporter
+
+
+                                                                 Définir la méthodologie, la roadmap, les ressources et
+Analyser les besoins client et identifier les solutions          les livrables
+adaptées                                                            Introduction à l'organisation d'un projet digital
+                                                                    Méthodologie pour piloter un projet digital : une
+   La veille et l'innovation                                        démarche itérative
+   Les modes d'innovation                                           Le rôle du chef de projet digital
+   Les entreprises et l'innovation                                  Les modes de gestion de projet dits "classiques"
+   La créativité moteur de l'innovation                             Les méthodologies agiles
+   Panorama des techniques de créativité                            Les processus et les disciplines de la gestion de
+   L'écosystème d'un projet digital                                 projet selon le PMBOK
+   Étude comparative, le benchmark des solutions                    Les acteurs et les ressources du projet
+   existantes                                                       La première découpe du projet
+   Définir la cible de la solution digitale                         La construction du planning
+   Les principaux acteurs d’un projet digital : la                  La gestion du budget du projet
+   maîtrise d’oeuvre                                                La gestion des risques
+   Les principaux acteurs d’un projet digital : la                  La communication autour du projet
+   maîtrise d’ouvrage
+   Identifier les parties prenantes
+   Etablir la gouvernance du projet, définir les rôles et        Concevoir une solution digitale
+   les responsabilités
+   Comprendre les enjeux et les retombées d’un projet               La réalisation d'une étude d'opportunité
+   Le cahier des charges : l'expression du besoin                   Le rôle de la note de cadrage
+                                                                    L'étude de faisabilité
+                                                                    L'analyse des risques
+Définir les options techniques de la solution digitale              L'analyse fonctionnelle
+                                                                    Proposer une solution optimale en termes de coût
+   Les spécificités du projet digital                               Proposer une solution optimale en termes de délais
+   Le recueil de l'analyse des besoins                              de production
+   Définir la solution et le projet cibles                          Proposer une solution optimale en termes de
+   Définir les objectifs et faire valider l’opportunité du          performance attendue
+   projet                                                           Proposer une solution optimale en termes de
+   Le choix technologique de la solution                            pérennité
+   Le cahier des charges technique : détailler la mise              L'utilité du suivi de la performance
+   en œuvre                                                         Les indicateurs de suivi selon les objectifs
+   Le cahier des charges technique : du besoin à la                 La construction d'un tableau de bord opérationnel
+   solution technique
+   Le cahier des charges technique : description
+   fonctionnelle et technique                                    Découvrir les méthodologies de gestion de projets
+   La présentation et la validation de sa solution               agiles
+   L'utilisation en interne du CDC
+                                                                    Les méthodologies agiles
+                                                                    Introduction à la méthode Scrum
+Découvrir Adobe XD                                                  Comprendre Kanban
+                                                                    Présentation du diagramme de Gantt
+   Présentation générale
+   Gestion des documents
+   Les outils de dessin vectoriel                                Concevoir l’architecture logicielle de la solution
+   Les textes
+   Importation de fichiers et d'images                              L’architecture en appels et retours
+   Les différents effets graphiques                                 L’architecture en couches
+   Création d'éléments répétés                                      L’architecture centrée sur les données
+   Redimensionnement réactif                                        L’architecture en flot de données
+   Utilisation des composants                                       L’architecture orientée objets
+   Utilisation et gestion des Actifs                                L’architecture orientée agents
+   Le mode Prototype
+   Plug-ins
+   Partage de designs et de prototypes                           Comprendre la spécification fonctionnelle
+   Les différents types d'export                                    Comprendre les objectifs de la spécification
+                                                                    fonctionnelle
+                                                                    Comment rédiger une spécification fonctionnelle
+Utiliser l'éditeur de graphiques Figma
+   Présentation de l'application
+                                                                 Elaborer un cahier des charges fonctionnel
+   L'application Figma
+   Importation et exportation de fichiers, utilisation de           Le cahier des charges fonctionnel : le contexte du
+   modèles                                                          projet et ses enjeux
+
+
+
+
+                                                             Programme en vigueur le 11/12/2026 | 01 85 53 44 92 | contact@studi.fr
+   Le cahier des charges fonctionnel : la portée de la         Comprendre la modélisation UML
+   solution
+   Le cahier des charges fonctionnel : les contraintes            Introduction à la modélisation conceptuelle de
+   Le cahier des charges fonctionnel : les parcours               données avec UML
+   utilisateurs                                                   Les diagrammes de classes
+   Le cahier des charges fonctionnel : les                        Les diagrammes d'objets
+   fonctionnalités clés et les spécifications                     Les diagrammes de composants
+   Le cahier des charges fonctionnel : l'approche                 Les diagrammes de déploiement
+   créative                                                       Les diagrammes des paquets
+   Le cahier des charges fonctionnel : l'organisation du          Les diagrammes de structure composite
+   projet                                                         Les diagrammes de profils
+                                                                  Diagrammes de cas d'utilisation UML (UML use
+                                                                  case diagram)
+Définir les objectifs SMART de sa solution digitale               Les diagrammes états-transitions
+                                                                  Les diagrammes d'activité
+   Le recueil et l'analyse des besoins                            Les diagrammes de séquence
+   La validation de la solution                                   Les diagrammes de communication
+   Le droit du web                                                Les diagrammes global d'interaction
+   Définition du droit numérique                                  Les diagrammes de temps
+   Les responsabilités des intervenants
+   Le droit pénal de l'informatique
+   L'informatique sur le lieu de travail                       Utiliser l'outil Agile : Scrum
+   La législation comparée
+   L'informatique et droit public                                 Comprendre les différents cycles de vie des projets
+                                                                  en méthode Agile
+   Le cadre juridique du e-commerce                               Définir le cadre de la solution digitale
+   Les textes de référence                                        La préparation du backlog
+                                                                  La notion de travail en sprint
+Gestion, pilotage et testing d'une                                Les retours et les feedbacks
+                                                                  La réitération en fonction des feedbacks
+Solution Digitale                                                 Le rôle du Scrum Master
+                                                                  Le rôle du product owner
+
+Manager et piloter les tâches avec ses équipes projet          Utiliser l'outil Agile : Kanban
+grâce à TRELLO                                                    L'application Smartsheet
+   L'application Trello                                           La plateforme Monday
+   Création du compte
+   Découverte de l'interface
+   Découvrir le contenu d'un projet                            Tester son application Web
+   Le travail collaboratif : les membres                          L’examen des exigences
+   Le travail collaboratif : les équipes                          Les tests d’usabilité
+   Les tableaux                                                   Les tests unitaires
+   Les listes                                                     Les tests d’intégration
+   Les cartes                                                     Les tests des composants
+   Les checklists                                                 Les tests de bout en bout (End to End)
+   Les utilitaires                                                Les tests d’acceptation
+   Les Power-ups                                                  Les tests de régression
+                                                                  Intégration continue
+                                                                  Le déploiement continu (CD)
+Manager et piloter les tâches avec ses équipes projet
+grâce à JIRA
+                                                               Réaliser des tests fonctionnels
+   Découvrir JIRA
+   Apprendre JIRA                                                 Les notions de test unitaire et test fonctionnel
+   Les méthodologies agiles avec JIRA                             Les tests unitaires avec PHPUnit
+   JIRA pour les équipes                                          Les tests fonctionnels avec WebTestCase et
+                                                                  Panther
+   JIRA pour les administrateurs
+                                                                  Les tests unitaires avec les mocks
+   Utiliser JIRA avec Gitlab                                      Le Test Driven Development
+                                                                  Les services
+                                                                  L'Ajax avec Axios et Symfony
+Gérer son projet avec GanttProject
+                                                                  Tests d'intégration et recette fonctionnelle
+   Apprendre à utiliser Gantt project                             Mesurer son application
+   Cadrer le projet                                               A/B testing
+   Construire le plan de projet
+   Création des dépendances
+   Gérer les affichages                                        Proposer des solutions suite à un audit
+   Le réseau du projet                                            La résolution d'une situation critique pour la survie
+   Gérer les ressources                                           du projet
+   Le suivi de projet                                             Le suivi des indicateurs qualité et amélioration
+   Les outils d'impression et d'exportation                       continue
+   Application - Gestion de projet - GanttProject                 La conception de la solution grâce au Design
+                                                                  Thinking
+
+
+
+
+                                                           Programme en vigueur le 11/12/2026 | 01 85 53 44 92 | contact@studi.fr
+   Design Thinking : La phase d’empathie, la
+   compréhension du besoin                                  Développer des sites web dynamiques avec PHP
+   Design Thinking : Définir la problématique
+   Design Thinking : La phase d’idéation                       PHP et HTML (sorties)
+   Design Thinking : La phase de prototypage de la             Les types de données, les variables et les
+   solution                                                    constantes
+   Design thinking : La phase de test de la solution           Les opérateurs de comparaison et les expressions
+                                                               booléennes
+                                                               Les fonctions
+Développement d’une solution                                   Les tableaux
+digitale avec Python                                           Les conditions
+                                                               Les boucles
+                                                               Créer ses propres fonctions
+                                                               L'organisation des fichiers PHP
+                                                               Les superglobales Get, Post et Files
+Piloter la production de contenus digitaux
+                                                               Les superglobales Server, Env et Session
+   Comment et pourquoi se former à la production de            La sécurité
+   contenus digitaux ?                                         La manipulation des dates
+   Introduction à la production de contenus digitaux           La manipulation des fichiers en PHP
+   La création de contenu digital en adéquation avec           Les expressions régulières
+   sa cible                                                    Utiliser la documentation PHP et Standard de
+   L'orientation artistique et le brief créatif                codage PHP
+   La gestion de la production de contenus digitaux            La préparation de l'environnement de travail
+   La mise en place opérationnelle de sa stratégie de          La programmation Orientée Objet : concepts de
+   production de contenus                                      base
+   La proposition de production de contenu                     La programmation Orientée Objet : concepts
+   Application - Piloter la production de contenus             avancés
+   digitaux                                                    La gestion des erreurs
+                                                               La programmation Orientée Objet : Design Patterns
+                                                               La programmation Orientée Objet : L’encapsulation
+                                                               et la visibilité
+Créer un site web avec HTML, CSS et le Framework               Le modèle MVC
+Bootstrap
+   Introduction HTML et CSS                                 Créer et administrer une base de données relationnelle
+   Syntaxe générale de HTML
+   L'organisation du texte                                     Introduction générale aux bases de données, notion
+   Un langage hypertexte                                       de SGBDR
+   Le multimédia en HTML                                       Modèle conceptuel de données et modèle logique
+                                                               de données
+   Introduction au CSS
+                                                               Les diagrammes fonctionnels
+   CSS3 : Le stylage du texte
+                                                               Le diagramme de classe
+   La structuration logique en HTML5 et le modèle de
+   boîtes en CSS3                                              Introduction au passage UML-Relationnel
+   Les sélecteurs CSS                                          Création et alimentation de bases de données SQL
+                                                               L'interrogation de bases de données SQL
+   La mise en page avec CSS
+                                                               Découvrir un autre SGBDR : PostgreSQL
+   La création de tableaux
+                                                               Connexion à la base de données en PHP
+   La création de formulaires
+                                                               PHP/PDO : accès en lecture/écriture
+   Layout avec CSS Grid
+                                                               Les requetes SQL
+   Les effets avancés de CSS
+                                                               Les fonctions SQL
+   Utiliser des documentations CSS
+                                                               Les jointures SQL
+   Le responsive design
+                                                               Gérer les accès des utilisateurs au niveau PHP et
+   Valider la qualité de son site                              BD
+   L'installation et la prise en main du framework             Découverte d'un ORM PHP
+   Bootstrap : Hello world
+                                                               Projet : Créer et administrer une base de données
+   La grille bootstrap
+                                                               Introduction NOSQL
+   Les éléments bootstrap                                      Introduction à MongoDB
+   Les composants bootstrap
+   Ouverture vers d'autres framework CSS
+   SASS                                                     Créer et administrer une base de données non
+   Le référencement des sites Web
+   Déployer son site sur le Web                             relationnelle
+                                                               Introduction NOSQL
+                                                               Introduction à MongoDB
+Dynamiser vos sites web avec JavaScript
+   La programmation événementielle en JavaScript
+   Le formulaire HTML et JavaScript                         Développer une application web avec Python
+   Initiation aux objets et aux classes                        L'interpréteur de commande Python
+   L'API DOM                                                   Environnements de travail
+   Présentation de la librairie JQuery                         Variables et types de données
+   Les bases de JQuery                                         Portée des variables et notion de référence
+   La programmation AJAX                                       Conditions en Python
+   Les promesses et l'API Fetch                                Boucles en Python
+   L'utilisation de JSON                                       Les structures de données en Python
+   L'API Canvas en JavaScript                                  Structure d'un programme - fonctions
+
+
+
+
+                                                        Programme en vigueur le 11/12/2026 | 01 85 53 44 92 | contact@studi.fr
+   Améliorer la qualité du code
+   Structure d'un programme - modules                       Utiliser des API
+   Améliorer la qualité du code - les tests unitaires
+   Notions théoriques de classe                                Les API d'authentification (OAuth, ..)
+   Constructeur et mot-clé self                                Les API Google / AWS
+   Les méthodes spéciales                                      Les API de paiement
+   L'héritage
+   La notion de décorateur en Python                        Utiliser un outil de gestion de version de code source
+   Chaîne de caractères en Python                              Introduction à la ligne de commande
+   La gestion du temps en Python                               Introduction à Git et Github
+   Mathématiques en Python
+                                                               Les bases
+   Plus loin en mathématiques
+                                                               Les interactions avec le dépôt distant
+   Visualiser des données sous formes de graphiques
+                                                               Naviguer dans l'historique
+   Gestion des fichiers en Python
+                                                               La gestion des branches
+   Requêtes HTTP
+                                                               Les branches avec Git - Rebaser
+   Les bases de données relationnelles et Python
+   Notion d'ORM (object-relational mapping)                    Les bonnes pratiques
+   Cadre théorique de Flask                                    Projet - Utiliser Git et Github pour gérer son code
+                                                               source
+   Le moteur de template Jinja
+                                                               Introduction à Gitlab
+   Déploiement en ligne du site Flask
+   Cadre théorique de Django
+   Les modèles en Django                                    Maintenir et documenter son projet
+   Les vues en Django
+   API REST en Python                                          La documentation de l'architecture et du code
+   La data visualisation avec Python                           Améliorer sa solution
+   La présentation des données et des librairies               La documentation pour l'utilisateur
+   La librairie numpy                                          Le pentest
+   La librairie pandas : première approche                     Gestion de la dette technique
+   Aller plus loin avec la librairie pandas
+   La librairie matplotlib                                  Se former à l’IA pour son métier de
+   La librairie Seaborn
+   La librairie Bokeh                                       développeur web
+   La data visualisation avancée avec Streamlit
+   Des présentations de résultats impactantes
+
+                                                            Se former à l’IA pour son métier de développeur web
+Développer une application mobile avec React Native
+   Le développement Mobile                                  Module complémentaire hors référentiel
+   Introduction à React Native : l'outil Expo
+   Les bases de React Native                                Et si l’IA devenait votre meilleur partenaire de travail
+   Les composants React Native
+   Les props et les states                                  ?
+   Style et mise en page avec Flexbox
+   Du code différent en fonction de la plateforme           Maîtrisez l’IA, de ses fondamentaux à ses usages
+   L'utilisation de Redux                                   avancés en développement web, pour :
+   Les extensions de Redux
+   L'organisation d'une application React Native
+   La navigation avec React Native                          Gagner en efficacité grâce au Prompt Engineering et à
+   Les différents types de navigators                       l’automatisation
+   L'animation avec React Native                            Collaborer avec l’IA pour résoudre des problèmes
+   Installer les émulateurs                                 complexes et stimuler votre créativité
+   Utiliser une base données locale : SQLITE
+   Les APIs React Native et modules natifs                  Structurer et piloter des projets IA en entreprise
+   Le debugging                                             Accompagner les transformations et l’adoption de l’IA
+   Le déploiement d'une application sur les stores          au sein des équipes
+   Créer une application React Native sans Expo
+   Projet - développer une application mobile avec          Accélérer la conception, le développement, les tests et
+   React Native                                             le refactoring de vos applications
+                                                            Intégrer des API d’IA tout en maîtrisant les enjeux de
+Concevoir une API                                           sécurité, juridiques et éthiques
+   Présentation des API
+   Concevoir une API
+                                                            Votre expertise augmentée. Votre capacité à
+   Gérer les accès à une API                                transformer renforcée.
+
+
+
+
+                                                        Programme en vigueur le 11/12/2026 | 01 85 53 44 92 | contact@studi.fr
+                                                Métiers visés
+
+          Développeur / Développeuse Python
+                                                                    Développeur web
+
+          Développeur / Développeuse full stack
+                                                                    Développeur / Développeuse front-end
+
+          Développeur / Développeuse back-end
+                                                                    Développeur / Développeuse informatique
+
+          Ingénieur / Ingénieure informatique                      Concepteur / Conceptrice d’applications
+                                                             informatiques
+          Développeur / Développeuse mobile Androïd
+
+
+
+
+Modalités
+
+Financement :
+Salarié, demandeur d’emploi, étudiant, indépendant, quel que soit votre statut, il existe en France de nombreuses
+solutions pour financer jusqu’à 100% vos projets de formation. Selon votre situation, vous pouvez être éligible à un
+ou plusieurs dispositifs.
+Contactez un conseiller en formation pour tester votre éligibilité et obtenir un financement jusqu'à 100%.
+
+Conditions d'admission :
+Pour entrer en formation préparant au Titre visé, le candidat doit :
+
+       Avoir validé un diplôme ou un Titre certifié de niveau 5 (Bac+2) dans le domaine du développement
+
+OU
+
+       Avoir validé un diplôme ou un Titre certifié de niveau 5 (Bac+2) ou avoir validé 120 crédits ECTS, et justifier
+       d’une expérience professionnelle de 12 mois minimum dans le domaine du développement
+
+OU
+
+       Avoir validé un diplôme ou un Titre certifié de niveau 4 (Bac) + avoir validé une année d’étude (60 ECTS) et
+       justifier d’une expérience professionnelle de 24 mois minimum dans le domaine du développement
+
+OU
+
+       Avoir validé un diplôme ou un Titre certifié de niveau 4 (Bac) et justifier d’une expérience professionnelle de 36
+       mois minimum dans le domaine du développement
+
+
+Pour toute autre situation, contactez un conseiller en formation qui étudiera votre profil pour étudier votre
+admissibilité.
+
+Expérience professionnelle et stage :
+Dans le cadre de votre formation, le stage n'est pas obligatoire.
+
+Toutefois, toute expérience professionnelle, passée ou en cours, ou réalisation de stage, vous permet de développer
+vos compétences et de vous immerger dans le milieu que vous rejoindrez prochainement.
+
+Cela reste un atout pour l'obtention de votre Titre/Diplôme.
+
+Studi vous fournira une convention de stage sur demande.
+
+
+
+
+                                                            Programme en vigueur le 11/12/2026 | 01 85 53 44 92 | contact@studi.fr
+Examen :
+Mois d'examen : Mars, Juin, Septembre, Décembre
+Lieu : En ligne
+Pour obtenir le Titre, le candidat sera évalué selon les modalités suivantes :
+
+        Bloc 1 : Rédaction d'un projet professionnel en 3 parties sur la conception et la spécification d'une solution
+        digitale pour un client (15h)
+        Bloc 2 : Rédaction d'un projet professionnel en 1 partie sur la gestion, le pilotage et le testing d'une solution
+        digitale (10h) ; Rédaction d'un projet professionnel sur l'approche de gestion itérative du cycle de vie, le bilan
+        sur les résultats de l’approche mise en œuvre et l' optimisation dans un esprit d’amélioration continue est
+        présenté et d'une méthodologie de résolution de problème et d’idéation proposant des solutions pour assurer
+        la pérennité du projet (8h) ; et présentation orale de 40 min devant un jury.
+        Bloc 3 : Rédaction d'un projet professionnel en 3 parties portant respectivement sur la production d'une base
+        de code d'un programme, à partir de spécificités fonctionnelles et architecturales, des éléments constitutifs
+        de la solution ; la production d'une base de code d'une ou plusieurs solution : Framework, API , Solution Cloud,
+        solution Mobile ; et le traitement d'un échantillon de bogues. Ce projet professionnel fera l'objet d'une
+        présentation orale de 40 min devant un jury.
+
+Certification :
+Certification : Titre RNCP “Concepteur développeur de solutions digitales” de HETIC, niveau 6 enregistré au RNCP
+sous le numéro RNCP 36146 par décision de France Compétences du 26/01/2022
+Certificateur : HETIC
+
+Pour obtenir le taux d’insertion dans les fonctions visées, consulter la fiche sur le site de France compétences
+
+
+Validation par bloc de compétences :
+La certification professionnelle est composée de plusieurs blocs de compétences à acquérir pour l'obtention de la
+certification professionnelle.
+
+Il est possible de valider un ou plusieurs des blocs de compétences. Chaque bloc peut être acquis individuellement.
+
+La fiche RNCP accessible depuis chaque fiche formation en précise les modalités d'obtention.
+
+Pour toute question concernant les blocs de compétence, contactez votre conseiller en formation.
+
+Un bloc de compétence n'a pas de durée de validité, il est acquis à vie.
+
+Equivalences et passerelles :
+Le certificateur n’a identifié aucune équivalence.
+
+Poursuite d'études :
+Après avoir obtenu le Titre, il est possible de :
+- Soit intégrer directement le marché du travail
+- Soit poursuivre vers un parcours de niveau 7 orientée développement web et transformation digitale par exemple le
+Mastère CTO & Tech Lead ou le Mastère Product Manager
+
+Cette liste n’est pas exhaustive. Il existe d’autres poursuites possibles.
+
+Indicateurs de performance :
+  Taux d'emploi : 88%(1)
+  Taux de réussite : 88%(2)
+  Taux de satisfaction lié aux cours : 82%(3)
+  Nombre d'apprenants formés : 720(4)
+
+(1) Pourcentage des apprenants ayant trouvé un emploi dans les 6 mois suivant la fin de leur formation, toutes promotions confondues, selon
+les réponses issues des enquêtes d’insertion.(2) Selon le type de certification, résultat calculé sur le nombre d'apprenants présentés aux
+examens ayant validé totalement ou partiellement leur titre, ou sur la base des apprenants ayant répondu à l'enquête d'insertion ayant
+déclaré s'être présentés aux examens et avoir validé leur diplôme. Toutes promotions confondues.(3) Taux de satisfaction calculé à partir des
+
+
+
+
+                                                                     Programme en vigueur le 11/12/2026 | 01 85 53 44 92 | contact@studi.fr
+notes (sur 5) attribuées par les apprenants ayant terminé et évalué chaque module de cours entre 2020 et 2024. Le taux reflète la moyenne
+de ces notes, convertie en pourcentage.(4) Nombre d’apprenants ayant débuté leur formation à partir du 1er janvier 2023
+
+
+
+
+                                                                    Programme en vigueur le 11/12/2026 | 01 85 53 44 92 | contact@studi.fr
+                    Apprendre avec Studi :
+               la méthode et l'accompagnement
+                 Apprendre en ligne, oui. Apprendre seul, non.
+
+
+
+
+       Vous étudiez à votre
+  1                                                      Vous échangez en classe
+       rythme, où vous voulez                       2
+                                                         virtuelle
+Cours écrits, vidéos et exercices
+                                                  Plus de 10 000 classes virtuelles par an,
+accessibles 24h/24, 7j/7, sur tous vos
+                                                  animées par vos formateurs, en direct
+écrans. Vous gérez votre emploi du
+                                                  ou en replay. Pour poser vos questions et
+temps comme vous le souhaitez, en
+                                                  rester dans la dynamique.
+ligne ou hors ligne.
+
+
+
+
+       Vous progressez avec                              Vous vous préparez
+  3                                                4
+       l'aide de l'IA                                    sereinement aux examens
+Un assistant pédagogique IA disponible            Évaluations d'entraînement corrigées,
+24h/24 pour clarifier un cours, débloquer         révisions ciblées et entraînements aux
+un exercice ou avancer sur un point               oraux. Des classes dédiées pour réussir
+précis.                                           du premier coup.
+
+
+
+
+                                                         Vous appliquez ce que
+       Vous avancez avec une                        6
+ 5                                                       vous apprenez
+       communauté
+                                                  Cas pratiques, projets concrets et mises
+59 000 apprenants pour échanger,
+                                                  en situation conçus avec plus de 700
+s'entraider et partager leurs expériences
+                                                  professionnels en activité. Des
+au quotidien. Parce que la réussite est
+                                                  compétences directement utiles en
+plus forte quand elle est collective.
+                                                  entreprise.
+
+
+
+
+  7    Vous avancez vers un objectif clair : votre réussite professionnelle
+Des compétences pensées pour l'emploi, des contenus connectés au terrain et un projet
+professionnel au cœur de la méthode Studi.
+
+
+
+
+                                                                 01 74 888 555 | contact@studi.fr
+         Trois niveaux d'accompagnement, une seule exigence pédagogique
+
+                                Même formation, même certification, même exigence.
+                     Vous choisissez votre niveau d'accompagnement, pas votre niveau d'exigence.
+
+
+                                                              LE PLUS POPULAIRE
+
+
+Essentiel                                      Plus                                              Premium
+La souplesse, sans rien sacrifier à la         Le cadre qui structure votre parcours,            L'intensité pour maximiser
+                                                                                                                  viser le diplôme
+                                                                                                                               votre et
+qualité                                        à chaque étape                                    l'emploi jusqu'à l'emploi
+                                                                                                 réussite,
+
+
+
+Accès aux contenus 24h/24 - 7j/7               Accès aux contenus 24h/24 - 7j/7                  Accès aux contenus 24h/24 - 7j/7
+
+                                                                                                                              6 accélérateurs
+Pack Compétences                               Pack Compétences              6 accélérateurs     Pack Compétences                  de carrière
+360                                            360                               de carrière     360                           + 2 formations
+                                                                                                                                      métiers
+
+Accès prolongé à la                            Accès prolongé à la                               Accès prolongé à la
+                                      3 ans                                            3 ans                                               10 ans
+formation                                      formation                                         formation
+
+Classes virtuelles en direct                   Classes virtuelles en direct                      Classes virtuelles en direct
+
+Soutien pédagogique des                        Soutien pédagogique des                           Soutien pédagogique des
+formateurs                                     formateurs                                        formateurs
+
+Séances individuelles                          Séances individuelles                             Séances individuelles
+                                                                                  20 séances *                                       50 séances *
+                                                                                                                                     40
+avec un expert                                 avec un expert                                    avec un expert
+
+Accompagnement emploi                          Accompagnement emploi                             Accompagnement emploi
+personnalisé                                   personnalisé                                      personnalisé
+
+Assistance                                     Assistance                                        Assistance                       Inclus + 1 bilan
+pédagogique et                                 pédagogique et                                    pédagogique et                    pédagogique
+technique                                      technique                                         technique                              mensuel
+
+Assistant pédagogique IA                       Assistant pédagogique IA                          Assistant pédagogique IA
+
+Certification reconnue par l'Etat              Certification reconnue par l'Etat                 Certification reconnue par l'Etat
+
+Diplôme d'école Studi                          Diplôme d'école Studi                             Diplôme d'école Studi
+
+Certificat soft skills - Cours                 Certificat soft skills - Cours                    Certificat soft skills - Cours
+Florent                                        Florent                                           Florent
+
+Certificat IA - Le Wagon
+Garantie Diplômé    ou Remboursé               Certificat IA - Le Wagon
+                                               Garantie Diplômé    ou Remboursé                  Certificat IA - Le Wagon
+                                                                                                 Garantie Diplômé    ou Remboursé
+
+Garantie Diplômé
+         Embauchéouou
+                   Remboursé                   Garantie Diplômé
+                                                        Embauchéouou
+                                                                  Remboursé                      Garantie Diplômé
+                                                                                                          Embauchéouou
+                                                                                                                    Remboursé
+Remboursé                                      Remboursé                                         Remboursé
+Garantie Embauché ou                           Garantie Embauché ou                              Garantie Embauché ou
+Remboursé                                      Remboursé                                         Remboursé
+
+
+
+
+   Une formation accessible à toutes et tous
+   Pour tout besoin spécifique en termes d'adaptation des canaux d'apprentissage, d'aménagement des évaluations
+   et des examens, ou de renforcement de l'accompagnement, une équipe de correspondants-référents handicap est
+   à votre disposition à l'adresse handicap@studi.fr.
+
+
+
+*Pour les formations courtes : 8 séances pour le niveau Plus et 16 séances pour le niveau Premium
+
+
+
+    Certaines formations ne sont pas éligibles aux niveaux de service :
+
+       CAP Accompagnant Éducatif Petite Enfance               CAP Esthétique Cosmétique Parfumerie
+       CAP Coiffure                                           Bac Pro Esthétique Cosmétique Parfumerie
+       BP Coiffure                                            Bac Pro Accompagnement, Soins et Services à la personne
+    Pour plus d'informations, rapprochez-vous de votre conseiller.
+
+
+
+                                                                                                     01 74 888 555 | contact@studi.fr
+                                    Questions fréquentes
+
+Comment se déroule concrètement une formation 100 % en ligne chez Studi ?
+Notre formation 100 % en ligne s'appuie sur une plateforme d'apprentissage accessible 24h/24 et 7j/7, depuis un
+ordinateur, une tablette ou un smartphone. Vous y retrouvez vos cours sous différents formats (vidéos, supports
+écrits, PDF, quiz, cas pratiques), vos classes virtuelles en direct ou en replay, et toutes vos ressources
+pédagogiques.
+
+Cette modalité de formation à distance (FOAD) vous permet d'avancer à votre rythme, en conciliant formation, vie
+professionnelle et vie personnelle, tout en bénéficiant d'un cadre clair avec des objectifs et des échéances.
+
+
+
+De quel équipement ai-je besoin ?
+Pour suivre une formation en ligne chez Studi, un ordinateur (ou tablette) récent, une connexion internet stable et
+un casque audio suffisent dans la majorité des cas.
+
+
+
+Quelles sont les modalités et délais d'accès à ma formation à distance ?
+Le délai moyen d'accès à la plateforme de formation à distance est de 14 jours à compter de la signature de votre
+contrat. Ce délai peut varier selon votre mode de financement (CPF, OPCO, France Travail, employeur, financement
+personnel) et le temps de traitement de votre dossier par le financeur.
+Dès réception de l'accord de votre financeur, vous recevez un e-mail de connexion à la plateforme. Il vous suffit
+alors, en trois étapes simples, de cliquer sur le lien d'activation, de choisir votre mot de passe personnel et sécurisé,
+puis de démarrer votre formation. Vos identifiants sont strictement personnels et confidentiels ; en cas d'oubli, la
+fonction « Mot de passe oublié » vous permet de les réinitialiser à tout moment depuis la page de connexion.
+
+
+
+Vais-je être seul(e) face à mon écran ?
+Vais-je être seul(e) face à mon écran ?
+Non, jamais. L'accompagnement en formation à distance est au cœur de la méthode Studi. Tout au long de votre
+Non, jamais. L'accompagnement en formation à distance est au cœur de la méthode Studi. Tout au long de votre
+parcours, vous bénéficiez :
+parcours, vous bénéficiez :
+  d'un référent pédagogique dédié qui vous suit du début à la fin de votre formation,
+  de chargés Relation Apprenant qui assurent votre suivi méthodologique et motivationnel, 7 jours sur 7,
+  de formateurs experts issus du terrain qui répondent à vos questions,
+  de formateurs experts issus du terrain qui répondent à vos questions et corrigent vos évaluations,
+  d'une communauté de plus de 59 000 apprenants pour échanger, vous entraider et partager vos expériences.
+  d'une communauté de plus de 59 000 apprenants pour échanger, vous entraider et partager vos expériences.
+Selon le niveau d'accompagnement que vous choisissez, vous bénéficiez en plus de séances individuelles avec un
+expert, d'un bilan pédagogique mensuel ou d'un coaching carrière dédié.
+
+
+
+Sous quel format vais-je apprendre ?
+Pour favoriser une mémorisation efficace et un apprentissage dynamique, nous combinons plusieurs formats
+complémentaires : vidéos pédagogiques, cours écrits, fiches de synthèse PDF, quiz interactifs, cas pratiques, mises
+en situation et auto-évaluations. À cela s'ajoutent plus de 10 000 classes virtuelles par an, en direct ou en replay,
+pour approfondir les notions clés et interagir avec les formateurs.
+
+
+
+
+                                                                                       01 74 888 555 | contact@studi.fr
+Et si je rencontre une difficulté technique ou pédagogique ?
+L'accompagnement en formation à distance étant au cœur du dispositif Studi, vous êtes accompagné par divers
+professionnels qualifiés et compétents :
+
+  Des chargés Relation Apprenant, responsables de l'assistance par téléphone et depuis la plateforme de
+  formation à distance, qui assurent un suivi, un accompagnement méthodologique, l'évaluation de la
+  satisfaction et un soutien motivationnel ;
+  Des formateurs experts, recrutés selon leur qualification et leurs expériences professionnelle et pédagogique,
+  en charge d'aider l'apprenant à progresser dans son parcours et d'évaluer sa progression. Ils assurent une
+  réponse sur le forum de chaque cours sous un délai de 48h, la correction de copies sous 7 jours maximum, et
+  animent des cours en live chaque semaine sur la plateforme ;
+  Une assistance technique assurée par le Service informatique, pour vous accompagner dans l'usage des outils
+  et de leurs fonctionnalités.
+
+
+
+
+Puis-je tester la plateforme avant de m'inscrire ?
+Oui. Notre Parcours Découverte vous permet de tester gratuitement la plateforme de formation en ligne, les cours
+et l'accompagnement pendant 7 jours, sans engagement. C'est l'occasion idéale de vous familiariser avec la
+méthode Studi avant de vous lancer.
+
+
+
+Peut-on suivre une formation 100 % en ligne tout en travaillant ?
+Oui, c'est précisément la promesse d'une formation 100 % en ligne Studi. Notre dispositif FOAD (Formation Ouverte
+et À Distance) est conçu pour s'adapter à votre emploi du temps, et non l'inverse. Vous accédez à votre plateforme
+24h/24 et 7j/7, vous avancez à votre rythme — le soir après le travail, le week-end, pendant la pause déjeuner ou
+tôt le matin — et les classes virtuelles sont systématiquement enregistrées et disponibles en replay si vous ne
+pouvez pas y assister en direct.
+C'est d'ailleurs le choix de la majorité de nos 59 000 apprenants : actifs en poste qui montent en compétences ou
+se reconvertissent, parents qui concilient vie de famille et reprise d'études, ou indépendants qui se forment entre
+deux missions.
+
+L'accompagnement personnalisé de vos chargés Relation Apprenant — renforcé par les séances individuelles avec
+un expert dans les niveaux Plus et Premium — vous aide à structurer votre planning et à tenir vos objectifs, même
+avec un agenda chargé.
+
+
+
+
+                                                                                    01 74 888 555 | contact@studi.fr
+

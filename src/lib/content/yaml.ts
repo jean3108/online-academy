@@ -152,7 +152,7 @@ export function zodIssues(error: z.ZodError, src: Pick<YamlSource, "lineOf" | "l
     }
     const where = pathToString(path);
     let message = issue.message;
-    if (issue.code === "invalid_type" && /undefined/.test(message)) message = "champ obligatoire manquant";
+    if (issue.code === "invalid_type" && /undefined|indéfini/.test(message)) message = "champ obligatoire manquant";
     out.push({
       level: "error",
       file: ctx.file,

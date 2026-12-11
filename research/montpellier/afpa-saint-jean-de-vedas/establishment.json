@@ -1,0 +1,190 @@
+{
+  "slug": "afpa-saint-jean-de-vedas",
+  "name": "Afpa - centre de Montpellier / Saint-Jean-de-Védas",
+  "kind": "centre de formation",
+  "sector": "public (Afpa)",
+  "city": "Saint-Jean-de-Védas",
+  "website": "https://www.afpa.fr",
+  "summary": "Centre Afpa (12 rue Jean Mermoz, Parc de la Lauze) : titres professionnels du numérique (DWWM, CDA, TSSR, administrateur d'infrastructures sécurisées), en formation continue et en alternance (2023). Aucune offre de formateur locale trouvée.",
+  "programs": [
+    {
+      "name": "TP Développeur web et web mobile",
+      "level": "bac+2 (niveau 5)",
+      "certification": "Titre professionnel DWWM, RNCP 37674",
+      "nationalReference": "TP DWWM",
+      "modality": "présentiel en centre (+ alternance proposée selon sessions)",
+      "duration": "~1155 h / 8 mois (Onisep : 1 an)",
+      "url": "https://www.afpa.fr/formation-qualifiante/developpeur-web-et-web-mobile",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/tp-developpeur-web-et-web-mobile.md"
+      ],
+      "detailed": true,
+      "localSpecifics": "Référentiel national non recopié ; la structure Afpa (2 modules CCP de 11 semaines + 10 semaines de stage) est la maquette générale de l'organisme, sans session confirmée à Saint-Jean-de-Védas sur la page (Onisep et Intercariforef 2023 la listent pour le centre).",
+      "courses": [
+        {
+          "name": "Période d'intégration",
+          "semesterOrBlock": "1 semaine",
+          "topics": [
+            "accueil",
+            "objectifs",
+            "adaptation du parcours"
+          ]
+        },
+        {
+          "name": "Module 1 - Front-end",
+          "semesterOrBlock": "11 semaines (CCP)",
+          "topics": [
+            "langages de présentation et de programmation",
+            "intégration dans une équipe de développement",
+            "réalisation et publication d'un site web adaptable"
+          ]
+        },
+        {
+          "name": "Module 2 - Back-end",
+          "semesterOrBlock": "11 semaines (CCP)",
+          "topics": [
+            "conception d'une base de données relationnelle",
+            "choix et mise en oeuvre d'un SGBD",
+            "pages dynamiques PHP",
+            "utilisation d'un framework",
+            "tests et déploiement",
+            "bases NoSQL"
+          ]
+        },
+        {
+          "name": "Période en entreprise",
+          "semesterOrBlock": "10 semaines",
+          "topics": []
+        },
+        {
+          "name": "Session d'examen",
+          "semesterOrBlock": "1 semaine",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "name": "TP Concepteur développeur d'applications",
+      "level": "bac+3/4 (niveau 6)",
+      "certification": "Titre professionnel CDA, RNCP 37873",
+      "nationalReference": "TP CDA",
+      "modality": "présentiel ; alternance au centre (article 2023)",
+      "duration": "~1540 h / 10 mois",
+      "url": "https://www.afpa.fr/formation-qualifiante/concepteur-developpeur-d-applications",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/tp-concepteur-developpeur-applications.md",
+        "sources/alternance-numerique-montpellier.md"
+      ],
+      "detailed": true,
+      "localSpecifics": "Structure Afpa en 3 modules CCP ; sessions à Saint-Jean-de-Védas non confirmées par la page nationale.",
+      "courses": [
+        {
+          "name": "Module 1 - Développer une application sécurisée",
+          "semesterOrBlock": "14 semaines (CCP)",
+          "topics": [
+            "algorithmes et premier programme",
+            "application desktop",
+            "intégration de projet en équipe",
+            "développement web front-end et back-end"
+          ]
+        },
+        {
+          "name": "Module 2 - Concevoir et développer une application sécurisée organisée en couches",
+          "semesterOrBlock": "10 semaines (CCP)",
+          "topics": [
+            "analyse des besoins et maquettes",
+            "architecture logicielle en couches",
+            "conception de base de données",
+            "composants d'accès aux données SQL et NoSQL"
+          ]
+        },
+        {
+          "name": "Module 3 - Préparer le déploiement d'une application sécurisée",
+          "semesterOrBlock": "8 semaines (CCP)",
+          "topics": [
+            "plans de tests",
+            "déploiement manuel",
+            "documentation de déploiement",
+            "tests d'intégration et système automatisés",
+            "script d'intégration continue (DevOps)"
+          ]
+        },
+        {
+          "name": "Période en entreprise",
+          "semesterOrBlock": "10 semaines",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "name": "TP Administrateur d'infrastructures sécurisées",
+      "level": "bac+3/4 (niveau 6)",
+      "certification": "Titre professionnel AIS",
+      "nationalReference": "TP AIS",
+      "modality": "alternance au centre (article 2023)",
+      "url": "https://www.afpa.fr/actualites/vous-recherchez-des-alternants-dans-le-secteur-de-l-informatique-et-ou-du-numerique-l-afpa-de-montpellier-saint-jean-de-vedas-en-occitanie-propose-plusieurs-sessions-en-alternance",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "TP Technicien supérieur systèmes et réseaux (TSSR)",
+      "level": "bac+2",
+      "certification": "Titre professionnel TSSR",
+      "nationalReference": "TP TSSR",
+      "url": "https://www.afpa.fr/centre/centre-de-montpellier-st-jean",
+      "detailed": false,
+      "courses": [],
+      "note": "repéré dans l'index de recherche, non confirmé sur une page ouverte"
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Page de recrutement de formateurs Afpa (générale)",
+      "url": "https://www.afpa.fr/afpa/connaitre-l-afpa/l-afpa-recrute",
+      "date": "consultée 2026-12-11",
+      "contract": "formateur salarié (statut précis non indiqué)",
+      "remote": "présentiel, télétravail possible",
+      "subjects": [
+        "numérique et autres métiers"
+      ],
+      "savedFile": "offers/1-recrutement-formateurs-afpa.md"
+    },
+    {
+      "title": "Formateur.trice Développeur.se web et web mobile - Fontenay-le-Comte (hors zone)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/5401955",
+      "date": "inconnue",
+      "contract": "inconnu",
+      "remote": "non",
+      "subjects": [
+        "DWWM"
+      ],
+      "savedFile": "offers/2-formateur-dwwm-fontenay-le-comte.md"
+    },
+    {
+      "title": "Formateur Systèmes et Réseaux 100 % à distance - Montreuil (expirée)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/3942795",
+      "date": "inconnue",
+      "contract": "inconnu",
+      "remote": "100 % distance (d'après le titre)",
+      "subjects": [
+        "systèmes",
+        "réseaux"
+      ],
+      "savedFile": "offers/3-formateur-systemes-reseaux-distance-montreuil.md"
+    }
+  ],
+  "teachingOpportunities": "Afpa recrute des formateurs salariés (>= 3 ans d'expérience dans le domaine, soft skills, période de mise en situation de quelques semaines, dispositif Start Formateur ; rémunération moyenne 2 350 EUR brut sur 13 mois ; télétravail possible). Pas de vacation documentée. Pistes : https://www.afpa.fr/afpa/connaitre-l-afpa/l-afpa-recrute, France Travail (mot-clé formateur développeur web, dép. 34), contact du centre : recrutement.montpellier@afpa.fr (indiqué en 2023 pour les formations/alternance), tél. 3936.",
+  "sources": [
+    "https://www.afpa.fr",
+    "https://www.afpa.fr/centre/centre-de-montpellier-st-jean",
+    "https://www.afpa.fr/formation-qualifiante/developpeur-web-et-web-mobile",
+    "https://www.afpa.fr/formation-qualifiante/concepteur-developpeur-d-applications",
+    "https://www.afpa.fr/actualites/vous-recherchez-des-alternants-dans-le-secteur-de-l-informatique-et-ou-du-numerique-l-afpa-de-montpellier-saint-jean-de-vedas-en-occitanie-propose-plusieurs-sessions-en-alternance",
+    "https://www.afpa.fr/actualites/recruter-et-integrer-des-formateurs-et-des-formatrices-a-l-afpa",
+    "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/afpa-saint-jean-de-vedas/tp-developpeur-web-et-web-mobile",
+    "https://candidat.francetravail.fr/offres/recherche/detail/3942795"
+  ],
+  "dataQuality": "moyenne : maquettes nationales Afpa des TP DWWM et CDA bien documentées (modules et durées) mais non confirmées comme sessions à Saint-Jean-de-Védas ; alternance 2023 à reconfirmer ; aucune offre locale."
+}

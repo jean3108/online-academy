@@ -14,9 +14,11 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx scripts/migrate.ts",
     "db:seed": "tsx scripts/seed.ts",
+    "dev:seed-blocs": "tsx scripts/seed-dev-blocs.ts",
     "db:studio": "drizzle-kit studio",
     "content:validate": "tsx scripts/content-validate.ts",
-    "content:sync": "tsx scripts/content-sync.ts"
+    "content:sync": "tsx scripts/content-sync.ts",
+    "content:export": "tsx scripts/content-export.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",

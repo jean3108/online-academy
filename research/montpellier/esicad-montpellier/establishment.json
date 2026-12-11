@@ -1,0 +1,147 @@
+{
+  "slug": "esicad-montpellier",
+  "name": "ESICAD Montpellier (MyDigitalSchool)",
+  "kind": "école privée",
+  "sector": "privé",
+  "city": "Montpellier",
+  "website": "https://www.esicad.com/",
+  "summary": "École privée (créée en 1983) proposant BTS, bachelors et MBA en alternance ou initial ; la page informatique est en marque MyDigitalSchool. 6 formations informatiques listées (BTS SIO, 3 bachelors, MBA cybersécurité, etc.). Campus Montpellier, Béziers, Toulouse.",
+  "programs": [
+    {
+      "name": "BTS Services Informatiques aux Organisations (SIO) – options SISR et SLAM",
+      "level": "Bac+2",
+      "certification": "BTS (RNCP 40792, niveau 5, 120 ECTS)",
+      "nationalReference": "BTS SIO SISR / SLAM",
+      "modality": "Alternance possible (rythme généralement 1 semaine en cours / 2 semaines en entreprise), présentiel",
+      "duration": "2 ans",
+      "url": "https://www.esicad.com/formations/bts-diplomes-d-etat/bts-sio-services-informatiques-aux-organisations-montpellier-toulouse",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bts-sio.md"
+      ],
+      "localSpecifics": "Projets fil rouge et ateliers (virtualisation, Git, conteneurs, ITSM, DevOps, bases de données) ; formateurs professionnels ; 98 % des étudiants en alternance (chiffre école). Pas de maquette horaire publiée.",
+      "courses": [
+        {
+          "name": "Support et mise à disposition de services informatiques (bloc commun)",
+          "semesterOrBlock": "Bloc commun",
+          "hours": null,
+          "ects": null,
+          "description": "Blocs de compétences RNCP communs aux deux options",
+          "topics": [
+            "Gérer le patrimoine informatique (ressources, habilitations, continuité, sauvegardes, conformité)",
+            "Répondre aux incidents et demandes d'assistance et d'évolution",
+            "Développer la présence en ligne de l'organisation (référencement, visibilité, données)",
+            "Travailler en mode projet",
+            "Mettre à disposition un service informatique et accompagner le changement"
+          ]
+        },
+        {
+          "name": "Option A SISR – Administration des systèmes et des réseaux",
+          "semesterOrBlock": "Bloc option A",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Installer, intégrer, administrer et sécuriser équipements et services",
+            "Exploiter, superviser et maintenir une infrastructure",
+            "Configurer postes, serveurs et équipements d'interconnexion",
+            "Gérer les actifs et industrialiser les déploiements"
+          ]
+        },
+        {
+          "name": "Option A SISR – Cybersécurité des services informatiques",
+          "semesterOrBlock": "Bloc option A",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Détecter, réagir et investiguer suite à un incident",
+            "Outils/procédures de cybersécurisation de l'infrastructure",
+            "Vérifier la conformité aux normes et standards"
+          ]
+        },
+        {
+          "name": "Option B SLAM – Conception et développement d'applications",
+          "semesterOrBlock": "Bloc option B",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Étudier l'existant, recueillir les besoins, concevoir (modèles, architectures)",
+            "Développer/tester des applications web, mobiles, métiers",
+            "Déployer et mettre en production (qualité, sécurité)",
+            "Accompagner les utilisateurs"
+          ]
+        },
+        {
+          "name": "Option B SLAM – Cybersécurité des services informatiques",
+          "semesterOrBlock": "Bloc option B",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Cybersécuriser une solution applicative et son développement (qualité du code, référentiel)",
+            "Prévenir les attaques, analyser logs/incidents, déployer des contre-mesures"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bachelor Administrateur d'Infrastructures Sécurisées",
+      "level": "Bac+3",
+      "certification": "non précisée sur la page de liste",
+      "nationalReference": "",
+      "modality": "Alternance / initial",
+      "duration": "3 ans",
+      "url": "https://www.esicad.com/formation-informatique",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/formations-informatique.md"
+      ],
+      "courses": []
+    },
+    {
+      "name": "Bachelor Chef de Projet Digital",
+      "level": "Bac+3",
+      "certification": "non précisée",
+      "nationalReference": "",
+      "modality": "Alternance / initial",
+      "duration": "3 ans",
+      "url": "https://www.esicad.com/formation-informatique",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "Bachelor Data Analyst et IA",
+      "level": "Bac+3",
+      "certification": "non précisée",
+      "nationalReference": "",
+      "modality": "Alternance / initial",
+      "duration": "3 ans",
+      "url": "https://www.esicad.com/formation-informatique",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "MBA Cybersécurité et Architecture Réseau",
+      "level": "Bac+5",
+      "certification": "non précisée",
+      "nationalReference": "",
+      "modality": "Alternance",
+      "duration": "2 ans",
+      "url": "https://www.esicad.com/formation-informatique",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre d'intervenant trouvée. Le site propose un formulaire 'Déposer un CV' et une page contact (menu 'Démarches et contact') ; l'école met en avant des 'formateurs professionnels'. Statut non documenté. Piste : candidature spontanée via esicad.com/nous contacter (URL exacte non vérifiée).",
+  "sources": [
+    "https://www.esicad.com/formation-informatique",
+    "https://www.esicad.com/formations/bts-diplomes-d-etat/bts-sio-services-informatiques-aux-organisations-montpellier-toulouse"
+  ],
+  "dataQuality": "moyenne : page BTS SIO complète sur les blocs de compétences RNCP mais pas de maquette horaire ni de liste de cours ; autres cursus seulement listés ; aucune offre d'emploi vérifiée ; la page de formation est sous l'enseigne MyDigitalSchool."
+}

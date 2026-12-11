@@ -1,0 +1,291 @@
+{
+ "slug": "jedha-montpellier",
+ "name": "Jedha Bootcamp - campus Montpellier",
+ "kind": "bootcamp",
+ "sector": "privé",
+ "city": "Montpellier",
+ "website": "https://www.jedha.co/campus/montpellier",
+ "summary": "Bootcamp Data/IA/cybersécurité, campus au 222 place Ernest Granier. Formats temps plein (3 mois) ou temps partiel en ligne (~7 mois). Équipe locale de formateurs et teacher assistants.",
+ "programs": [
+  {
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/data-bootcamp-programme.md"
+   ],
+   "modality": "présentiel temps plein ou distanciel temps partiel",
+   "duration": "450 h",
+   "name": "IA Fullstack (Data Scientist / AI Engineer)",
+   "level": "reconversion (non diplômant en tant que tel)",
+   "certification": "blocs 2 et 3 RNCP41993 Architecte en IA (niveau 7) visés ; attestation ; AWS Cloud Practitioner optionnel",
+   "nationalReference": "",
+   "url": "https://www.jedha.co/formations/bootcamp-full-stack",
+   "detailed": true,
+   "courses": [
+    {
+     "name": "Programmation pour l'IA",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "Python",
+      "structuration du code",
+      "logique algorithmique",
+      "Git et GitHub"
+     ]
+    },
+    {
+     "name": "Exploratory Data Analysis",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "nettoyage",
+      "transformation",
+      "statistiques descriptives",
+      "Plotly"
+     ]
+    },
+    {
+     "name": "Infrastructure Data",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "APIs",
+      "bases de données",
+      "pipelines automatisés",
+      "cloud"
+     ]
+    },
+    {
+     "name": "Machine Learning",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "supervisé",
+      "non supervisé",
+      "évaluation",
+      "surapprentissage"
+     ]
+    },
+    {
+     "name": "Deep Learning",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "réseaux de neurones",
+      "texte, image, son",
+      "Hugging Face"
+     ]
+    },
+    {
+     "name": "IA Générative",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "Transformers",
+      "diffusion",
+      "RAG",
+      "agents",
+      "LangChain"
+     ]
+    },
+    {
+     "name": "AI Engineering",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "MLOps/LLMOps",
+      "Docker",
+      "MLflow",
+      "Hugging Face Spaces",
+      "monitoring"
+     ]
+    },
+    {
+     "name": "Carrière & projet final",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "coaching carrière",
+      "projet devant jury"
+     ]
+    }
+   ]
+  },
+  {
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/campus-montpellier.md"
+   ],
+   "modality": "présentiel ou distanciel",
+   "duration": "450 h",
+   "name": "Data Fullstack (Data Analyst)",
+   "level": "reconversion",
+   "certification": "bloc 3 RNCP41993",
+   "nationalReference": "",
+   "url": "https://www.jedha.co/campus/montpellier",
+   "detailed": true,
+   "courses": [
+    {
+     "name": "Google Sheets",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Python avancé",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "EDA",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "Pandas",
+      "NumPy",
+      "Plotly"
+     ]
+    },
+    {
+     "name": "Machine Learning avancé",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "SQL avancé",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "NoSQL et Data Lakes",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Analytics Engineering",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "BI et Dataviz",
+     "semesterOrBlock": "module",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "Power BI"
+     ]
+    }
+   ]
+  },
+  {
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "modality": "",
+   "duration": "",
+   "name": "Data Essentials",
+   "level": "initiation",
+   "certification": "non précisée",
+   "url": "https://www.jedha.co/campus/montpellier",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "modality": "",
+   "duration": "",
+   "name": "Agent IA (75 h)",
+   "level": "initiation",
+   "certification": "",
+   "url": "https://www.jedha.co/campus/montpellier",
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [
+  {
+   "title": "Teacher - Cloud DevOps - Freelance (Collective.work pour Jedha)",
+   "url": "https://www.wizbii.com/company/collective-work/job/teacher-cloud-devops-freelance",
+   "date": "session 07/09/2026-09/10/2026",
+   "contract": "freelance, 80 EUR/h",
+   "remote": null,
+   "subjects": [
+    "Cloud",
+    "DevOps"
+   ],
+   "savedFile": "offers/1-teacher-cloud-devops-freelance.md"
+  },
+  {
+   "title": "Cybersecurity Teacher (Part-time)",
+   "url": "https://welcometothejungle.com/fr/companies/jedha/jobs/professeur-en-cybersecurite_paris_JEDHA_KDw0byY",
+   "date": "ancienne (>2 ans), clôturée",
+   "contract": "temps partiel 50 %",
+   "remote": false,
+   "subjects": [
+    "cybersécurité",
+    "pentest",
+    "Python",
+    "AWS",
+    "Docker"
+   ],
+   "savedFile": "offers/2-professeur-cybersecurite-parttime.md"
+  },
+  {
+   "title": "Candidatures spontanées",
+   "url": "https://www.welcometothejungle.com/en/companies/jedha/jobs/candidatures-spontanees",
+   "date": null,
+   "contract": null,
+   "remote": false,
+   "subjects": [
+    "IA",
+    "Data",
+    "cybersécurité"
+   ],
+   "savedFile": "offers/3-candidature-spontanee-wttj.md"
+  }
+ ],
+ "teachingOpportunities": "Pas de page recrutement formateur dédiée trouvée (jedha.co/carrieres : 404). Passer par la page Welcome to the Jungle de Jedha (candidature spontanée) ou par Collective.work (freelance). Un responsable du recrutement pédagogique est cité sur la page du campus.",
+ "sources": [
+  "https://www.jedha.co/campus/montpellier",
+  "https://www.jedha.co/formations/bootcamp-full-stack",
+  "https://www.wizbii.com/company/collective-work/job/teacher-cloud-devops-freelance",
+  "https://welcometothejungle.com/fr/companies/jedha/jobs/professeur-en-cybersecurite_paris_JEDHA_KDw0byY",
+  "https://www.welcometothejungle.com/en/companies/jedha/jobs/candidatures-spontanees"
+ ],
+ "dataQuality": "moyenne : programme au niveau modules (sans détail par séquence) ; offres plutôt parisiennes et anciennes ou non vérifiées."
+}

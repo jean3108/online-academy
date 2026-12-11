@@ -1,0 +1,314 @@
+{
+  "slug": "eni-ecole-informatique",
+  "name": "ENI École Informatique",
+  "kind": "école privée",
+  "sector": "privé",
+  "city": "Nantes (campus en ligne)",
+  "website": "https://www.eni-ecole.fr/",
+  "summary": "École informatique du Groupe ENI (depuis 1981), campus Nantes, Rennes, Niort, Quimper et campus en ligne ; titres RNCP Bac+2 à Bac+5, alternance et reconversion, Qualiopi.",
+  "programs": [
+    {
+      "name": "Développeur Full-Stack IA",
+      "level": "Bac+2",
+      "certification": "Titre RNCP37674",
+      "nationalReference": "TP DWWM (équivalent Bac+2 développeur ; non confirmé sur la page)",
+      "modality": "campus ou à distance",
+      "duration": "8 mois (reconversion) ou 2 ans (alternance)",
+      "url": "https://www.eni-ecole.fr/formations/developpement/formation-developpeur-full-stack-ia-bac2/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/dev-full-stack-ia-bac2.md"
+      ],
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Fondamentaux Programmation",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "algorithme à la POO en Java",
+          "topics": [
+            "algorithmique",
+            "programmation orientée objet",
+            "Java"
+          ]
+        },
+        {
+          "name": "Développement Front-End",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Angular"
+          ]
+        },
+        {
+          "name": "Développement Back-End",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "codage avec l'IA",
+          "topics": [
+            "Java Spring Boot",
+            "PHP",
+            "Symfony",
+            "Node.js"
+          ]
+        },
+        {
+          "name": "Base de données et Conception",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "modélisation",
+            "interrogation des données"
+          ]
+        },
+        {
+          "name": "Projets pratiques",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "trois projets web complets",
+          "topics": [
+            "portfolio"
+          ]
+        },
+        {
+          "name": "CMS",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "templates",
+            "extensions"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Administrateur Système DevOps",
+      "level": "Bac+3",
+      "certification": "Titre RNCP36061",
+      "nationalReference": null,
+      "modality": "campus ou à distance",
+      "duration": "1 an (alternance)",
+      "url": "https://www.eni-ecole.fr/formations/systeme-et-reseau/formation-administrateur-systeme-devops-bac3/",
+      "savedFiles": [
+        "sources/admin-systeme-devops-bac3.md"
+      ],
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Systèmes et Administrations",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Linux",
+            "Windows Server",
+            "sécurisation des accès"
+          ]
+        },
+        {
+          "name": "Réseaux et Infrastructures",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "TCP/IP",
+            "supervision et sécurité"
+          ]
+        },
+        {
+          "name": "Scripting et Automatisation",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Python",
+            "Git",
+            "Ansible",
+            "PowerShell"
+          ]
+        },
+        {
+          "name": "Cloud et Conteneurisation",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Microsoft Azure",
+            "Docker",
+            "Kubernetes"
+          ]
+        },
+        {
+          "name": "DevOps et CI/CD",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "culture DevOps",
+            "Terraform",
+            "numérique responsable"
+          ]
+        },
+        {
+          "name": "Gestion et Méthodologie",
+          "semesterOrBlock": null,
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Agile",
+            "Scrum"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Testeur Logiciel augmenté par l'IA",
+      "level": "Bac+2",
+      "certification": "RNCP39088",
+      "url": "https://www.eni-ecole.fr/formations/developpement/formation-testeur-logiciel-augmente-par-ia-bac2/",
+      "courses": [],
+      "detailed": false,
+      "modality": "",
+      "duration": ""
+    },
+    {
+      "name": "Concepteur Développeur IA Agentique",
+      "level": "Bac+3",
+      "certification": "RNCP37873",
+      "url": "https://www.eni-ecole.fr/formations/developpement/formation-concepteur-developpeur-ia-agentique-bac3/",
+      "courses": [],
+      "detailed": false,
+      "modality": "",
+      "duration": ""
+    },
+    {
+      "name": "Expert Architecture et Solutions Data & IA",
+      "level": "Bac+5",
+      "certification": "RNCP39765",
+      "url": "https://www.eni-ecole.fr/formations/developpement/formation-expert-en-architecture-et-solutions-data-ia-bac5/",
+      "courses": [],
+      "detailed": false,
+      "modality": "",
+      "duration": ""
+    },
+    {
+      "name": "Technicien Supérieur Systèmes et Réseaux",
+      "level": "Bac+2",
+      "certification": "RNCP42463",
+      "url": "https://www.eni-ecole.fr/formations/systeme-et-reseau/formation-technicien-superieur-systemes-reseaux-bac2/",
+      "courses": [],
+      "detailed": false,
+      "modality": "",
+      "duration": ""
+    },
+    {
+      "name": "Administrateur Système et Réseau",
+      "level": "Bac+4",
+      "certification": "RNCP41776",
+      "url": "https://www.eni-ecole.fr/formations/systeme-et-reseau/formation-administrateur-systeme-reseau-bac4/",
+      "courses": [],
+      "detailed": false,
+      "modality": "",
+      "duration": ""
+    },
+    {
+      "name": "Expert Sécurité Digitale",
+      "level": "Bac+5",
+      "certification": "RNCP36399",
+      "url": "https://www.eni-ecole.fr/formations/systeme-et-reseau/formation-expert-securite-digitale-bac5/",
+      "courses": [],
+      "detailed": false,
+      "modality": "",
+      "duration": ""
+    },
+    {
+      "name": "Expert Architecture des SI",
+      "level": "Bac+5",
+      "certification": "RNCP39582",
+      "url": "https://www.eni-ecole.fr/formations/systeme-et-reseau/formation-expert-en-architecture-des-systemes-d-information-bac5/",
+      "courses": [],
+      "detailed": false,
+      "modality": "",
+      "duration": ""
+    },
+    {
+      "name": "Prépa ingénieur",
+      "level": "post-bac",
+      "url": "https://www.eni-ecole.fr/parcours-ingenieur/prepa-ingenieur/",
+      "courses": [],
+      "detailed": false,
+      "modality": "",
+      "duration": ""
+    },
+    {
+      "name": "Cycle Ingénieur 3iL",
+      "level": "Bac+5",
+      "certification": "diplôme ingénieur CTI",
+      "url": "https://www.eni-ecole.fr/parcours-ingenieur/cycle-ingenieur-3il/",
+      "courses": [],
+      "detailed": false,
+      "modality": "",
+      "duration": ""
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Formateur·rice freelance (Rennes, Nantes, La Roche-sur-Yon)",
+      "url": "https://fr.indeed.com/cmp/Eni-Groupe",
+      "date": null,
+      "contract": "freelance, 350 €/jour",
+      "remote": false,
+      "subjects": [],
+      "savedFile": "offers/1-formateur-freelance-indeed.md"
+    },
+    {
+      "title": "Formateur Systèmes & Réseaux (Chartres-de-Bretagne / Saint-Herblain)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/81908990.html",
+      "date": "2026-05-12",
+      "contract": null,
+      "remote": false,
+      "subjects": [
+        "systèmes",
+        "réseaux"
+      ],
+      "savedFile": "offers/2-formateur-systemes-reseaux.md"
+    },
+    {
+      "title": "Devenir formateur / jury (page partenaire)",
+      "url": "https://www.eni-ecole.fr/devenir-partenaire/",
+      "date": null,
+      "contract": "candidature spontanée",
+      "remote": null,
+      "subjects": [],
+      "savedFile": "offers/3-devenir-formateur-page.md"
+    }
+  ],
+  "teachingOpportunities": "Page https://www.eni-ecole.fr/devenir-partenaire/ : boutons « Devenir formateur » (examens-nantes@eni-ecole.fr) et « Devenir jury » (pedago@eni-ecole.fr). Offres freelance 350 €/jour sur site (Indeed, non vérifié). ENI Service propose des formations avec formateur à distance.",
+  "sources": [
+    "https://www.eni-ecole.fr/",
+    "https://www.eni-ecole.fr/formations/developpement/formation-developpeur-full-stack-ia-bac2/",
+    "https://www.eni-ecole.fr/formations/systeme-et-reseau/formation-administrateur-systeme-devops-bac3/",
+    "https://www.eni-ecole.fr/devenir-partenaire/",
+    "https://fr.indeed.com/cmp/Eni-Groupe",
+    "https://www.hellowork.com/fr-fr/emplois/81908990.html"
+  ],
+  "dataQuality": "moyenne : thèmes de modules réels mais sans heures ni détails ; brochures PDF non récupérées ; offres issues de recherche, non ouvertes."
+}

@@ -1,0 +1,358 @@
+{
+  "slug": "afpa-territoire-digital",
+  "name": "Afpa - Territoire Digital",
+  "kind": "organisme de formation continue (public)",
+  "sector": "public",
+  "city": "Montreuil (93), télétravail national",
+  "website": "https://www.afpa.fr/centre/territoire-digital",
+  "summary": "Centre Afpa dédié aux formations 100 % à distance (près de 11 000 stagiaires formés selon l'Afpa). Titres professionnels du Ministère du Travail en développement et infrastructures. Recrute régulièrement des formateurs informatique à distance (CDI).",
+  "programs": [
+    {
+      "name": "Développeur(euse) Web et Web Mobile",
+      "level": "bac+2 (niveau 5)",
+      "certification": "Titre professionnel Développeur web et web mobile (niveau 5)",
+      "nationalReference": "TP DWWM",
+      "modality": "100 % à distance (plein temps ou alternance)",
+      "duration": "8 mois environ (1 155 h), dont 10 semaines en entreprise",
+      "url": "https://www.afpa.fr/formation-qualifiante/formation-a-distance-developpeur-web-et-web-mobile",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/dwwm-distance.md"
+      ],
+      "description": "Prérequis bac ; prix indicatif 11 511 EUR. Deux CCP (modules 1 et 2).",
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Période d'intégration",
+          "semesterOrBlock": "1 semaine",
+          "hours": null,
+          "ects": null,
+          "description": "Accueil, objectifs, environnement professionnel, développement durable",
+          "topics": []
+        },
+        {
+          "name": "Module 1 - Développer la partie front-end d'une application web ou web mobile",
+          "semesterOrBlock": "11 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "CCP front-end",
+          "topics": [
+            "préparation de l'entretien de recrutement",
+            "langages de présentation",
+            "langage de programmation",
+            "intégration d'une équipe de développement",
+            "réalisation et publication d'un site web adaptable"
+          ]
+        },
+        {
+          "name": "Module 2 - Développer la partie back-end d'une application web ou web mobile",
+          "semesterOrBlock": "11 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "CCP back-end",
+          "topics": [
+            "conception d'une base de données relationnelle",
+            "choix d'un SGBD et implémentation",
+            "développement de pages dynamiques en PHP",
+            "utilisation d'un framework",
+            "test et déploiement d'une application",
+            "base de données NoSQL"
+          ]
+        },
+        {
+          "name": "Période en entreprise",
+          "semesterOrBlock": "10 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Session d'examen",
+          "semesterOrBlock": "1 semaine",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "name": "Concepteur(trice) développeur d'applications",
+      "level": "bac+3/+4 (niveau 6)",
+      "certification": "Titre professionnel Concepteur développeur d'applications (niveau 6)",
+      "nationalReference": "TP CDA",
+      "modality": "100 % à distance (plein temps ou alternance)",
+      "duration": "10 mois environ (1 540 h), dont 10 semaines en entreprise",
+      "url": "https://www.afpa.fr/formation-qualifiante/formation-a-distance-concepteur-developpeur-d-applications",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/cda-distance.md"
+      ],
+      "description": "Prix indicatif 15 740 EUR.",
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Période d'intégration",
+          "semesterOrBlock": "1 semaine",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Module 1 - Développer une application sécurisée",
+          "semesterOrBlock": "14 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "écriture d'un algorithme et d'un premier programme",
+            "application Desktop pour une entreprise",
+            "intégration d'une équipe projet",
+            "développement front et back d'un projet web"
+          ]
+        },
+        {
+          "name": "Module 2 - Concevoir et développer une application sécurisée organisée en couches",
+          "semesterOrBlock": "10 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "analyse des besoins et maquette",
+            "architecture logicielle en couches",
+            "conception et mise en place d'une base de données",
+            "composants d'accès aux données SQL et NoSQL"
+          ]
+        },
+        {
+          "name": "Module 3 - Préparer le déploiement d'une application sécurisée",
+          "semesterOrBlock": "8 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "plan de tests et déploiement manuel",
+            "dossier de déploiement",
+            "automatisation des tests d'intégration et système",
+            "script d'intégration continue (DevOps)"
+          ]
+        },
+        {
+          "name": "Période en entreprise",
+          "semesterOrBlock": "10 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Période de certification",
+          "semesterOrBlock": "1 semaine",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "name": "Technicien(ne) supérieur(e) systèmes et réseaux",
+      "level": "bac+2 (niveau 5)",
+      "certification": "Titre professionnel Technicien supérieur systèmes et réseaux (niveau 5)",
+      "nationalReference": "TP TSSR",
+      "modality": "100 % à distance (plein temps ou alternance)",
+      "duration": "8 mois environ (1 190 h), en centre et à distance (page), dont 7 semaines en entreprise",
+      "url": "https://www.afpa.fr/formation-qualifiante/technicien-superieur-systemes-et-reseaux",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/tssr.md"
+      ],
+      "description": "Prix indicatif 10 395 EUR.",
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Module 1 - Assurer le support aux utilisateurs",
+          "semesterOrBlock": "7 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "exploitation de l'IA et encadrement de son usage",
+            "déploiement des équipements numériques et outils collaboratifs",
+            "assistance technique"
+          ]
+        },
+        {
+          "name": "Module 2 - Exploiter les éléments de l'infrastructure",
+          "semesterOrBlock": "11 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "exploitation d'un réseau IP",
+            "serveurs Windows et Linux",
+            "serveurs en infrastructure virtualisée",
+            "sécurité en environnement hybride"
+          ]
+        },
+        {
+          "name": "Module 3 - Maintenir en conditions opérationnelles l'infrastructure",
+          "semesterOrBlock": "7 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "optimisation de scripts avec l'IA",
+            "continuité et reprise de l'infrastructure",
+            "mise à jour et supervision"
+          ]
+        },
+        {
+          "name": "Période en entreprise",
+          "semesterOrBlock": "7 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Session d'examen",
+          "semesterOrBlock": "1 semaine",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "name": "Administrateur(trice) d'infrastructures sécurisées",
+      "level": "bac+3/+4 (niveau 6)",
+      "certification": "Titre professionnel Administrateur d'infrastructures sécurisées (niveau 6)",
+      "nationalReference": "TP AIS",
+      "modality": "100 % à distance (plein temps ou alternance)",
+      "duration": "10 mois environ (1 505 h), dont 16 semaines en entreprise",
+      "url": "https://www.afpa.fr/formation-qualifiante/formation-a-distance-administrateur-d-infrastructures-securisees",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/ais-distance.md"
+      ],
+      "description": "Prix indicatif 12 758 EUR.",
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Période d'intégration",
+          "semesterOrBlock": "1 semaine",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Module 1 - Administrer et sécuriser les infrastructures",
+          "semesterOrBlock": "9 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "bonnes pratiques d'administration",
+            "sécurisation des accès",
+            "infrastructures virtualisées",
+            "infrastructures Cloud"
+          ]
+        },
+        {
+          "name": "Module 2 - Concevoir et mettre en oeuvre une solution en réponse à un besoin d'évolution",
+          "semesterOrBlock": "8 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "conception d'une solution technique",
+            "planification et mise en oeuvre d'une évolution",
+            "supervision des infrastructures"
+          ]
+        },
+        {
+          "name": "Module 3 - Participer à la gestion de la cybersécurité",
+          "semesterOrBlock": "8 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "analyse et mesure du niveau de sécurité",
+            "amélioration du niveau de sécurité",
+            "détection et réponse à un incident"
+          ]
+        },
+        {
+          "name": "Période en entreprise",
+          "semesterOrBlock": "16 semaines",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Session d'examen",
+          "semesterOrBlock": "1 semaine",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "name": "Cyberdéfense pour administrateur (module certifiant)",
+      "level": "-",
+      "certification": "module certifiant",
+      "url": "https://www.afpa.fr/formation-certifiante/formation-a-distance-cyberdefense-pour-administrateur",
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Formateur informatique 100 % à distance (mission La Poste), Montreuil",
+      "url": "https://espace-emploi.agefiph.fr/candidat/offres/offre-d-emploi-formateur-informatique-h-f-montreuil-ile-de-france-cdi-21415445",
+      "date": "2025 (non daté, probablement expirée)",
+      "contract": "CDI temps plein, 30 000-36 000 EUR brut/an (résumé de recherche)",
+      "remote": "100 % distanciel / télétravail",
+      "subjects": [
+        "informatique"
+      ],
+      "savedFile": "offers/1-formateur-informatique-la-poste.md"
+    },
+    {
+      "title": "Formateur Systèmes et Réseaux 100 % à distance, Montreuil",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/3942795",
+      "date": "2025-04-09 (expirée : 404 au 2026-12-11)",
+      "contract": "CDI",
+      "remote": "100 % distanciel",
+      "subjects": [
+        "systèmes et réseaux",
+        "sécurité",
+        "cloud",
+        "scripting"
+      ],
+      "savedFile": "offers/2-formateur-systemes-reseaux-distance.md"
+    }
+  ],
+  "teachingOpportunities": "Recrutement salarié (CDI) de formateurs via le site emploi Afpa https://www.afpa.fr/groupe-afpa/connaitre-l-afpa-l-epic-et-ses-filiales/l-afpa-recrute (Job Alert disponible ; au 11/12/2026 la liste affichée ne montre pas d'offre informatique à distance, uniquement des formateurs d'autres métiers) et relais France Travail / Agefiph. Postes typiquement basés à Montreuil ou dans un centre Afpa proche du domicile avec télétravail. Pas de statut vacataire/freelance repéré, hormis la possibilité de devenir membre de jury d'examen du titre professionnel. À revérifier : les annonces trouvées datent de 2025.",
+  "sources": [
+    "https://www.afpa.fr/centre/territoire-digital",
+    "https://www.afpa.fr/formation/nos-formations-nos-domaines/cent-pour-cent-a-distan-1",
+    "https://www.afpa.fr/groupe-afpa/connaitre-l-afpa-l-epic-et-ses-filiales/l-afpa-recrute",
+    "https://www.afpa.fr/formation-qualifiante/formation-a-distance-developpeur-web-et-web-mobile",
+    "https://www.afpa.fr/formation-qualifiante/formation-a-distance-concepteur-developpeur-d-applications",
+    "https://www.afpa.fr/formation-qualifiante/technicien-superieur-systemes-et-reseaux",
+    "https://www.afpa.fr/formation-qualifiante/formation-a-distance-administrateur-d-infrastructures-securisees",
+    "https://espace-emploi.agefiph.fr/candidat/offres/offre-d-emploi-formateur-informatique-h-f-montreuil-ile-de-france-cdi-21415445",
+    "https://candidat.francetravail.fr/offres/recherche/detail/3942795",
+    "https://candidat.francetravail.fr/offres/recherche/detail/1552563"
+  ],
+  "dataQuality": "bonne pour les cursus (fiches officielles avec modules, durées, certifications) ; moyenne pour les offres (annonces de 2025 expirées, contenu repris de résumés de recherche) ; volumes horaires par module non publiés (durées en semaines seulement)"
+}

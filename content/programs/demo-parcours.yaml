@@ -1,0 +1,25 @@
+title: Découvrir Python et SQL
+subtitle: Parcours d'exemple pour tester le format de contenu
+description: |-
+  Ce parcours de démonstration regroupe un seul cours — **Démo — tous les types de blocs** — pour montrer
+  comment un parcours référence des cours et reprend l'intitulé de la maquette d'une école.
+level: debutant
+officialTitle: Parcours de démonstration (non officiel)
+school: ecole-demo
+emoji: 🧪
+durationHours: 4
+outcomes:
+  - Écrire un petit programme Python avec variables, conditions et boucles
+  - Interroger une base de données avec SELECT, WHERE et JOIN
+tags:
+  - python
+  - sql
+  - démo
+status: published
+groups:
+  - label: Semestre 1
+    courses:
+      - course: demo-tous-les-blocs
+        label: R1.01 — Initiation au développement
+        required: true
+        note: Cours d'exemple illustrant tous les blocs de leçon.

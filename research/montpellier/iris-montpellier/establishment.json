@@ -1,0 +1,204 @@
+{
+ "slug": "iris-montpellier",
+ "name": "IRIS Montpellier (MediaSchool)",
+ "kind": "école privée",
+ "sector": "privé",
+ "city": "Montpellier",
+ "website": "https://iris.education/ (non vérifié) ; page de référence https://lexpress-education.com/ecole/iris/",
+ "summary": "École d'informatique et du numérique du groupe MediaSchool (fondée 1998), campus à Montpellier ; du bac au bac+5, alternance dès la 1re année.",
+ "programs": [
+  {
+   "name": "BTS SIO option SLAM",
+   "level": "bac+2",
+   "certification": "BTS Services informatiques aux organisations option B",
+   "nationalReference": "BTS SIO SLAM",
+   "modality": "alternance (3 j entreprise / 2 j école) ou initiale",
+   "duration": "2 ans",
+   "url": "https://lexpress-education.com/ecole/iris/programme/bts-sio-option-slam/",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/lexpress-bts-sio-slam.md"
+   ],
+   "detailed": true,
+   "courses": [
+    {
+     "name": "Cycle de développement applicatif",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Analyse des besoins, conception, codage, tests, déploiement",
+     "topics": [
+      "analyse des besoins",
+      "conception technique",
+      "codage",
+      "tests",
+      "déploiement"
+     ]
+    },
+    {
+     "name": "Langages et bases de données",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "Java",
+      "PHP",
+      "Python",
+      "SQL",
+      "gestion de bases de données"
+     ]
+    },
+    {
+     "name": "Développement web et mobile",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "développement web",
+      "développement mobile"
+     ]
+    },
+    {
+     "name": "Cybersécurité et versionning",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "bonnes pratiques de cybersécurité",
+      "gestion de versions"
+     ]
+    },
+    {
+     "name": "Gestion de projet et communication technique",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "Projets en équipe",
+     "topics": [
+      "gestion de projet",
+      "communication avec clients et utilisateurs"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bachelor Développement web",
+   "level": "bac+3",
+   "certification": "Intitulé Bachelor ; RNCP non mentionné",
+   "nationalReference": null,
+   "modality": "alternance 4 j entreprise / 1 j école",
+   "duration": "1 an (455 h)",
+   "url": "https://lexpress-education.com/ecole/iris/programme/bachelor-developpement-web/",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/lexpress-bachelor-dev-web.md"
+   ],
+   "detailed": true,
+   "courses": [
+    {
+     "name": "Développement front-end et back-end",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "PHP",
+      "Node.js",
+      "Laravel"
+     ]
+    },
+    {
+     "name": "Bases de données, cloud et API",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "SQL",
+      "cloud",
+      "API"
+     ]
+    },
+    {
+     "name": "Gestion de version, sécurité, agilité",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "gestion de version",
+      "sécurité",
+      "méthodologie agile"
+     ]
+    },
+    {
+     "name": "Ateliers UX/UI et documentation technique",
+     "semesterOrBlock": null,
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "UX/UI",
+      "documentation technique",
+      "projets en conditions réelles"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BTS SIO option SISR",
+   "level": "bac+2",
+   "certification": "",
+   "nationalReference": null,
+   "modality": null,
+   "duration": "2 ans",
+   "url": "https://lexpress-education.com/ecole/iris/programme/",
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Bachelor Administrateur d'infrastructures sécurisées",
+   "level": "bac+3",
+   "certification": "",
+   "nationalReference": null,
+   "modality": null,
+   "duration": null,
+   "url": null,
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Mastères Expert IT (cybersécurité ; développement et base de données)",
+   "level": "bac+5",
+   "certification": "",
+   "nationalReference": null,
+   "modality": null,
+   "duration": null,
+   "url": null,
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [],
+ "teachingOpportunities": "Aucune offre ni page intervenant trouvée. Intervenants issus de l'entreprise (selon la page). Contacter le campus (1348 avenue Raymond Dugrand, Montpellier) ou MediaSchool.",
+ "sources": [
+  "https://lexpress-education.com/ecole/iris/programme/bts-sio-option-slam/",
+  "https://lexpress-education.com/ecole/iris/programme/bachelor-developpement-web/",
+  "https://iris.education/ (page non pertinente)",
+  "https://diplomeo.com/diplomes/171382",
+  "https://www.maformation.fr/formation/bts-sio-option-slam-209958"
+ ],
+ "dataQuality": "moyenne : descriptions thématiques issues d'une page tierce, sans maquette horaire ; site officiel non confirmé ; aucune offre."
+}

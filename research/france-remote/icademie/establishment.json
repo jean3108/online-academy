@@ -1,0 +1,223 @@
+{
+  "slug": "icademie",
+  "name": "Icademie",
+  "kind": "école en ligne",
+  "sector": "privé",
+  "city": "En ligne (campus Paris, Toulon, Aix-Marseille)",
+  "website": "https://www.icademie.com",
+  "summary": "Organisme de formation 100 % à distance (groupe Eureka Education) proposant des titres RNCP informatiques de bac+2 à bac+5, accessibles en CPF, alternance, France Travail.",
+  "programs": [
+    {
+      "name": "Concepteur développeur d'applications",
+      "level": "Bac+3 (niveau 6)",
+      "certification": "Titre RNCP 37873 (niveau 6)",
+      "nationalReference": "TP CDA",
+      "modality": "100 % à distance, alternance/CPF/France Travail",
+      "duration": "à partir de 600 h",
+      "url": "https://www.icademie.com/formation/concepteur-developpeur-d-applications",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/cda-concepteur-developpeur-applications.md"
+      ],
+      "localSpecificities": "Trois formules (Essentiel dès 3990 €, Avancé avec module IA appliqué au métier, Expert avec compétence complémentaire) ; prérequis bac+2 informatique ou équivalent.",
+      "courses": [
+        {
+          "name": "Bloc 1 - Développer une application sécurisée",
+          "semesterOrBlock": "Bloc 1",
+          "hours": null,
+          "ects": null,
+          "description": "Référentiel TP CDA",
+          "topics": [
+            "Installer et configurer son environnement de travail",
+            "Développer des interfaces utilisateur",
+            "Développer des composants métier",
+            "Contribuer à la gestion d'un projet informatique"
+          ]
+        },
+        {
+          "name": "Bloc 2 - Concevoir et développer une application sécurisée organisée en couches",
+          "semesterOrBlock": "Bloc 2",
+          "hours": null,
+          "ects": null,
+          "description": "Référentiel TP CDA",
+          "topics": [
+            "Analyser les besoins et maquetter une application",
+            "Définir l'architecture logicielle",
+            "Concevoir et mettre en place une base de données relationnelle",
+            "Développer des composants d'accès aux données SQL et NoSQL"
+          ]
+        },
+        {
+          "name": "Bloc 3 - Préparer le déploiement d'une application sécurisée",
+          "semesterOrBlock": "Bloc 3",
+          "hours": null,
+          "ects": null,
+          "description": "Référentiel TP CDA",
+          "topics": [
+            "Préparer et exécuter les plans de tests",
+            "Préparer et documenter le déploiement",
+            "Contribuer à la mise en production dans une démarche DevOps"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Développeur web et web mobile",
+      "level": "Bac+2 (niveau 5)",
+      "certification": "Titre RNCP 37674 (niveau 5)",
+      "nationalReference": "TP DWWM",
+      "modality": "100 % à distance",
+      "duration": "à partir de 460 h",
+      "url": "https://www.icademie.com/formation/formation-developpeur-web-et-web-mobile",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/dwwm-developpeur-web-web-mobile.md"
+      ],
+      "courses": [
+        {
+          "name": "Bloc 1 - Front-end sécurisé",
+          "semesterOrBlock": "Bloc 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Environnement de travail",
+            "Maquettage d'interfaces",
+            "Interfaces statiques",
+            "Partie dynamique des interfaces"
+          ]
+        },
+        {
+          "name": "Bloc 2 - Back-end sécurisé",
+          "semesterOrBlock": "Bloc 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Base de données relationnelle",
+            "Accès aux données SQL et NoSQL",
+            "Composants métier côté serveur",
+            "Documenter le déploiement"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mastère européen Expert IT - Cybersécurité & haute disponibilité",
+      "level": "Bac+5 (niveau 7)",
+      "certification": "Titre « Manager de projets informatiques » RNCP 38905 (niveau 7, CDE FEDE France)",
+      "nationalReference": "",
+      "modality": "100 % à distance, 2 ans",
+      "duration": "à partir de 1005 h",
+      "url": "https://www.icademie.com/formation/mastere-europeen-expert-it-cybersecurite-haute-disponibilite",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/mastere-expert-it-cybersecurite.md"
+      ],
+      "courses": [
+        {
+          "name": "Conduite et management de projet informatique - Fondamentaux (A1)",
+          "semesterOrBlock": "Année 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Outils et méthodes de gestion de projet",
+            "Cahier des charges",
+            "Planification et estimation",
+            "Contrats informatiques",
+            "Animer une équipe projet",
+            "PGI/ERP",
+            "Éthique informatique"
+          ]
+        },
+        {
+          "name": "Réseaux, systèmes et sécurité - Fondamentaux (A1)",
+          "semesterOrBlock": "Année 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Architecture et administration des réseaux",
+            "Technologie CISCO",
+            "Systèmes Linux et Windows",
+            "Migration/interconnexion de systèmes",
+            "Cloud et virtualisation",
+            "Sécurisation des SI et réseaux filaires/non filaires/objets connectés"
+          ]
+        },
+        {
+          "name": "Cybersécurité (A1)",
+          "semesterOrBlock": "Année 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Réseaux Cisco avancés",
+            "Solutions organisationnelles et opérationnelles",
+            "Panorama technique des attaques et solutions"
+          ]
+        },
+        {
+          "name": "Les entreprises, la concurrence et l'Europe (A1)",
+          "semesterOrBlock": "Année 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Gestion d'entreprise et droit européen des affaires",
+            "Développement stratégique à l'international"
+          ]
+        },
+        {
+          "name": "Conduite et management de projet informatique - Perfectionnement (A2)",
+          "semesterOrBlock": "Année 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Planification et suivi de projet classique",
+            "Projet agile",
+            "Risques des projets informatiques",
+            "Normes et management des services IT"
+          ]
+        },
+        {
+          "name": "Réseaux, systèmes et sécurité - Perfectionnement (A2)",
+          "semesterOrBlock": "Année 2",
+          "hours": null,
+          "ects": null,
+          "description": "Liste de l'année 2 non entièrement relevée",
+          "topics": [
+            "Architecture et administration des réseaux sécurisés Cisco",
+            "Architecture DevOps",
+            "Supervision d'une architecture",
+            "IoT et sécurité des objets connectés"
+          ]
+        }
+      ]
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Formateurs / intervenants externes (candidature spontanée)",
+      "url": "https://www.icademie.com/icademie-recrute",
+      "date": null,
+      "contract": "intervenant externe, missions régulières",
+      "remote": true,
+      "subjects": [],
+      "savedFile": "offers/1-formateurs-externes-candidature-spontanee.md"
+    }
+  ],
+  "teachingOpportunities": "Candidature spontanée de formateur externe via alternance.icademie.com (lien depuis https://www.icademie.com/icademie-recrute) ; missions à distance ou sur campus ; tél. 09 73 03 01 00 ; autres postes : carriere.eureka-education.fr.",
+  "sources": [
+    "https://www.icademie.com",
+    "https://www.icademie.com/icademie-recrute",
+    "https://alternance.icademie.com",
+    "https://www.icademie.com/domaine-de-formation/informatique-web",
+    "https://www.icademie.com/formation/concepteur-developpeur-d-applications",
+    "https://www.icademie.com/formation/formation-developpeur-web-et-web-mobile",
+    "https://www.icademie.com/formation/mastere-europeen-expert-it-cybersecurite-haute-disponibilite"
+  ],
+  "dataQuality": "bonne : pages programme ouvertes ; heures par module et ECTS non publiés ; mastère détaillé partiellement (année 2)."
+}

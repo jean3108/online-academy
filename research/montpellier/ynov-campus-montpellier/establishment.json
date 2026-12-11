@@ -1,0 +1,210 @@
+{
+ "slug": "ynov-campus-montpellier",
+ "name": "Ynov Campus Montpellier",
+ "kind": "école privée",
+ "sector": "privé",
+ "city": "Montpellier",
+ "website": "https://www.ynov.com/campus/montpellier",
+ "summary": "Campus Ynov (CFA Ynov, Qualiopi) : BTS SIO/CIEL, Bachelor, Mastères et certifications RNCP 6-7 en alternance, intervenants professionnels.",
+ "programs": [
+  {
+   "name": "BTS SIO option SLAM",
+   "level": "bac+2",
+   "certification": "BTS SIO, RNCP40792",
+   "nationalReference": "BTS SIO SLAM",
+   "modality": "alternance (2 j école / 3 j entreprise)",
+   "duration": "2 ans",
+   "url": "https://www.ynov.com/formations/informatique/bts-sio-slam",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/bts-sio-slam.md"
+   ],
+   "detailed": true,
+   "localNotes": "Spécificités locales : frameworks cités Laravel, Symfony, Angular, React ; alternance dès l'année 1 ; incohérence stage 6 vs 10 semaines sur la page. Référentiel national non recopié.",
+   "courses": [
+    {
+     "name": "Conception et développement d'applications",
+     "semesterOrBlock": "",
+     "hours": null,
+     "ects": null,
+     "description": "Analyse de besoins, cahier des charges",
+     "topics": [
+      "UML cas d'usage",
+      "diagrammes de classes"
+     ]
+    },
+    {
+     "name": "Programmation",
+     "semesterOrBlock": "",
+     "hours": null,
+     "ects": null,
+     "description": "Applications bureau, web, mobile",
+     "topics": [
+      "PHP",
+      "Java",
+      "Python",
+      "JavaScript",
+      "SQL",
+      "HTML/CSS",
+      "Laravel",
+      "Symfony",
+      "Angular",
+      "React"
+     ]
+    },
+    {
+     "name": "Gestion de bases de données",
+     "semesterOrBlock": "",
+     "hours": null,
+     "ects": null,
+     "description": "Conception et administration",
+     "topics": [
+      "Merise MCD/MLD",
+      "SQL",
+      "procédures stockées",
+      "MySQL",
+      "PostgreSQL",
+      "SQL Server"
+     ]
+    },
+    {
+     "name": "Cybersécurité applicative",
+     "semesterOrBlock": "",
+     "hours": null,
+     "ects": null,
+     "description": "Développement sécurisé",
+     "topics": [
+      "injection SQL",
+      "XSS",
+      "droits d'accès",
+      "validation des entrées",
+      "chiffrement"
+     ]
+    },
+    {
+     "name": "Gestion de projet et documentation",
+     "semesterOrBlock": "",
+     "hours": null,
+     "ects": null,
+     "description": "Méthodes et tests",
+     "topics": [
+      "Agile",
+      "Scrum",
+      "cycle en V",
+      "tests unitaires et fonctionnels",
+      "documentation"
+     ]
+    },
+    {
+     "name": "Mathématiques appliquées à l'informatique",
+     "semesterOrBlock": "",
+     "hours": null,
+     "ects": null,
+     "description": "Enseignement général",
+     "topics": [
+      "logique",
+      "modélisation",
+      "algorithmes"
+     ]
+    },
+    {
+     "name": "Anglais professionnel IT",
+     "semesterOrBlock": "",
+     "hours": null,
+     "ects": null,
+     "description": "Enseignement général",
+     "topics": []
+    },
+    {
+     "name": "Culture générale et expression",
+     "semesterOrBlock": "",
+     "hours": null,
+     "ects": null,
+     "description": "Enseignement général",
+     "topics": []
+    },
+    {
+     "name": "Culture économique, juridique et managériale",
+     "semesterOrBlock": "",
+     "hours": null,
+     "ects": null,
+     "description": "Enseignement général",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "name": "BTS SIO option SISR",
+   "level": "bac+2",
+   "certification": "RNCP40792",
+   "nationalReference": "BTS SIO SISR",
+   "url": "https://www.ynov.com/formations/informatique/bts-sio-sisr",
+   "courses": []
+  },
+  {
+   "name": "BTS CIEL",
+   "level": "bac+2",
+   "certification": "RNCP37391",
+   "nationalReference": "BTS CIEL",
+   "url": "https://www.ynov.com/campus/montpellier/formations/informatique",
+   "courses": []
+  },
+  {
+   "name": "Bachelor Informatique - développement",
+   "level": "bac+3",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "url": "https://www.ynov.com/formations/informatique/bachelor-informatique",
+   "courses": []
+  },
+  {
+   "name": "Concepteur développeur d'applications numériques",
+   "level": "bac+3/4 (niv.6)",
+   "certification": "RNCP36463",
+   "nationalReference": "TP CDA (à vérifier)",
+   "url": "https://www.ynov.com/campus/montpellier/formations/informatique",
+   "courses": []
+  },
+  {
+   "name": "Administrateur systèmes, réseaux et bases de données",
+   "level": "niv.6",
+   "certification": "RNCP41996",
+   "nationalReference": null,
+   "url": "https://www.ynov.com/campus/montpellier/formations/informatique",
+   "courses": []
+  },
+  {
+   "name": "Expert en Développement Logiciel",
+   "level": "bac+5 (niv.7)",
+   "certification": "RNCP39583",
+   "nationalReference": null,
+   "url": "https://www.ynov.com/campus/montpellier/formations/informatique",
+   "courses": []
+  },
+  {
+   "name": "Expert en Architecture des Systèmes d'Information",
+   "level": "bac+5 (niv.7)",
+   "certification": "RNCP39582",
+   "nationalReference": null,
+   "url": "https://www.ynov.com/campus/montpellier/formations/informatique",
+   "courses": []
+  },
+  {
+   "name": "Mastères Full stack / Mobile & IoT / Systèmes embarqués / Banque-assurance / Game Programmer",
+   "level": "bac+5",
+   "certification": "non précisé",
+   "nationalReference": null,
+   "url": "https://www.ynov.com/formations/informatique",
+   "courses": []
+  }
+ ],
+ "jobOffers": [],
+ "teachingOpportunities": "Aucune annonce d'intervenant publique. Établissement s'appuyant sur des intervenants professionnels : candidature spontanée à la direction pédagogique (04 11 93 19 60, 61 rue Jacques Derrida) ou via ynov.com/carrieres (non consultée). Statut probable vacataire/freelance ; distanciel inconnu (existe « Connect Ynov Campus », campus en ligne/alternance multisite).",
+ "sources": [
+  "https://www.ynov.com/campus/montpellier",
+  "https://www.ynov.com/formations/informatique/bts-sio-slam",
+  "https://candidat.francetravail.fr/offres/recherche/detail/5380988",
+  "https://www.ynov.com/content/download/8421/file/Plaquette%20entreprise%20-%20Ynov%20Campus.pdf"
+ ],
+ "dataQuality": "moyenne : BTS SIO SLAM détaillé par matières (sans heures) ; autres cursus listés seulement ; aucune offre."
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "simplon",
+  "name": "Simplon.co",
+  "kind": "centre de formation",
+  "sector": "associatif (entreprise sociale, label Grande École du Numérique)",
+  "city": "Montreuil (réseau national de campus, présentiel/distanciel)",
+  "website": "https://simplon.co",
+  "summary": "Réseau associatif de formation aux métiers du numérique (développement, réseaux & cybersécurité, data/IA, compétences numériques), formations très majoritairement financées, titres professionnels et alternance, campus dans toute la France. Les parcours diplômants sont présentés « en présentiel sur campus » ; l'établissement recrute des formateurs freelance (prestataires) ou CDDU via une page dédiée, dont certaines missions courtes à distance.",
+  "programs": [
+    {
+      "name": "Développeur Web et Web Mobile",
+      "level": "Bac+2 (niveau 5)",
+      "certification": "Titre professionnel Développeur web et web mobile, RNCP 37674 ; certification optionnelle RS 5487 Gérer un projet en mobilisant les méthodes agiles",
+      "nationalReference": "TP DWWM",
+      "modality": "Présentiel sur campus, 100 % financée, alternance possible, sans prérequis technique",
+      "duration": "variable selon la session (non précisée dans la brochure) ; phase de stage en entreprise incluse",
+      "url": "https://simplon.co/developpement/developpeur-web",
+      "maquetteUrls": ["https://cdn.prod.website-files.com/6703a475ba8103794242a832/6a86f34a4cb546e60afec703_Programme-De%CC%81veloppeur%20Web.pdf"],
+      "savedFiles": ["sources/programme-developpeur-web.pdf"],
+      "courses": [
+        {"name": "Introduction à la formation", "semesterOrBlock": "Introduction", "hours": null, "ects": null, "description": "Découverte du métier, pédagogie active Simplon, critères d'évaluation de la certification ; option RS 5487 (méthodes agiles).", "topics": ["pédagogie active", "méthodes agiles (RS 5487)"]},
+        {"name": "Phase 1 - Vous développez des clients web", "semesterOrBlock": "Phase 1", "hours": null, "ects": null, "description": "Initiation au développement front-end et à l'accès aux données.", "topics": ["interface web adaptée aux mobiles (responsive)", "résolution de bug sur une interface web", "reprise d'un site CMS pour un besoin client"]},
+        {"name": "Phase 2 - Vous faites évoluer des applications web fullstack", "semesterOrBlock": "Phase 2", "hours": null, "ects": null, "description": "Extension au back-end avec accessibilité et sécurité.", "topics": ["modification de base de données ou site e-commerce", "évolution d'API existantes", "évolution fonctionnelle fullstack", "accessibilité", "sécurité"]},
+        {"name": "Phase 3 - Vous créez, maintenez et optimisez une application web fullstack", "semesterOrBlock": "Phase 3", "hours": null, "ects": null, "description": "Développement autonome d'une application de la conception à la maintenance.", "topics": ["éco-conception des composants d'interface", "migration vers une nouvelle stack", "intégration continue"]},
+        {"name": "Phase 4 - Stage en entreprise", "semesterOrBlock": "Phase 4", "hours": null, "ects": null, "description": "Recherche d'entreprise, travail en équipe.", "topics": ["stage"]},
+        {"name": "Phase 5 - Préparation et passage du titre professionnel", "semesterOrBlock": "Phase 5", "hours": null, "ects": null, "description": "Projet présenté devant un jury de professionnels.", "topics": ["projet final", "jury"]}
+      ],
+      "localSpecifics": "Compétences visées listées : environnement de travail, maquettage, interfaces statiques et dynamiques, base de données relationnelle, accès SQL et NoSQL, composants métier serveur, documentation du déploiement. Suite possible vers CDA (Bac+3)."
+    },
+    {
+      "name": "Concepteur Développeur d'Applications (CDA)",
+      "level": "Bac+3 (niveau 6)",
+      "certification": "Titre professionnel Concepteur Développeur d'Applications, RNCP 37873",
+      "nationalReference": "TP CDA",
+      "modality": "Présentiel sur campus, 100 % financée",
+      "duration": "variable selon la session (non précisée)",
+      "url": "https://simplon.co/developpement/concepteur-developpeur-dapplications",
+      "maquetteUrls": ["https://cdn.prod.website-files.com/6703a475ba8103794242a832/67eb97fe9100aef17a5af150_Programme%20-%20Concepteur%20De%CC%81veloppeur%20d%E2%80%99Applications.pdf"],
+      "savedFiles": ["sources/programme-concepteur-developpeur-applications.pdf", "sources/page-concepteur-developpeur-applications.md"],
+      "courses": [
+        {"name": "Phase 1 - Vous développez un client web", "semesterOrBlock": "Phase 1", "hours": null, "ects": null, "description": "Interfaces web responsives dynamiques.", "topics": ["interface web responsive", "interface appelant des API Web", "API REST avec CMS headless intégrée à un client Web"]},
+        {"name": "Phase 2 - Données et composants d'accès aux données", "semesterOrBlock": "Phase 2", "hours": null, "ects": null, "description": "Fonctionnalités manipulant des bases relationnelles.", "topics": ["mise à jour de base de données", "API REST sécurisée", "intégration d'un nouveau service"]},
+        {"name": "Phase 3 - Développement piloté par les tests", "semesterOrBlock": "Phase 3", "hours": null, "ects": null, "description": "Démarche de test en équipe agile, développement itératif.", "topics": ["conception de tests d'application", "tests des composants d'interface", "tests des composants serveur"]},
+        {"name": "Phase 4 - Application multi-couches en intégration continue", "semesterOrBlock": "Phase 4", "hours": null, "ects": null, "description": "Évolution d'une application en CI.", "topics": ["pipeline de livraison continue", "performance des composants serveur", "micro-services"]},
+        {"name": "Phase 5 - Passage du titre professionnel", "semesterOrBlock": "Phase 5", "hours": null, "ects": null, "description": "Projet présenté devant un jury.", "topics": ["projet final", "jury"]}
+      ],
+      "localSpecifics": "Variantes : CDA DevOps, CDA Swift, CDA spécialisation éco-conception."
+    },
+    {"name": "Développeur en Intelligence Artificielle", "level": "Bac+3 (niveau 6)", "certification": "TP Développeur en IA RNCP 37827 + RS 5487 + AZ-900, AI-900 (AI-102 optionnelle)", "nationalReference": null, "modality": "alternance, 19 mois", "url": "https://simplon.co/data-ia/developpeur-ia", "savedFiles": ["sources/programme-developpeur-ia.pdf"], "courses": []},
+    {"name": "Data analyst / Data engineer", "level": "non vérifié", "url": "https://simplon.co/data-ia/data-analyst", "courses": []},
+    {"name": "Réseaux & Cybersécurité (Technicien réseaux, Administrateur d'infrastructures sécurisées, Administrateur solutions cyber, Administrateur cloud, Technicien informatique de proximité)", "level": "non vérifié", "url": "https://simplon.co/reseaux-cybersecurite", "courses": []},
+    {"name": "Compétences numériques / découverte des métiers", "level": "initiation", "url": "https://simplon.co/competences-numeriques", "courses": []}
+  ],
+  "jobOffers": [
+    {"title": "Formateur.rice IA RH - Cas d'usage, Prompting & Éthique", "url": "https://simplon.odoo.com/jobs/detail/formateur-rice-ia-rh-cas-dusage-prompting-ethique-1450", "date": "03/12/2026", "contract": "Freelance, TJM 500 EUR, 1 jour", "remote": "100 % distanciel", "subjects": ["IA générative", "prompting", "éthique de l'IA"], "savedFile": "offers/1-formateur-ia-rh-prompting-ethique.md"},
+    {"title": "Formateur.trice IA & Data (Python, MLOps) - Marseille", "url": "https://simplon.odoo.com/jobs/detail/formateur-trice-ia-data-python-mlops-1485", "date": "03/12/2026", "contract": "Freelance, TJM dès 450 EUR", "remote": "non : présentiel + 4,5 j de tutorat à distance", "subjects": ["Python", "MLOps", "Docker", "TensorFlow/Keras"], "savedFile": "offers/2-formateur-ia-data-python-mlops-marseille.md"},
+    {"title": "Formateur.rice compétences numériques (France)", "url": "https://simplon.odoo.com/jobs/formateur-rice-competences-numeriques-france-1537", "date": "03/12/2026", "contract": "Freelance, TJM 350 EUR", "remote": "non (sur site client/centre)", "subjects": ["compétences numériques"], "savedFile": "offers/3-formateur-competences-numeriques-france.md"},
+    {"title": "Formateur.rice Développeur.se iOS (Swift) - Apple Foundation Program", "url": "https://simplon.odoo.com/jobs/detail/formateur-rice-developpeur-se-ios-swift-apple-foundation-program-1446", "date": "03/12/2026", "contract": "Freelance, 300 EUR, 10 jours en binôme", "remote": "non (Villeurbanne)", "subjects": ["Swift", "iOS", "UX"], "savedFile": "offers/4-formateur-ios-swift-apple-foundation-program.md"},
+    {"title": "Formateur.rice Réemploi et Reconditionnement Informatique (Lyon)", "url": "https://simplon.odoo.com/jobs/formateur-rice-reemploi-et-reconditionnement-informatique-lyon-1544", "date": "03/12/2026", "contract": "Freelance", "remote": "non", "subjects": ["réparation matériel", "RNCP41310"], "savedFile": "offers/5-formateur-reemploi-reconditionnement-lyon.md"},
+    {"title": "Formateur.rice Data Engineer (Villeurbanne, TJM 400 EUR)", "url": "https://www.welcometothejungle.com/en/companies/simplon-co-1/jobs/formateur-rice-data-engineer_villeurbanne_SIMPL_oRo53RM", "date": "~novembre 2026", "contract": "Freelance", "remote": "inconnu (page inaccessible)", "subjects": ["data engineering"], "savedFile": "offers/6-autres-offres-et-data-engineer.md"}
+  ],
+  "teachingOpportunities": "Prestataire formateur (Freelance ou CDDU) : offres listées sur https://simplon.co/recrutement-formateur (candidature via simplon.odoo.com/jobs, appui d'un Responsable Pédagogique et du Studio Pédagogique, plateforme Simplonline ; formats présentiel, distanciel ou hybride). Pour devenir membre de jury (cybersécurité, DevOps, IA, data) : envoyer CV à habilitation.jures@simplon.co. Au 11/12/2026 une seule offre est clairement 100 % distancielle (IA RH, 1 jour, 500 EUR).",
+  "sources": ["https://simplon.co", "https://simplon.co/recrutement-formateur", "https://simplon.co/developpement/developpeur-web", "https://simplon.co/developpement/concepteur-developpeur-dapplications", "https://simplon.co/data-ia/developpeur-ia", "https://simplon.odoo.com/jobs/ (6 annonces)", "https://www.welcometothejungle.com/fr/companies/simplon-co-1/jobs/... (403)", "https://www.intercariforef.org/ (recherche, non exploitable)"],
+  "dataQuality": "moyenne : phases des cursus lues sur les brochures officielles mais sans volumes horaires ni contenu par cours ; offres complètes sur Odoo ; WTTJ inaccessible"
+}

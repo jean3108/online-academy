@@ -1,0 +1,531 @@
+{
+ "slug": "um-faculte-sciences-informatique",
+ "name": "Université de Montpellier - Faculté des Sciences, département Informatique",
+ "kind": "université",
+ "sector": "public",
+ "city": "Montpellier",
+ "website": "https://informatique-fds.edu.umontpellier.fr/",
+ "summary": "Département d'informatique de la Faculté des Sciences (campus Triolet) : 40 permanents, 7 formations, environ 1000 étudiants ; licence, double licence maths-info, masters, CMI. Enseignements assurés surtout par des enseignants-chercheurs du LIRMM ; vacataires possibles via procédure OREC.",
+ "programs": [
+  {
+   "name": "Licence Informatique (L1 portail, L2, L3)",
+   "level": "bac+3",
+   "certification": "Licence mention Informatique (diplôme national)",
+   "nationalReference": null,
+   "modality": "présentiel (CM/TD/TP équilibrés)",
+   "duration": "3 ans (6 semestres)",
+   "url": "https://informatique-fds.edu.umontpellier.fr/etudiants/offre-de-formation-licence/",
+   "maquetteUrls": [
+    "https://informatique-fds.edu.umontpellier.fr/files/2022/09/Licence-Info-2022.pdf",
+    "https://informatique-fds.edu.umontpellier.fr/files/2021/05/Licence-2-enseignements.pdf",
+    "https://informatique-fds.edu.umontpellier.fr/files/2021/05/Licence-3-enseignements.pdf",
+    "https://formations.umontpellier.fr/fr/formations/licence-XA/l1-portail-informatique-KNYKZSA5.html"
+   ],
+   "savedFiles": [
+    "sources/Licence-Info-2022.pdf",
+    "sources/Licence-2-enseignements.pdf",
+    "sources/Licence-3-enseignements.pdf",
+    "sources/l1-formations-umontpellier.md"
+   ],
+   "detailed": true,
+   "localSpecifics": "L1 portail Informatique avec parcours électronique, bio-informatique, remise à niveau (OuiSi) ; cursus CMI en parallèle ; codes UE HAI.",
+   "courses": [
+    {
+     "name": "Bases de l'algorithmique et de la programmation",
+     "semesterOrBlock": "S1",
+     "hours": null,
+     "ects": 8,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "Mathématiques pour l'informatique 1",
+     "semesterOrBlock": "S1",
+     "hours": null,
+     "ects": 6,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "Bases de données",
+     "semesterOrBlock": "S1",
+     "hours": null,
+     "ects": 5,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "Structures discrètes",
+     "semesterOrBlock": "S1",
+     "hours": null,
+     "ects": 5,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "Environnement informatique",
+     "semesterOrBlock": "S1",
+     "hours": null,
+     "ects": 4,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "Méthodologie universitaire",
+     "semesterOrBlock": "S1",
+     "hours": null,
+     "ects": 2,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "Programmation par objets",
+     "semesterOrBlock": "S2",
+     "hours": null,
+     "ects": 7,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "Algorithmique des structures linéaires",
+     "semesterOrBlock": "S2",
+     "hours": null,
+     "ects": 7,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "Mathématiques pour l'informatique 2",
+     "semesterOrBlock": "S2",
+     "hours": null,
+     "ects": 6,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "Architecture et assembleur",
+     "semesterOrBlock": "S2",
+     "hours": null,
+     "ects": 4,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "Projet bilan",
+     "semesterOrBlock": "S2",
+     "hours": null,
+     "ects": 3,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "Anglais L1 S2 Informatique",
+     "semesterOrBlock": "S2",
+     "hours": null,
+     "ects": 2,
+     "description": "UE listée sur la fiche formations.umontpellier.fr (affectation S1/S2 déduite de l'ordre de la page, à vérifier ; pas de détail de contenu)",
+     "topics": []
+    },
+    {
+     "name": "HAI301I Modélisation et programmation Objet 1",
+     "semesterOrBlock": "S3",
+     "hours": null,
+     "ects": null,
+     "description": "UML et Java (éléments de Python)",
+     "topics": [
+      "UML : cas d'utilisation, diagrammes de classes et d'instances",
+      "Java : classes, instances, héritage, variables/méthodes de classe, visibilité, paquetages, liaisons statique/dynamique",
+      "collections (listes, dictionnaires), classes génériques"
+     ]
+    },
+    {
+     "name": "HAI302I SI et BD 1",
+     "semesterOrBlock": "S3",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "modèle entité/association",
+      "modèle relationnel",
+      "modèle conceptuel et organisationnel de traitement",
+      "création, manipulation, interrogation de BD relationnelles"
+     ]
+    },
+    {
+     "name": "HAI303I Systèmes",
+     "semesterOrBlock": "S3",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "entrées/sorties",
+      "processus lourds (fork)",
+      "systèmes de fichiers",
+      "signaux",
+      "tubes anonymes et nommés",
+      "threads et synchronisation",
+      "C et appels système Unix"
+     ]
+    },
+    {
+     "name": "HAI304I Logique propositionnelle",
+     "semesterOrBlock": "S3",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "syntaxe et sémantique",
+      "formes normales et clausales",
+      "satisfiabilité, conséquence logique",
+      "séquents, système LK, résolution",
+      "correction et complétude",
+      "Curry-Howard",
+      "introduction au premier ordre"
+     ]
+    },
+    {
+     "name": "HAI305I Programmation web",
+     "semesterOrBlock": "S3",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "sessions et cookies PHP",
+      "PDO",
+      "ORM",
+      "frameworks PHP",
+      "AJAX, jQuery",
+      "OpenLayers",
+      "D3.js",
+      "web sockets Node.js",
+      "frameworks JavaScript",
+      "Web Service"
+     ]
+    },
+    {
+     "name": "HAL301L Anglais S3",
+     "semesterOrBlock": "S3",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "HAI306X Arithmétique",
+     "semesterOrBlock": "S3",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "bases et changement de bases",
+      "représentation des nombres",
+      "arithmétique modulaire",
+      "primalité, décomposition, pgcd, Bezout"
+     ]
+    },
+    {
+     "name": "HAI401I Modélisation et programmation Objet 2",
+     "semesterOrBlock": "S4",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "principe de substitution de Liskov",
+      "classes imbriquées, paquetages, modules",
+      "généricité et sous-typage",
+      "programmation par contrats (interfaces, assertions, exceptions)",
+      "introspection et annotations",
+      "streams",
+      "diagrammes UML dynamiques, composants, déploiement"
+     ]
+    },
+    {
+     "name": "HAI402I Modèles de calculs",
+     "semesterOrBlock": "S4",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "jeux de Post",
+      "automates déterministes/non déterministes, expressions rationnelles",
+      "fonctions récursives primitives",
+      "machines de Turing",
+      "automates cellulaires"
+     ]
+    },
+    {
+     "name": "HAI403I Algorithmique 3",
+     "semesterOrBlock": "S4",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "algorithmes gloutons, arbre couvrant minimum, codage de Huffman",
+      "union-find",
+      "diviser pour régner, théorème maître",
+      "programmation dynamique : plus courts chemins, distance d'édition, voyageur de commerce"
+     ]
+    },
+    {
+     "name": "HAI404I IP, Protocole et communication",
+     "semesterOrBlock": "S4",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "modèle OSI, TCP/IP",
+      "adressage IP, routage, contrôle de congestion et d'erreurs",
+      "TCP",
+      "DHCP, DNS",
+      "simulation de réseaux"
+     ]
+    },
+    {
+     "name": "HAI405I Projet de Programmation 1",
+     "semesterOrBlock": "S4",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "projet de groupe, rapport, soutenance"
+     ]
+    },
+    {
+     "name": "HAL401L Anglais S4",
+     "semesterOrBlock": "S4",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "HAI406X Algèbre linéaire & calcul matriciel",
+     "semesterOrBlock": "S4",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "HAI501I Ateliers de génie logiciel",
+     "semesterOrBlock": "S5",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "gestion de version",
+      "modélisation",
+      "tests",
+      "virtualisation",
+      "intégration continue"
+     ]
+    },
+    {
+     "name": "HAI502I SI et BD 2",
+     "semesterOrBlock": "S5",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "extension E/A et UML",
+      "dépendances fonctionnelles, normalisation, algorithme de Chase",
+      "SQL avancé (LMD, LDD, LCD)",
+      "transactions",
+      "langage procédural, triggers",
+      "index et optimisation",
+      "Oracle (MySQL/Postgres en projet)"
+     ]
+    },
+    {
+     "name": "HAI503I Algorithmique 4",
+     "semesterOrBlock": "S5",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "recherche exhaustive, backtrack",
+      "algorithmes d'approximation",
+      "analyse en moyenne et amortie",
+      "algorithmes probabilistes, tables de hachage"
+     ]
+    },
+    {
+     "name": "HAI504I Logique du premier ordre",
+     "semesterOrBlock": "S5",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "termes et formules, modèles",
+      "calcul des séquents",
+      "formes prénexes, Skolem",
+      "unification, résolution",
+      "Prolog",
+      "complétude",
+      "indécidabilité, incomplétude"
+     ]
+    },
+    {
+     "name": "HAI505I Préprofessionnalisation en informatique",
+     "semesterOrBlock": "S5",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "projet professionnel, marché de l'emploi, communication orale/écrite"
+     ]
+    },
+    {
+     "name": "HAI506I Exposés (scientifiques et pro) par parcours",
+     "semesterOrBlock": "S5",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "interventions de chercheurs et d'industriels"
+     ]
+    },
+    {
+     "name": "HAI507I Calcul formel et scientifique",
+     "semesterOrBlock": "S5",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "logiciel de calcul formel/numérique",
+      "calcul dans N,Z,Q,R,C et expressions symboliques",
+      "résolution d'équations, visualisation"
+     ]
+    },
+    {
+     "name": "HAL501L Anglais S5",
+     "semesterOrBlock": "S5",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "HAI601I Analyse syntaxique et interprétation",
+     "semesterOrBlock": "S6",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "langages formels",
+      "analyse lexicale par automates finis",
+      "analyse syntaxique descendante et ascendante par automate à pile"
+     ]
+    },
+    {
+     "name": "HAI602I Complexité, calculabilité, décidabilité",
+     "semesterOrBlock": "S6",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "calculabilité",
+      "classes P, NP, NP-complet, Co-NP, NL",
+      "réduction polynomiale"
+     ]
+    },
+    {
+     "name": "HAI603I Vérification",
+     "semesterOrBlock": "S6",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "systèmes critiques",
+      "méthodes déductives",
+      "model-checking"
+     ]
+    },
+    {
+     "name": "HAI604I Programmation multitâches",
+     "semesterOrBlock": "S6",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "multi-thread, multi-processus, synchronisation",
+      "systèmes répartis TCP/UDP",
+      "langage C"
+     ]
+    },
+    {
+     "name": "HAI605I Données multimédia",
+     "semesterOrBlock": "S6",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "son, traitement du signal",
+      "image : segmentation, filtrage",
+      "vidéo : détection et suivi de cibles",
+      "3D : maillages, OpenGL (C/C++)"
+     ]
+    },
+    {
+     "name": "HAI606I Projet de Programmation 2",
+     "semesterOrBlock": "S6",
+     "hours": null,
+     "ects": null,
+     "description": "intitulé relevé sans description dans le PDF",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "name": "Double licence Mathématiques-Informatique",
+   "level": "bac+3",
+   "certification": "double licence",
+   "url": "https://informatique-fds.edu.umontpellier.fr/files/2022/09/Double-Licence-Math-Info-2022.pdf",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Masters Informatique (Algo, GL, Imagine, IASD, ICo/RIC), Bioinformatique, Géomatique, MEEF NSI-SNT, CMI",
+   "level": "bac+5",
+   "certification": "Masters (diplômes nationaux)",
+   "url": "https://formations.umontpellier.fr/fr/formations/master-XB/master-informatique-ME154.html",
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [
+  {
+   "title": "Recrutement de vacataires d'enseignement (procédure permanente)",
+   "url": "https://informatique-fds.edu.umontpellier.fr/enseignant/recrutement/",
+   "date": "non daté (MAJ sept. 2020)",
+   "contract": "vacation / intervenant à titre gracieux",
+   "remote": "présentiel",
+   "subjects": [
+    "UE licence/master informatique"
+   ],
+   "savedFile": "offers/1-vacataires-procedure-permanente.md"
+  },
+  {
+   "title": "Ingénieur en Informatique (appui pédagogique) - expirée",
+   "url": "https://umemplois.umontpellier.fr/poste/2023-I0125",
+   "date": "clôture 2023-02-12",
+   "contract": "CDD 12 mois",
+   "remote": "non",
+   "subjects": [
+    "TP, salles machines"
+   ],
+   "savedFile": "offers/2-ingenieur-informatique-2023.md"
+  }
+ ],
+ "teachingOpportunities": "Contacter le responsable d'UE puis constituer le dossier OREC (https://orec.umontpellier.fr/) ; secrétariat Faculté des Sciences informatique : marie-ange.ducolon@umontpellier.fr ; secrétariat département : fds-info-secr@umontpellier.fr, 04 67 14 49 57. Statuts : chargé d'enseignement vacataire (salarié), agent temporaire vacataire (étudiant <28 ans / retraité <65 ans, pas de CM), intervenant à titre gracieux. Aucune mention de distanciel.",
+ "sources": [
+  "https://informatique-fds.edu.umontpellier.fr/etudiants/offre-de-formation-licence/",
+  "https://informatique-fds.edu.umontpellier.fr/enseignant/recrutement/",
+  "https://informatique-fds.edu.umontpellier.fr/files/2022/09/Licence-Info-2022.pdf",
+  "https://informatique-fds.edu.umontpellier.fr/files/2021/05/Licence-2-enseignements.pdf",
+  "https://informatique-fds.edu.umontpellier.fr/files/2021/05/Licence-3-enseignements.pdf",
+  "https://formations.umontpellier.fr/fr/formations/licence-XA/l1-portail-informatique-KNYKZSA5.html",
+  "https://sciences.edu.umontpellier.fr/en/espace-personnels/enseignants-vacataires"
+ ],
+ "dataQuality": "bonne pour L2/L3 (descriptions de PDF 2021-2022, possiblement anciennes) ; moyenne pour L1 (noms et ECTS seulement) ; masters non détaillés."
+}

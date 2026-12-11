@@ -1,0 +1,86 @@
+{
+ "slug": "diginamic-montpellier",
+ "name": "Diginamic Montpellier",
+ "kind": "centre de formation / CFA",
+ "sector": "privé",
+ "city": "Montpellier",
+ "website": "https://www.diginamic.fr",
+ "summary": "Organisme de formation numérique ; site officiel inaccessible (403). Informations issues de France Compétences et de recherches web.",
+ "programs": [
+  {
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/rncp37674.md"
+   ],
+   "modality": "présentiel Montpellier ou distanciel ; alternance (~19 mois selon Onisep)",
+   "duration": "non confirmée",
+   "name": "Développeur web et web mobile",
+   "level": "bac+2 (niveau 5)",
+   "certification": "TP Développeur web et web mobile, RNCP37674",
+   "nationalReference": "TP DWWM",
+   "url": "https://www.francecompetences.fr/recherche/RNCP/37674",
+   "detailed": true,
+   "courses": [
+    {
+     "name": "BC01 Front-end d'une application web ou web mobile sécurisée",
+     "semesterOrBlock": "bloc RNCP",
+     "hours": null,
+     "ects": null,
+     "description": "Référentiel national, pas de programme Diginamic",
+     "topics": [
+      "environnement de travail",
+      "maquettage",
+      "interfaces statiques",
+      "partie dynamique"
+     ]
+    },
+    {
+     "name": "BC02 Back-end d'une application web ou web mobile sécurisée",
+     "semesterOrBlock": "bloc RNCP",
+     "hours": null,
+     "ects": null,
+     "description": "Référentiel national",
+     "topics": [
+      "base relationnelle",
+      "accès SQL et NoSQL",
+      "composants métier serveur",
+      "documentation du déploiement"
+     ]
+    }
+   ]
+  },
+  {
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "modality": "",
+   "duration": "",
+   "name": "Concepteur développeur full-stack et IA",
+   "level": "bac+3 présumé",
+   "certification": "non vérifiée",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/8697793",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "modality": "",
+   "duration": "",
+   "name": "Lead developer / Data engineer",
+   "level": "non vérifié",
+   "certification": "",
+   "url": "https://www.diginamic.fr",
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [],
+ "teachingOpportunities": "Aucune offre formateur trouvée ; Diginamic indique animer ses parcours avec des professionnels du secteur : tenter une candidature spontanée via diginamic.fr (site non consulté, 403).",
+ "sources": [
+  "https://www.francecompetences.fr/recherche/RNCP/37674",
+  "https://www.diginamic.fr (403)",
+  "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/diginamic (403)",
+  "recherche web Diginamic Montpellier"
+ ],
+ "dataQuality": "faible : site officiel bloqué ; seuls les blocs RNCP nationaux sont documentés, aucun programme propre à Diginamic."
+}

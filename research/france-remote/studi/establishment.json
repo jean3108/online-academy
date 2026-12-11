@@ -1,0 +1,390 @@
+{
+ "slug": "studi",
+ "name": "Studi",
+ "kind": "école en ligne",
+ "sector": "privé (groupe Galileo Global Education)",
+ "city": "En ligne (Montpellier / Niort)",
+ "website": "https://www.studi.com",
+ "summary": "École 100 % en ligne fondée en 1999 (~59 000 apprenants). Parcours Graduate (Bac+2), Bachelor (Bac+3), MBA (Bac+5) en développement web, cybersécurité, data, infrastructures. Les titres RNCP sont souvent délivrés via des écoles partenaires (HETIC) ; le diplôme Studi est un diplôme d'école.",
+ "programs": [
+  {
+   "name": "Bachelor Développeur d'application Java",
+   "level": "Bac+3 (niveau 6)",
+   "certification": "Titre RNCP 36146 « Concepteur développeur de solutions digitales » (HETIC) + diplôme d'école Studi/Le Wagon",
+   "nationalReference": null,
+   "modality": "100 % en ligne, démarrage à tout moment, CPF",
+   "duration": "450 h estimées, 10 mois ; 5 390 € TTC",
+   "url": "https://www.studi.com/fr/formation/developpement-web/bachelor-developpeur-dapplication-java",
+   "maquetteUrls": [
+    "https://www.studi.com/fr/formation/developpement-web/bachelor-developpeur-dapplication-java/pdf"
+   ],
+   "savedFiles": [
+    "sources/bachelor-dev-appli-web-java.pdf",
+    "sources/bachelor-dev-appli-java.txt"
+   ],
+   "detailed": true,
+   "courses": [
+    {
+     "name": "Analyser les besoins client et identifier les solutions adaptées",
+     "semesterOrBlock": "Bloc 1 - Conception et spécification d'une solution digitale",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "veille et innovation",
+      "techniques de créativité",
+      "benchmark",
+      "parties prenantes, maîtrise d'œuvre/d'ouvrage",
+      "gouvernance",
+      "cahier des charges (besoin, technique, fonctionnel)",
+      "droit du web"
+     ]
+    },
+    {
+     "name": "Découvrir Adobe XD / Utiliser Figma",
+     "semesterOrBlock": "Bloc 1 - Conception et spécification d'une solution digitale",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "dessin vectoriel",
+      "composants",
+      "prototype",
+      "partage et export"
+     ]
+    },
+    {
+     "name": "Définir la méthodologie, la roadmap, les ressources et les livrables",
+     "semesterOrBlock": "Bloc 1 - Conception et spécification d'une solution digitale",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "gestion de projet classique vs agile",
+      "PMBOK",
+      "planning",
+      "budget",
+      "risques",
+      "communication"
+     ]
+    },
+    {
+     "name": "Concevoir la solution digitale et son architecture logicielle",
+     "semesterOrBlock": "Bloc 1 - Conception et spécification d'une solution digitale",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "étude d'opportunité et de faisabilité",
+      "analyse fonctionnelle",
+      "architectures en couches, objets, flot de données",
+      "spécification fonctionnelle",
+      "objectifs SMART",
+      "UML (classes, séquence, cas d'utilisation, activité...)"
+     ]
+    },
+    {
+     "name": "Outils de pilotage : Trello, JIRA, GanttProject",
+     "semesterOrBlock": "Bloc 2 - Gestion, pilotage et testing d'une solution digitale",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "Trello",
+      "JIRA (agile, Gitlab)",
+      "diagramme de Gantt"
+     ]
+    },
+    {
+     "name": "Agile : Scrum et Kanban",
+     "semesterOrBlock": "Bloc 2 - Gestion, pilotage et testing d'une solution digitale",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "backlog",
+      "sprint",
+      "Scrum Master / product owner",
+      "Smartsheet",
+      "Monday"
+     ]
+    },
+    {
+     "name": "Tester son application web",
+     "semesterOrBlock": "Bloc 2 - Gestion, pilotage et testing d'une solution digitale",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "tests d'usabilité, unitaires, d'intégration, E2E, d'acceptation, de régression",
+      "intégration et déploiement continus",
+      "PHPUnit, WebTestCase, Panther, mocks",
+      "TDD",
+      "A/B testing"
+     ]
+    },
+    {
+     "name": "Audit, qualité et Design Thinking",
+     "semesterOrBlock": "Bloc 2 - Gestion, pilotage et testing d'une solution digitale",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "suivi des indicateurs qualité",
+      "amélioration continue",
+      "phases du Design Thinking"
+     ]
+    },
+    {
+     "name": "Piloter la production de contenus digitaux",
+     "semesterOrBlock": "Bloc 2 - Gestion, pilotage et testing d'une solution digitale",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "brief créatif",
+      "stratégie de production de contenus"
+     ]
+    },
+    {
+     "name": "Créer un site web avec HTML, CSS et Bootstrap",
+     "semesterOrBlock": "Bloc 3 - Développement d'une solution digitale avec Java",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "HTML5",
+      "CSS3, Grid, responsive",
+      "Bootstrap",
+      "SASS",
+      "référencement",
+      "déploiement"
+     ]
+    },
+    {
+     "name": "Dynamiser vos sites web avec JavaScript",
+     "semesterOrBlock": "Bloc 3 - Développement d'une solution digitale avec Java",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "événements",
+      "API DOM",
+      "jQuery",
+      "AJAX",
+      "Promises et Fetch",
+      "JSON",
+      "Canvas"
+     ]
+    },
+    {
+     "name": "Développer des sites web dynamiques avec PHP",
+     "semesterOrBlock": "Bloc 3 - Développement d'une solution digitale avec Java",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "types, fonctions, tableaux",
+      "superglobales",
+      "sécurité",
+      "POO et design patterns",
+      "MVC"
+     ]
+    },
+    {
+     "name": "Créer et administrer une base de données relationnelle et non relationnelle",
+     "semesterOrBlock": "Bloc 3 - Développement d'une solution digitale avec Java",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "MCD/MLD",
+      "UML vers relationnel",
+      "SQL, jointures",
+      "PostgreSQL",
+      "PHP/PDO",
+      "ORM PHP",
+      "NoSQL, MongoDB"
+     ]
+    },
+    {
+     "name": "Développer une application Web avec Java",
+     "semesterOrBlock": "Bloc 3 - Développement d'une solution digitale avec Java",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "POO Java, collections, exceptions",
+      "design patterns",
+      "Maven et Jenkins",
+      "Spring et Spring Boot",
+      "OpenAPI / Swagger",
+      "JUnit, Mockito, Cucumber",
+      "H2, Lombok, JDBC/JPA",
+      "OWASP Top 10",
+      "authentification et autorisation par rôle"
+     ]
+    },
+    {
+     "name": "Développer une application mobile avec React Native",
+     "semesterOrBlock": "Bloc 3 - Développement d'une solution digitale avec Java",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "Expo",
+      "composants, props, state",
+      "Flexbox",
+      "Redux",
+      "navigation",
+      "SQLite",
+      "déploiement sur les stores"
+     ]
+    },
+    {
+     "name": "Concevoir une API / Utiliser des API",
+     "semesterOrBlock": "Bloc 3 - Développement d'une solution digitale avec Java",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "conception et gestion des accès",
+      "OAuth",
+      "API Google/AWS",
+      "API de paiement"
+     ]
+    },
+    {
+     "name": "Git, GitHub et GitLab",
+     "semesterOrBlock": "Bloc 3 - Développement d'une solution digitale avec Java",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "ligne de commande",
+      "branches, rebase",
+      "bonnes pratiques"
+     ]
+    },
+    {
+     "name": "Maintenir et documenter son projet",
+     "semesterOrBlock": "Bloc 3 - Développement d'une solution digitale avec Java",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "documentation d'architecture et utilisateur",
+      "pentest",
+      "dette technique"
+     ]
+    },
+    {
+     "name": "Se former à l'IA pour son métier de développeur web (hors référentiel)",
+     "semesterOrBlock": "Bloc 3 - Développement d'une solution digitale avec Java",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "prompt engineering",
+      "IA pour conception, tests et refactoring",
+      "API d'IA, sécurité, éthique"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bachelor Développeur d'application Python",
+   "level": "Bac+3",
+   "certification": "Titre RNCP niveau 6 (même socle), 450 h / 10 mois, 5 390 € TTC",
+   "nationalReference": null,
+   "modality": "100 % en ligne",
+   "duration": "450 h",
+   "url": "https://www.studi.com/fr/formation/developpement-web/bachelor-developpeur-dapplication-python",
+   "maquetteUrls": [
+    "https://www.studi.com/fr/formation/developpement-web/bachelor-developpeur-dapplication-python/pdf"
+   ],
+   "savedFiles": [
+    "sources/bachelor-dev-appli-web-python.pdf",
+    "sources/bachelor-dev-appli-python.txt"
+   ],
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Bachelor Développement Web / Cybersécurité / Data Analyst / Concepteur développeur Big Data",
+   "level": "Bac+3",
+   "certification": "non détaillée",
+   "nationalReference": null,
+   "modality": "100 % en ligne",
+   "duration": "non lue",
+   "url": "https://www.studi.com/fr/formations-en-ligne-developpement-web",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/formation-a-distance-informatique.md"
+   ],
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Graduate Développeur web et mobile / Technicien support informatique",
+   "level": "Bac+2",
+   "certification": "non détaillée",
+   "nationalReference": null,
+   "modality": "100 % en ligne",
+   "duration": "non lue",
+   "url": "https://www.studi.com/fr/formations-en-ligne-developpement-web",
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "MBA Informatique et Systèmes d'Information / MBA Cybersécurité et Protection des Données",
+   "level": "Bac+5",
+   "certification": "non détaillée",
+   "nationalReference": null,
+   "modality": "100 % en ligne",
+   "duration": "non lue",
+   "url": "https://www.studi.com/fr/formations",
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [
+  {
+   "title": "Formateur pour adultes BU Design/IA (alternance)",
+   "url": "https://career.studi.com/jobs/8844318-formateur-pour-adultes-bu-design-ia-f-h-alternance",
+   "date": "non indiquée (lue 2026-12-11)",
+   "contract": "Apprentissage 18 mois, Montpellier",
+   "remote": "non précisé",
+   "subjects": [
+    "design",
+    "IA générative",
+    "UX/UI",
+    "web"
+   ],
+   "savedFile": "offers/1-formateur-adultes-bu-design-ia-alternance.md"
+  },
+  {
+   "title": "Candidature spontanée",
+   "url": "https://career.studi.com/jobs/1842218-candidature-spontanee",
+   "date": "",
+   "contract": "",
+   "remote": "inconnu",
+   "subjects": [],
+   "savedFile": "offers/2-candidature-spontanee.md"
+  }
+ ],
+ "teachingOpportunities": "Aucune offre d'intervenant informatique 100 % distanciel confirmée. Voies : candidature spontanée sur career.studi.com, ou offres sur https://career.studi.com/jobs. Statut non précisé (le seul poste lu est en alternance à Montpellier).",
+ "sources": [
+  "https://www.studi.com/fr/formation-a-distance/informatique",
+  "https://www.studi.com/fr/formations-en-ligne-developpement-web",
+  "https://www.studi.com/fr/formation/developpement-web/bachelor-developpeur-dapplication-java/pdf",
+  "https://www.studi.com/fr/formation/developpement-web/bachelor-developpeur-dapplication-python/pdf",
+  "https://career.studi.com/jobs",
+  "https://career.studi.com/jobs/8844318-formateur-pour-adultes-bu-design-ia-f-h-alternance"
+ ],
+ "dataQuality": "bonne pour le Bachelor Java (PDF officiel du programme détaillé, les 19 modules sont ceux du PDF, heures par module non publiées) ; moyenne pour le reste (autres cursus non détaillés, RNCP non listés)."
+}

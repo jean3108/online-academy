@@ -1,0 +1,76 @@
+{
+  "slug": "cned",
+  "name": "CNED (Centre national d'enseignement à distance)",
+  "kind": "organisme public d'enseignement à distance",
+  "sector": "public",
+  "city": "Poitiers / Futuroscope (Chasseneuil-du-Poitou), activité 100 % à distance",
+  "website": "https://www.cned.fr",
+  "summary": "Établissement public national d'enseignement à distance (scolaire, BTS, formations professionnelles). Les BTS informatiques sont préparés en ligne avec tutorat individualisé, classes virtuelles et stage conventionné. Recrute des vacataires pédagogiques (correction, e-tutorat, classes virtuelles) intégralement à distance.",
+  "programs": [
+    {
+      "name": "BTS Cybersécurité, informatique et réseaux, électronique (CIEL), option A Informatique et réseaux",
+      "level": "bac+2",
+      "certification": "BTS CIEL (diplôme national)",
+      "nationalReference": "BTS CIEL",
+      "modality": "100 % en ligne, tutorat individualisé, classes virtuelles, forum ; année complète (1re puis 2e) ou par blocs",
+      "duration": "2 ans ; stage conventionné de 6 à 8 semaines",
+      "url": "https://www.cned.fr/bts/bts-cybersecurite-informatique-et-reseaux-electronique",
+      "maquetteUrls": [
+        "https://enqdip.sup.adc.education.fr/bts/referentiel/BTS_Cybersecurite_Informatique_reseaux_electronique.pdf (référentiel national)"
+      ],
+      "savedFiles": [
+        "sources/bts-ciel.md",
+        "sources/BTS_CIEL_referentiel.pdf"
+      ],
+      "specificities": "Spécificités locales : préparation aux 6 épreuves obligatoires de l'examen via activités et mises en situation professionnelle ; un tutorat par discipline (étude et conception de réseaux, langages de programmation, exploitation et maintenance de réseaux, valorisation de la donnée et cybersécurité) ; prérequis bac ; tarifs, programme complet et options visibles seulement après création de compte (non accessible).",
+      "detailed": true,
+      "courses": []
+    },
+    {
+      "name": "BTS Services informatiques aux organisations (SIO), options SISR et SLAM",
+      "level": "bac+2",
+      "certification": "BTS SIO (diplôme national)",
+      "nationalReference": "BTS SIO (SISR / SLAM)",
+      "modality": "100 % en ligne, année complète ou blocs",
+      "duration": "2 ans",
+      "url": "https://www.cned.fr/bts/bts-services-informatiques-aux-organisations-sio",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bts-sio.md"
+      ],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Assistant en cybersécurité (qualification professionnelle, 400 h selon l'index)",
+      "level": "non précisé",
+      "certification": "non vérifié",
+      "url": "https://www.cned.fr/qualifications-professionnelles/assistant-en-cybersecurite",
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Vacataires pédagogiques : correction, e-tutorat, classes virtuelles (vivier permanent)",
+      "url": "https://www.cned.fr/espace-recrutement/assurer-des-missions-daccompagnement-pedagogique",
+      "date": "permanente (vu 2026-12-11) ; FAQ du 2026-04-08",
+      "contract": "vacation, activité accessoire, rémunération à la tâche",
+      "remote": "100 % distanciel",
+      "subjects": [
+        "cybersécurité",
+        "informatique (priorité aux enseignants Éducation nationale pour le supérieur)"
+      ],
+      "savedFile": "offers/1-vacataires-accompagnement-pedagogique.md"
+    }
+  ],
+  "teachingOpportunities": "Candidature en ligne via la page de recrutement (vivier). Personne physique avec un emploi principal (ou retraité), contrat de vacation obligatoire avant toute mission, 3 mois max sans emploi stable, 1 an max avec ; pièces : CV, RIB, identité, sécurité sociale, casier judiciaire. Agents publics : cumul à autoriser. Priorité aux titulaires de l'Éducation nationale pour l'enseignement scolaire/supérieur ; profils extérieurs envisageables pour des disciplines professionnelles dont la cybersécurité. Rémunération au nombre de copies/prestations, parfois à l'heure ou au forfait (montants non publiés).",
+  "sources": [
+    "https://www.cned.fr/espace-recrutement/assurer-des-missions-daccompagnement-pedagogique",
+    "https://www.cned.fr/sites/cned.fr/files/2026-05/faq-vacations-cned.pdf",
+    "https://www.cned.fr/bts/bts-cybersecurite-informatique-et-reseaux-electronique",
+    "https://www.cned.fr/bts/bts-services-informatiques-aux-organisations-sio",
+    "https://enqdip.sup.adc.education.fr/bts/referentiel/BTS_Cybersecurite_Informatique_reseaux_electronique.pdf"
+  ],
+  "dataQuality": "faible pour les cours : programmes détaillés et tarifs derrière un compte client, aucune liste de cours publique (liste vide, rien inventé) ; bonne pour les conditions de vacation (page + FAQ officielles)"
+}

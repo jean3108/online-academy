@@ -1,0 +1,3 @@
+https://career.studi.com/jobs (consulté 2026-12-11)
+Offres listées : formateurs freelance (CAP charcutier, peintre, maçonnerie, électricien, commissaire de justice, BTS juriste notarial), formateur pour adultes alternance (BU Design/IA, Comptabilité, RH), Formateur(trice) Expert(e) Infra Réseaux Cybersécurité (freelance, 100 % distance), Ingénieur pédagogique Data & IA Le Wagon (CDI Paris), candidature spontanée : https://career.studi.com/jobs/1842218-candidature-spontanee
+Aucune offre « développement web » active repérée sur le site carrière (l'annonce Indeed de l'index n'a pas pu être rouverte : HTTP 403).

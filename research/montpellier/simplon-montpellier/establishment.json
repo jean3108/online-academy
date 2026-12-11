@@ -1,0 +1,36 @@
+{
+ "slug":"simplon-montpellier","name":"Simplon.co - campus Montpellier / Castelnau-le-Lez","kind":"bootcamp","sector":"associatif","city":"Montpellier","website":"https://simplon.co/campus/montpellier",
+ "summary":"Campus Simplon (Apollo, 188 rue Euclide, Montpellier, quartier Millénaire). Formations tech gratuites/financées (développement, IA/data, réseaux et cybersécurité) selon des parcours conçus par le studio pédagogique national ; les formateurs interviennent surtout en prestation freelance ou CDDU.",
+ "programs":[
+  {"name":"Concepteur Développeur d'Applications (CDA)","level":"bac+3 (titre professionnel niveau 6)","certification":"Titre professionnel Concepteur développeur d'applications (RNCP37873 d'après une fiche Carif-Oref, non confirmée sur la page Simplon)","nationalReference":"TP CDA","modality":"présentiel sur campus, alternance possible, 100 % financée","duration":"non précisée sur la page (12 à 18 mois selon la FAQ générale ; 35 h/semaine)","url":"https://www.simplon.co/developpement/concepteur-developpeur-dapplications","maquetteUrls":[],"savedFiles":["sources/formation-cda.md"],
+   "localSpecificities":"Pédagogie active Simplon (projets, phases) ; la disponibilité d'une session à Montpellier n'a pas pu être vérifiée.",
+   "courses":[
+    {"name":"Introduction à la formation","semesterOrBlock":"Introduction","hours":null,"ects":null,"description":"Découverte du métier, pédagogie active, critères d'évaluation.","topics":[]},
+    {"name":"Phase 1 - Développer un client web","semesterOrBlock":"Phase 1","hours":null,"ects":null,"description":"Interfaces web responsives dynamiques.","topics":["interface web responsive","interface appelant des API Web","API Rest avec CMS headless intégrée à un client Web"]},
+    {"name":"Phase 2 - Gérer les données et composants d'accès aux données","semesterOrBlock":"Phase 2","hours":null,"ects":null,"description":"Fonctionnalités manipulant des bases de données relationnelles.","topics":["mise à jour d'une base de données et méthodes de gestion","API Rest sécurisée","intégration d'un nouveau service à une application"]},
+    {"name":"Phase 3 - Piloter le développement par les tests","semesterOrBlock":"Phase 3","hours":null,"ects":null,"description":"Démarche agile de développement par le test.","topics":["conception et développement des tests","tests des composants d'interface","tests des composants serveur"]},
+    {"name":"Phase 4 - Faire évoluer une application multi-couches en intégration continue","semesterOrBlock":"Phase 4","hours":null,"ects":null,"description":"","topics":["pipeline de livraison continue","optimisation de la performance des composants serveur","composants en micro-services"]},
+    {"name":"Phase 5 - Passage du titre professionnel","semesterOrBlock":"Phase 5","hours":null,"ects":null,"description":"Projet présenté devant un jury de professionnels.","topics":[]}
+   ]},
+  {"name":"Développeur IA","level":"bac+3 (certification RNCP)","certification":"Certification RNCP Développeur en intelligence artificielle (code non précisé sur la page)","nationalReference":null,"modality":"présentiel sur campus, alternance, 100 % financée","duration":"19 mois avec alternance","url":"https://www.simplon.co/data-ia/developpeur-ia","maquetteUrls":[],"savedFiles":["sources/formation-developpeur-ia.md"],
+   "courses":[
+    {"name":"Introduction à la formation","semesterOrBlock":"Introduction","hours":null,"ects":null,"description":"","topics":[]},
+    {"name":"Phase 1 - Développer des applications web embarquant l'IA","semesterOrBlock":"Phase 1","hours":null,"ects":null,"description":"","topics":["environnement de développement web","requêtes SQL simples","versionnage avec Git et dépôt distant"]},
+    {"name":"Phase 2 - Exploiter des services d'IA existants","semesterOrBlock":"Phase 2","hours":null,"ects":null,"description":"","topics":["préconiser un service d'IA","intégrer l'API d'un service d'IA","documentation technique","accessibilité et sécurité"]},
+    {"name":"Phase 3 - Préparer les données d'un projet d'IA","semesterOrBlock":"Phase 3","hours":null,"ects":null,"description":"","topics":["collecte (BDD, fichiers, scraping, OLAP/big data, API)","jeux de données bruts","bases relationnelles et non relationnelles","API REST"]},
+    {"name":"Phase 4 - Optimiser des applications d'IA via pipelines MLOps","semesterOrBlock":"Phase 4","hours":null,"ects":null,"description":"","topics":["optimisation des sources","pipeline CI/CD pour application d'IA","monitoring d'un modèle"]},
+    {"name":"Phase 5 - Piloter un projet d'IA","semesterOrBlock":"Phase 5","hours":null,"ects":null,"description":"","topics":["analyse du besoin","cadre technique","pilotage agile"]},
+    {"name":"Phase 6 - Certification","semesterOrBlock":"Phase 6","hours":null,"ects":null,"description":"Projet devant jury.","topics":[]}
+   ]},
+  {"name":"Concepteur Développeur d'Applications DevOps","level":"bac+3","url":"https://www.simplon.co/developpement/concepteur-developpeur-dapplications-devops","courses":[]},
+  {"name":"Développeur Web","level":"bac+2","url":"https://www.simplon.co/developpement/developpeur-web","courses":[]},
+  {"name":"Concepteur Développeur d'Applications Éco-conception","level":"bac+3","url":"https://www.simplon.co/developpement/concepteur-developpeur-specialisation-eco-conception","courses":[]}
+ ],
+ "jobOffers":[
+  {"title":"Formateur·rice développeur·se en IA - Montpellier","url":"https://jobs.makesense.org/fr/jobs/simplonco-formateurrice-developpeurse-en-ia-6V5liBH23mWQHfj6k1ag","date":"2026-02-20","contract":"CDD","remote":"présentiel","subjects":["IA","fullstack"],"savedFile":"offers/1-formateur-developpeur-ia-montpellier.md"},
+  {"title":"Page Recrutement formateur Simplon (freelance / CDDU, aucune offre Montpellier au 2026-12-11)","url":"https://simplon.co/recrutement-formateur","date":"2026-12-03","contract":"Freelance / CDDU","remote":"non précisé","subjects":["support","iOS Swift","IA","Data Python MLOps","compétences numériques"],"savedFile":"offers/2-recrutement-formateur-simplon-freelance.md"}
+ ],
+ "teachingOpportunities":"Page https://simplon.co/recrutement-formateur : offres de prestation formateur (Freelance ou CDDU), filtrables par ville ; aucune offre Montpellier en décembre 2026 mais des offres nationales. Jurys de certification (cybersécurité, DevOps, IA, Data) : CV à habilitation.jures@simplon.co. Distanciel pour les formateurs non confirmé.",
+ "sources":["https://simplon.co/campus/montpellier","https://simplon.co/recrutement-formateur","https://jobs.makesense.org/fr/jobs/simplonco-formateurrice-developpeurse-en-ia-6V5liBH23mWQHfj6k1ag","https://simplon.co/candidater?recherche_formation=Montpellier","https://www.simplon.co/developpement/concepteur-developpeur-dapplications","https://www.simplon.co/data-ia/developpeur-ia","https://www.simplon.co/sitemap.xml"],
+ "dataQuality":"moyenne : phases et compétences des deux cursus proviennent des pages Simplon (programme national, pas de volumes horaires ni de détail par module) ; session à Montpellier non vérifiée ; offre de février 2026 clôturée."
+}

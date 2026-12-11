@@ -1,0 +1,246 @@
+{
+ "slug": "polytech-montpellier",
+ "name": "Polytech Montpellier",
+ "kind": "école d'ingénieurs",
+ "sector": "public",
+ "city": "Montpellier",
+ "website": "https://www.polytech.umontpellier.fr/",
+ "summary": "École d'ingénieurs publique de l'Université de Montpellier (campus Triolet). Spécialités informatiques : DaMS (statut étudiant, ex-IG refondue) et DO (apprentissage, cloud/DevOps). Équipes composées d'enseignants-chercheurs, de PRAG et de vacataires industriels.",
+ "programs": [
+  {
+   "name": "Ingénieur Informatique DaMS (Data science, Management & Software architecture)",
+   "level": "bac+5 (cycle ingénieur 3A-5A)",
+   "certification": "Diplôme d'ingénieur Polytech Montpellier, spécialité Informatique (titre CTI) ; code RNCP non relevé",
+   "nationalReference": null,
+   "modality": "présentiel, statut étudiant (FISE), stages",
+   "duration": "3 ans",
+   "url": "https://www.polytech.umontpellier.fr/formation/cycle-ingenieur/informatique/dams-data-science-management-software-architecture",
+   "maquetteUrls": [
+    "https://www.polytech.umontpellier.fr/images/formations/Documentation/plaquette_dams_fr.pdf",
+    "https://syllabus.polytech.umontpellier.fr/IG"
+   ],
+   "savedFiles": [
+    "sources/dams-page.md",
+    "sources/plaquette_dams_fr.pdf",
+    "sources/syllabus-ects.md"
+   ],
+   "detailed": true,
+   "localSpecifics": "TOEIC B2 requis, mobilité internationale, projet industriel 300 h. Le syllabus en ligne (IG, 2025-2026) liste 3A : Intro prog système 6,5 ECTS, Fondamentaux de l'info 7,5, Fondamentaux des maths 7, Gestion and comm. 8, TEDS 1 ; S6 Appli web et réseaux 9, Algo et CPO 9, Management des organisations 9, Langues et communication 3 (ancienne maquette IG, pas forcément DaMS).",
+   "courses": [
+    {
+     "name": "Software Architecture (axe)",
+     "semesterOrBlock": "3A-5A",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "génie logiciel, conception orientée objet, architectures distribuées",
+      "applications web, mobiles et cloud",
+      "tests, qualité logicielle, CI/CD, DevOps",
+      "programmation C, Python, JavaScript/TypeScript",
+      "sécurité et résilience des systèmes"
+     ]
+    },
+    {
+     "name": "Data Science (axe)",
+     "semesterOrBlock": "3A-5A",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "bases de données relationnelles et NoSQL",
+      "statistiques et mathématiques de la décision",
+      "entrepôts de données et data pipelines",
+      "machine learning et IA",
+      "éthique, protection et gouvernance des données"
+     ]
+    },
+    {
+     "name": "Management (axe)",
+     "semesterOrBlock": "3A-5A",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "gestion de projet et méthodes agiles",
+      "gouvernance des SI et audit",
+      "management des organisations, économie et finance",
+      "droit du numérique et innovation durable",
+      "communication, langues, management interculturel"
+     ]
+    },
+    {
+     "name": "3A - Fondamentaux",
+     "semesterOrBlock": "3A",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "algorithmique",
+      "programmation C, Python, Swift, Java (POO)",
+      "systèmes d'exploitation",
+      "bases de données relationnelles",
+      "mathématiques appliquées, statistiques, gestion d'entreprise, communication",
+      "stage découverte (1 mois min)"
+     ]
+    },
+    {
+     "name": "4A - Approfondir et intégrer",
+     "semesterOrBlock": "4A",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "applications web et distribuées, cloud, DevOps",
+      "fondamentaux du machine learning, NoSQL, entrepôts de données",
+      "gestion de projet, finance d'entreprise, pilotage des SI",
+      "projet industriel ou stage (4 mois)"
+     ]
+    },
+    {
+     "name": "5A - Options et projet de fin d'études",
+     "semesterOrBlock": "5A",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "option Science des données et IA : machine learning, deep learning, usages émergents de l'IA",
+      "option Cybersécurité et systèmes d'information",
+      "innovation durable, droit du numérique, éthique de l'IA",
+      "projet industriel 300 h, stage d'ingéniorat 5 mois min"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ingénieur Informatique DO (Développement informatique et Exploitation Opérationnelle)",
+   "level": "bac+5 (cycle ingénieur 3A-5A)",
+   "certification": "Diplôme d'ingénieur Polytech Montpellier, spécialité Informatique (titre CTI) ; code RNCP non relevé",
+   "nationalReference": null,
+   "modality": "apprentissage (FISA), alternance entreprise/école",
+   "duration": "3 ans",
+   "url": "https://www.polytech.umontpellier.fr/formation/cycle-ingenieur/informatique/do-developpement-informatique-et-exploitation-operationnelle",
+   "maquetteUrls": [
+    "https://www.polytech.umontpellier.fr/images/formations/Documentation/plaquette_do_fr.pdf",
+    "https://syllabus.polytech.umontpellier.fr/DO"
+   ],
+   "savedFiles": [
+    "sources/do-page.md",
+    "sources/plaquette_do_fr.pdf",
+    "sources/syllabus-ects.md"
+   ],
+   "detailed": true,
+   "localSpecifics": "mobilité internationale obligatoire, TOEIC B2, projet fil rouge encadré par des professionnels ; ECTS par UE S5/S6 issus du syllabus.",
+   "courses": [
+    {
+     "name": "S5 - Kit de survie en entreprise",
+     "semesterOrBlock": "S5",
+     "hours": null,
+     "ects": 30.0,
+     "description": "UE selon syllabus : DATA 3,5 ECTS ; Fondamentaux du dev 5,75 ; Fondamentaux exploitation 4,5 ; SHES & anglais 2,25 ; Module professionnel S5 13 ; TEDS 1",
+     "topics": [
+      "système d'information et bases de données (RDBMS, NoSQL, ETL, conception SI)",
+      "fondamentaux du développement (développement système, architecture Web, gestion de code source)",
+      "fondamentaux de l'exploitation (administration système, réseau, cloud, gestion de configuration)",
+      "introduction à l'usage de l'IA",
+      "module professionnel",
+      "méthodologie DevOps, théorie des organisations, anglais"
+     ]
+    },
+    {
+     "name": "S6 - Acquisition des fondamentaux",
+     "semesterOrBlock": "S6",
+     "hours": null,
+     "ects": 30.0,
+     "description": "UE selon syllabus : Maths pour la donnée 4,5 ; Développement 5,5 ; Ops 7,25 ; SHES & anglais 2,75 ; Module professionnel S6 10",
+     "topics": [
+      "mathématiques pour l'informatique (statistiques, probabilités)",
+      "développement système avancé, développement web, POO",
+      "Ops : conteneurs et émulation, déploiement et orchestration, plateforme cloud, intégration continue",
+      "droit, gestion de projet, communication orale, anglais",
+      "technologies : MongoDB, PostgreSQL, Rust, Java, Node.js, React, Git, Ansible, Docker, Kubernetes, AWS"
+     ]
+    },
+    {
+     "name": "S7 (4A)",
+     "semesterOrBlock": "S7",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "analyse et fouille de données, bases de données avancées",
+      "programmation fonctionnelle, réactive, web avancée",
+      "administration système II, conteneurs II, plateforme cloud II, sécurisation DevOps",
+      "gestion de projet, comptabilité, anglais"
+     ]
+    },
+    {
+     "name": "S8 (4A)",
+     "semesterOrBlock": "S8",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "data engineering, machine and statistical learning",
+      "développement mobile, cloud design patterns",
+      "réseau II, monitoring, alerting, dashboarding",
+      "audit SI, comptabilité analytique, anglais",
+      "technologies : Kotlin, Scala, InfluxDB, Spark, KVM, GitLab, Spring WebFlux, GCP"
+     ]
+    },
+    {
+     "name": "S9 (5A)",
+     "semesterOrBlock": "S9",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "sécurité des SI, red team, blue team",
+      "théorie des graphes, bases de données graphes, visualisation de données",
+      "administration système III, Infrastructure as Code, IaaS",
+      "droit informatique, management, anglais"
+     ]
+    },
+    {
+     "name": "S10 (5A)",
+     "semesterOrBlock": "S10",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": [
+      "IA : deep learning, text mining",
+      "traitements distribués, algorithmique avancée",
+      "cloud computing et virtualisation, orchestrateurs et scalabilité avancée",
+      "lien à la recherche, anglais",
+      "technologies : OpenStack, Terraform, Neo4j, LDAP, Kafka, AWS Lambda"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ingénieur Systèmes embarqués (SE) / Microélectronique et automatique (MEA)",
+   "level": "bac+5",
+   "url": "https://www.polytech.umontpellier.fr/formation/cycle-ingenieur/electronique-informatique-industrielle/se-systemes-embarques",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "MS SECNUM sécurité numérique",
+   "level": "bac+6 (mastère spécialisé)",
+   "url": "https://www.polytech.umontpellier.fr/",
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [],
+ "teachingOpportunities": "Aucune offre publiée. Les équipes DaMS incluent des vacataires du monde industriel ; DO a des intervenants professionnels (projet fil rouge). Approcher les responsables de spécialité (DO : Vincent Berry, Christophe Fiorio, Benoit Lange responsable entreprises) ou polytech-admission@umontpellier.fr ; dossier vacataire via OREC (UM). Enseignement en présentiel, pas de distanciel annoncé.",
+ "sources": [
+  "https://www.polytech.umontpellier.fr/formation/cycle-ingenieur/informatique/dams-data-science-management-software-architecture",
+  "https://www.polytech.umontpellier.fr/formation/cycle-ingenieur/informatique/do-developpement-informatique-et-exploitation-operationnelle",
+  "https://www.polytech.umontpellier.fr/images/formations/Documentation/plaquette_dams_fr.pdf",
+  "https://www.polytech.umontpellier.fr/images/formations/Documentation/plaquette_do_fr.pdf",
+  "https://syllabus.polytech.umontpellier.fr/IG",
+  "https://syllabus.polytech.umontpellier.fr/DO"
+ ],
+ "dataQuality": "moyenne à bonne : thèmes par semestre issus des pages officielles ; pas de volumes horaires ; heures non publiées ; syllabus DaMS non spécifique (affiche l'ancien IG). Heures et codes RNCP non relevés."
+}

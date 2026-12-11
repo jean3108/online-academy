@@ -1,0 +1,260 @@
+{
+  "slug": "la-capsule",
+  "name": "La Capsule",
+  "kind": "bootcamp",
+  "sector": "privé",
+  "city": "Paris / campus virtuel 100 % à distance",
+  "website": "https://www.lacapsule.academy",
+  "summary": "Bootcamp tech (+2 750 alumni, certification maison enregistrée RNCP) proposant des cursus intensifs de 400 h en 10 semaines temps plein ou 25 semaines à temps partiel (soirs et samedi), 100 % à distance ou hybride Paris. Le site parle de « Teachers » et « Teacher Assistants » en live. Prochain batch dev web : 18/10/2027.",
+  "programs": [
+    {
+      "name": "Développeur Web & Mobile augmenté IA",
+      "level": "niveau 6 (bac+3/4) selon la nomenclature européenne",
+      "certification": "Concepteur Développeur d'Applications Web & Mobile, RNCP37625, délivré par La Capsule (décision France Compétences du 31/05/2023) ; 87 % de réussite en 2026",
+      "nationalReference": "TP CDA (équivalent visé, certification propre à l'école)",
+      "modality": "100 % à distance (ou hybride Paris, Lille, Bordeaux, Marseille, Lyon)",
+      "duration": "400 h : 10 semaines temps plein (9h-18h) ou 25 semaines à temps partiel ; prep work 40 h Codecademy",
+      "url": "https://www.lacapsule.academy/formation-developpeur-web/full-time-remote",
+      "maquetteUrls": [
+        "https://drive.google.com/file/d/1cXJqES4a4xQKYPi9VYn3KJwsiqGTPlj6/view?usp=sharing"
+      ],
+      "savedFiles": [
+        "sources/developpeur-web-mobile-ia-remote.md"
+      ],
+      "detailed": true,
+      "description": "Stack JavaScript : React, Next.js, Node/Express, MongoDB, React Native, OpenAI/RAG ; 10 projets en 10 semaines, 2 hackathons. Syllabus PDF sur Google Drive non téléchargé (lien partagé).",
+      "courses": [
+        {
+          "name": "Fondamentaux de la programmation",
+          "semesterOrBlock": "Bloc 1",
+          "hours": null,
+          "ects": null,
+          "description": "Outils du développeur (IDE, terminal, Git) avec assistants IA, base de données non relationnelle MongoDB (CRUD NoSQL), Clean Code.",
+          "topics": [
+            "IDE",
+            "terminal",
+            "Git",
+            "assistants IA",
+            "MongoDB",
+            "NoSQL CRUD",
+            "Clean Code",
+            "refactoring"
+          ]
+        },
+        {
+          "name": "Développement web",
+          "semesterOrBlock": "Bloc 2",
+          "hours": null,
+          "ects": null,
+          "description": "HTML/CSS responsive, JavaScript frontend, backend Node.js et Express (API REST, architecture, authentification et sécurité, services tiers).",
+          "topics": [
+            "HTML",
+            "CSS",
+            "responsive",
+            "JavaScript",
+            "Node.js",
+            "Express",
+            "API REST",
+            "authentification",
+            "sécurité"
+          ]
+        },
+        {
+          "name": "Développement mobile",
+          "semesterOrBlock": "Bloc 3",
+          "hours": null,
+          "ects": null,
+          "description": "Applications cross-platform iOS/Android avec React Native : navigation, gestion d'état, fonctionnalités natives (caméra, géolocalisation), connexion à une API, authentification, déploiement sur les stores.",
+          "topics": [
+            "React Native",
+            "Expo",
+            "Redux",
+            "navigation",
+            "caméra",
+            "géolocalisation",
+            "déploiement stores"
+          ]
+        },
+        {
+          "name": "Architecture SPA",
+          "semesterOrBlock": "Bloc 4",
+          "hours": null,
+          "ects": null,
+          "description": "React et Next.js : SPA, états, routing, communication avec une API backend, organisation d'un projet React, performances, gestion d'erreurs.",
+          "topics": [
+            "React",
+            "Next.js",
+            "SPA",
+            "routing",
+            "gestion d'état",
+            "performances"
+          ]
+        },
+        {
+          "name": "Intégration de l'IA",
+          "semesterOrBlock": "Bloc 5",
+          "hours": null,
+          "ects": null,
+          "description": "API OpenAI (chatbots, génération de contenu), RAG, GitHub Copilot, analyse visuelle (reconnaissance faciale, détection d'objets).",
+          "topics": [
+            "OpenAI API",
+            "RAG",
+            "chatbot",
+            "GitHub Copilot",
+            "analyse visuelle"
+          ]
+        },
+        {
+          "name": "Projet final en équipe",
+          "semesterOrBlock": "2 dernières semaines",
+          "hours": null,
+          "ects": null,
+          "description": "App web ou mobile en équipe de 4 : UX/UI, wireframes, mockups, user stories, sprints, Git/GitHub, Demoday.",
+          "topics": [
+            "UX/UI",
+            "wireframe",
+            "user stories",
+            "sprints",
+            "Demoday"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data Analyst & IA",
+      "level": "bloc de compétences",
+      "certification": "Bloc de compétences RNCP37625BC03 (La Capsule)",
+      "nationalReference": null,
+      "modality": "100 % à distance ou Paris",
+      "duration": "400 h, 10 semaines ou 25 semaines",
+      "url": "https://www.lacapsule.academy/formation-data-analyst-ia/full-time-remote",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/data-analyst-ia-remote.md"
+      ],
+      "detailed": true,
+      "description": "Python, SQL, Power BI/Tableau, data engineering (Airflow, Kafka, DBT), ML.",
+      "courses": [
+        {
+          "name": "Fondamentaux",
+          "semesterOrBlock": "Bloc 1",
+          "hours": null,
+          "ects": null,
+          "description": "Base en Python, modélisation de données, KPI et données métiers.",
+          "topics": [
+            "Python",
+            "modélisation de données",
+            "KPI"
+          ]
+        },
+        {
+          "name": "BI & Data visualisation",
+          "semesterOrBlock": "Bloc 2",
+          "hours": null,
+          "ects": null,
+          "description": "Power BI et Tableau : graphiques et tableaux de bord, méthodologie d'analyse.",
+          "topics": [
+            "Power BI",
+            "Tableau",
+            "Looker Studio",
+            "tableaux de bord"
+          ]
+        },
+        {
+          "name": "Bases de données",
+          "semesterOrBlock": "Bloc 3",
+          "hours": null,
+          "ects": null,
+          "description": "Requêtes SQL (PostgreSQL, CRUD), Data Warehouse.",
+          "topics": [
+            "SQL",
+            "PostgreSQL",
+            "Data Warehouse"
+          ]
+        },
+        {
+          "name": "Extraction data",
+          "semesterOrBlock": "Bloc 4",
+          "hours": null,
+          "ects": null,
+          "description": "Extraction, prétraitement, transformation (Airbyte, Fivetran, Airflow, Kafka, n8n, BigQuery, DBT, Power Query).",
+          "topics": [
+            "Airbyte",
+            "Fivetran",
+            "Airflow",
+            "Kafka",
+            "n8n",
+            "BigQuery",
+            "DBT"
+          ]
+        },
+        {
+          "name": "IA & Machine Learning",
+          "semesterOrBlock": "Bloc 5",
+          "hours": null,
+          "ects": null,
+          "description": "Analyse et statistiques avec Python, ML (Pandas, NumPy, Scikit-learn, TensorFlow).",
+          "topics": [
+            "Pandas",
+            "NumPy",
+            "Scikit-learn",
+            "TensorFlow",
+            "Matplotlib",
+            "Seaborn"
+          ]
+        },
+        {
+          "name": "Projet data",
+          "semesterOrBlock": "Fin de cursus",
+          "hours": null,
+          "ects": null,
+          "description": "Projet d'équipe sur tout le pipeline data.",
+          "topics": [
+            "pipeline data",
+            "visualisation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloud & DevOps",
+      "level": "titre professionnel",
+      "certification": "Administrateur système DevOps, RNCP42532 ; préparation AWS Cloud Practitioner et Solutions Architect",
+      "nationalReference": null,
+      "modality": "100 % à distance ou Paris",
+      "duration": "400 h",
+      "url": "https://www.lacapsule.academy/program/devops-full-time-remote",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/cloud-devops-remote.md"
+      ],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "IA & Automation - Product Builder NoCode",
+      "level": "n.c.",
+      "certification": "n.c.",
+      "nationalReference": null,
+      "modality": "à distance ou Paris",
+      "duration": "10 semaines",
+      "url": "https://www.lacapsule.academy/formation-ia-automation-product-builder/full-time",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune page recrutement trouvée (/careers = 404) ni offre au 2026-12-11. L'école emploie des Teachers et Teacher Assistants (live le matin/live code, Office Hours le soir), statut non précisé. Voie : écrire via https://www.lacapsule.academy/contact en candidature spontanée (profil JavaScript/React/Node, data ou DevOps) ; horaires de cours 9h-18h ou soirs 18h30-21h30 et samedi matin.",
+  "sources": [
+    "https://www.lacapsule.academy",
+    "https://www.lacapsule.academy/formation-developpeur-web/full-time-remote",
+    "https://www.lacapsule.academy/formation-data-analyst-ia/full-time-remote",
+    "https://www.lacapsule.academy/program/devops-full-time-remote",
+    "https://www.lacapsule.academy/postuler",
+    "https://www.lacapsule.academy/careers (404)",
+    "recherche web (coursereport, trustpilot : sans offre)"
+  ],
+  "dataQuality": "bonne pour le contenu pédagogique (pages officielles, pas d'heures par module) ; aucune offre ; syllabus PDF non téléchargé (Google Drive)."
+}

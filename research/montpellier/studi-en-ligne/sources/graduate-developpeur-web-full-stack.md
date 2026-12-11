@@ -1,0 +1,7 @@
+https://www.studi.com/fr/formation/developpement-web/graduate-developpeur-web-full-stack
+
+# Graduate Développeur web full stack (TP Développeur web et web mobile, RNCP 37674) - extrait consulté 2026-12-11
+Bac+2 niveau 5, ~380 h / 8 mois (indicatif), 100 % en ligne asynchrone, examens en présentiel à Paris, Montpellier, Bordeaux ou Lyon.
+Évaluations : dossier professionnel, dossier de projet, présentation de projet 35 min, entretien technique 40 min, questionnaire professionnel 30 min, entretien final 15 min.
+
+Programme : Fondamentaux (culture numérique, Internet, cybersécurité, RGPD, localhost, ligne de commande Linux, veille) ; Introduction à la programmation (variables, boucles, tableaux, fonctions, algorithmes, récursivité, tris) ; Front-end (gestion de projet, user stories, Figma, HTML/CSS responsive Bootstrap, SEO, WordPress, JavaScript/TypeScript : DOM, asynchrone, promesses, événements, patrons, canvas) ; Git/GitHub ; Déploiement (Heroku, Fly.io, Planethoster) ; Sécurité web (failles, tests, vulnérabilités) ; Conteneurs (Docker, Compose) ; Back-end (modélisation UML, SQL, PDO, PostgreSQL, MongoDB ; PHP POO, MVC, design patterns ; Symfony routage, Twig, Doctrine, formulaires, validation, sécurité, Mailer, Event Dispatcher, PHPUnit, mise en production ; Laravel évoqué ; sécurité BDD, injections, XSS, brute force, chiffrement, ANSSI ; Agile, DevOps, CI/CD) ; Module IA hors référentiel (Copilot, prompt engineering, documentation/tests automatisés, API d'IA, enjeux éthiques LLM).

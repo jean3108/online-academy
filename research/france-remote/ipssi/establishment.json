@@ -1,0 +1,153 @@
+{
+  "slug": "ipssi",
+  "name": "IPSSI (cursus 100 % à distance)",
+  "kind": "école privée",
+  "sector": "privé",
+  "city": "Paris / en ligne (campus Paris 12e, Nice, Lyon, Montpellier, Bordeaux, Lille…)",
+  "website": "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/",
+  "summary": "École informatique spécialisée cybersécurité, cursus Bachelor 3 et Mastère en alternance 100 % distanciel (cours en direct sur Teams, 1 semaine de cours par mois).",
+  "programs": [
+    {
+      "name": "Mastère Cybersécurité, Hacking & Cloud Computing (distance)",
+      "level": "Bac+5",
+      "certification": "Titre « Expert en systèmes d'information sécurisés » RNCP 38837 (niveau 7)",
+      "nationalReference": "",
+      "modality": "100 % distanciel, alternance (1 semaine de cours/mois)",
+      "duration": "2 ans, 988 h, 120 ECTS",
+      "url": "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/mastere-cybersecurite-hacking-distance/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/mastere-cybersecurite-cloud-distance.md"
+      ],
+      "courses": [
+        {
+          "name": "4e année - Sécurité serveurs & Cyberdéfense",
+          "semesterOrBlock": "Année 4 (M1)",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Sécurité serveurs & Cyberdéfense",
+            "Révision Python",
+            "Révision Linux",
+            "Panorama du Cloud",
+            "English (Global Exam)",
+            "Cryptographie",
+            "Introduction à l'écriture d'un malware en Python",
+            "Droit du numérique",
+            "RGPD - gouvernance et sécurité data (data mapping, PIA)",
+            "Intégration et sécurité des bases de données (PostgreSQL, MS SQL Server, MariaDB)",
+            "Introduction au PenTest, OWASP",
+            "Architectures Cloud Azure / AWS / GCP",
+            "Conteneurisation LXC et Docker",
+            "Infrastructure as Code avec Terraform",
+            "Hardening système",
+            "AWS : CI/CD et automatisation avec Ansible et Jenkins",
+            "Gestion de projet Agile / Master Class SCRUM",
+            "Projet annuel / Challenge PenTest"
+          ]
+        },
+        {
+          "name": "5e année - Ethical Hacking & Cybersécurité",
+          "semesterOrBlock": "Année 5 (M2)",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Ethical Hacking, PenTest et standard PTES",
+            "Sécurité appliquée à l'IoT",
+            "Mémoire de recherche (méthodo et suivi)",
+            "Base du langage C",
+            "Écriture d'un malware en C",
+            "Reverse Engineering / détournement mémoire",
+            "Majeure entrepreneuriale",
+            "Intelligence économique - veille stratégique",
+            "Sécurité appliquée au Cloud",
+            "Conception et intégration d'un SoC et SIEM",
+            "AWS ECS et EKS",
+            "Analyse forensics",
+            "Organisation de la sécurité (schéma directeur, PCA/PRA, BYOD)",
+            "Réglementations et normes (ISO 2700x, PSSI)",
+            "Projet annuel / Challenge PenTest",
+            "Préparation soutenances et TOEIC (GlobalExam)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bachelor 3 Cybersécurité & Cloud Computing (distance)",
+      "level": "Bac+3",
+      "certification": "Titre AIS « Administrateur d'infrastructures sécurisées » RNCP 37680 (niveau 6)",
+      "nationalReference": "TP AIS",
+      "modality": "100 % distanciel, alternance 3 sem. entreprise / 1 sem. cours",
+      "duration": "12 mois, 494 h, 60 ECTS",
+      "url": "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/bachelor-cybersecurite-cloud-distance/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bachelor-cybersecurite-cloud-distance.md"
+      ],
+      "localSpecificities": "Modules Cloud Azure/AWS, Ansible, Proxmox ; pédagogie en sprints, 40 % théorie / 60 % pratique.",
+      "courses": [
+        {
+          "name": "Tronc commun Administration réseaux (13 modules)",
+          "semesterOrBlock": "tronc commun",
+          "hours": 494,
+          "ects": 60,
+          "description": "",
+          "topics": [
+            "Modèles TCP/IP et OSI",
+            "Conception de cœur de réseau et segmentation",
+            "Windows Server 2022",
+            "Serveur Linux",
+            "Hyperviseurs en cluster ESXi/Hyper-V/Proxmox",
+            "Masterclass gestion de projet",
+            "Windows Server avancé / PowerShell",
+            "Cluster Linux / Ansible",
+            "Cloud Azure",
+            "Cloud AWS",
+            "Infrastructure haute disponibilité sécurisée",
+            "Supervision d'une infrastructure répartie"
+          ]
+        },
+        {
+          "name": "Modules du titre AIS",
+          "semesterOrBlock": "titre",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Administration de réseaux d'entreprises (CISCO)",
+            "Introduction aux méthodes de hacking",
+            "DevSecOps",
+            "Gestion des actifs d'un parc informatique"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bachelor 3 Big Data, IA & Dév (distance)",
+      "level": "Bac+3",
+      "certification": "",
+      "url": "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/bachelor-bigdata-ia-dev-a-distance/",
+      "courses": []
+    },
+    {
+      "name": "Mastère Big Data, IA & Dév (distance)",
+      "level": "Bac+5",
+      "certification": "",
+      "url": "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/mastere-dev-bigdata-ia-a-distance/",
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune page de recrutement d'intervenants ; la page « Offres d'emploi » est un espace recruteurs (Datalumni). Les cours sont assurés en visio par des intervenants : contacter l'école (candidature spontanée via https://ecole-ipssi.com).",
+  "sources": [
+    "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/",
+    "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/bachelor-cybersecurite-cloud-distance/",
+    "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/mastere-cybersecurite-hacking-distance/",
+    "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/mastere-dev-bigdata-ia-a-distance/",
+    "https://ecole-ipssi.com/relations-entreprises/recruter-alternants-avec-ipssi/offres-alternance-emploi/",
+    "https://fr.indeed.com/cmp/Ipssi"
+  ],
+  "dataQuality": "moyenne : maquettes Bachelor et Mastère cyber détaillées ; pas d'heures par module ; pas d'offre ni de contact d'intervenant ; Big Data non détaillé."
+}

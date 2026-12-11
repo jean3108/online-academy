@@ -1,0 +1,40 @@
+{
+  "slug": "the-intelligence-academy",
+  "name": "The Intelligence Academy",
+  "kind": "organisme formation continue",
+  "sector": "privé (certifié Qualiopi, éligible CPF/OPCO)",
+  "city": "En ligne (France, DOM, Belgique, Suisse)",
+  "website": "https://www.the-intelligence-academy.com",
+  "summary": "Organisme de formation à l'IA appliquée fondé par deux associés issus de la tech : coaching individuel en visioconférence sur programme sur mesure (ChatGPT, Claude, Cursor, Claude Code, Lovable, n8n/Make), ateliers en entreprise, certifications CPF. Fonctionne avec un vivier de formateurs freelance recrutés en continu.",
+  "programs": [
+    {
+      "name": "Code with AI (bootcamp développement web assisté par IA)",
+      "level": "formation professionnelle, sans diplôme d'État",
+      "certification": "non indiquée sur la page ; une avis cite la certification RS6776 pour une formation no-code (non vérifié)",
+      "nationalReference": null,
+      "modality": "Coaching individuel 1:1 en visio ; 31 h au catalogue (16 h de coaching individuel selon la brochure) ; la page produit annonce aussi « 80 h, 1 jour par semaine pendant 2 mois » : chiffres incohérents entre pages",
+      "duration": "31 h (catalogue)",
+      "url": "https://www.the-intelligence-academy.com/formations/formation-code-with-ai",
+      "maquetteUrls": [],
+      "savedFiles": ["sources/formation-code-with-ai.md", "sources/nos-formations-catalogue.md"],
+      "courses": [
+        {"name": "Concevoir des bases de données SQL", "semesterOrBlock": "compétence", "hours": null, "ects": null, "description": "Créer et optimiser des structures de données en utilisant l'IA pour générer schémas et requêtes.", "topics": ["bases de données SQL", "génération de schémas et requêtes par IA"]},
+        {"name": "Construire une architecture back-end", "semesterOrBlock": "compétence", "hours": null, "ects": null, "description": "Architectures robustes avec l'IA comme copilote.", "topics": ["architecture back-end", "bonnes pratiques assistées par IA"]},
+        {"name": "Créer des plateformes et applications web", "semesterOrBlock": "compétence", "hours": null, "ects": null, "description": "Applications web personnalisées.", "topics": ["applications web", "expérience utilisateur"]},
+        {"name": "Vibe coding avec Cursor et Claude Code", "semesterOrBlock": "brochure coaching 16 h", "hours": 16, "ects": null, "description": "Faire écrire le code par l'IA, le lire et le corriger ; piloter la stack ; livrer et déployer.", "topics": ["Cursor", "Claude Code", "Supabase (BDD, authentification)", "Vercel", "Make / n8n", "cadrage et déploiement"]}
+      ]
+    },
+    {"name": "Work with AI (31 h, ChatGPT, Claude, Midjourney)", "level": "formation courte", "url": "https://www.the-intelligence-academy.com/nos-formations", "courses": []},
+    {"name": "Product Builder (31 h, Lovable, Supabase, Webflow)", "level": "formation courte", "url": "https://www.the-intelligence-academy.com/nos-formations", "courses": []},
+    {"name": "Claude Code (15 h)", "level": "formation courte", "url": "https://www.the-intelligence-academy.com/formations/formation-claude-code", "courses": []},
+    {"name": "Cursor / Lovable / Vibe Coding / Make / ChatGPT / Midjourney (15 h chacun)", "level": "formation courte", "url": "https://www.the-intelligence-academy.com/nos-formations", "courses": []},
+    {"name": "Ateliers entreprise Explore (2 h) et Push (2 jours), conseil, audit, acculturation IA", "level": "formation en entreprise", "url": "https://www.the-intelligence-academy.com/nos-formations", "courses": []}
+  ],
+  "jobOffers": [
+    {"title": "Recrutement permanent de formateurs IA freelance (coaching individuel en visio)", "url": "https://www.the-intelligence-academy.com/devenir-formateur", "date": "permanente (consultée le 11/12/2026)", "contract": "Freelance, 50 EUR/h", "remote": "100 % distanciel", "subjects": ["IA appliquée", "Claude", "ChatGPT", "n8n", "Claude Code", "automatisation"], "savedFile": "offers/1-formateur-ia-freelance-coaching-visio.md"},
+    {"title": "Formateur Expert Métier et IA appliquée", "url": "https://www.the-intelligence-academy.com/devenir-formateur/expert-metier", "date": "permanente", "contract": "Freelance, 50 EUR/h", "remote": "100 % distanciel", "subjects": ["IA par métier"], "savedFile": "offers/2-formateur-expert-metier-et-ia.md"}
+  ],
+  "teachingOpportunities": "Candidature en ligne sur https://www.the-intelligence-academy.com/devenir-formateur (formulaire court, CV facultatif), puis test technique vidéo (~30 min, seuil 58/100), entretien avec le cofondateur Alexis, contrat cadre sur la plateforme. Freelance sans exclusivité (micro-entreprise avec NDA, société, ou portage salarial certifié Qualiopi). 50 EUR/h en coaching individuel à distance (3-4 apprenants en moyenne) ; 800-1 000 EUR/j en entreprise ensuite. Possibilité d'appel de 15 min avant candidature. Pas de niveau de diplôme exigé, mais 5 ans d'expérience métier et pratique de l'automatisation/Claude Code.",
+  "sources": ["https://www.the-intelligence-academy.com", "https://www.the-intelligence-academy.com/devenir-formateur", "https://www.the-intelligence-academy.com/devenir-formateur/expert-metier", "https://www.the-intelligence-academy.com/nos-formations", "https://www.the-intelligence-academy.com/formations/formation-code-with-ai", "https://www.the-intelligence-academy.com/formations/formation-claude-code", "https://www.the-intelligence-academy.com/formations/formation-developpeur-ia", "https://www.the-intelligence-academy.com/brochure"],
+  "dataQuality": "moyenne à faible côté cursus : page de catalogue marketing, pas de syllabus ni de modules détaillés (coaching sur mesure), chiffres de durée incohérents ; bonne côté recrutement de formateurs (page complète)"
+}

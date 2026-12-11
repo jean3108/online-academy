@@ -1,0 +1,67 @@
+{
+  "slug": "ironhack",
+  "name": "Ironhack (campus remote, France)",
+  "kind": "bootcamp",
+  "sector": "privé",
+  "city": "En ligne",
+  "website": "https://www.ironhack.com/fr",
+  "summary": "Bootcamp tech international (Paris, Madrid, Barcelone, Berlin, Amsterdam, Lisbonne, campus Remote). Formations intensives (9 semaines plein temps, 24 semaines temps partiel) en ligne, dispensées en direct en anglais. Recrute des lead teachers freelance 100 % distanciel, par vagues, via Teamtailor.",
+  "programs": [
+    {
+      "name": "Bootcamp Développement Web avec IA (Full Stack MERN)",
+      "level": "formation professionnelle courte, sans diplôme d'État",
+      "certification": "Certificat Ironhack ; certifications optionnelles Ironhack+ : Certified React Developer (Global Tech Council), MongoDB Developer Certification. Pas de titre RNCP indiqué.",
+      "nationalReference": null,
+      "modality": "100 % distanciel en direct (lun.-ven. 9h-18h UTC+1 en plein temps ; mar./jeu. 18h30-21h30 + sam. 10h-17h en temps partiel), en anglais",
+      "duration": "9 semaines plein temps / 24 semaines temps partiel, +50 h de préparation ; 8 000 EUR",
+      "url": "https://www.ironhack.com/fr/developpement-web",
+      "maquetteUrls": [],
+      "savedFiles": ["sources/bootcamp-dev-web-ia.md"],
+      "courses": [
+        {"name": "Préparation pré-formation", "semesterOrBlock": "Pré-work", "hours": "50+", "ects": null, "description": "Bases JavaScript, ligne de commande, Git/GitHub, culture IA, prompt engineering et développement éthique.", "topics": ["JavaScript", "ligne de commande", "Git/GitHub", "prompt engineering", "IA éthique", "configuration d'environnement"]},
+        {"name": "Fondamentaux du FrontEnd", "semesterOrBlock": "Module 1", "hours": null, "ects": null, "description": "Bases du développement web ; clonage de sites et exercices JavaScript avec IA comme assistant de debug.", "topics": ["HTML", "CSS", "Git et GitHub", "pair programming", "JavaScript (variables, boucles, fonctions, arrays, objets)", "algorithmes", "tests avec Jasmine", "VS Code, Codeium, Replit AI"]},
+        {"name": "JavaScript approfondi", "semesterOrBlock": "Module 2", "hours": null, "ects": null, "description": "JavaScript avancé et introduction à React ; première application React en binôme.", "topics": ["ReactJS", "SPA", "architecture par composants", "requêtes HTTP vers des APIs", "projets collaboratifs"]},
+        {"name": "React basique + prototypage IA", "semesterOrBlock": "Module 3", "hours": null, "ects": null, "description": "Bases de React avec workflows professionnels assistés par IA.", "topics": ["Node.js, NPM, Vite", "composants, props, state", "événements, listes, rendu conditionnel", "routing", "formulaires", "JavaScript moderne", "Codeium, ChatGPT, Claude"]},
+        {"name": "React avancé + intégration Front/Back", "semesterOrBlock": "Module 4", "hours": null, "ects": null, "description": "Applications orientées données ; projet portfolio SPA avec CRUD et API, en agile.", "topics": ["Fetch API", "promises, async/await", "hooks et lifecycle", "création d'APIs", "déploiement", "agile", "IA pour générer/optimiser/documenter le code"]},
+        {"name": "BackEnd & Full-Stack", "semesterOrBlock": "Module 5", "hours": null, "ects": null, "description": "Full stack MERN ; projet final d'application complète en équipe.", "topics": ["Node.js", "Express", "MongoDB", "Mongoose", "middleware", "CRUD avancé", "Context API", "authentification", "projet final MERN"]}
+      ]
+    },
+    {
+      "name": "Bootcamp Data Analyse avec IA",
+      "level": "formation professionnelle courte, sans diplôme d'État",
+      "certification": "Certificat Ironhack ; certifications optionnelles Ironhack+ : Tableau Certified Data Analyst, W3Schools SQL Certificate",
+      "nationalReference": null,
+      "modality": "100 % distanciel en direct, en anglais",
+      "duration": "9 semaines plein temps / 24 semaines temps partiel, +60 h de préparation ; 8 000 EUR",
+      "url": "https://www.ironhack.com/fr/data-analytics",
+      "maquetteUrls": [],
+      "savedFiles": ["sources/bootcamp-data-analyse-ia.md"],
+      "courses": [
+        {"name": "Préparation pré-formation", "semesterOrBlock": "Pré-work", "hours": "60", "ects": null, "description": "Initiation à la programmation et aux statistiques.", "topics": ["Git", "Python", "MySQL", "ligne de commande", "analyse statistique", "ChatGPT"]},
+        {"name": "Introduction à Python", "semesterOrBlock": "Module 1", "hours": null, "ects": null, "description": "Premier projet : créer un jeu de données original stocké en SQL.", "topics": ["nettoyage de données", "APIs", "web scraping", "Git", "SQL", "Python"]},
+        {"name": "Data Analyse avancée", "semesterOrBlock": "Module 2", "hours": null, "ects": null, "description": "Deuxième projet : analyse complète de données réelles.", "topics": ["statistiques inférentielles", "probabilités", "veille économique", "storytelling", "visualisation"]},
+        {"name": "Bases de l'apprentissage automatique", "semesterOrBlock": "Module 3", "hours": null, "ects": null, "description": "Projet final présenté au Hackshow.", "topics": ["apprentissage supervisé et non supervisé", "algorithmes clés", "Scikit-Learn", "plateformes Cloud (GCP, Azure)", "écosystèmes IA"]}
+      ]
+    },
+    {"name": "Cybersécurité", "level": "bootcamp", "url": "https://www.ironhack.com/fr/cybersecurite", "courses": []},
+    {"name": "UX/UI Design avec IA", "level": "bootcamp", "url": "https://www.ironhack.com/fr", "courses": []},
+    {"name": "Data Science & Machine Learning", "level": "bootcamp", "url": "https://www.ironhack.com/fr", "courses": []},
+    {"name": "Intelligence Artificielle (AI Engineer)", "level": "bootcamp", "url": "https://www.ironhack.com/fr", "courses": []},
+    {"name": "DevOps & Cloud Computing / Cloud engineering", "level": "bootcamp", "url": "https://www.ironhack.com/fr", "courses": []},
+    {"name": "Data engineering", "level": "bootcamp", "url": "https://www.ironhack.com/fr", "courses": []},
+    {"name": "Consultant IA ; Product Manager IA ; Data-Driven Marketing", "level": "bootcamp", "url": "https://www.ironhack.com/fr", "courses": []}
+  ],
+  "jobOffers": [
+    {"title": "Lead Frontend Instructor - Vue.js & AI (French Speaking)", "url": "https://dailyremote.com/remote-job/lead-frontend-instructor-vue-js-ai-french-speaking-5168294", "date": "mi-2026 (originale inactive)", "contract": "Freelance", "remote": "100 % distanciel (France)", "subjects": ["Vue.js", "JavaScript", "IA"], "savedFile": "offers/1-lead-frontend-instructor-vuejs-ai-fr.md"},
+    {"title": "Lead Teacher Data Engineering - 100% Remote", "url": "https://dynamitejobs.com/company/ironhack/remote-job/lead-teacher-data-engineering-100-remote", "date": "20/08/2026 (fermée)", "contract": "Freelance temps partiel", "remote": "100 % distanciel", "subjects": ["Python", "SQL", "Airflow", "dbt", "Spark", "Kafka", "Docker", "Terraform"], "savedFile": "offers/2-lead-teacher-data-engineering-remote.md"},
+    {"title": "AI Product Management Lead Teacher - 100% Remote", "url": "https://ironhackers.teamtailor.com/jobs/8091709", "date": "inconnue (inactive)", "contract": "non précisé", "remote": "100 % distanciel", "subjects": ["product management", "IA"], "savedFile": "offers/3-ai-product-management-lead-teacher.md"},
+    {"title": "Java Backend Lead Instructor - Spring Boot & AI (Français - Remote)", "url": "https://jobs.ironhack.com/jobs/7170526-java-backend-lead-instructor-spring-boot-ai-francais-remote", "date": "février 2026 (statut probablement fermé)", "contract": "Freelance", "remote": "100 % distanciel", "subjects": ["Java", "Spring Boot", "IA"], "savedFile": "offers/4-java-backend-lead-instructor-francais.md"}
+  ],
+  "teachingOpportunities": "Freelance (lead teacher, souvent temps partiel soir + samedi) sur le campus Remote. Candidature via https://ironhackers.teamtailor.com/jobs (aussi jobs.ironhack.com, relayé sur DailyRemote, Dynamite Jobs, Remotive, Welcome to the Jungle). Au 2026-12-11 : aucune offre ouverte pertinente (9 offres, surtout Espagne/admissions). Postes francophones (Vue.js, Java) apparaissent par vagues ; les cours Data se donnent en anglais. Les profils attendus : 2-5 ans d'expérience pro.",
+  "sources": [
+    "https://www.ironhack.com/fr", "https://www.ironhack.com/fr/developpement-web", "https://www.ironhack.com/fr/data-analytics", "https://www.ironhack.com/fr/cybersecurite",
+    "https://ironhackers.teamtailor.com/jobs", "https://ironhackers.teamtailor.com/jobs/8091709", "https://ironhackers.teamtailor.com/jobs/7940904-lead-frontend-instructor-vue-js-ai-french-speaking", "https://ironhackers.teamtailor.com/jobs/8235101",
+    "https://dailyremote.com/remote-job/lead-frontend-instructor-vue-js-ai-french-speaking-5168294", "https://dynamitejobs.com/company/ironhack/remote-job/lead-teacher-data-engineering-100-remote", "https://jobs.ironhack.com/jobs/7170526-java-backend-lead-instructor-spring-boot-ai-francais-remote (résultat de recherche seulement)"
+  ],
+  "dataQuality": "bonne : programmes web et data lus sur les pages officielles (modules sans volumes horaires détaillés) ; offres : texte complet seulement pour Data Engineering, autres annonces retirées"
+}

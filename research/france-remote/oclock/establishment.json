@@ -1,0 +1,300 @@
+{
+  "slug": "oclock",
+  "name": "O'clock",
+  "kind": "école en ligne (organisme de formation, téléprésentiel)",
+  "sector": "privé",
+  "city": "En ligne (100 % téléprésentiel)",
+  "website": "https://oclock.io",
+  "summary": "École 100 % en ligne créée en 2016 (plus de 7 500 apprenants selon le site), cours en direct en classe virtuelle (BigBlueButton) du lundi au vendredi 9 h-17 h, formateurs « issus du métier », certification Qualiopi/titres professionnels du Ministère du Travail. Catalogue : développement web & IA, cybersécurité/infrastructure, IA no-code (cours du soir).",
+  "programs": [
+    {
+      "name": "Développeur Web augmenté par l'IA (Développeur web et web mobile)",
+      "level": "bac+2 (niveau 5)",
+      "certification": "Titre professionnel Développeur web et web mobile, RNCP37674 (certificateur : Ministère du Travail ; validité jusqu'au 01.09.2028)",
+      "nationalReference": "TP DWWM",
+      "modality": "100 % distanciel, téléprésentiel en direct lun-ven 9 h-17 h",
+      "duration": "7 mois (5 mois de formation + 2 mois de stage) ; 6 300 EUR TTC ; rentrées 22 fév. 2027, 24 mai 2027",
+      "url": "https://oclock.io/formations/developpeur-web-augmente-par-lia",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/dwwm-developpeur-web-ia.md",
+        "sources/catalogue-formations.md"
+      ],
+      "detailed": true,
+      "description": "Spécificités locales : l'IA (GitHub Copilot, CodeQL) est intégrée dès le mois 1 ; stack Node.js/Express, Sequelize, Docker, frameworks front, API REST ; taux d'obtention du titre 79 % en 2025, insertion à 2 ans 83 %. Le référentiel national n'est pas recopié.",
+      "courses": [
+        {
+          "name": "Mois 1 — Environnement, intégration web",
+          "semesterOrBlock": "Mois 1",
+          "hours": null,
+          "ects": null,
+          "description": "Installation outils, VSCode, Git, Linux, HTML/CSS, GitHub Copilot, intégration web, accessibilité, SEO.",
+          "topics": [
+            "Installation des outils",
+            "VSCode",
+            "Git",
+            "Linux",
+            "HTML/CSS",
+            "GitHub Copilot",
+            "intégration web",
+            "accessibilité",
+            "SEO"
+          ]
+        },
+        {
+          "name": "Mois 2 — Node.js, algorithmique, tests",
+          "semesterOrBlock": "Mois 2",
+          "hours": null,
+          "ects": null,
+          "description": "Node.js, algorithmes, modularité, Sass, tests automatisés, IA (CodeQL), middleware, gestion de contenu.",
+          "topics": [
+            "Node.js",
+            "algorithmes",
+            "modularité",
+            "Sass",
+            "tests automatisés",
+            "CodeQL",
+            "middleware",
+            "gestion de contenu"
+          ]
+        },
+        {
+          "name": "Mois 3 — JavaScript, DOM, bases de données",
+          "semesterOrBlock": "Mois 3",
+          "hours": null,
+          "ects": null,
+          "description": "JavaScript, DOM, interactions dynamiques, bases de données, SQL optimisé, ORM (Sequelize).",
+          "topics": [
+            "JavaScript",
+            "DOM",
+            "interactions dynamiques",
+            "bases de données",
+            "SQL optimisé",
+            "ORM Sequelize"
+          ]
+        },
+        {
+          "name": "Mois 4 — Événements, Docker, frameworks front",
+          "semesterOrBlock": "Mois 4",
+          "hours": null,
+          "ects": null,
+          "description": "Événements, conteneurisation (Docker), frameworks front-end, composants dynamiques.",
+          "topics": [
+            "événements",
+            "Docker",
+            "frameworks front-end",
+            "composants dynamiques"
+          ]
+        },
+        {
+          "name": "Mois 5 — Architecture back-end, API REST",
+          "semesterOrBlock": "Mois 5",
+          "hours": null,
+          "ects": null,
+          "description": "Architecture back-end, API REST, gestion des accès, projets API, déploiements automatisés.",
+          "topics": [
+            "architecture back-end",
+            "API REST",
+            "gestion des accès",
+            "déploiements automatisés"
+          ]
+        },
+        {
+          "name": "Mois 6-7 — Projet full stack et certification",
+          "semesterOrBlock": "Mois 6-7",
+          "hours": null,
+          "ects": null,
+          "description": "Projet full stack, UML, wireframes, structuration de projets, préparation à la certification, accompagnement emploi (formation de 5 mois + 2 mois de stage selon la FAQ).",
+          "topics": [
+            "projet full stack",
+            "UML",
+            "wireframes",
+            "préparation du titre",
+            "accompagnement emploi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Technicien Systèmes et Réseaux (TSSR)",
+      "level": "bac+2 (niveau 5)",
+      "certification": "Titre professionnel Technicien supérieur systèmes et réseaux, RNCP42463 (la page cite aussi RNCP37682 ; validité 01.09.2026, en cours de renouvellement)",
+      "nationalReference": "TP TSSR",
+      "modality": "100 % distanciel, téléprésentiel",
+      "duration": "6 mois (4,5 mois de formation + stage de 2 à 6 mois possible) ; 6 390 EUR TTC ; rentrées 15 fév. 2027, 10 mai 2027",
+      "url": "https://oclock.io/formations/technicien-systemes-et-reseaux",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/tssr-technicien-systemes-reseaux.md"
+      ],
+      "detailed": true,
+      "description": "Spécificités locales : GLPI/ITIL, Windows Server + Linux, scripting Python/Bash/PowerShell ; 97 % d'obtention du titre (sessions 2025), insertion à 2 ans 92 %.",
+      "courses": [
+        {
+          "name": "Mois 1 — Environnement, centre de services, réseaux",
+          "semesterOrBlock": "Mois 1",
+          "hours": null,
+          "ects": null,
+          "description": "Compréhension de l'environnement, centre de services, réseaux.",
+          "topics": [
+            "centre de services",
+            "réseaux"
+          ]
+        },
+        {
+          "name": "Mois 2 — Services réseaux, ITIL, support",
+          "semesterOrBlock": "Mois 2",
+          "hours": null,
+          "ects": null,
+          "description": "Services réseaux de base, démarche ITIL, gestion de parc et ticketing avec GLPI, assistance utilisateurs, résolution d'incidents ; administration de réseaux d'entreprise.",
+          "topics": [
+            "ITIL",
+            "GLPI",
+            "ticketing",
+            "modèle OSI",
+            "DHCP",
+            "DNS",
+            "adressage IPv4/IPv6",
+            "NAT",
+            "routage statique"
+          ]
+        },
+        {
+          "name": "Mois 3 — Windows Server",
+          "semesterOrBlock": "Mois 3",
+          "hours": null,
+          "ects": null,
+          "description": "Administration système Windows (client et serveur), Active Directory et LDAP, GPO, déploiement de logiciels.",
+          "topics": [
+            "Windows Server",
+            "Active Directory",
+            "LDAP",
+            "GPO",
+            "déploiement de logiciels"
+          ]
+        },
+        {
+          "name": "Mois 4 — Linux et scripting",
+          "semesterOrBlock": "Mois 4",
+          "hours": null,
+          "ects": null,
+          "description": "Administration GNU/Linux (client et serveur), stack LAMP, licences et logiciel libre ; scripting Python, Bash, PowerShell, Git, automatisation.",
+          "topics": [
+            "GNU/Linux",
+            "stack LAMP",
+            "logiciel libre",
+            "Python",
+            "Bash",
+            "PowerShell",
+            "Git",
+            "automatisation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Concepteur d'Applications Web augmenté par l'IA",
+      "level": "bac+4 (niveau 6)",
+      "certification": "Titre professionnel (CDA) — code RNCP non relevé",
+      "nationalReference": "TP CDA",
+      "modality": "100 % distanciel",
+      "duration": "9 mois",
+      "url": "https://oclock.io/formations/concepteur-application-web-ia",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Développeur Web Front End",
+      "level": "bloc de titre bac+2",
+      "certification": "Bloc du TP DWWM",
+      "nationalReference": "TP DWWM",
+      "modality": "100 % distanciel",
+      "duration": "2 mois",
+      "url": "https://oclock.io/formations/developpeur-web-front-end",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Développeur Web Back End",
+      "level": "bloc de titre bac+2",
+      "certification": "Bloc du TP DWWM",
+      "nationalReference": "TP DWWM",
+      "modality": "100 % distanciel",
+      "duration": "3 mois",
+      "url": "https://oclock.io/formations/developpeur-web-back-end",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Développeur Expert JavaScript",
+      "level": "bac+4 (niveau 6), accessible bac+2",
+      "certification": "Titre professionnel",
+      "nationalReference": null,
+      "modality": "100 % distanciel",
+      "duration": "3 mois",
+      "url": "https://oclock.io/formations/expert-javascript",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Expert Cybersécurité",
+      "level": "bac+4 (niveau 6)",
+      "certification": "Titre professionnel (Administrateur d'infrastructures sécurisées, d'après la page TSSR)",
+      "nationalReference": "TP AIS",
+      "modality": "100 % distanciel",
+      "duration": "8 mois, stage obligatoire",
+      "url": "https://oclock.io/formations/expert-cybersecurite",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Technicien Support IT",
+      "level": "bloc de titre bac+2",
+      "certification": "Bloc de titre professionnel",
+      "nationalReference": null,
+      "modality": "100 % distanciel",
+      "duration": "3,5 mois",
+      "url": "https://oclock.io/formations/technicien-support-it",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Sprint IA & no-code / Product Builder IA",
+      "level": "certificat O'clock",
+      "certification": "Certificat O'clock",
+      "nationalReference": null,
+      "modality": "cours du soir à distance",
+      "duration": "12 h / 40 h",
+      "url": "https://oclock.io/formations/product-builder-ia",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre ouverte au 2026-12-11 sur https://jobs.oclock.io (0 opportunité). L'école indique des formateurs « issus du métier » et une équipe 100 % remote répartie en France ; statut (salarié/freelance) non précisé. Voie conseillée : candidature spontanée via le formulaire de contact oclock.io/contact ou tel +33 1 89 71 65 30, en proposant un profil formateur DWWM/TSSR/CDA.",
+  "sources": [
+    "https://oclock.io",
+    "https://oclock.io/formations/developpeur-web-augmente-par-lia",
+    "https://oclock.io/formations/technicien-systemes-et-reseaux",
+    "https://oclock.io/formations/developpeur-web-back-end",
+    "https://oclock.io/qui-sommes-nous",
+    "https://oclock.io/methode",
+    "https://jobs.oclock.io",
+    "https://welcometothejungle.com/fr/companies/o-clock/jobs (403)"
+  ],
+  "dataQuality": "bonne : programmes DWWM et TSSR lus sur les pages officielles (résumés mensuels, pas d'heures par module) ; aucune offre d'emploi ; pas de PDF de programme téléchargé (lien « Télécharger le programme » non récupéré)."
+}

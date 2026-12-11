@@ -1,0 +1,146 @@
+{
+  "slug": "artfx-montpellier",
+  "name": "ARTFX Montpellier",
+  "kind": "école privée (indépendante)",
+  "sector": "privé",
+  "city": "Montpellier",
+  "website": "https://artfx.school/",
+  "summary": "École supérieure des métiers créatifs numériques (VFX, animation, jeu vidéo, programmation), fondée en 2004, campus Montpellier, Lille, Paris, Londres. Mastère Game Programming à Montpellier (titre Réalisateur Numérique RNCP niveau 7, entrée en 2e année, classe de 25). Recrute des intervenants sur facturation.",
+  "programs": [
+    {
+      "name": "Mastère Game Programming",
+      "level": "Bac+5 (admission niveau Bac, cursus de 5 ans, entrée directe en 2e année)",
+      "certification": "Titre Réalisateur Numérique, RNCP niveau 7",
+      "nationalReference": "",
+      "modality": "Présentiel, cours en français et anglais, 1 classe de 25 élèves à Montpellier",
+      "duration": "4 années effectives (années 2 à 5)",
+      "url": "https://artfx.school/formation/mastere-programmation/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/mastere-game-programming.md"
+      ],
+      "courses": [
+        {
+          "name": "Année 2 – Fondamentaux",
+          "semesterOrBlock": "Année 2",
+          "hours": null,
+          "ects": null,
+          "description": "Première année effective pour game design et programmation",
+          "topics": [
+            "Programmation : C++, C#, maths 2D/3D, statistiques et probabilités, menus et interfaces",
+            "Optimisation, gestion des performances, intégration de mécaniques",
+            "Game and level design : 3Cs, mécaniques, gameloop",
+            "Game Concept (pitch devant jury en anglais)",
+            "Introduction à la narration",
+            "Culture artistique et vidéoludique",
+            "Projets collaboratifs"
+          ]
+        },
+        {
+          "name": "Année 3 – Perfectionnement",
+          "semesterOrBlock": "Année 3",
+          "hours": null,
+          "ects": null,
+          "description": "Projets internes et externes, workshops",
+          "topics": [
+            "Création d'un moteur de jeu en C++ (architecture, ingénierie logicielle, maths 3D, algorithmique, bases de programmation graphique et shaders)",
+            "Unreal Engine (gameplay, animation, lighting, IA, outils)",
+            "Programmation de briques de gameplay",
+            "Entrepreneurship (production et management, marché, business models, financement et éditeurs, droits, créer son studio)",
+            "Initiation à l'intelligence artificielle"
+          ]
+        },
+        {
+          "name": "Année 4 – Spécialisation",
+          "semesterOrBlock": "Année 4",
+          "hours": null,
+          "ects": null,
+          "description": "Workshops avancés et pré-production du PFE",
+          "topics": [
+            "Engine programmer : architecture moteur, parallélisme et multi-threading C++, mémoire, optimisation",
+            "Graphics programmer : API GPU modernes (Vulkan, DirectX12), ombres et lumière, shaders, compute shaders",
+            "Gameplay & Tools programmer : gameplay complexe, Unreal Engine, physique, IA avancée",
+            "Pré-production du projet de fin d'études en équipe pluridisciplinaire",
+            "Projets personnels et code review",
+            "Professionnalisme, masterclasses, anglais professionnel",
+            "Demoreel",
+            "Stage de 6 semaines"
+          ]
+        },
+        {
+          "name": "Année 5 – Professionnalisation",
+          "semesterOrBlock": "Année 5",
+          "hours": null,
+          "ects": null,
+          "description": "PFE Production",
+          "topics": [
+            "Production d'un jeu en équipe encadré par des professionnels",
+            "Préparation au recrutement, personal branding",
+            "Demoreel et portfolio",
+            "Jury de fin d'études et job dating",
+            "Festivals et concours"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Autres cursus (VFX, animation 3D/2D, game art, game design)",
+      "level": "Bac+5",
+      "certification": "Titre Réalisateur Numérique RNCP 7",
+      "nationalReference": "",
+      "url": "https://artfx.school/",
+      "courses": []
+    },
+    {
+      "name": "BTS SIO SLAM Informatique et création numérique (campus Paris Enghien uniquement, pas Montpellier)",
+      "level": "Bac+2",
+      "certification": "BTS SIO",
+      "nationalReference": "BTS SIO SLAM",
+      "url": "https://artfx.school/formation/mastere-programmation/",
+      "courses": []
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Intervenant en Programmation",
+      "url": "https://artfx.school/poste/intervenant-en-programmation/",
+      "date": "2026-06-29",
+      "contract": "Intervenant sur facturation / freelance, 10 à 20 h par matière",
+      "remote": "non indiqué (lieu : Montpellier)",
+      "subjects": [
+        "IA multi-agents",
+        "Compute Shaders OpenGL/C++",
+        "Parallélisme C++",
+        "Vulkan",
+        "Advanced Realtime Rendering",
+        "Physics Programming C++"
+      ],
+      "savedFile": "offers/1-intervenant-programmation.md"
+    },
+    {
+      "title": "Intervenant(e) expert(e) en Game Design",
+      "url": "https://artfx.school/poste/intervenante-experte-en-game-design/",
+      "date": "2026-11-18",
+      "contract": "Intervenant sur facturation",
+      "remote": "non indiqué (lieu : Montpellier)",
+      "subjects": [
+        "System Design & Game Balancing",
+        "Progression & Reward Design",
+        "Player Psychology",
+        "UX/UI for Games",
+        "Combat, AI & Encounter Design"
+      ],
+      "savedFile": "offers/2-intervenant-expert-game-design.md"
+    }
+  ],
+  "teachingOpportunities": "Page https://artfx.school/recrutement/ (offres CDI/CDD/intervenant sur facturation/stage/alternance, filtre télétravail) ; candidature par formulaire avec CV ; propositions de masterclass/conférence à contact@artfx.fr (sujet + campus). Statut intervenant : facturation (freelance). Mail jobs@artfx.fr cité par une annonce ancienne (via recherche web, non vérifié).",
+  "sources": [
+    "https://artfx.school/",
+    "https://artfx.school/formation/mastere-programmation/",
+    "https://artfx.school/recrutement/",
+    "https://artfx.school/?feed=job_feed",
+    "https://artfx.school/poste/intervenant-en-programmation/",
+    "https://artfx.school/poste/intervenante-experte-en-game-design/"
+  ],
+  "dataQuality": "bonne : programme annuel détaillé et offres datées, mais pas de volumes horaires ni d'ECTS ; contenu orienté jeu vidéo (C++/graphique), pas un cursus informatique généraliste."
+}

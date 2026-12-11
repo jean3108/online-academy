@@ -1,0 +1,47 @@
+{
+  "slug": "diginamic",
+  "name": "Diginamic",
+  "kind": "centre de formation",
+  "sector": "privé",
+  "city": "Montpellier / Nantes / en ligne",
+  "website": "https://www.diginamic.fr",
+  "summary": "Organisme de formation et CFA, titres Bac+2 à Bac+5 en informatique, alternance et formation continue, en présentiel ou télé-présentiel. Site protégé par Cloudflare : aucune page ouverte directement.",
+  "programs": [
+    {
+      "name": "Concepteur développeur full stack & DevOps / IA",
+      "level": "",
+      "url": "https://www.diginamic.fr/formation-concepteur-developpeur-application-fullstack/",
+      "courses": [],
+      "detailed": false
+    },
+    {
+      "name": "Développeur Full stack Big data - Data engineer",
+      "level": "",
+      "url": "https://www.diginamic.fr/formation-developpeur-full-stack-big-data-engineer/",
+      "courses": [],
+      "detailed": false
+    },
+    {
+      "name": "Bootcamp Développeur Java Full Stack",
+      "level": "",
+      "modality": "100 % à distance (classe virtuelle)",
+      "url": "https://www.diginamic.fr/bootcamp-java-developpeur-full-stack/",
+      "courses": [],
+      "detailed": false
+    },
+    {
+      "name": "Formations IA et data",
+      "url": "https://www.diginamic.fr/formations-data-ia-diginamic/",
+      "courses": [],
+      "detailed": false
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre ni page de recrutement trouvée ; site inaccessible (403). Contacter Diginamic via https://www.diginamic.fr ou LinkedIn pour candidature spontanée (statut non connu).",
+  "sources": [
+    "https://www.diginamic.fr",
+    "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/diginamic",
+    "résultats WebSearch (pages diginamic.fr non ouvertes)"
+  ],
+  "dataQuality": "faible : site bloqué (403 Cloudflare, curl, WebFetch, Playwright) ; aucun cours listé ; niveaux et RNCP non vérifiés."
+}

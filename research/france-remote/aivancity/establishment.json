@@ -1,0 +1,29 @@
+{
+ "slug":"aivancity","name":"aivancity (Online MSc Applied AI & Data Science)","kind":"école privée","sector":"privé","city":"Paris-Villejuif / Nice / en ligne","website":"https://www.aivancity.ai/",
+ "summary":"École de l'IA et de la data (grade de Master pour le Programme Grande École) ; propose un Online MSc Applied AI & Data Science 100 % en ligne, asynchrone et en anglais, avec tuteur IA et certification Microsoft Azure AI.",
+ "programs":[
+  {"name":"Online MSc in Applied AI and Data Science","level":"Bac+5","certification":"Diplôme d'établissement (école) + certification Microsoft Azure AI ; pas de RNCP indiqué","nationalReference":null,"modality":"100 % en ligne, asynchrone (Blackboard), en anglais","duration":"12 mois, 8-12 h/semaine (~420 h), 90 ECTS ; rentrée 1er janvier 2027 ; 7 900 EUR","url":"https://aivancity.ai/program/online-master-science-applied-ai-and-data-science/presentation","maquetteUrls":[],"savedFiles":["sources/online-msc-applied-ai-data-science.md"],"detailed":true,
+   "courses":[
+    {"name":"UE1 Data Foundations","semesterOrBlock":"UE1","hours":72,"ects":12,"description":"4 cours de 18 h","topics":["Exploratory Data Analysis","Data Analysis & Visualization","Data Collection via Web & APIs","Big Data Fundamentals"]},
+    {"name":"UE2 Maths for AI","semesterOrBlock":"UE2","hours":72,"ects":12,"description":"4 cours de 18 h","topics":["Linear Algebra","Mathematics for Machine Learning","Time Series Analysis","Mathematical Foundations of Deep Learning"]},
+    {"name":"UE3 Applied AI","semesterOrBlock":"UE3","hours":72,"ects":12,"description":"4 cours de 18 h","topics":["Fundamentals of Artificial Intelligence","Machine Learning Algorithms","Deep Learning & Generative AI","Model Evaluation & GenAI Applications"]},
+    {"name":"UE4 Engineering & Deployment","semesterOrBlock":"UE4","hours":54,"ects":12,"description":"3 cours de 18 h","topics":["Data Engineering & Cloud","Data Pipelines","MLOps & Model Deployment"]},
+    {"name":"UE5 Responsible AI","semesterOrBlock":"UE5","hours":54,"ects":12,"description":"3 cours de 18 h","topics":["AI Ethics & Green AI","Legal Issues in AI","Governance, Compliance & Fairness"]},
+    {"name":"UE6 AI for Business","semesterOrBlock":"UE6","hours":54,"ects":12,"description":"3 cours de 18 h","topics":["AI Strategy","AI Deployment & Project Management","Use Cases: Finance, Marketing & Operations"]},
+    {"name":"UE7 Professional Certification & Capstone","semesterOrBlock":"UE7","hours":42,"ects":18,"description":"Préparation Azure AI (18 h) et Capstone (24 h, 15 ECTS)","topics":["Microsoft Azure AI certification prep (vision, NLP, generative AI cloud, deploying AI services, governance & security)","Capstone Project (dataset to solution, portfolio, executive summary, video defense)"]}
+   ]},
+  {"name":"Programme Grande Ecole","level":"Bac+5 (grade de Master)","url":"https://aivancity.ai/program/programme-grande-ecole/presentation","detailed":false,"courses":[]},
+  {"name":"Bachelor of Science Intelligence Artificielle appliquée","level":"Bac+3 (non précisé)","url":"https://aivancity.ai/program/bachelor-science-intelligence-artificielle-appliquee/presentation","detailed":false,"courses":[]},
+  {"name":"MSc AI & Data for Finance & Accounting","level":"Bac+6","url":"https://aivancity.ai/program/msc-ai-data-finance-accounting/presentation","detailed":false,"courses":[]},
+  {"name":"MSc AI & Data for Marketing & Communication","level":"Bac+6","url":"https://aivancity.ai/program/msc-ai-data-marketing-communication/presentation","detailed":false,"courses":[]},
+  {"name":"MSc AI Governance, Risk and Compliance","level":"Bac+6","url":"https://aivancity.ai/program/msc-ai-governance-risk-and-compliance/presentation","detailed":false,"courses":[]},
+  {"name":"MSc Data Engineering and Cloud Computing","level":"non indiqué","url":"https://aivancity.ai/program/msc-data-engineering-and-cloud-computing/presentation","detailed":false,"courses":[]},
+  {"name":"MSc Data Management","level":"non indiqué","url":"https://aivancity.ai/program/msc-data-management/presentation","detailed":false,"courses":[]},
+  {"name":"MSc Artificial Intelligence for Business","level":"non indiqué","url":"https://aivancity.ai/program/master-science-artificial-intelligence-business/presentation","detailed":false,"courses":[]},
+  {"name":"MSc Intelligences Artificielles Génératives et agentiques","level":"non indiqué (1 an)","url":"https://aivancity.ai/program/msc-intelligences-artificielles-generatives-et-agentiques/presentation","detailed":false,"courses":[]}
+ ],
+ "jobOffers":[],
+ "teachingOpportunities":"Aucune procédure publique. La page Faculté (https://aivancity.ai/en/faculte) mentionne Permanent (+80), Affiliate, Expert et Visiting Professors. Contact : formulaire « Request Information »/contact du site, standards Villejuif +33 1 88 38 03 00 et Nice +33 4 12 39 34 60. Le MSc en ligne (cours asynchrones, 18 h/cours, tuteur IA, masterclasses et office hours) suggère des experts pour concevoir/animer des cours ; non confirmé.",
+ "sources":["https://www.aivancity.ai/","https://aivancity.ai/program/online-master-science-applied-ai-and-data-science/presentation","https://aivancity.ai/en/faculte"],
+ "dataQuality":"bonne pour l'Online MSc (UE, cours, heures, ECTS issus de la page officielle ; contenu indicatif) ; faible pour les autres programmes (liste seule) ; aucune offre trouvée."
+}

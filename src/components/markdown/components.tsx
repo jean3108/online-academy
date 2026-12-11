@@ -97,7 +97,7 @@ export function buildMarkdownComponents({ highlight }: BuildComponentsOptions = 
           {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
         >
           {children}
-          {external ? <span className="sr-only"> (s'ouvre dans un nouvel onglet)</span> : null}
+          {external ? <span className="sr-only"> (s&apos;ouvre dans un nouvel onglet)</span> : null}
         </a>
       );
     },

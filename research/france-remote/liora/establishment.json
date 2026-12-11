@@ -1,0 +1,387 @@
+{
+  "slug": "liora",
+  "name": "Liora (ex DataScientest)",
+  "kind": "école en ligne",
+  "sector": "privé",
+  "city": "En ligne (siège Courbevoie/Puteaux)",
+  "website": "https://liora.io",
+  "summary": "École tech 100 % en ligne (rebrand 2025 de DataScientest) : plateforme Learn + masterclasses en visio plusieurs fois par semaine animées par des professeurs experts. Catalogue data/IA, cloud & dev, cybersécurité, SAP. Site inaccessible via curl/Playwright depuis l'environnement (proxy) ; contenus lus via WebFetch.",
+  "programs": [
+    {
+      "name": "Data Analyst IA",
+      "level": "bloc RNCP niveau 7",
+      "certification": "Bloc RNCP39591BC03 (Manager en data marketing, INSEEC MSc) ; certificat Mines Paris - PSL ; prépa Microsoft PL-900",
+      "nationalReference": null,
+      "modality": "100 % à distance",
+      "duration": "10 semaines bootcamp ou 8,5 mois temps partiel ; 6 590 EUR",
+      "url": "https://liora.io/formation/data-ia/data-analyst",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/data-analyst-ia.md"
+      ],
+      "detailed": true,
+      "description": "Cursus data, non informatique pur mais proche (Python, SQL).",
+      "courses": [
+        {
+          "name": "Introduction à Python",
+          "semesterOrBlock": "Bloc 1",
+          "hours": null,
+          "ects": null,
+          "description": "Apprendre avec l'IA, fondamentaux Python, Numpy, Pandas, Data Quality (optionnel).",
+          "topics": [
+            "variables",
+            "listes",
+            "tuples",
+            "boucles",
+            "fonctions",
+            "classes",
+            "modules",
+            "Numpy",
+            "Pandas",
+            "prompt engineering"
+          ]
+        },
+        {
+          "name": "Dataviz",
+          "semesterOrBlock": "Bloc 2",
+          "hours": null,
+          "ects": null,
+          "description": "Matplotlib, Seaborn, Data Storytelling, Plotly.",
+          "topics": [
+            "Matplotlib",
+            "Seaborn",
+            "Plotly",
+            "data storytelling"
+          ]
+        },
+        {
+          "name": "Bases de données",
+          "semesterOrBlock": "Bloc 3",
+          "hours": null,
+          "ects": null,
+          "description": "SQL (requêtes, jointures, imbriquées), APIs de données, intégration ETL (optionnel).",
+          "topics": [
+            "SQL",
+            "jointures",
+            "API",
+            "modélisation",
+            "ETL"
+          ]
+        },
+        {
+          "name": "Business Intelligence",
+          "semesterOrBlock": "Bloc 4",
+          "hours": null,
+          "ects": null,
+          "description": "BI, Power BI (Power Query, DAX), Google Sheets, Data Studio, prompt engineering, automatisation no-code Make.",
+          "topics": [
+            "Power BI",
+            "Power Query",
+            "DAX",
+            "Google Sheets",
+            "Looker Studio",
+            "Make"
+          ]
+        },
+        {
+          "name": "Bases de données avancées",
+          "semesterOrBlock": "Bloc 5",
+          "hours": null,
+          "ects": null,
+          "description": "SQL avancé, bases du cloud, Snowflake, Text Mining.",
+          "topics": [
+            "SQL avancé",
+            "Snowflake",
+            "text mining",
+            "analyse de sentiments"
+          ]
+        },
+        {
+          "name": "Machine Learning",
+          "semesterOrBlock": "Bloc 6",
+          "hours": null,
+          "ects": null,
+          "description": "ML pour data analyst, Scikit-Learn (optionnel).",
+          "topics": [
+            "Scikit-Learn",
+            "Python"
+          ]
+        },
+        {
+          "name": "Développer des automatisations avec l'IA",
+          "semesterOrBlock": "Bloc 7",
+          "hours": null,
+          "ects": null,
+          "description": "IA générative, API/Postman, n8n, agents IA.",
+          "topics": [
+            "IA générative",
+            "Postman",
+            "n8n",
+            "agents IA"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Développeur Full Stack",
+      "level": "niveau 6 (bac+3/4)",
+      "certification": "TP Concepteur développeur d'applications RNCP37873 ; certificat Paris Panthéon Sorbonne ; AWS Cloud Practitioner",
+      "nationalReference": "TP CDA",
+      "modality": "100 % en ligne (la FAQ mentionne « hybride » : à vérifier)",
+      "duration": "630 h dont 140 h de projet ; 18 semaines ou 11,5 mois ; rentrées 12/01, 02/03, 01/06/2027",
+      "url": "https://liora.io/formation/cloud-dev/developpeur-full-stack",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/developpeur-full-stack.md"
+      ],
+      "detailed": true,
+      "description": "Spécificités : stack React/Node/MongoDB/SQLite, AWS, GitHub Actions ; référentiel CDA non recopié.",
+      "courses": [
+        {
+          "name": "Fondamentaux",
+          "semesterOrBlock": "Module 1",
+          "hours": null,
+          "ects": null,
+          "description": "HTML, CSS, JavaScript, Git et GitHub.",
+          "topics": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Git",
+            "GitHub"
+          ]
+        },
+        {
+          "name": "Frontend",
+          "semesterOrBlock": "Module 2",
+          "hours": null,
+          "ects": null,
+          "description": "Introduction et approfondissement React : composants, props, hooks, état.",
+          "topics": [
+            "React",
+            "props",
+            "hooks",
+            "état"
+          ]
+        },
+        {
+          "name": "Bases de données",
+          "semesterOrBlock": "Module 3",
+          "hours": null,
+          "ects": null,
+          "description": "Relationnel et NoSQL, SQL/SQLite, CRUD, MongoDB.",
+          "topics": [
+            "SQL",
+            "SQLite",
+            "MongoDB",
+            "CRUD"
+          ]
+        },
+        {
+          "name": "Backend",
+          "semesterOrBlock": "Module 4",
+          "hours": null,
+          "ects": null,
+          "description": "Node.js, API (endpoints, models, controllers).",
+          "topics": [
+            "Node.js",
+            "API"
+          ]
+        },
+        {
+          "name": "Interactions",
+          "semesterOrBlock": "Module 5",
+          "hours": null,
+          "ects": null,
+          "description": "Couches d'une application, consommer une API backend depuis React.",
+          "topics": [
+            "API",
+            "React"
+          ]
+        },
+        {
+          "name": "Sécuriser son application",
+          "semesterOrBlock": "Module 6",
+          "hours": null,
+          "ects": null,
+          "description": "Identités, mots de passe, authentification, tokens, autorisations.",
+          "topics": [
+            "authentification",
+            "tokens",
+            "autorisations"
+          ]
+        },
+        {
+          "name": "Cloud AWS / DevOps",
+          "semesterOrBlock": "Module 7",
+          "hours": null,
+          "ects": null,
+          "description": "Déploiement AWS, tests Jest, CI/CD GitHub Actions.",
+          "topics": [
+            "AWS",
+            "Jest",
+            "GitHub Actions",
+            "CI/CD"
+          ]
+        },
+        {
+          "name": "Piloter et manager des projets informatiques",
+          "semesterOrBlock": "Module 8",
+          "hours": null,
+          "ects": null,
+          "description": "Gestion de projet, agile, outils de suivi.",
+          "topics": [
+            "agile",
+            "gestion de projet"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data Scientist",
+      "level": "n.c.",
+      "certification": null,
+      "nationalReference": null,
+      "modality": "en ligne",
+      "duration": null,
+      "url": "https://liora.io/formation/data-ia/data-scientist",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/catalogue-formations.md"
+      ],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Data Engineer",
+      "level": "n.c.",
+      "certification": null,
+      "nationalReference": null,
+      "modality": "en ligne",
+      "duration": null,
+      "url": "https://liora.io/formation/data-ia/data-engineer",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/catalogue-formations.md"
+      ],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Machine Learning Engineer",
+      "level": "n.c.",
+      "certification": null,
+      "nationalReference": null,
+      "modality": "en ligne",
+      "duration": null,
+      "url": "https://liora.io/formation/data-ia/machine-learning-engineer",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/catalogue-formations.md"
+      ],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Ingénieur DevOps",
+      "level": "n.c.",
+      "certification": null,
+      "nationalReference": null,
+      "modality": "en ligne",
+      "duration": null,
+      "url": "https://liora.io/formation/cloud-dev/devops",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/catalogue-formations.md"
+      ],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Administrateur Cloud",
+      "level": "n.c.",
+      "certification": null,
+      "nationalReference": null,
+      "modality": "en ligne",
+      "duration": null,
+      "url": "https://liora.io/formation/cloud-dev/administrateur",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/catalogue-formations.md"
+      ],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Software Engineer",
+      "level": "n.c.",
+      "certification": null,
+      "nationalReference": null,
+      "modality": "en ligne",
+      "duration": null,
+      "url": "https://liora.io/formation/cloud-dev/software-engineer",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/catalogue-formations.md"
+      ],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Analyste Cybersécurité",
+      "level": "n.c. (RNCP niveau 7 pour certains parcours)",
+      "certification": null,
+      "nationalReference": null,
+      "modality": "en ligne",
+      "duration": null,
+      "url": "https://liora.io/formation/cybersecurite/analyste",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/catalogue-formations.md"
+      ],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Expert cybersécurité",
+      "level": "RNCP niveau 7 (selon la page catalogue)",
+      "certification": null,
+      "nationalReference": null,
+      "modality": "en ligne",
+      "duration": null,
+      "url": "https://liora.io/formation/cybersecurite/ingenieur",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/catalogue-formations.md"
+      ],
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Data Analyst (H/F) — Stage (pédagogie, équipe Analytics)",
+      "url": "https://www.welcometothejungle.com/fr/companies/datascientest/jobs/data-analyst-h-f-stage_puteaux",
+      "date": "2026-12 (il y a 3 jours, date exacte inconnue)",
+      "contract": "stage",
+      "remote": "partiel (1-2 jours/semaine), Courbevoie",
+      "subjects": [
+        "Python",
+        "SQL",
+        "BI"
+      ],
+      "savedFile": "offers/1-stage-data-analyst-pedagogie-courbevoie.md"
+    }
+  ],
+  "teachingOpportunities": "Les masterclasses sont animées par des « professeurs experts » ; un témoignage montre un recrutement de professeur Data Analyst en interne (ex-apprenante). Aucune offre de formateur 100 % à distance ouverte trouvée ; contrat/statut non précisés. Voie : candidature spontanée ou offres Welcome to the Jungle (entreprise datascientest) / page carrières liora.io (non vérifiée).",
+  "sources": [
+    "https://liora.io",
+    "https://liora.io/methode-pedagogique",
+    "https://liora.io/formation/data-ia",
+    "https://liora.io/formation/data-ia/data-analyst",
+    "https://liora.io/formation/cloud-dev/developpeur-full-stack",
+    "https://liora.io/dapprenant-a-professeur-data-analyst-chez-datascientest",
+    "https://www.welcometothejungle.com/fr/companies/datascientest/jobs/data-analyst-h-f-stage_puteaux"
+  ],
+  "dataQuality": "moyenne : programmes lus via WebFetch (résumés par un modèle, pas de PDF, curl/Playwright bloqués par le proxy) ; heures par module absentes ; RNCP du full stack incohérent sur la page (37873 vs 36286)."
+}

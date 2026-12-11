@@ -1,0 +1,264 @@
+{
+ "slug": "wild-code-school",
+ "name": "Wild Code School (groupe Simplon)",
+ "kind": "bootcamp",
+ "sector": "privé",
+ "city": "6 campus + campus à distance",
+ "website": "https://www.wildcodeschool.com",
+ "summary": "École de reconversion tech (3 domaines : développement web, data & IA, IT & cybersécurité), formations intensives et alternances 100 % à distance (18 mois), titres RNCP, certifiée Qualiopi ; les syllabus mentionnent la pédagogie Simplon.",
+ "programs": [
+  {
+   "name": "Alternance Technicien Systèmes et Réseaux",
+   "level": "bac+2 (niveau 5)",
+   "certification": "Titre Technicien Supérieur Systèmes et Réseaux, RNCP 42463 + RS 6803 (Surveiller un SI sur des critères de sécurité)",
+   "nationalReference": "TP TSSR (spécificités locales : accent surveillance sécurité/SIEM, IA)",
+   "modality": "100 % à distance (téléprésentiel), alternance 3 sem. entreprise / 1 sem. formation",
+   "duration": "679 h sur 18 mois ; sessions 22/02/2027 et 27/09/2027",
+   "url": "https://syllabus.wildcodeschool.com/hubfs/01%20FR%20Syllabus/Syllabus_TSSR_Alternance_mai26.pdf",
+   "maquetteUrls": [
+    "https://syllabus.wildcodeschool.com/hubfs/01%20FR%20Syllabus/Syllabus_TSSR_Alternance_mai26.pdf"
+   ],
+   "savedFiles": [
+    "sources/tssr-alternance-extrait.md"
+   ],
+   "courses": [
+    {
+     "name": "Introduction à la formation",
+     "semesterOrBlock": "phase d'intro",
+     "hours": null,
+     "ects": null,
+     "description": "Découverte du métier, pédagogie active Simplon, critères de certification",
+     "topics": []
+    },
+    {
+     "name": "Maintien opérationnel et sécurisé du SI",
+     "semesterOrBlock": "Phase 1",
+     "hours": null,
+     "ects": null,
+     "description": "Mise en place de services et sécurisation",
+     "topics": [
+      "serveur web",
+      "évaluation des risques de nouveaux usages",
+      "service VPN",
+      "serveur à accès sécurisés"
+     ]
+    },
+    {
+     "name": "Passage à l'échelle",
+     "semesterOrBlock": "Phase 2",
+     "hours": null,
+     "ects": null,
+     "description": "Évolution et automatisation de l'infrastructure",
+     "topics": [
+      "monitorage",
+      "déploiement automatisé de postes",
+      "migration de messagerie vers le cloud",
+      "déploiement d'infrastructure automatisé"
+     ]
+    },
+    {
+     "name": "Optimisation et sécurité du SI",
+     "semesterOrBlock": "Phase 3",
+     "hours": null,
+     "ects": null,
+     "description": "Spécialisation sécurité",
+     "topics": [
+      "surveillance de sécurité",
+      "collecte d'événements de sécurité (SIEM)",
+      "sécurisation d'un réseau multi-zone",
+      "analyse de risques",
+      "veille cybersécurité"
+     ]
+    },
+    {
+     "name": "Préparation et passage du titre",
+     "semesterOrBlock": "Phase 4",
+     "hours": null,
+     "ects": null,
+     "description": "Projet présenté à un jury de professionnels",
+     "topics": []
+    }
+   ],
+   "detailed": true
+  },
+  {
+   "name": "Alternance Concepteur Développeur d'Applications Éco-conception",
+   "level": "bac+3 (niveau 6)",
+   "certification": "Titre CDA RNCP 37873 + certification éco-conception",
+   "nationalReference": "TP CDA (spécificité locale : éco-conception / sobriété numérique)",
+   "modality": "100 % à distance, alternance",
+   "duration": "672 h sur 18 mois ; sessions 15/03/2027 et 18/10/2027",
+   "url": "https://syllabus.wildcodeschool.com/hubfs/01%20FR%20Syllabus/Syllabus%20Alternance%20-%20CDA%20Eco-conception%2020260407.pdf",
+   "maquetteUrls": [
+    "https://syllabus.wildcodeschool.com/hubfs/01%20FR%20Syllabus/Syllabus%20Alternance%20-%20CDA%20Eco-conception%2020260407.pdf"
+   ],
+   "savedFiles": [
+    "sources/cda-eco-conception-extrait.md"
+   ],
+   "courses": [
+    {
+     "name": "Introduction à la formation",
+     "semesterOrBlock": "intro",
+     "hours": null,
+     "ects": null,
+     "description": "Découverte du métier et de la pédagogie",
+     "topics": []
+    },
+    {
+     "name": "Ajout de fonctionnalités à une application",
+     "semesterOrBlock": "Phase 1",
+     "hours": null,
+     "ects": null,
+     "description": "Composants avec bases relationnelles",
+     "topics": [
+      "base de données client",
+      "API REST",
+      "nouveau service"
+     ]
+    },
+    {
+     "name": "Développement piloté par les tests",
+     "semesterOrBlock": "Phase 2",
+     "hours": null,
+     "ects": null,
+     "description": "Agilité, TDD, sobriété numérique",
+     "topics": [
+      "tests d'application",
+      "tests interface",
+      "tests serveur",
+      "sobriété des composants",
+      "pipeline CI"
+     ]
+    },
+    {
+     "name": "Éco-conception d'applications simples (vitrine, événementiel)",
+     "semesterOrBlock": "Phase 3",
+     "hours": null,
+     "ects": null,
+     "description": "Cadrage d'un projet de réduction d'empreinte",
+     "topics": [
+      "empreinte environnementale d'un site vitrine"
+     ]
+    },
+    {
+     "name": "Évolution d'une application multi-couches en CI",
+     "semesterOrBlock": "Phase 4",
+     "hours": null,
+     "ects": null,
+     "description": "Performance et éco-conception",
+     "topics": [
+      "performance interface",
+      "performance serveur",
+      "accompagnement client en éco-conception"
+     ]
+    },
+    {
+     "name": "Pilotage d'un projet d'éco-conception en amélioration continue",
+     "semesterOrBlock": "Phase 5",
+     "hours": null,
+     "ects": null,
+     "description": "Rôle de consultant éco-conception, CI/CD",
+     "topics": []
+    },
+    {
+     "name": "Certifications",
+     "semesterOrBlock": "Phase 6",
+     "hours": null,
+     "ects": null,
+     "description": "Projet devant jury",
+     "topics": []
+    }
+   ],
+   "detailed": true
+  },
+  {
+   "name": "Formation Data Analyst et IA (intensive)",
+   "level": "",
+   "certification": "",
+   "url": "https://www.wildcodeschool.com/en-gb/campus/remote",
+   "courses": [],
+   "detailed": false
+  },
+  {
+   "name": "Formation Développeur IA Agentique (intensive/alternance)",
+   "level": "",
+   "certification": "",
+   "url": "https://www.wildcodeschool.com/en-gb/campus/remote",
+   "courses": [],
+   "detailed": false
+  },
+  {
+   "name": "Formation Développeur Web (intensive)",
+   "level": "",
+   "certification": "",
+   "url": "https://www.wildcodeschool.com/en-gb/campus/remote",
+   "courses": [],
+   "detailed": false
+  },
+  {
+   "name": "Formation Concepteur Développeur d'Applications (intensive)",
+   "level": "",
+   "certification": "",
+   "url": "https://www.wildcodeschool.com/en-gb/campus/remote",
+   "courses": [],
+   "detailed": false
+  },
+  {
+   "name": "Formation Administrateur Système DevOps (intensive)",
+   "level": "",
+   "certification": "",
+   "url": "https://www.wildcodeschool.com/en-gb/campus/remote",
+   "courses": [],
+   "detailed": false
+  },
+  {
+   "name": "Alternance Data Engineer / Développeur IA / Administrateur d'Infrastructures Sécurisées / Technicien Informatique de Proximité / Architecte Technique",
+   "level": "",
+   "certification": "",
+   "url": "https://www.wildcodeschool.com/en-gb/campus/remote",
+   "courses": [],
+   "detailed": false
+  },
+  {
+   "name": "Formations Technicien Systèmes et Réseaux et Technicien Valoriste (intensives)",
+   "level": "",
+   "certification": "",
+   "url": "https://www.wildcodeschool.com/en-gb/campus/remote",
+   "courses": [],
+   "detailed": false
+  }
+ ],
+ "jobOffers": [
+  {
+   "title": "Formateur(trice) TSSR - Systèmes et Réseaux - CDD ou Freelance - Angoulême",
+   "url": "https://www.welcometothejungle.co/en/companies/wild-code-school",
+   "date": "inconnue",
+   "contract": "CDD / freelance",
+   "remote": "inconnu",
+   "subjects": [
+    "TSSR"
+   ],
+   "savedFile": "offers/1-formateur-tssr-cdd-freelance.md"
+  },
+  {
+   "title": "Formateur JS (H/F) Lyon",
+   "url": "https://www.welcometothejungle.co/companies/wild-code-school/jobs/formateur-js-h-f_lyon",
+   "date": "inconnue",
+   "contract": "inconnu",
+   "remote": "inconnu",
+   "subjects": [
+    "JavaScript"
+   ],
+   "savedFile": "offers/2-formateur-js-lyon.md"
+  }
+ ],
+ "teachingOpportunities": "Offres sur Welcome to the Jungle (page entreprise Wild Code School, Innov'Educ) : CDD ou freelance ; candidature spontanée possible. Les formateurs TSSR doivent avoir ≥ 2 ans d'expérience (OSI, Linux, Windows Server, AD, ITIL, scripting, VoIP, virtualisation). Les alternances étant 100 % distancielles, un rôle de formateur à distance est plausible mais non confirmé par une annonce.",
+ "sources": [
+  "https://www.wildcodeschool.com/en-gb/campus/remote",
+  "https://syllabus.wildcodeschool.com/hubfs/01%20FR%20Syllabus/Syllabus_TSSR_Alternance_mai26.pdf",
+  "https://syllabus.wildcodeschool.com/hubfs/01%20FR%20Syllabus/Syllabus%20Alternance%20-%20CDA%20Eco-conception%2020260407.pdf",
+  "https://www.welcometothejungle.co/en/companies/wild-code-school",
+  "https://www.welcometothejungle.co/companies/wild-code-school/jobs/formateur-js-h-f_lyon"
+ ],
+ "dataQuality": "bonne pour la structure des 2 cursus (syllabus PDF officiels) mais sans détail par cours/heures (phases seulement) ; offres faible (WTTJ 403, titres via recherche)"
+}

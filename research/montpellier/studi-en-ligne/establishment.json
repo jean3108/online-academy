@@ -1,0 +1,256 @@
+{
+  "slug": "studi-en-ligne",
+  "name": "Studi (école 100 % en ligne)",
+  "kind": "école en ligne",
+  "sector": "privé (groupe Galileo Global Education)",
+  "city": "En ligne (équipes à Montpellier)",
+  "website": "https://www.studi.com/fr",
+  "summary": "École 100 % en ligne (plus de 300 formations CAP à bac+5). Formations informatiques asynchrones avec examens en présentiel (centre d'examen à Montpellier pour le TP DWWM). Recrute des formateurs experts freelance à distance.",
+  "programs": [
+    {
+      "name": "BTS SIO option B SLAM",
+      "level": "bac+2",
+      "certification": "BTS SIO SLAM, RNCP40792, 120 ECTS",
+      "nationalReference": "BTS SIO SLAM",
+      "modality": "100 % en ligne asynchrone + classes virtuelles ; examen en présentiel",
+      "duration": "~1100 h / 18 mois (indicatif)",
+      "url": "https://www.studi.com/fr/formation/developpement-web/bts-services-informatiques-aux-organisations-sio-option-b",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bts-sio-slam.md"
+      ],
+      "detailed": true,
+      "localSpecifics": "Ne recopie pas le référentiel. Spécificités Studi : outils/technos choisis (PHP, Java, Flutter, GLPI, Wazuh...), module IA hors référentiel, 3 formules (4190 à 5290 EUR), classes virtuelles, stage 10 semaines.",
+      "courses": [
+        {
+          "name": "Support et mise à disposition de services informatiques (bloc 1)",
+          "semesterOrBlock": "Bloc 1",
+          "topics": [
+            "Windows 10, virtualisation, GNS3/Cisco IOS",
+            "inventaire du SI, GLPI/CMDB, licences, sauvegardes Hyper-V/Linux",
+            "Windows Server 2019, Active Directory, OSI/TCP-IP, IPv4/IPv6, routage/ACL, commutation L3",
+            "PowerShell, Bash",
+            "HTML5/CSS3, Bootstrap, RGPD, référencement, WordPress/WooCommerce, SQL",
+            "agile, Scrum, Gantt, Trello",
+            "change management, hébergement, messagerie cloud, tests d'intégration, déploiement web"
+          ]
+        },
+        {
+          "name": "Conception et développement d'applications SLAM (bloc 2)",
+          "semesterOrBlock": "Bloc 2",
+          "topics": [
+            "wireframes Balsamiq, UML",
+            "PHP, POO, design patterns, PDO, ORM, architectures multicouches, microservices, API REST",
+            "tests PHPUnit, Panther",
+            "Java desktop, JDBC",
+            "Dart/Flutter, CI, Docker",
+            "Git branches/rebase, journalisation, audit, qualité",
+            "SQL, procédures, triggers, PostgreSQL, MongoDB, Elasticsearch"
+          ]
+        },
+        {
+          "name": "Cybersécurité des services informatiques (bloc 3)",
+          "semesterOrBlock": "Bloc 3",
+          "topics": [
+            "ANSSI, sécurisation postes/mobiles MDM, antivirus/EDR, WSUS",
+            "audits Metasploit, Burp Suite",
+            "RGPD",
+            "chiffrement, PKI, OpenSSH, DNSSEC, bastions",
+            "analyse de risques, firewalls, VPN, IDS/IPS, Wazuh"
+          ]
+        },
+        {
+          "name": "Enseignements généraux",
+          "semesterOrBlock": "Général",
+          "topics": [
+            "culture générale et expression",
+            "anglais (IT English)",
+            "mathématiques pour l'informatique (matrices, algèbre de Boole, graphes, MPM/PERT, algorithmique)",
+            "culture économique, juridique et managériale"
+          ]
+        },
+        {
+          "name": "Module IA complémentaire (hors référentiel)",
+          "semesterOrBlock": "Spécifique Studi",
+          "topics": [
+            "prompt engineering",
+            "GitHub Copilot",
+            "refactoring et documentation",
+            "tests automatisés",
+            "SQL assisté par IA",
+            "intégration de fonctionnalités IA",
+            "cybersécurité"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Graduate Développeur web full stack (TP DWWM)",
+      "level": "bac+2 (niveau 5)",
+      "certification": "Titre professionnel Développeur web et web mobile, RNCP 37674",
+      "nationalReference": "TP DWWM",
+      "modality": "100 % en ligne asynchrone ; examen en présentiel (Paris, Montpellier, Bordeaux, Lyon)",
+      "duration": "~380 h / 8 mois (indicatif)",
+      "url": "https://www.studi.com/fr/formation/developpement-web/graduate-developpeur-web-full-stack",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/graduate-developpeur-web-full-stack.md"
+      ],
+      "detailed": true,
+      "localSpecifics": "Stack Studi : PHP/Symfony, JavaScript/TypeScript, Docker, Figma, module IA ; diplôme d'école avec Le Wagon.",
+      "courses": [
+        {
+          "name": "Fondamentaux (facultatifs)",
+          "semesterOrBlock": "Parcours Studi",
+          "topics": [
+            "culture numérique",
+            "fonctionnement d'Internet",
+            "cybersécurité, RGPD, licences",
+            "localhost, ligne de commande Linux",
+            "veille"
+          ]
+        },
+        {
+          "name": "Introduction à la programmation",
+          "semesterOrBlock": "Parcours Studi",
+          "topics": [
+            "variables, boucles, tableaux, fonctions",
+            "algorithmes, pseudo-code",
+            "récursivité, tris et recherche"
+          ]
+        },
+        {
+          "name": "Front-end",
+          "semesterOrBlock": "Parcours Studi",
+          "topics": [
+            "user stories, Figma",
+            "HTML/CSS responsive, Bootstrap, SEO",
+            "WordPress",
+            "JavaScript/TypeScript : DOM, asynchrone, promesses, patrons, canvas"
+          ]
+        },
+        {
+          "name": "Git et GitHub, déploiement",
+          "semesterOrBlock": "Parcours Studi",
+          "topics": [
+            "branches, rebase",
+            "Heroku, Fly.io, Planethoster"
+          ]
+        },
+        {
+          "name": "Sécurité web et conteneurs",
+          "semesterOrBlock": "Parcours Studi",
+          "topics": [
+            "failles web",
+            "Docker, Compose, microservices"
+          ]
+        },
+        {
+          "name": "Back-end",
+          "semesterOrBlock": "Parcours Studi",
+          "topics": [
+            "UML, SQL, PDO, PostgreSQL, MongoDB",
+            "PHP POO, MVC, design patterns",
+            "Symfony : Twig, Doctrine, formulaires, sécurité, Mailer, PHPUnit",
+            "injections, XSS, brute force, ANSSI",
+            "Agile, DevOps, CI/CD"
+          ]
+        },
+        {
+          "name": "Module IA (hors référentiel)",
+          "semesterOrBlock": "Parcours Studi",
+          "topics": [
+            "prompt engineering",
+            "Copilot",
+            "API d'IA et enjeux éthiques"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bachelors développeur (Java, Python, Angular, web), Flutter, IA",
+      "level": "bac+3",
+      "certification": "titres RNCP niveau 6 (non détaillés)",
+      "url": "https://www.studi.com/fr/formations-en-ligne-developpement-web",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Infrastructures, réseaux et cybersécurité (TSSR, Bachelor Cyber, MBA Cybersécurité)",
+      "level": "bac+2 à bac+5",
+      "certification": "cités dans l'offre de formateur",
+      "nationalReference": "TP TSSR",
+      "url": "https://www.studi.com/fr/formations-en-ligne-en-infrastructures-reseaux-et-cybersecurite",
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Formateur(trice) - Expert(e) Infra · Réseaux · Cybersécurité",
+      "url": "https://career.studi.com/jobs/7777055-formateur-trice-expert-e-infra-reseaux-cybersecurite",
+      "date": "2026-05-21",
+      "contract": "freelance (micro-entreprise, société ou portage), NDA",
+      "remote": "100 % à distance",
+      "subjects": [
+        "infra",
+        "réseaux",
+        "cybersécurité",
+        "TSSR"
+      ],
+      "savedFile": "offers/1-expert-infra-reseaux-cybersecurite.md"
+    },
+    {
+      "title": "Formateur(trice) - Expert(e) Développement web (Indeed, non rouverte)",
+      "url": "https://fr.indeed.com/q-studi-emplois.html",
+      "date": "inconnue",
+      "contract": "inconnu",
+      "remote": "inconnu",
+      "subjects": [
+        "développement web"
+      ],
+      "savedFile": "offers/2-expert-developpement-web-indeed.md"
+    },
+    {
+      "title": "Formateur pour adultes – BU Design/IA – Alternance (Montpellier)",
+      "url": "https://career.studi.com/jobs/8844318-formateur-pour-adultes-bu-design-ia-f-h-alternance",
+      "date": "inconnue",
+      "contract": "alternance",
+      "remote": "non précisé",
+      "subjects": [
+        "design",
+        "IA générative",
+        "web/no-code"
+      ],
+      "savedFile": "offers/3-formateur-adultes-alternance-bu-design-ia.md"
+    },
+    {
+      "title": "Ingénieur(e) Pédagogique Data & IA - Le Wagon",
+      "url": "https://career.studi.com/jobs/8806167-ingenieur-e-pedagogique-data-ia-le-wagon-f-h",
+      "date": "inconnue",
+      "contract": "CDI, Paris",
+      "remote": "non précisé",
+      "subjects": [
+        "data",
+        "IA",
+        "Python",
+        "SQL"
+      ],
+      "savedFile": "offers/4-ingenieur-pedagogique-data-ia-le-wagon.md"
+    }
+  ],
+  "teachingOpportunities": "Postuler sur https://career.studi.com/jobs (Teamtailor) ou candidature spontanée https://career.studi.com/jobs/1842218-candidature-spontanee. Statut freelance obligatoire (micro-entrepreneur, société, portage salarial) + NDA ; séances individuelles de 30 min en visio, créneaux libres, rémunération par séance (montant non publié), paiement sous 15 jours, plateforme et flux d'apprenants fournis. Réponse sous ~3 jours. Postes en alternance (Graduate Formateur pour adultes) aussi à Montpellier.",
+  "sources": [
+    "https://www.studi.com/fr",
+    "https://www.studi.com/fr/formation/developpement-web/bts-services-informatiques-aux-organisations-sio-option-b",
+    "https://www.studi.com/fr/formation/developpement-web/graduate-developpeur-web-full-stack",
+    "https://www.studi.com/fr/devenir",
+    "https://career.studi.com",
+    "https://career.studi.com/jobs",
+    "https://career.studi.com/jobs/7777055-formateur-trice-expert-e-infra-reseaux-cybersecurite",
+    "https://career.studi.com/jobs/8844318-formateur-pour-adultes-bu-design-ia-f-h-alternance",
+    "https://career.studi.com/jobs/8806167-ingenieur-e-pedagogique-data-ia-le-wagon-f-h",
+    "https://fr.indeed.com/q-studi-emplois.html"
+  ],
+  "dataQuality": "bonne : deux cursus (BTS SIO SLAM, TP DWWM) avec liste de thèmes issue des pages officielles Studi ; pas d'heures/ECTS par cours ; offre dev web Indeed non vérifiée (403)."
+}

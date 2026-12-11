@@ -1,0 +1,56 @@
+{
+ "slug": "iut-montpellier-sete",
+ "name": "IUT Montpellier-Sète - BUT Informatique (campus Montpellier)",
+ "kind": "iut",
+ "sector": "public",
+ "city": "Montpellier",
+ "website": "https://iut-montpellier-sete.edu.umontpellier.fr/",
+ "summary": "Département Informatique de l'IUT Montpellier-Sète : 2 sites (Montpellier 5 groupes, Sète 1), 160 étudiants en 1re année, 110 en 2e, 32 enseignants et enseignants-chercheurs, des vacataires professionnels. Le BUT suit le référentiel national.",
+ "programs": [
+  {
+   "name": "BUT Informatique",
+   "level": "bac+3",
+   "certification": "Bachelor universitaire de technologie Informatique (grade licence, 180 ECTS)",
+   "nationalReference": "BUT Informatique",
+   "modality": "présentiel ; alternance possible dès la 2e année (contrat 2 ans dès S3, 1,5 an dès S4, 1 an dès S5)",
+   "duration": "3 ans, 2000 h + 600 h de projet tutoré + 26 semaines de stage",
+   "url": "https://iut-montpellier-sete.edu.umontpellier.fr/formations/bachelor-universaire-de-technologie/b-u-t-informatique/",
+   "maquetteUrls": [
+    "https://iut-montpellier-sete.edu.umontpellier.fr/files/2026/02/INFO_BUT_RV_2026.pdf",
+    "https://iut-montpellier-sete.edu.umontpellier.fr/files/2025/02/presentation_informatique_JPO_2025.pdf"
+   ],
+   "savedFiles": [
+    "sources/INFO_BUT_RV_2026.pdf",
+    "sources/presentation_informatique_JPO_2025.pdf",
+    "sources/but-informatique-page.md"
+   ],
+   "detailed": true,
+   "localSpecifics": "Parcours locaux : A Réalisation d'applications (Montpellier et Sète), B Administration réseau et cybersécurité (Montpellier), D Intégration de progiciels / gestion de projets (Montpellier) ; la fiche 2026 cite 'Déploiement d'applications communicantes et sécurisées' et 'Intégration d'applications et management du SI' ; cours en anglais ; événements Code Game Jam, 24h de l'info, Nuit de l'info ; recrutement Parcoursup avec QCM logique/maths ; contrôle continu intégral ; département n'offre plus de licences pro. Matières affichées : algorithmique-programmation-langages, conception et développement d'applications, architecture-système-réseaux, administration et sécurité, bases de données, gestion de projet, mathématiques, économie-gestion-droit, expression-communication, anglais, projet personnel ; technologies citées : Java, PHP, JavaScript, Android, SQL, UML, Linux, méthodes agiles. Les syllabus détaillés (ressources/SAÉ) ne sont pas publiés dans les documents consultés : non recopiés.",
+   "courses": []
+  },
+  {
+   "name": "BUT GEII (Génie électrique et informatique industrielle)",
+   "level": "bac+3",
+   "url": "https://iut-montpellier-sete.edu.umontpellier.fr/",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "BUT Techniques de commercialisation (marketing digital)",
+   "level": "bac+3",
+   "url": "https://iut-montpellier-sete.edu.umontpellier.fr/",
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [],
+ "teachingOpportunities": "Aucune offre publiée. Vacataire professionnel : écrire au secrétariat du département Informatique (iutms-info@umontpellier.fr, 04 99 58 51 80) ; dossier administratif sur OREC. Statuts : chargé d'enseignement vacataire (salarié ou indépendant, plafond 187 h éq. TD) ou agent temporaire vacataire. Taux 2017 : TD 41,41 EUR/h. Entreprises : remi.coletta@umontpellier.fr pour stages/alternance (pas pour l'enseignement). Pas de distanciel annoncé.",
+ "sources": [
+  "https://iut-montpellier-sete.edu.umontpellier.fr/formations/bachelor-universaire-de-technologie/b-u-t-informatique/",
+  "https://iut-montpellier-sete.edu.umontpellier.fr/files/2026/02/INFO_BUT_RV_2026.pdf",
+  "https://iut-montpellier-sete.edu.umontpellier.fr/files/2025/02/presentation_informatique_JPO_2025.pdf",
+  "https://iut-montpellier-sete.edu.umontpellier.fr/files/2020/09/GUIDE-DU-VACATAIRE_septembre-2020-1.pdf",
+  "https://www.umontpellier.fr/wp-content/uploads/2025/12/Livret-IUT-SETE-MONTPELLIER-2026-2027.pdf"
+ ],
+ "dataQuality": "moyenne : informations générales fiables sur le BUT, mais aucune liste de cours/SAÉ locale disponible (liste de cours vide volontairement, référentiel national non recopié) ; pas d'offre d'emploi."
+}

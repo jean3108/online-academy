@@ -1,0 +1,42 @@
+title: Démo — tous les types de blocs
+subtitle: Python et SQL pour débuter, avec chaque bloc et chaque type de question
+description: |-
+  Ce cours de démonstration sert de **référence vivante** du format de contenu : chaque type de bloc
+  (texte, encadrés, code exécutable, exercices, quiz, jeux, diagrammes…) et chaque type de question de quiz y apparaît au moins une fois.
+
+  Le fond est réel : vous y découvrirez les bases de Python (variables, conditions, boucles, fonctions) puis de SQL (SELECT, filtres, jointures).
+level: debutant
+durationHours: 3
+category: Programmation
+emoji: 🧩
+tags:
+  - python
+  - sql
+  - démo
+objectives:
+  - Déclarer des variables et écrire des conditions et des boucles en Python
+  - Définir et appeler une fonction Python
+  - Écrire une requête SQL avec SELECT, WHERE et ORDER BY
+  - Relier deux tables avec une jointure
+prerequisites:
+  - Aucun, il suffit d'un navigateur
+status: published
+modules:
+  - title: Bases de Python
+    description: Variables, conditions, boucles et fonctions.
+    lessons:
+      - 01-variables-et-types
+      - 02-conditions-boucles-fonctions
+  - title: Bases de SQL
+    description: Interroger et relier des tables.
+    lessons:
+      - 03-select-et-filtres
+      - 04-jointures-et-bilan
+faq:
+  - q: Dois-je installer Python ou SQLite pour suivre ce cours ?
+    a: |-
+      Non. Les blocs de code marqués « exécutable » tournent directement dans votre navigateur.
+      Vous pouvez modifier le code et le relancer autant de fois que vous le souhaitez.
+  - q: Pourquoi y a-t-il autant de types de blocs ?
+    a: "Ce cours est un cours de démonstration : il présente **tous** les blocs disponibles pour les rédacteurs."
+    lesson: variables-et-types

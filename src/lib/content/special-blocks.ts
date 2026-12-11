@@ -111,6 +111,19 @@ function toLines(v: unknown): unknown {
   return v.trim() === "" ? [] : lines;
 }
 
+/** Une ligne de code qui se termine par « : » (ex. `for x in y:`) est lue comme un objet YAML si elle n'est pas entre guillemets. */
+function yamlTextItemIssues(list: unknown, key: string, src: YamlSource, ctx: { file: string }, prefix: YamlPath = []): ContentIssue[] {
+  if (!Array.isArray(list)) return [];
+  const out: ContentIssue[] = [];
+  list.forEach((item, i) => {
+    if (isObj(item)) {
+      const text = Object.entries(item).map(([k, v]) => (v === null || v === "" ? `${k}:` : `${k}: ${String(v)}`)).join(", ");
+      out.push(issue("error", ctx, src.lineOf([...prefix, key, i]), "yaml.colon-item", `${key}[${i + 1}] : la ligne « ${text} » contient « : » — mettez-la entre guillemets, par exemple - "${text}"`));
+    }
+  });
+  return out;
+}
+
 function coercePair(p: unknown): unknown {
   if (isObj(p) && "left" in p && "right" in p) return [p.left, p.right];
   return p;
@@ -221,7 +234,9 @@ function buildQuiz(value: Obj, src: YamlSource, ctx: Ctx): { quiz: InlineQuiz | 
           });
         }
       }
+      if (type === "ordering") keyIssues.push(...yamlTextItemIssues(toLines(raw.items), "items", src, ctx, path));
       issues.push(...keyIssues);
+      if (keyIssues.some((k) => k.code === "yaml.colon-item")) return;
       const normalized = normalizeQuestion(raw, i);
       const parsed = parseWith(questionSchema, normalized, scoped(src, path), yctx, "quiz.question");
       // les chemins zod sont relatifs à la question : on les préfixe pour l'affichage
@@ -315,6 +330,8 @@ export function buildSpecialBlock(type: Exclude<SpecialFence, "mermaid">, body: 
   if (type === "parsons") {
     data.lines = toLines(data.lines);
     if (data.distractors !== undefined) data.distractors = toLines(data.distractors);
+    for (const key of ["lines", "distractors"]) issues.push(...yamlTextItemIssues(data[key], key, src, ctx));
+    if (issues.some((i) => i.code === "yaml.colon-item")) return fail();
   }
   if (type === "match" && Array.isArray(data.pairs)) data.pairs = data.pairs.map(coercePair);
   if (type === "exercise" && typeof data.hints === "string") data.hints = [data.hints];
@@ -337,7 +354,7 @@ export function buildSpecialBlock(type: Exclude<SpecialFence, "mermaid">, body: 
       const path = zi.path.filter((p): p is string | number => typeof p === "string" || typeof p === "number").filter((p) => p !== "type" && p !== "id");
       const where = path.map((p) => (typeof p === "number" ? `[${p + 1}]` : `.${p}`)).join("").replace(/^\./, "");
       let message = zi.message;
-      if (zi.code === "invalid_type" && /undefined/.test(message)) message = "champ obligatoire manquant";
+      if (zi.code === "invalid_type" && /undefined|indéfini/.test(message)) message = "champ obligatoire manquant";
       if (zi.code === "invalid_union") message = "type de bloc invalide";
       issues.push(issue("error", ctx, path.length ? src.lineOf(path) : ctx.line, `${type}.schema`, `bloc « ${type} »${where ? ` — ${where}` : ""} : ${message}`));
     }

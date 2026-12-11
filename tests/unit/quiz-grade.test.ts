@@ -8,8 +8,8 @@ import {
   resolveFeedbackMode,
   sanitizeQuestionsForClient,
   seededShuffle,
-} from "@/lib/quiz/grade";
-import type { QuizQuestion } from "@/lib/quiz/types";
+} from "../../src/lib/quiz/grade";
+import type { QuizQuestion } from "../../src/lib/quiz/types";
 
 const single: QuizQuestion = {
   id: "q1", type: "single", prompt: "?", points: 1, explanation: "Parce que.",
