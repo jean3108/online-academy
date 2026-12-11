@@ -1,0 +1,2 @@
+# Aucune offre trouvée (SUP-FC, Université Marie et Louis Pasteur)
+Le guide des études 2026-2027 ne contient aucune annonce de recrutement. Les UE sont animées par des enseignants de l'UFR Sciences et Techniques (ex. Laurent Philippe, Nicolas Vacelet, Fabrice Bouquet...). Contacts : sup-fc@univ-fcomte.fr ; scolarité filière ctu-informatique@univ-fcomte.fr ; responsables pédagogiques Laurent Philippe (M1, M2 I2A) et Fabrice Bouquet (M1, M2 DVL, ITVL).

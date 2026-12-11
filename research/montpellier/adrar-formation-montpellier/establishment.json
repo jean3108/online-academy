@@ -1,0 +1,338 @@
+{
+  "slug": "adrar-formation-montpellier",
+  "name": "ADRAR Formation - Montpellier",
+  "kind": "CFA / organisme de formation",
+  "sector": "associatif",
+  "city": "Montpellier",
+  "website": "https://www.adrar-formation.com/formation-montpellier/",
+  "summary": "Centre de formation pour adultes (association, créée en 1981) présent en Occitanie ; le site Montpellier (Garosud, 4657 rue de la Jeune Parque) propose le secteur Numérique en continu et en alternance (75 % entreprise / 25 % centre). Cursus numériques listés : TP DWWM, TP CDA, module cybersécurité DEV (pages indiquant Montpellier) ; BTS SIO SLAM indiqué à Toulouse/Ramonville seulement.",
+  "programs": [
+    {
+      "name": "Développeur.se Web, Web Mobile (TP DWWM)",
+      "level": "Bac+2 (niveau 5)",
+      "certification": "Titre professionnel Développeur web et web mobile, RNCP37674 (Ministère du Travail)",
+      "nationalReference": "TP DWWM",
+      "modality": "Présentiel / distanciel (continue ou alternance)",
+      "duration": "environ 850 h en centre",
+      "url": "https://www.adrar-formation.com/formation/developpeur-web-mobile/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/tp-dwwm.md"
+      ],
+      "localSpecifics": "Lieux : Toulouse/Ramonville, Montpellier, Tarbes. Prix indicatif 13 EUR/h ; éligible CPF ; 89 % de réussite (2025, 90 apprenants). Programme ADRAR au-delà du référentiel : PHP, jQuery/Bootstrap, WordPress, Android, Java/J2EE, Merise/UML, SEO.",
+      "courses": [
+        {
+          "name": "Développer des outils web et web mobile statiques",
+          "semesterOrBlock": "Module",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Interfaces web statiques (HTML 5)",
+            "Styliser des pages (CSS 3)",
+            "Interagir avec l'utilisateur (JavaScript)",
+            "Accessibilité des interfaces",
+            "Hébergement d'un site web",
+            "Référencement (SEO)"
+          ]
+        },
+        {
+          "name": "Développer des outils web et web mobile dynamiques",
+          "semesterOrBlock": "Module",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Interaction avec un serveur web (PHP)",
+            "Frameworks (jQuery, Bootstrap)",
+            "Systèmes de gestion de contenu (WordPress)"
+          ]
+        },
+        {
+          "name": "Développer des applications mobiles",
+          "semesterOrBlock": "Module",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Applications sur mobile (Android)"
+          ]
+        },
+        {
+          "name": "Développer des applications",
+          "semesterOrBlock": "Module",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Langage orienté objet (Java, J2EE)"
+          ]
+        },
+        {
+          "name": "Analyse et conception de système d'information",
+          "semesterOrBlock": "Module",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Diagrammes et outils de conception",
+            "Conception, création et maintenance de bases de données",
+            "Interaction avec un SGBD"
+          ]
+        },
+        {
+          "name": "Gérer un projet technique",
+          "semesterOrBlock": "Module",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Élaboration d'un cahier des charges"
+          ]
+        },
+        {
+          "name": "CCP1 Front-end sécurisé (référentiel)",
+          "semesterOrBlock": "Bloc",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Maquettage",
+            "Interface statique et adaptable",
+            "Interface dynamique",
+            "Interface avec CMS ou e-commerce"
+          ]
+        },
+        {
+          "name": "CCP2 Back-end sécurisé (référentiel)",
+          "semesterOrBlock": "Bloc",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Créer une base de données",
+            "Composants d'accès aux données",
+            "Partie back-end",
+            "Composants CMS / e-commerce",
+            "Projet application n-tiers"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Concepteur.trice Développeur.se d'Applications Numériques Web et Mobile (TP CDA)",
+      "level": "Bac+3/4 (niveau 6)",
+      "certification": "Titre professionnel Concepteur développeur d'applications, RNCP37873",
+      "nationalReference": "TP CDA",
+      "modality": "Présentiel / distanciel (continue ou alternance)",
+      "duration": "environ 850 h en centre",
+      "url": "https://www.adrar-formation.com/formation/concepteur-developpeur-applications-numeriques-web-mobiles/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/tp-cda.md"
+      ],
+      "localSpecifics": "Lieux : Toulouse/Ramonville, Montpellier. 13 EUR/h ; 92 % de réussite (2025, 21 apprenants). Application mobile en Java ; 7 compétences individualisées après positionnement.",
+      "courses": [
+        {
+          "name": "Développement (rappels)",
+          "semesterOrBlock": "Compétence",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Principes et environnements de programmation",
+            "Méthodologies de développement"
+          ]
+        },
+        {
+          "name": "Administrer une base de données",
+          "semesterOrBlock": "Compétence",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Modélisation (Merise, UML)",
+            "Maîtrise d'un SGBD"
+          ]
+        },
+        {
+          "name": "UX/UI design",
+          "semesterOrBlock": "Compétence",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Concepts homme/machine, analyse, conception",
+            "Maquettage",
+            "Méthode Agile"
+          ]
+        },
+        {
+          "name": "Conception orientée objet (Java) et application métier",
+          "semesterOrBlock": "Compétence",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Construction d'une application métier",
+            "Plans de tests",
+            "Mise en place et déploiement"
+          ]
+        },
+        {
+          "name": "Développer une interface web dynamique",
+          "semesterOrBlock": "Compétence",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "HTML / CSS / JavaScript",
+            "PHP / Java JEE"
+          ]
+        },
+        {
+          "name": "Projet : application mobile Java",
+          "semesterOrBlock": "Projet",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Création d'une application mobile Java"
+          ]
+        },
+        {
+          "name": "Support applicatif",
+          "semesterOrBlock": "Compétence",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Conseil au choix de plateforme",
+            "Assistance à la configuration",
+            "Documentation et spécifications techniques",
+            "Transfert de compétences utilisateur"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Module CyberSécurité DEV",
+      "level": "Non certifiant (prérequis bac+2 réseaux)",
+      "certification": "Prépare le CCP1 AIS (titre RNCP 31113 niveau 6) selon la page",
+      "nationalReference": null,
+      "modality": "Présentiel",
+      "duration": "environ 400 h",
+      "url": "https://www.adrar-formation.com/formation/module-cybersecurite-dev/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/module-cybersecurite-dev.md"
+      ],
+      "courses": []
+    },
+    {
+      "name": "BTS SIO option SLAM (Toulouse/Ramonville uniquement sur la page)",
+      "level": "Bac+2",
+      "certification": "BTS SIO, diplôme Éducation nationale",
+      "nationalReference": "BTS SIO SLAM",
+      "modality": "Alternance (2 j centre / 3 j entreprise)",
+      "duration": "1200 h (24 mois)",
+      "url": "https://www.adrar-formation.com/formation/bts-sio-services-informatiques-aux-organisations-option-slam/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bts-sio-slam.md"
+      ],
+      "localSpecifics": "Unité 6 (SLAM) détaillée : algorithmique, POO, développement web HTML/CSS/JS, bases de données, Symfony/Laravel, AJAX/API REST, React Native/Flutter, UML/MVC/design patterns, tests, CI/CD, Git, Docker. Page : lieu Toulouse/Ramonville, donc non confirmé à Montpellier.",
+      "courses": []
+    },
+    {
+      "name": "BTS SIO option SISR",
+      "level": "Bac+2",
+      "certification": "BTS SIO",
+      "nationalReference": "BTS SIO SISR",
+      "modality": "Alternance",
+      "duration": "1200 h (24 mois)",
+      "url": "https://www.adrar-formation.com/formation/bts-sio-services-informatiques-aux-organisations-option-sisr/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "Technicien.ne Informatique de Proximité (TIP)",
+      "level": "n.c.",
+      "certification": "n.c.",
+      "nationalReference": null,
+      "modality": "n.c.",
+      "duration": "environ 480 h",
+      "url": "https://www.adrar-formation.com/formation/formation-technicien-ne-dassistance-en-informatique-tai/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "Technicien.ne Supérieur Systèmes et Réseaux",
+      "level": "n.c.",
+      "certification": "n.c.",
+      "nationalReference": "TP TSSR (probable, non confirmé)",
+      "modality": "n.c.",
+      "duration": "environ 900 h",
+      "url": "https://www.adrar-formation.com/formation/technicien-superieur-systemes-et-reseaux/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "Administrateur.trice Infrastructures Sécurisées (AIS)",
+      "level": "Bac+3/4",
+      "certification": "n.c.",
+      "nationalReference": "TP AIS",
+      "modality": "Alternance",
+      "duration": "1 an",
+      "url": "https://www.adrar-formation.com/formation/administrateur-infrastructures-securisees-h-f/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "Module DEV' DevOps/Scripting",
+      "level": "non certifiant",
+      "certification": "n.c.",
+      "nationalReference": null,
+      "modality": "n.c.",
+      "duration": "environ 400 h",
+      "url": "https://www.adrar-formation.com/formation/module-dev-devops-scripting/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "Cybersécurité réseaux",
+      "level": "n.c.",
+      "certification": "n.c.",
+      "nationalReference": null,
+      "modality": "n.c.",
+      "duration": "environ 400 h",
+      "url": "https://www.adrar-formation.com/formation/module-cyber-securite-reseaux/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre de formateur numérique ouverte : la page https://www.adrar-formation.com/offres-demploi/ est vide (vérifié avec Playwright). Les cursus emploient des formateurs techniques (>5 ans d'expérience, formés à la pédagogie adulte), un formateur référent et un coordinateur. Une partie des cursus existe aussi en distanciel (« Présentiel / Distanciel », 20 % de l'activité en formation à distance). Candidature spontanée via https://www.adrar-formation.com/contact/ ou monpellierinfo@adrar-formation.com (orthographe du site), 04 81 09 89 44. Statut non précisé (salarié/vacataire).",
+  "sources": [
+    "https://www.adrar-formation.com/formation-montpellier/",
+    "https://www.adrar-formation.com/formations-metiers-numeriques/",
+    "https://www.adrar-formation.com/les-formations/?secteur=7&sousSecteur=10",
+    "https://www.adrar-formation.com/les-formations/?secteur=7&sousSecteur=8",
+    "https://www.adrar-formation.com/formation/developpeur-web-mobile/",
+    "https://www.adrar-formation.com/formation/concepteur-developpeur-applications-numeriques-web-mobiles/",
+    "https://www.adrar-formation.com/formation/module-cybersecurite-dev/",
+    "https://www.adrar-formation.com/formation/bts-sio-services-informatiques-aux-organisations-option-slam/",
+    "https://www.adrar-formation.com/formations-a-distance/",
+    "https://www.adrar-formation.com/offres-demploi/",
+    "https://www.adrar-formation.com/contact/",
+    "https://candidat.francetravail.fr/offres/recherche/detail/191RWGM",
+    "https://candidat.francetravail.fr/offres/recherche/detail/191RWKJ"
+  ],
+  "dataQuality": "bonne : pages officielles ouvertes, contenus des TP DWWM et CDA complets (listes de modules, pas de volumes horaires par module). Offres d'emploi : aucune trouvée. Disponibilité exacte à Montpellier non confirmée pour BTS SIO, TSSR, AIS (pages sans lieu ou lieu Toulouse)."
+}

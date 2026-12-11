@@ -1,0 +1,195 @@
+{
+  "slug": "mydigitalschool-montpellier",
+  "name": "MyDigitalSchool Montpellier",
+  "kind": "école privée",
+  "sector": "privé",
+  "city": "Montpellier",
+  "website": "https://www.mydigitalschool.com/ecole-multimedia-montpellier",
+  "summary": "Campus Montpellier d'un réseau d'écoles du numérique (17 campus), BTS à bac+5, alternance possible. Le catalogue informatique national est affiché sur le site (BTS SIO, Bachelor Informatique, Bachelor Développeur Web, Bachelor Cybersécurité, Bachelor Data Analyst & IA) ; la page campus Montpellier ne liste pas formation par formation, et les pages formation citent Montpellier dans la liste des campus.",
+  "programs": [
+    {
+      "name": "Bachelor Développeur Web (3 ans)",
+      "level": "Bac+3",
+      "certification": "Titre RNCP37873 Concepteur développeur d'applications (Ministère du Travail)",
+      "nationalReference": "TP CDA",
+      "modality": "Initial ou alternance (alternance possible dès la 1re année selon la page, dès la 2e selon une autre rubrique)",
+      "duration": "3 ans : 700 h + 700 h + 525 h / an (indicatif)",
+      "url": "https://www.mydigitalschool.com/bachelor-developpeur-digital-web",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bachelor-developpeur-web.md"
+      ],
+      "localSpecifics": "Tronc commun digital en années 1-2 (data, IA, marketing, design, UX), spécialisation développement web en année 3 ; challenges (English Game, Game Jam, My Digital Project, Top Code, Hackathon IA) ; outils Office 365, Figma, GitHub ; plateformes GlobalExam, Seira, Tainix.",
+      "courses": [
+        {
+          "name": "Année 1 - Informatique / tronc commun",
+          "semesterOrBlock": "An 1",
+          "hours": 700,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Intégration web, CMS, vidéo, community management",
+            "Algorithmique",
+            "PHP",
+            "Bases de données",
+            "Réseaux et systèmes serveurs",
+            "Data, IA, marketing digital, communication, design graphique et UX"
+          ]
+        },
+        {
+          "name": "Année 2 - Informatique / tronc commun",
+          "semesterOrBlock": "An 2",
+          "hours": 700,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Développement front-end",
+            "Programmation orientée objet",
+            "Bases de données SQL",
+            "API",
+            "Réseaux et systèmes serveurs",
+            "Data, IA, no code, cybersécurité",
+            "UX/UI design, communication, gestion de projet"
+          ]
+        },
+        {
+          "name": "Année 3 - Développement web",
+          "semesterOrBlock": "An 3",
+          "hours": 525,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Conception logicielle",
+            "Algorithmes",
+            "SQL et NoSQL",
+            "API",
+            "Tests",
+            "Sécurité",
+            "Infrastructure",
+            "Versionnage, intégration continue, conteneurisation",
+            "Mise en production / DevOps"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BTS SIO (options SISR / SLAM)",
+      "level": "Bac+2",
+      "certification": "BTS SIO, titre RNCP40792 niveau 5 (indiqué par le site)",
+      "nationalReference": "BTS SIO SLAM / SISR",
+      "modality": "Initial ou alternance (Parcoursup)",
+      "duration": "2 ans : 735 h (an 1), 616 h (an 2) indicatif",
+      "url": "https://www.mydigitalschool.com/formations/bts-sio-services-informatiques-organisations",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bts-sio.md"
+      ],
+      "localSpecifics": "Spécificités locales : My Digital Week, ateliers de professionnalisation, plateau technique (serveurs, routeurs, pare-feu), initiation à l'IA, outils Office 365, GitHub, PlanetHoster, Seira. Rythme alternance indicatif : 1 semaine école / 2 semaines entreprise. Taux 2025 : 75 % réussite, 70 % satisfaction.",
+      "courses": []
+    },
+    {
+      "name": "Bachelor Informatique (2 ans, tronc commun)",
+      "level": "Bac+2",
+      "certification": "n.c. (page sans code RNCP)",
+      "nationalReference": null,
+      "modality": "Alternance dès la 2e année",
+      "duration": "2 ans",
+      "url": "https://www.mydigitalschool.com/formations/bachelor-informatique",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bachelor-informatique.md"
+      ],
+      "courses": [
+        {
+          "name": "Fondamentaux du développement",
+          "semesterOrBlock": "Tronc commun",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Algorithmique et logique de programmation",
+            "Développement web (HTML, CSS, JavaScript)",
+            "Bases du développement logiciel",
+            "Environnements de développement"
+          ]
+        },
+        {
+          "name": "Systèmes, réseaux et bases de données",
+          "semesterOrBlock": "Tronc commun",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Systèmes d'exploitation",
+            "Initiation administration systèmes et réseaux",
+            "Modélisation et gestion de bases de données",
+            "Architecture et infrastructure"
+          ]
+        },
+        {
+          "name": "Cybersécurité et bonnes pratiques",
+          "semesterOrBlock": "Tronc commun",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Enjeux de la cybersécurité",
+            "Sécurité systèmes et réseaux",
+            "Protection des données",
+            "Normes et cadres de sécurité"
+          ]
+        },
+        {
+          "name": "Projets et culture numérique",
+          "semesterOrBlock": "Tronc commun",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Projets techniques individuels et collectifs",
+            "Gestion de projet",
+            "Travail collaboratif, veille, posture professionnelle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bachelor Cybersécurité",
+      "level": "Bac+3",
+      "certification": "n.c.",
+      "nationalReference": null,
+      "modality": "Alternance possible dès la 1re année",
+      "duration": "3 ans",
+      "url": "https://www.mydigitalschool.com/bachelor-cybersecurite",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "Bachelor Data Analyst et IA",
+      "level": "Bac+3",
+      "certification": "n.c.",
+      "nationalReference": null,
+      "modality": "n.c.",
+      "duration": "n.c.",
+      "url": "https://www.mydigitalschool.com/formations/bachelor-data-analyst-et-ia",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Pas de page publique de recrutement d'intervenants (404 sur les URL usuelles). Les pages formation parlent d'intervenants en activité formés par l'équipe pédagogique. Piste : candidature spontanée via https://www.mydigitalschool.com/formulaire-de-contact. Statut non précisé. Une adresse 1702 rue Saint-Priest, 34090 Montpellier est donnée par un annuaire tiers, non confirmée sur le site.",
+  "sources": [
+    "https://www.mydigitalschool.com/ecole-multimedia-montpellier",
+    "https://www.mydigitalschool.com/ecole-developpement",
+    "https://www.mydigitalschool.com/bts/formations",
+    "https://www.mydigitalschool.com/formations/bts-sio-services-informatiques-organisations",
+    "https://www.mydigitalschool.com/formations/bachelor-informatique",
+    "https://www.mydigitalschool.com/bachelor-developpeur-digital-web",
+    "https://www.mydigitalschool.com/bachelor-cybersecurite",
+    "https://www.mydigitalschool.com/depot-de-cv",
+    "https://diplomeo.com/diplomes/111450"
+  ],
+  "dataQuality": "moyenne : pages officielles ouvertes avec intitulés de matières et volumes annuels, mais pas de maquette détaillée par cours/semestre ni PDF de brochure ; disponibilité de chaque cursus à Montpellier non confirmée au-delà de la liste des campus affichée sur les pages. Les cours sont donc décrits par blocs thématiques, tels que publiés."
+}

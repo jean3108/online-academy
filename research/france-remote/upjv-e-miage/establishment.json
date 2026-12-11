@@ -1,0 +1,29 @@
+{
+ "slug":"upjv-e-miage","name":"Université de Picardie Jules Verne - e-MIAGE (FOAD)","kind":"université","sector":"public","city":"Amiens","website":"https://www.u-picardie.fr",
+ "summary":"Master MIAGE M1 en formation ouverte et à distance (15 UE thématiques, 480 h équivalent présentiel + 1 UE de professionnalisation), organisé en UE à la carte avec tutorat en ligne. Aucune offre de vacation trouvée.",
+ "programs":[
+  {"name":"Master MIAGE (M1) en FOAD","level":"bac+4 (M1)","certification":"Master MIAGE – RNCP 39490","nationalReference":"Master MIAGE (réseau national ; spécificités locales : 15 UE à distance, accès bac+3 informatique/gestion)","modality":"à distance, formation continue ou alternance, inscription permanente","duration":"15 UE (480 h équivalent présentiel) + UE professionnalisation 700 h min ; accès plateforme 6 semestres max","url":"https://u-picardie.fr/sites/default/files/media/2024-10/m1-emiage.pdf","maquetteUrls":["https://u-picardie.fr/sites/default/files/media/2024-10/m1-emiage.pdf"],"savedFiles":["sources/m1-emiage.pdf","sources/m1-emiage.md"],
+   "courses":[
+    {"name":"Réseaux et protocoles (C214 / INFO_14)","semesterOrBlock":"Informatique","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Bases de données avancées (C215 / INFO_06)","semesterOrBlock":"Informatique","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Projets de programmation (C218 / INFO_13)","semesterOrBlock":"Informatique","hours":60,"ects":6,"description":"","topics":[]},
+    {"name":"Programmation orientée objet (C240 / INFO_11)","semesterOrBlock":"Informatique","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Programmation web (C241 / INFO_12)","semesterOrBlock":"Informatique","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Unix avancé (C224 / INFO_15) ou Frameworks (C237 / INFO_33) – au choix","semesterOrBlock":"Informatique","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Ingénierie du logiciel (C306 / ISI_05)","semesterOrBlock":"Ingénierie des SI","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Intégration d'applications (C307 / ISI_06)","semesterOrBlock":"Ingénierie des SI","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Méthodes d'analyse et de conception orientées objet (C352 / ISI_07)","semesterOrBlock":"Ingénierie des SI","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Projets de conception (C353 / ISI_08)","semesterOrBlock":"Ingénierie des SI","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Gestion financière et contrôle de gestion (C409 / GEO_03)","semesterOrBlock":"Gestion des entreprises","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Jeux d'entreprise (C410 / GEO_04)","semesterOrBlock":"Gestion des entreprises","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Processus stochastique et simulation (C107 / INFO_10)","semesterOrBlock":"Compétences transverses","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Communication (C506 / TRANS_02)","semesterOrBlock":"Compétences transverses","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Anglais (C507 / TRANS_01)","semesterOrBlock":"Compétences transverses","hours":30,"ects":3,"description":"","topics":[]},
+    {"name":"Projet professionnel (C603 / PRO_01)","semesterOrBlock":"Professionnalisation","hours":700,"ects":12,"description":"700 h minimum en entreprise","topics":[]}
+   ]}
+ ],
+ "jobOffers":[],
+ "teachingOpportunities":"Aucune offre publique. Contacts de la plaquette : foad@u-picardie.fr (renseignements), coordination FOAD Laurent Josse (laurent.josse@u-picardie.fr), responsable pédagogique Sébastien Choplin (sebastien.choplin@u-picardie.fr). Site : https://foad.u-picardie.fr/. Les UE sont portées par des enseignants de l'UPJV ; intervenants externes possibles en vacation (non confirmé).",
+ "sources":["https://u-picardie.fr/sites/default/files/media/2024-10/m1-emiage.pdf","https://foad.u-picardie.fr/"],
+ "dataQuality":"bonne pour la liste des UE (plaquette PDF officielle : codes, heures, ECTS) ; pas de contenu détaillé par UE ; seul M1 documenté (M2 non vérifié) ; aucune offre."
+}

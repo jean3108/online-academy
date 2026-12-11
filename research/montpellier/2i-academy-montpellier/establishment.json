@@ -1,0 +1,279 @@
+{
+  "slug": "2i-academy-montpellier",
+  "name": "2i Academy (groupe M2i / réseau Skolae) - Montpellier",
+  "kind": "école privée (alternance)",
+  "sector": "privé",
+  "city": "Montpellier",
+  "website": "https://2iacademy.com/",
+  "summary": "2i Academy : école du numérique en alternance. Montpellier figure comme campus sur L'Express Éducation et Diplomeo, mais le site officiel 2iacademy.com ne liste pas Montpellier (11 campus + 100 % à distance dans le métavers) : à vérifier. Cursus récupérés depuis le site officiel (DWWM et CDA, programmes détaillés).",
+  "programs": [
+    {
+      "name": "Développeur Web et Web Mobile",
+      "level": "Bac+2 (niveau 5)",
+      "certification": "Titre professionnel RNCP37674",
+      "nationalReference": "TP DWWM",
+      "modality": "Alternance, présentiel ou à distance (métavers)",
+      "duration": "12 mois, 455 h (3 sem. entreprise / 1 sem. centre) ; L'Express indique 3 ans (incohérence)",
+      "url": "https://2iacademy.com/formations/developpeur-web-web-mobile/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/dwwm-2iacademy.md",
+        "sources/diplomeo-dwwm-montpellier.md"
+      ],
+      "localSpecifics": "Certification éditeur au choix incluse (Oracle ou Symfony). Stack : PHP/Symfony, MongoDB, JavaScript.",
+      "courses": [
+        {
+          "name": "Fondamentaux du Web, maquettage et interfaces utilisateur",
+          "semesterOrBlock": "Bloc 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "HTML, CSS (page statique)",
+            "Architecture client/serveur et HTTP",
+            "Maquettage UX/UI",
+            "Balises, structuration, responsive design",
+            "Ergonomie, prototypes, design system"
+          ]
+        },
+        {
+          "name": "Algorithmique, programmation et gestion de versions",
+          "semesterOrBlock": "Bloc 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Algorithmique avec PHP",
+            "Git et PHP initiation",
+            "Structures algorithmiques, variables, conditions, fonctions",
+            "Gestion de versions (Git, Subversion)"
+          ]
+        },
+        {
+          "name": "Bases de données, modélisation et intégration back-end",
+          "semesterOrBlock": "Bloc 3",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "SQL fondamentaux et avancé",
+            "PHP et base de données (PDO, requêtes préparées, DAO)",
+            "UML",
+            "Merise",
+            "MongoDB"
+          ]
+        },
+        {
+          "name": "Développement web avancé et frameworks front/back",
+          "semesterOrBlock": "Bloc 4",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "PHP avancé et POO",
+            "Symfony : MVC, Twig, Doctrine, sécurité",
+            "JavaScript (DOM, Ajax, POO JS)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Concepteur Développeur d'Applications",
+      "level": "Bac+3 (niveau 6)",
+      "certification": "Titre professionnel RNCP37873",
+      "nationalReference": "TP CDA",
+      "modality": "Alternance, présentiel ou à distance",
+      "duration": "12 mois, 455 h (3 sem. entreprise / 1 sem. centre)",
+      "url": "https://2iacademy.com/formations/concepteur-developpeur-applications/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/cda-2iacademy.md"
+      ],
+      "localSpecifics": "Prérequis bac+2 informatique ; 85 % de réussite affiché. Deux stacks : Symfony/PostgreSQL/React/Next.js/Redis et Spring Boot/Angular/MongoDB ; AWS, CI/CD, IaC.",
+      "courses": [
+        {
+          "name": "Conception et modélisation",
+          "semesterOrBlock": "Bloc",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "UML, Merise (MLD, MPD)",
+            "Architecture (MVC, monolithe, microservices, REST)",
+            "Lucidchart, Draw.io",
+            "Patterns Singleton et Factory"
+          ]
+        },
+        {
+          "name": "Environnement de développement",
+          "semesterOrBlock": "Bloc",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Linux, Windows, IDE IntelliJ (Java, Kotlin), PhpStorm",
+            "GitHub, Docker, Docker Compose"
+          ]
+        },
+        {
+          "name": "AWS",
+          "semesterOrBlock": "Bloc",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "EC2 (VM, AMI), S3",
+            "IAM",
+            "CloudFront, CloudWatch",
+            "Sécurité AWS"
+          ]
+        },
+        {
+          "name": "CI/CD, DevOps et infrastructure",
+          "semesterOrBlock": "Bloc",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Conteneurisation, orchestration (Kubernetes vs Swarm)",
+            "GitHub Actions, Jenkins",
+            "Terraform, Ansible",
+            "Prometheus, Grafana, ELK"
+          ]
+        },
+        {
+          "name": "Stack Symfony, PostgreSQL, React, Next.js, Redis",
+          "semesterOrBlock": "Bloc",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Projet full-stack, Doctrine ORM",
+            "Profiling et tuning (Blackfire, Xdebug)",
+            "Intégration front-back, tests E2E",
+            "API avancée GraphQL / API Platform",
+            "Microservices avec Symfony",
+            "Sécurité avancée"
+          ]
+        },
+        {
+          "name": "Stack Spring Boot, Angular, MongoDB",
+          "semesterOrBlock": "Bloc",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "Spring Data, Spring Security",
+            "Routing Angular, dockerisation, orchestration",
+            "Tests avancés (couverture, mocking)",
+            "Angular avancé : RxJS, NgRx, BehaviorSubject",
+            "JWT, SSO, UI frameworks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Technicien Supérieur Systèmes et Réseaux",
+      "level": "Bac+2",
+      "certification": "n.c.",
+      "nationalReference": "TP TSSR",
+      "modality": "Alternance",
+      "duration": "n.c.",
+      "url": "https://2iacademy.com/formations/technicien-superieur-systemes-reseaux/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "Administrateur d'Infrastructures Sécurisées",
+      "level": "Bac+3",
+      "certification": "n.c.",
+      "nationalReference": "TP AIS",
+      "modality": "Alternance",
+      "duration": "n.c.",
+      "url": "https://2iacademy.com/formations/administrateur-infrastructures-securisees/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "Administrateur Système DevOps",
+      "level": "Bac+3",
+      "certification": "n.c.",
+      "nationalReference": null,
+      "modality": "Alternance",
+      "duration": "n.c.",
+      "url": "https://2iacademy.com/formations/administrateur-systeme-devops/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "Testeur Logiciel",
+      "level": "Bac+3",
+      "certification": "n.c.",
+      "nationalReference": null,
+      "modality": "Alternance",
+      "duration": "n.c.",
+      "url": "https://2iacademy.com/formations/testeur-logiciel/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "Développeur Blockchain",
+      "level": "Bac+2",
+      "certification": "n.c.",
+      "nationalReference": null,
+      "modality": "Alternance",
+      "duration": "n.c.",
+      "url": "https://2iacademy.com/formations/developpeur-blockchain/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    },
+    {
+      "name": "BTS SIO",
+      "level": "Bac+2",
+      "certification": "BTS SIO",
+      "nationalReference": "BTS SIO",
+      "modality": "n.c.",
+      "duration": "n.c.",
+      "url": "https://2iacademy.com/formations/bts-sio/",
+      "maquetteUrls": [],
+      "savedFiles": [],
+      "courses": []
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Devenir Formateur Expert M2i Formation (page de recrutement permanente, groupe M2i)",
+      "url": "https://www.m2iformation.fr/devenir-formateur-expert-m2i-formation/",
+      "date": null,
+      "contract": "partenariat avec formateurs experts (statut non précisé)",
+      "remote": "présentiel et classe à distance",
+      "subjects": [
+        "IT",
+        "IA",
+        "digital",
+        "management",
+        "soft skills"
+      ],
+      "savedFile": "offers/1-m2i-formateur-expert.md"
+    }
+  ],
+  "teachingOpportunities": "Aucune offre de formateur propre à 2i Academy trouvée. Voie la plus proche : page « Devenir Formateur Expert » du groupe M2i (offres en présentiel et classes à distance, Montpellier listée), formulaire/contact via m2iformation.fr. Pour 2i Academy : contact@2iacademy.com, 01 44 53 36 00. Les formateurs sont décrits comme experts sélectionnés ; le site mentionne une formation « 100 % à distance » dans un campus métavers (opportunité distancielle possible, non confirmée pour les intervenants).",
+  "sources": [
+    "https://lexpress-education.com/ecole/2i-academy/programme/formation-developpeur-web-web-mobile/",
+    "https://diplomeo.com/diplomes/209876",
+    "https://diplomeo.com/diplomes/209854",
+    "https://2iacademy.com/",
+    "https://2iacademy.com/formations/developpeur-web-web-mobile/",
+    "https://2iacademy.com/formations/concepteur-developpeur-applications/",
+    "https://2iacademy.com/campus/",
+    "https://www.m2iformation.fr/devenir-formateur-expert-m2i-formation/",
+    "https://www.m2iformation.fr/recrutement/",
+    "https://www.wizbii.com/company/2i-academy/job/formation-en-alternance-developpeur-web-et-web-mobile-h-f-6"
+  ],
+  "dataQuality": "moyenne : programmes DWWM et CDA officiels complets (thèmes, durée 455 h), mais présence d'un campus à Montpellier non confirmée par le site officiel (liste de 11 campus sans Montpellier) ; durée incohérente entre L'Express (3 ans) et le site officiel (12 mois) ; aucune offre formateur 2i Academy."
+}
