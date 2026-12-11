@@ -1,0 +1,114 @@
+{
+  "slug": "h3-campus-montpellier",
+  "name": "H3 Campus (Montpellier) / H3 Campus Online",
+  "kind": "centre de formation",
+  "sector": "privé",
+  "city": "Montpellier",
+  "website": "https://www.h3campus.fr/",
+  "summary": "Le site h3campus.fr ne liste pas de campus à Montpellier (7 campus hors Hérault). Le lien avec Montpellier vient de deux annonces freelance 2026 de formateur Claude/IA générative (H3 Campus / H3 Campus Online) pour des salariés d'Occitanie. H3 Campus Online propose par ailleurs un titre DWWM à distance.",
+  "programs": [
+    {
+      "name": "Développeur Web et Web Mobile (H3 Campus Online)",
+      "level": "bac+2 (niveau 5)",
+      "certification": "Titre RNCP niveau 5 (code non indiqué)",
+      "nationalReference": "TP DWWM",
+      "modality": "100 % à distance, temps plein ou alternance",
+      "duration": "1 an",
+      "url": "https://diplomeo.com/diplomes/169649",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/h3-campus-online-dwwm-diplomeo.md"
+      ],
+      "courses": [
+        {
+          "name": "Front-end",
+          "topics": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React",
+            "Vue.js"
+          ]
+        },
+        {
+          "name": "Back-end",
+          "topics": [
+            "Node.js",
+            "bases de données relationnelles et NoSQL",
+            "API REST"
+          ]
+        },
+        {
+          "name": "Mobile et responsive",
+          "topics": [
+            "responsive design",
+            "applications mobiles hybrides"
+          ]
+        },
+        {
+          "name": "Gestion de projet",
+          "topics": [
+            "méthodes agiles",
+            "outils collaboratifs",
+            "intégration continue"
+          ]
+        },
+        {
+          "name": "Sécurité, déploiement, maintenance",
+          "topics": [
+            "protocoles de sécurité",
+            "hébergement web",
+            "tests et débogage"
+          ]
+        }
+      ],
+      "localSpecifics": "Contenu issu d'une fiche agrégateur (Diplomeo) ; non vérifié sur le site de l'école ; établissement affiché à Paris."
+    },
+    {
+      "name": "BTS SIO option SISR (campus de Poissy uniquement)",
+      "level": "bac+2",
+      "certification": "BTS SIO, RNCP 40792",
+      "nationalReference": "BTS SIO SISR",
+      "url": "https://www.h3campus.fr/formations/bts-sio-services-informatiques-organisations",
+      "courses": []
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Formateur/Formatrice Claude (IA générative) - Freelance",
+      "url": "https://www.the-intelligence-academy.com/job-board/offre/formateur-formatrice-claude-ia-generative-freelance-h3-campus-199019",
+      "date": "2026-11-19",
+      "contract": "freelance",
+      "remote": "non précisé",
+      "subjects": [
+        "IA générative",
+        "Claude",
+        "prompting"
+      ],
+      "savedFile": "offers/1-formateur-claude-ia-freelance.md"
+    },
+    {
+      "title": "Formateur Claude - Freelance, H3 Campus Online",
+      "url": "https://www.the-intelligence-academy.com/job-board/offre/formateur-formatrice-claude-ia-generative-freelance-h3-campus-online-199190",
+      "date": "2026-11-20",
+      "contract": "freelance",
+      "remote": "non (présentiel)",
+      "subjects": [
+        "IA générative",
+        "Claude",
+        "prompting"
+      ],
+      "savedFile": "offers/2-formateur-claude-h3-campus-online.md"
+    }
+  ],
+  "teachingOpportunities": "Missions freelance de formation en entreprise (Occitanie), en présentiel d'après l'offre H3 Campus Online ; candidature via France Travail (offre 8999056) ou Indeed ; page « Devenir formateur » d'Intelligence Academy. Portail recrutement H3 : https://h3campus.recrutement-talents.fr/. Pas d'offre de formateur informatique (développement, réseaux) trouvée.",
+  "sources": [
+    "https://www.h3campus.fr/",
+    "https://www.h3campus.fr/formations/filieres-informatique",
+    "https://www.h3campus.fr/formations/bts-sio-services-informatiques-organisations",
+    "https://diplomeo.com/diplomes/169649",
+    "https://www.the-intelligence-academy.com/job-board/offre/formateur-formatrice-claude-ia-generative-freelance-h3-campus-199019",
+    "https://www.the-intelligence-academy.com/job-board/offre/formateur-formatrice-claude-ia-generative-freelance-h3-campus-online-199190"
+  ],
+  "dataQuality": "faible : pas de campus ni de cursus informatique à Montpellier confirmé ; seules les deux offres sont documentées ; cours DWWM issus d'un agrégateur."
+}

@@ -1,0 +1,1 @@
+Aucune offre d'emploi ou page de recrutement d'intervenant trouvée (index : jobOffers vide ; site ENT inaccessible depuis l'environnement). Établissement public : les enseignants sont fonctionnaires/contractuels de l'Éducation nationale (recrutement académique, pas de vacations à distance).

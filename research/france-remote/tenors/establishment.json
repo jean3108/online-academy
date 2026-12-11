@@ -1,0 +1,30 @@
+{
+ "slug": "tenors",
+ "name": "Tenors",
+ "kind": "plateforme de mise en relation établissements / intervenants",
+ "sector": "privé",
+ "city": "En ligne",
+ "website": "https://www.tenors.fr",
+ "summary": "Plateforme gratuite pour intervenants (+26 000 profils) où plus de 350 établissements (enseignement supérieur, entreprises, OF, CFA) publient des annonces de vacations ; environ 900 offres actives annoncées toutes disciplines. Pas de cursus propre.",
+ "programs": [],
+ "jobOffers": [
+  {
+   "title": "Vacation sécurité informatique / CEH (ESAIP)",
+   "url": "https://www.tenors.fr/offres-de-recrutement/06dc44f0-6221-4370-8ed5-eb714b057ad3",
+   "date": null,
+   "contract": "Vacation",
+   "remote": "hybride",
+   "subjects": [
+    "sécurité informatique",
+    "CEH"
+   ],
+   "savedFile": "offers/1-vacation-securite-esaip.md"
+  }
+ ],
+ "teachingOpportunities": "Créer gratuitement un profil intervenant sur tenors.fr (sans commission), puis postuler aux offres publiées par les écoles ; les statuts acceptés sont variés (vacataire, indépendant, salarié). Les annonces détaillées sont derrière connexion ; la seule offre connue est retirée. Canal de veille pour trouver des vacations à distance.",
+ "sources": [
+  "https://www.tenors.fr",
+  "https://www.tenors.fr/offres-de-recrutement/06dc44f0-6221-4370-8ed5-eb714b057ad3"
+ ],
+ "dataQuality": "faible : plateforme sans cursus ; offre connue retirée (404) ; annonces actives non accessibles sans compte"
+}

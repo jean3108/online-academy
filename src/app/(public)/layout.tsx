@@ -1,5 +1,9 @@
+import type { Metadata } from "next";
+import { getAppUrl } from "@/lib/auth/app-url";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+
+export const metadata: Metadata = { metadataBase: new URL(getAppUrl()) };
 
 export default function PublicLayout({ children }: { children: React.ReactNode }) {
   return (

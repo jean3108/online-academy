@@ -1,0 +1,301 @@
+{
+  "slug": "upv-miashs",
+  "name": "Université Paul-Valéry Montpellier 3 - MIASHS / Humanités numériques",
+  "kind": "université",
+  "sector": "public",
+  "city": "Montpellier",
+  "website": "https://www.umpv.fr/",
+  "summary": "Université publique de lettres, sciences humaines et sociales. Côté informatique : Master MIASHS (data scientist, alternance, UFR 6), DU Data scientist (formation continue, 200 h max, 10 modules choisis dans la maquette du master) et Master Humanités numériques 100 % à distance (ITIC).",
+  "programs": [
+    {
+      "name": "Master MIASHS (Mathématiques et informatique appliquées aux sciences humaines et sociales) - parcours science des données",
+      "level": "bac+5",
+      "certification": "Master ; RNCP 34220 (fiche UFR 6)",
+      "nationalReference": null,
+      "modality": "Alternance (2 semaines en entreprise / 2 semaines à l'université), présentiel Montpellier ; formation continue et initiale",
+      "duration": "2 ans, 120 ECTS",
+      "url": "https://ufr6.www.univ-montp3.fr/sites/default/files/06_master_miashs_0.pdf",
+      "maquetteUrls": [
+        "https://ufr6.www.univ-montp3.fr/sites/default/files/06_master_miashs_0.pdf"
+      ],
+      "savedFiles": [
+        "sources/fiche-master-miashs.pdf"
+      ],
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Ingénierie des données 1",
+          "semesterOrBlock": "S1 (M1)",
+          "hours": 51,
+          "ects": 6,
+          "description": "Base de données NoSQL (17h) ; Gestion de projets (17h) ; Visualisation d'informations 1 (17h)",
+          "topics": [
+            "bases de données NoSQL",
+            "gestion de projets",
+            "visualisation d'informations"
+          ]
+        },
+        {
+          "name": "Science des données 1",
+          "semesterOrBlock": "S1 (M1)",
+          "hours": 34,
+          "ects": 4,
+          "description": "Introduction à la science des données (17h) ; Analyse de données multidimensionnelles (17h)",
+          "topics": [
+            "introduction à la science des données",
+            "analyse de données multidimensionnelles"
+          ]
+        },
+        {
+          "name": "Apprentissage statistique et IA 1",
+          "semesterOrBlock": "S1 (M1)",
+          "hours": 51,
+          "ects": 9,
+          "description": "Introduction à l'apprentissage statistique ; Classification supervisée et non supervisée ; Modèles de régression linéaire et outils du diagnostic (17h chacun)",
+          "topics": [
+            "apprentissage statistique",
+            "classification supervisée et non supervisée",
+            "régression linéaire",
+            "diagnostic de modèles"
+          ]
+        },
+        {
+          "name": "Enjeux environnementaux et sociétaux du numérique",
+          "semesterOrBlock": "S1 (M1)",
+          "hours": 16,
+          "ects": 2,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "TER : étude de cas de données",
+          "semesterOrBlock": "S1 (M1)",
+          "hours": 3,
+          "ects": 3,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Mémoire professionnel",
+          "semesterOrBlock": "S1 (M1)",
+          "hours": 4,
+          "ects": 3,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Langue Anglais Spécifique",
+          "semesterOrBlock": "S1 (M1)",
+          "hours": 20,
+          "ects": 3,
+          "description": "",
+          "topics": [
+            "anglais"
+          ]
+        },
+        {
+          "name": "Ingénierie des données 2",
+          "semesterOrBlock": "S2 (M1)",
+          "hours": 34,
+          "ects": 4,
+          "description": "Intégration de données connectées (17h) ; Visualisation d'informations 2 (17h)",
+          "topics": [
+            "intégration de données connectées",
+            "visualisation d'informations"
+          ]
+        },
+        {
+          "name": "Science des données 2",
+          "semesterOrBlock": "S2 (M1)",
+          "hours": 51,
+          "ects": 6,
+          "description": "Analyse de données temporelles, textuelles, spatiales (17h chacune)",
+          "topics": [
+            "données temporelles",
+            "données textuelles",
+            "données spatiales"
+          ]
+        },
+        {
+          "name": "Apprentissage statistique et IA 2",
+          "semesterOrBlock": "S2 (M1)",
+          "hours": 51,
+          "ects": 6,
+          "description": "Régression logistique et poissonnienne ; Apprentissage profond (Deep learning) ; Régularisation et optimisation des modèles (17h chacun)",
+          "topics": [
+            "régression logistique et poissonnienne",
+            "deep learning",
+            "régularisation et optimisation"
+          ]
+        },
+        {
+          "name": "Marathon du web",
+          "semesterOrBlock": "S2 (M1)",
+          "hours": 4,
+          "ects": 2,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "TER : étude de cas de données",
+          "semesterOrBlock": "S2 (M1)",
+          "hours": 3,
+          "ects": 4,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Mémoire et soutenance professionnels",
+          "semesterOrBlock": "S2 (M1)",
+          "hours": 4,
+          "ects": 8,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Ingénierie des données 3",
+          "semesterOrBlock": "S3 (M2)",
+          "hours": 69,
+          "ects": 9,
+          "description": "Programmation avancée et calcul parallèle ; Open Data et Web des données ; Données massives (23h chacun)",
+          "topics": [
+            "calcul parallèle",
+            "open data / web des données",
+            "données massives"
+          ]
+        },
+        {
+          "name": "Science des données 3",
+          "semesterOrBlock": "S3 (M2)",
+          "hours": 46,
+          "ects": 4,
+          "description": "Analyse de réseaux sociaux (23h) ; Recherche opérationnelle (23h)",
+          "topics": [
+            "analyse de réseaux sociaux",
+            "recherche opérationnelle"
+          ]
+        },
+        {
+          "name": "Apprentissage statistique et IA 3",
+          "semesterOrBlock": "S3 (M2)",
+          "hours": 69,
+          "ects": 9,
+          "description": "Analyse de données répétées (modèles à effets aléatoires) ; Analyse de données séquentielles (textuelles et temporelles) ; Analyse d'images (23h chacun)",
+          "topics": [
+            "modèles à effets aléatoires",
+            "données séquentielles",
+            "analyse d'images"
+          ]
+        },
+        {
+          "name": "Mémoire professionnel",
+          "semesterOrBlock": "S3 (M2)",
+          "hours": 10,
+          "ects": 5,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Langue Anglais Spécifique",
+          "semesterOrBlock": "S3 (M2)",
+          "hours": 20,
+          "ects": 3,
+          "description": "",
+          "topics": [
+            "anglais"
+          ]
+        },
+        {
+          "name": "Insertion professionnelle",
+          "semesterOrBlock": "S4 (M2)",
+          "hours": 16,
+          "ects": 2,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Apprentissage statistique et IA 4",
+          "semesterOrBlock": "S4 (M2)",
+          "hours": 23,
+          "ects": 4,
+          "description": "",
+          "topics": [
+            "apprentissage statistique"
+          ]
+        },
+        {
+          "name": "Challenge Apprentissage et IA",
+          "semesterOrBlock": "S4 (M2)",
+          "hours": 4,
+          "ects": 4,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Mémoire et soutenance professionnels",
+          "semesterOrBlock": "S4 (M2)",
+          "hours": 30,
+          "ects": 20,
+          "description": "",
+          "topics": []
+        }
+      ],
+      "note": "Maquette extraite d'une fiche portant la mention « 2020 - 2021 » : à confirmer pour l'année en cours. Intervenants : chercheurs informatique/maths + experts SHS + professionnels."
+    },
+    {
+      "name": "DU Data scientist",
+      "level": "bac+3 (accès L3/M1/M2, formation continue uniquement)",
+      "certification": "Diplôme d'université",
+      "nationalReference": null,
+      "modality": "Présentiel Montpellier, formation continue",
+      "duration": "1 an, 200 h max",
+      "url": "https://www.umpv.fr/fr/formations/offre-de-formation/diplome-d-universite-niveau-master-UD/sciences-humaines-et-sociales-SHS/diplome-d-universite-data-scientist-JHKKIH5E.html",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/du-data-scientist.md"
+      ],
+      "detailed": true,
+      "courses": [
+        {
+          "name": "10 modules au choix parmi les UE de la maquette du master MIASHS",
+          "semesterOrBlock": "annuel",
+          "hours": 200,
+          "ects": null,
+          "description": "Pas de liste propre au DU ; compétences visées : SQL/NoSQL, Jupyter, Spark, scikit-learn, tableaux de bord, algorithmes passage à l'échelle (Hadoop), visualisation interactive (d3.js), gestion de projet data.",
+          "topics": [
+            "SQL et NoSQL",
+            "notebooks Jupyter",
+            "Spark",
+            "scikit-learn",
+            "Hadoop",
+            "d3.js"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Master 1 Humanités numériques (EAD), parcours Ingénierie des savoirs, cultures et santé",
+      "level": "bac+4",
+      "certification": "Master ; RNCP 38207",
+      "nationalReference": null,
+      "modality": "100 % à distance + 1 semaine de regroupement en présentiel en novembre",
+      "duration": "1 an (M1), 60 ECTS",
+      "url": "https://www.umpv.fr/fr/formations/offre-de-formation/master-lmd-XB/arts-lettres-langues-ALL/master-1-humanites-numeriques-ead-IADYKE28.html",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/m1-humanites-numeriques-ead.md"
+      ],
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre de vacation informatique trouvée le 2026-12-11 (portail https://offres-emplois.univ-montp3.fr : postes techniques/administratifs et ATER non informatiques). Pistes : secrétariat Master MIASHS (04 67 14 25 19), formation continue ufr6.fc@umpv.fr (04 67 14 55 62), SAFCO. Le M1 Humanités numériques est 100 % à distance (itic.fc@umpv.fr). Statut habituel : vacataire (non vérifié pour UPV).",
+  "sources": [
+    "https://www.umpv.fr/fr/formations/offre-de-formation/diplome-d-universite-niveau-master-UD/sciences-humaines-et-sociales-SHS/diplome-d-universite-data-scientist-JHKKIH5E.html",
+    "https://www.umpv.fr/fr/formations/offre-de-formation/master-lmd-XB/arts-lettres-langues-ALL/master-1-humanites-numeriques-ead-IADYKE28.html",
+    "https://ufr6.www.univ-montp3.fr/sites/default/files/06_master_miashs_0.pdf",
+    "https://offres-emplois.univ-montp3.fr/"
+  ],
+  "dataQuality": "moyenne : maquette MIASHS détaillée (UE, sous-modules, heures, ECTS) mais fiche datée 2020-2021 ; pas de détail de cours pour le DU ni pour le M1 HN ; aucune offre d'emploi"
+}

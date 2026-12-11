@@ -1,0 +1,53 @@
+{
+  "slug": "um-faculte-economie",
+  "name": "Université de Montpellier - Faculté d'Économie (DU Big Data / Data Analyst)",
+  "kind": "université",
+  "sector": "public",
+  "city": "Montpellier",
+  "website": "https://economie.edu.umontpellier.fr/",
+  "summary": "Faculté d'économie de l'Université de Montpellier. DU Big Data, Data Science et analyse des risques sous Python (1 an, hybride présentiel + Zoom), orienté finance/assurance/risques ; DU Data Analyst signalé dans l'index (page non ouverte).",
+  "programs": [
+    {
+      "name": "DU Big Data, Data Science et analyse des risques sous Python",
+      "level": "bac+4 requis (M1 économétrie / L3 analyse de données conseillé)",
+      "certification": "Diplôme d'université (pas de RNCP indiqué)",
+      "nationalReference": null,
+      "modality": "Hybride : présentiel + distance via Zoom ; formation initiale et continue",
+      "duration": "1 an",
+      "url": "https://formations-en.umontpellier.fr/fr/formations/diplome-universite-niv-form-bac-4-UE/diplome-d-universite-big-data-data-science-et-analyse-des-risques-sous-python-JHVOG40I.html",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/du-big-data-python.md"
+      ],
+      "detailed": true,
+      "courses": [],
+      "objectives": [
+        "Python : pandas, sklearn, Keras, TensorFlow, MongoDB",
+        "Compléter VBA/SQL par du NoSQL (MongoDB) avec Python",
+        "Introduction à la POO pour réseaux de neurones discriminants (analyse de risque)",
+        "Analytics, détection de fraude, big data, aspects juridiques des grandes bases",
+        "Bases du web scraping, text mining, machine learning"
+      ],
+      "note": "La fiche en ligne ne donne que objectifs et compétences ; le programme détaillé est dans une brochure à télécharger non récupérée : aucune liste de cours/heures (aucune invention)."
+    },
+    {
+      "name": "DU Data Analyst (Master Économie numérique)",
+      "level": "non précisé",
+      "certification": "DU",
+      "nationalReference": null,
+      "modality": "non vérifié",
+      "duration": "non vérifié",
+      "url": "https://economie.edu.umontpellier.fr/",
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre trouvée le 2026-12-11. Responsables du DU : Françoise Seyte (francoise.seyte@umontpellier.fr) et Stéphane Mussard (stephane.mussard@umontpellier.fr) ; scolarité eco-scolarite-at-@umontpellier.fr (adresse telle qu'affichée). Les cours sont donnés par des data scientists / professionnels du big data : candidature spontanée possible. Vacations via la plateforme OSE (guide vacataire UM Faculté des Sciences, 2025-2026, applicable à titre indicatif).",
+  "sources": [
+    "https://formations-en.umontpellier.fr/fr/formations/diplome-universite-niv-form-bac-4-UE/diplome-d-universite-big-data-data-science-et-analyse-des-risques-sous-python-JHVOG40I.html",
+    "https://economie.edu.umontpellier.fr/",
+    "https://sciences.edu.umontpellier.fr/files/2025/09/guide-vacataire-2025-2026.pdf"
+  ],
+  "dataQuality": "faible : objectifs et compétences du DU connus mais aucune liste de cours/modules ni volumes horaires (brochure non obtenue) ; aucune offre"
+}

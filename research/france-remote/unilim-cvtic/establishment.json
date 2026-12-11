@@ -1,0 +1,426 @@
+{
+  "slug": "unilim-cvtic",
+  "name": "Université de Limoges - CVTIC (Campus Virtuel TIC)",
+  "kind": "université (campus virtuel de la Faculté des Sciences et Techniques)",
+  "sector": "public",
+  "city": "Limoges",
+  "website": "https://www.sciences.unilim.fr/tic",
+  "summary": "Le Campus Virtuel TIC de la Faculté des Sciences et Techniques de Limoges propose des diplômes à distance (DEUST Webmaster, licences pro, DU). La LP Métiers de l'informatique - Applications Web (RNCP 40106) est suivie en 3 ans exclusivement à distance. Le master Informatique CRYPTIS de l'index est une fiche de présentiel (CM/TD/TP) sans mention de distance.",
+  "programs": [
+    {
+      "name": "LP Métiers de l'informatique - Applications Web (LP MI-AW)",
+      "level": "bac+3",
+      "certification": "Licence professionnelle, RNCP 40106",
+      "nationalReference": null,
+      "modality": "100 % à distance (option campus connecté), stages en présentiel, alternance possible en L3",
+      "duration": "3 ans, 1470 h, 180 ECTS",
+      "url": "https://www.sciences.unilim.fr/tic/licence-professionnelle-metier-de-linformatique-application-web/",
+      "maquetteUrls": [
+        "https://www.sciences.unilim.fr/tic/licence-professionnelle-metier-de-linformatique-application-web/"
+      ],
+      "savedFiles": [
+        "sources/lp-application-web.md"
+      ],
+      "detailed": true,
+      "localSpecifics": "Parcours sur 3 ans (L1 bac, L3 bac+2 en formation continue) ; stages de 4, 8 et 12 semaines ; responsables B. Crespin, S. Delpeyroux, P. Leproux.",
+      "courses": [
+        {
+          "name": "L101 Fonctionnalités et usages de l'Internet",
+          "semesterOrBlock": "S1",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L102 Introduction à la création de contenus",
+          "semesterOrBlock": "S1",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L103 Ordinateurs et périphériques, systèmes d'exploitation",
+          "semesterOrBlock": "S1",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L104 Introduction à la création de sites web",
+          "semesterOrBlock": "S1",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L105 Anglais niveau 1",
+          "semesterOrBlock": "S1",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L106 Hébergement et référencement",
+          "semesterOrBlock": "S1",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L107 Algorithmique",
+          "semesterOrBlock": "S1",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L108 Connaissance de l'entreprise",
+          "semesterOrBlock": "S1",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L109 Intégration et usages des CMS et frameworks",
+          "semesterOrBlock": "S1",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L110 Veille et e-réputation",
+          "semesterOrBlock": "S2",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L111 Stage immersion",
+          "semesterOrBlock": "S2",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L112 Technologies XML",
+          "semesterOrBlock": "S2",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L113 Introduction aux bases de données",
+          "semesterOrBlock": "S2",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L114 Introduction au Javascript",
+          "semesterOrBlock": "S2",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L115 Qualité d'un site web",
+          "semesterOrBlock": "S2",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L116 Ergonomie des interfaces et contenus visuels",
+          "semesterOrBlock": "S2",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L117 Droit du numérique niveau 1",
+          "semesterOrBlock": "S2",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L201 Techniques de communication",
+          "semesterOrBlock": "S3",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L202 Gestion de projet web",
+          "semesterOrBlock": "S3",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L203 Sécurité du web",
+          "semesterOrBlock": "S3",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L204 Web dynamique et bases de données",
+          "semesterOrBlock": "S3",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L205 Administration de serveurs",
+          "semesterOrBlock": "S3",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L220 Javascript avancé",
+          "semesterOrBlock": "S3",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L221 Contenus animés et interactifs",
+          "semesterOrBlock": "S3",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L206 Intégration web",
+          "semesterOrBlock": "S4",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L207 Droit du numérique niveau 2",
+          "semesterOrBlock": "S4",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L208 Anglais niveau 2",
+          "semesterOrBlock": "S4",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L209 Réalisation professionnelle",
+          "semesterOrBlock": "S4",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L222 Introduction aux bibliothèques logicielles",
+          "semesterOrBlock": "S4",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L223 Intégration web avancée",
+          "semesterOrBlock": "S4",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L301 Méthodologie du e-learning",
+          "semesterOrBlock": "S5",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L302 Usages et services innovants",
+          "semesterOrBlock": "S5",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L310 Gestion de projet agiles",
+          "semesterOrBlock": "S5",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L311 Outils du développement",
+          "semesterOrBlock": "S5",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L312 Programmation orientée objet",
+          "semesterOrBlock": "S5",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L313 Bibliothèques logicielles",
+          "semesterOrBlock": "S5",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L314 Webmobile",
+          "semesterOrBlock": "S5",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L315 Bases de données",
+          "semesterOrBlock": "S5",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L303 Anglais",
+          "semesterOrBlock": "S6",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L304 Projet tuteuré",
+          "semesterOrBlock": "S6",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L305 Stage",
+          "semesterOrBlock": "S6",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L316 Diversification des langues",
+          "semesterOrBlock": "S6",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L317 Expérience utilisateurs",
+          "semesterOrBlock": "S6",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        },
+        {
+          "name": "L318 Sécurité des applications web",
+          "semesterOrBlock": "S6",
+          "hours": null,
+          "ects": null,
+          "description": "Intitulé seul (la page ne donne ni heures, ni ECTS, ni contenu par UE).",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "name": "Master Informatique parcours CRYPTIS (cybersécurité) M1-M2",
+      "level": "bac+5",
+      "certification": "Master Informatique (diplôme national)",
+      "modality": "organisation CM/TD/TP, non précisée comme distance",
+      "duration": "2 ans, 120 ECTS",
+      "url": "https://www.sciences.unilim.fr/informatique",
+      "savedFiles": [
+        "sources/master-info-cryptis.pdf"
+      ],
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "LP Métier de l'informatique - Conduite de projets",
+      "level": "bac+3",
+      "url": "https://www.sciences.unilim.fr/tic/licence-professionnelle-metier-de-linformatique-conduite-de-projets/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "DEUST Webmaster et Métiers de l'Internet",
+      "level": "bac+2",
+      "url": "https://www.sciences.unilim.fr/tic/deust-webmaster-et-metiers-de-linternet/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "LP Gestion et Accompagnement de Projets Pédagogiques : Formateurs d'Adultes Spécialisés dans la FOAD",
+      "level": "bac+3",
+      "url": "https://www.sciences.unilim.fr/tic/licence-professionnelle-gestion-et-accompagnement-de-projets-pedagogiques-formateurs-dadultes-specialises-dans-la-foad/",
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune annonce propre au CVTIC. Contact : secretariat-tic@unilim.fr / 05 55 45 73 36 ; direction Guillaume Andrieu. Cadre général : chargé d'enseignement vacataire (activité accessoire) ou agent temporaire vacataire ; dossier avant le 1er octobre (S1) ou le 10 janvier (S2) ; taux indicatif 43,50 EUR/HETD (TD) ; plafonds 64/96/187 HETD selon profil (guide vacataires 2026).",
+  "sources": [
+    "https://www.sciences.unilim.fr/tic",
+    "https://www.sciences.unilim.fr/tic/licence-professionnelle-metier-de-linformatique-application-web/",
+    "https://www.sciences.unilim.fr/wp-content/uploads/sites/7/2023/10/MasterINFO-Cryptis-Qualiopi-A4-09-23VF-web.pdf",
+    "guide vacataires Unilim (délibération CA 03-07-2026, voir offers/1)",
+    "recherche web (recrutement vacataire CVTIC)"
+  ],
+  "dataQuality": "moyenne : liste officielle des UE de la LP à distance mais sans heures ni contenus ; aucune offre d'intervenant trouvée."
+}

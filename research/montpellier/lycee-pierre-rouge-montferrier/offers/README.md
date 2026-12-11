@@ -1,0 +1,1 @@
+Aucune offre d'emploi ou page de recrutement d'intervenant informatique trouvée sur pierrerouge.com (accueil, pages formations, CFA) ni via l'index (jobOffers vide). Candidature spontanée possible via https://pierrerouge.com/contactez-nous ou direction@cfa34.fr (CFA).

@@ -9,6 +9,10 @@ import { z } from "zod";
 import { db } from "@/db";
 import * as s from "@/db/schema";
 import { canManageCourse, getCurrentUser } from "@/lib/auth";
+import { awardXp, XP } from "@/lib/gamification";
+import { revalidatePath } from "next/cache";
+import { getLessonAccess } from "./access";
+import { markLessonCompleted, recomputeProgress } from "./progress";
 import { newId } from "@/lib/ids";
 import { gradeQuiz, quizAnswersSchema, resolveFeedbackMode, resolvePassingScore, toScoreOnly } from "@/lib/quiz/grade";
 import { quizSettingsSchema } from "@/lib/quiz/types";
@@ -79,6 +83,7 @@ export async function submitQuizAttempt(
       completedAt: new Date(),
     });
     attemptsUsed += 1;
+    await afterQuizAttempt(user, quiz, grade.passed, grade.score);
   }
 
   const base = {
@@ -99,6 +104,31 @@ export async function submitQuizAttempt(
     return { ...base, score: scoreOnly.score };
   }
   return { ...base, results: grade.results };
+}
+
+/**
+ * Effets de bord d'une tentative enregistrée : XP, série, badges, et complétion automatique de la leçon
+ * (leçon de type quiz dont le quiz est réussi) pour un étudiant inscrit. Un échec ici n'invalide pas la tentative.
+ */
+async function afterQuizAttempt(user: s.User, quiz: s.Quiz, passed: boolean, score: number): Promise<void> {
+  try {
+    if (passed) {
+      await awardXp(user.id, "quiz", XP.quizPassed, quiz.id);
+      if (score >= 100) await awardXp(user.id, "quiz_perfect", XP.quizPerfect, quiz.id);
+    } else {
+      await awardXp(user.id, "quiz_try", 0, quiz.id);
+    }
+    if (quiz.lessonId) {
+      const access = await getLessonAccess(user, quiz.lessonId);
+      if (access?.enrolled && access.lesson.status === "published") {
+        if (passed && access.lesson.kind === "quiz") await markLessonCompleted(user.id, access.lesson);
+        else await recomputeProgress(user.id, access.course.id);
+        revalidatePath(`/apprendre/${access.course.slug}`, "layout");
+      }
+    }
+  } catch (error) {
+    console.error("[learning] effets de bord du quiz", error);
+  }
 }
 
 /* ------------------------------------------------------------------ */
@@ -134,6 +164,7 @@ export async function saveExerciseResult(input: { lessonId: string; blockId: str
   const where = and(eq(s.exerciseResults.userId, user.id), eq(s.exerciseResults.lessonId, lessonId), eq(s.exerciseResults.blockId, blockId));
   const [existing] = await db.select().from(s.exerciseResults).where(where).limit(1);
   const now = new Date();
+  const firstSolve = solved && !existing?.solved;
   if (existing) {
     const nowSolved = existing.solved || solved;
     await db
@@ -146,6 +177,7 @@ export async function saveExerciseResult(input: { lessonId: string; blockId: str
         updatedAt: now,
       })
       .where(where);
+    if (firstSolve) await awardXp(user.id, "exercise", block.type === "exercise" ? XP.exercise : XP.game, `${lessonId}:${blockId}`);
     return { ok: true, saved: true, solved: nowSolved, attempts: existing.attempts + 1 };
   }
   await db.insert(s.exerciseResults).values({
@@ -158,6 +190,7 @@ export async function saveExerciseResult(input: { lessonId: string; blockId: str
     solvedAt: solved ? now : null,
     updatedAt: now,
   });
+  if (firstSolve) await awardXp(user.id, "exercise", block.type === "exercise" ? XP.exercise : XP.game, `${lessonId}:${blockId}`);
   return { ok: true, saved: true, solved, attempts: 1 };
 }
 
@@ -199,5 +232,8 @@ export async function reviewFlashcard(input: { lessonId: string; blockId: string
   } else {
     await db.insert(s.flashcardReviews).values({ userId: user.id, cardKey, courseId: lesson.courseId, ...next, dueAt, updatedAt: now });
   }
+  // 1 XP « carte » par carte et par jour (idempotent par type + référence).
+  await awardXp(user.id, "flashcard", XP.flashcard, `${cardKey}:${new Date().toISOString().slice(0, 10)}`);
+  revalidatePath("/revisions");
   return { ok: true, saved: true, intervalDays: next.intervalDays, dueAt: dueAt.toISOString() };
 }

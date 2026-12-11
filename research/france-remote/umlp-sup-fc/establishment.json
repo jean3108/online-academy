@@ -1,0 +1,225 @@
+{
+  "slug": "umlp-sup-fc",
+  "name": "Université Marie et Louis Pasteur (SUP-FC) - filière Informatique à distance",
+  "kind": "université (service de formation à distance SUP-FC / CTU)",
+  "sector": "public",
+  "city": "Besançon",
+  "website": "https://sup-fc.univ-fcomte.fr",
+  "summary": "Le SUP-FC propose une filière Informatique entièrement en ligne : masters mention Informatique I2A, DVL et (M2) ITVL en partenariat avec l'ISTIA d'Angers. Note : l'index mentionnait une Licence L3, mais le guide 2026-2027 ne décrit que des masters. Cours en ligne en 2 périodes de 12 semaines, demi-vitesse possible, regroupements en visioconférence, examens en présentiel/télé-examens.",
+  "programs": [
+    {
+      "name": "Master Informatique parcours Informatique Avancée et Applications (I2A) - M1",
+      "level": "bac+4 (M1)",
+      "certification": "Master mention Informatique",
+      "nationalReference": null,
+      "modality": "100 % à distance (voies formation continue et alternance asynchrone)",
+      "duration": "1 an (60 ECTS), demi-vitesse possible sur 2 ans",
+      "url": "https://sup-fc.univ-fcomte.fr/sites/default/files/documents/GDE-INFORMATIQUE-2627-01_3.pdf",
+      "maquetteUrls": [
+        "https://sup-fc.univ-fcomte.fr/sites/default/files/documents/GDE-INFORMATIQUE-2627-01_3.pdf"
+      ],
+      "savedFiles": [
+        "sources/guide-informatique-2627.pdf",
+        "sources/guide-informatique-m1-i2a-extrait.md"
+      ],
+      "detailed": true,
+      "localSpecifics": "UE de 30 h de cours + 24 h de TD sur 12 semaines ; supports numériques, devoirs formatifs facultatifs, examens écrits 2-3 h ; coût 5,90 EUR/ECTS + 254 EUR de droits en 2026-27.",
+      "courses": [
+        {
+          "name": "Algorithmes sur les Graphes et Combinatoire (Y4VII8M1)",
+          "semesterOrBlock": "Période 1 (octobre-janvier)",
+          "hours": null,
+          "ects": 6,
+          "description": "Algorithmique avancée liée aux graphes.",
+          "topics": [
+            "éléments sur les graphes",
+            "algorithmique sur les graphes",
+            "parcours eulériens et hamiltoniens",
+            "programmation dynamique",
+            "programmation linéaire",
+            "programmation gloutonne",
+            "plus court chemin"
+          ]
+        },
+        {
+          "name": "Anglais CTU (Y4VII8M2)",
+          "semesterOrBlock": "Année (octobre-mai)",
+          "hours": null,
+          "ects": 6,
+          "description": "Parcours Moodle + plateforme en ligne, niveau B2, 7 évaluations en contrôle continu.",
+          "topics": [
+            "compétences orales et écrites B2 CECRL"
+          ]
+        },
+        {
+          "name": "Architectures Logicielles à Objet (Y4VII7M1)",
+          "semesterOrBlock": "Période 1 (octobre-janvier)",
+          "hours": null,
+          "ects": 6,
+          "description": "Programmation objet, bibliothèques d'objets, design patterns.",
+          "topics": [
+            "classes, objets, héritage, polymorphisme",
+            "Java : types génériques, collections",
+            "Design Patterns"
+          ]
+        },
+        {
+          "name": "Génie Logiciel (Y4VII7M3) = Évaluation de Programmes (3) + Méthodes et Pratiques Agiles (3)",
+          "semesterOrBlock": "Année",
+          "hours": null,
+          "ects": 6,
+          "description": "UEC annuelle.",
+          "topics": []
+        },
+        {
+          "name": "Évaluation de Programmes (Y4VII731)",
+          "semesterOrBlock": "Période 1 (octobre-janvier)",
+          "hours": null,
+          "ects": 3,
+          "description": "Introduction à la calculabilité et la complexité.",
+          "topics": [
+            "machines de Turing",
+            "décidabilité et indécidabilité",
+            "classes de complexité",
+            "calculs de complexité sur les algorithmes de tris"
+          ]
+        },
+        {
+          "name": "Méthodes et Pratiques Agiles (Y4VII732)",
+          "semesterOrBlock": "Période 2 (février-mai)",
+          "hours": null,
+          "ects": 3,
+          "description": "Génie logiciel et méthodes agiles.",
+          "topics": [
+            "cycles de vie",
+            "SCRUM",
+            "eXtreme Programming"
+          ]
+        },
+        {
+          "name": "Communication et Synchronisation (Y4VII8U5) = Communication (3) + Synchronisation (3)",
+          "semesterOrBlock": "Période 1 (octobre-janvier)",
+          "hours": null,
+          "ects": 6,
+          "description": "Applications et services en réseau, programmation concurrente.",
+          "topics": [
+            "sockets TCP/IP",
+            "protocoles de communication",
+            "services web REST",
+            "exclusion mutuelle",
+            "sémaphores, mutex, moniteurs",
+            "threads Java"
+          ]
+        },
+        {
+          "name": "Réseau (Y4VII8U4)",
+          "semesterOrBlock": "Période 1 (octobre-janvier)",
+          "hours": null,
+          "ects": 6,
+          "description": "Réseaux et sécurité pour le master informatique.",
+          "topics": [
+            "modèle OSI",
+            "Ethernet, CSMA/CD, CRC",
+            "TCP/IP, UDP, DNS, IPv6",
+            "routage",
+            "cryptographie, certificats, IPSEC",
+            "réseaux sans fil, 5G, Wifi",
+            "Wireshark"
+          ]
+        },
+        {
+          "name": "Développement pour le Web Dynamique (Y4VII7M2)",
+          "semesterOrBlock": "Période 2 (février-mai)",
+          "hours": null,
+          "ects": 6,
+          "description": "Sites dynamiques en PHP et MySQL (architecture 3 tiers).",
+          "topics": [
+            "PHP : tableaux, chaînes, objet",
+            "MySQL et SQL",
+            "formulaires et téléchargements",
+            "fichiers et répertoires serveur",
+            "sécurité des applications"
+          ]
+        },
+        {
+          "name": "Informatique Graphique (Y4VII7M4)",
+          "semesterOrBlock": "Période 2 (février-mai)",
+          "hours": null,
+          "ects": 6,
+          "description": "Modélisation et rendu 3D.",
+          "topics": [
+            "calcul vectoriel et matriciel",
+            "OpenGL moderne et shaders",
+            "transformations",
+            "éclairage réaliste"
+          ]
+        },
+        {
+          "name": "Méthodes et Outils pour l'Intelligence Artificielle (Y4VII8M3)",
+          "semesterOrBlock": "Période 2 (février-mai)",
+          "hours": null,
+          "ects": 6,
+          "description": "IA symbolique et non symbolique avec Prolog.",
+          "topics": [
+            "graphes d'états",
+            "contraintes",
+            "systèmes experts",
+            "jeux",
+            "planification",
+            "apprentissage",
+            "linguistique"
+          ]
+        },
+        {
+          "name": "Spécification et Preuve de Programmes (Y4VII7M5)",
+          "semesterOrBlock": "Période 2 (février-mai)",
+          "hours": null,
+          "ects": 6,
+          "description": "Logiques formelles et vérification déductive.",
+          "topics": [
+            "logique des propositions et prédicats avec Why3",
+            "logique de Hoare, invariants",
+            "spécification fonctionnelle",
+            "définitions inductives et récursion"
+          ]
+        },
+        {
+          "name": "PMA ALT M1 / Stage d'alternance M1 (voie alternance uniquement)",
+          "semesterOrBlock": "S7-S8",
+          "hours": null,
+          "ects": 24,
+          "description": "Projet et stage de la voie alternance (12 + 12 ECTS), sans descriptif détaillé extrait.",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "name": "Master Informatique parcours I2A - M2",
+      "level": "bac+5",
+      "url": "https://sup-fc.univ-fcomte.fr/sites/default/files/documents/GDE-INFORMATIQUE-2627-01_3.pdf",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Master Informatique parcours Développement et Validation du Logiciel (DVL) M1-M2",
+      "level": "bac+4/5",
+      "url": "https://sup-fc.univ-fcomte.fr/sites/default/files/documents/GDE-INFORMATIQUE-2627-01_3.pdf",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Master Informatique parcours Ingénierie du Test et de la Validation Logiciels et systèmes (ITVL) - M2 (avec ISTIA Angers)",
+      "level": "bac+5",
+      "url": "https://sup-fc.univ-fcomte.fr/sites/default/files/documents/GDE-INFORMATIQUE-2627-01_3.pdf",
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre trouvée. Équipe composée d'enseignants de l'université (L. Philippe, N. Vacelet, F. Bouquet, A. Giorgetti, F. Dadeau...). Contacts : sup-fc@univ-fcomte.fr, 03 81 66 58 70 ; responsables pédagogiques Laurent Philippe (M1, M2 I2A) et Fabrice Bouquet (M1, M2 DVL, ITVL) ; scolarité ctu-informatique@univ-fcomte.fr. Statut vacataire non documenté.",
+  "sources": [
+    "https://sup-fc.univ-fcomte.fr/sites/default/files/documents/GDE-INFORMATIQUE-2627-01_3.pdf",
+    "https://sup-fc.univ-fcomte.fr"
+  ],
+  "dataQuality": "moyenne : guide officiel 2026-2027 avec descriptions de 12 UE du M1 I2A (heures par UE : 30 h CM + 24 h TD théoriques) ; offres d'emploi absentes ; les masters DVL/ITVL non détaillés."
+}

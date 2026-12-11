@@ -1,0 +1,76 @@
+{
+  "slug": "lycee-pierre-rouge-montferrier",
+  "name": "Lycée privé Saint-Joseph Pierre Rouge",
+  "kind": "lycée",
+  "sector": "privé sous contrat",
+  "city": "Montferrier-sur-Lez",
+  "website": "https://pierrerouge.com/",
+  "summary": "Lycée polyvalent privé catholique sous contrat (collège, lycée GT, lycée pro, CPGE PCSI/PSI, BTS, CFA du Languedoc). Offre informatique/numérique : STI2D SIN, bac pro CIEL, BTS CIEL option B (électronique et réseaux), BTS Systèmes numériques en alternance. Les pages de programme ne publient pas de liste de cours détaillée.",
+  "programs": [
+    {
+      "name": "BTS CIEL option B Électronique et Réseaux",
+      "level": "bac+2",
+      "certification": "BTS CIEL (diplôme d'État)",
+      "nationalReference": "BTS CIEL option B",
+      "modality": "présentiel, voie scolaire ; alternance via CFA34 (BTS Systèmes Numériques)",
+      "duration": "2 ans",
+      "url": "https://pierrerouge.com/enseignement-superieur/bts-ciel/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bts-ciel.md",
+        "sources/cfa-languedoc.md"
+      ],
+      "courses": [],
+      "localSpecifics": "Accès : STI2D, bac général scientifique, bac pro CIEL. Poursuite : Bachelor Data et Cybersécurité, ATS, licence pro. Pas de maquette locale publiée."
+    },
+    {
+      "name": "Bac pro CIEL",
+      "level": "bac",
+      "certification": "Baccalauréat professionnel CIEL",
+      "nationalReference": "Bac pro CIEL",
+      "modality": "présentiel",
+      "duration": "3 ans après la 3e",
+      "url": "https://pierrerouge.com/lycee-professionnel/bac-pro-sn/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bac-pro-ciel.md"
+      ],
+      "courses": []
+    },
+    {
+      "name": "Bac techno STI2D spécialité SIN",
+      "level": "bac",
+      "certification": "Baccalauréat technologique STI2D",
+      "nationalReference": "STI2D SIN",
+      "modality": "présentiel",
+      "duration": "2 ans (1re-terminale)",
+      "url": "https://pierrerouge.com/lycee-general-et-technologique/bac-techno-sti2d/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bac-techno-sti2d.md"
+      ],
+      "courses": []
+    },
+    {
+      "name": "Spécialité NSI (voie générale)",
+      "level": "bac",
+      "certification": "Baccalauréat général",
+      "nationalReference": "NSI Première/Terminale",
+      "url": "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-prive-polyvalent-saint-joseph-pierre-rouge",
+      "courses": [],
+      "localSpecifics": "Signalée dans l'index ; non confirmée par les pages consultées."
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune annonce publique. Privé sous contrat : contact via https://pierrerouge.com/contactez-nous, tél. 04 99 58 33 40 ; pour l'alternance/CFA : direction@cfa34.fr (Céline Galindo). Statut à vérifier (maître délégué rectorat/contrat de droit privé, vacations possibles au CFA).",
+  "sources": [
+    "https://pierrerouge.com/",
+    "https://pierrerouge.com/enseignement-superieur/bts-ciel/",
+    "https://pierrerouge.com/lycee-professionnel/bac-pro-sn/",
+    "https://pierrerouge.com/lycee-general-et-technologique/bac-techno-sti2d/",
+    "https://pierrerouge.com/enseignement-superieur/le-centre-de-formation-par-alternance/",
+    "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-prive-polyvalent-saint-joseph-pierre-rouge (403 en direct ; via recherche)",
+    "https://diplomeo.com/etablissement-lycee_prive_polyvalent_st_joseph_pierre_rouge-23619 (résultat de recherche)"
+  ],
+  "dataQuality": "moyenne : formations et contacts confirmés sur le site officiel, mais aucun programme/cours détaillé ni maquette publiés ; liste de cours volontairement vide."
+}

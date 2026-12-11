@@ -1,0 +1,101 @@
+title: Python — les fondamentaux de la programmation
+subtitle: De la première ligne de code à un petit programme complet, pas à pas
+description: |-
+  Ce cours vous apprend à **programmer** avec Python, depuis zéro. Vous découvrirez les variables, les conditions, les boucles et les fonctions, puis les structures de données (listes, tuples, dictionnaires, ensembles), la lecture et l'écriture de fichiers, la gestion des erreurs et les modules de la bibliothèque standard.
+
+  Chaque leçon alterne explications courtes, code que vous exécutez et modifiez dans votre navigateur, exercices auto-corrigés et quiz. Vous apprendrez aussi les réflexes d'un développeur : écrire des tests simples avec `assert`, respecter les conventions de style (PEP 8) et déboguer méthodiquement.
+
+  Le cours se termine par un mini-projet guidé (un gestionnaire de notes) et un quiz final. Aucune installation n'est nécessaire pour suivre : tout s'exécute dans la page. Aucune connaissance préalable en programmation n'est requise.
+level: debutant
+durationHours: 16
+category: programmation
+emoji: 🐍
+tags:
+  - python
+  - programmation
+  - algorithmique
+  - débutant
+  - fondamentaux
+objectives:
+  - Écrire un programme Python utilisant variables, expressions, entrées et sorties
+  - Choisir et écrire les bonnes structures de contrôle (conditions, boucles for et while) pour résoudre un problème
+  - Définir et appeler des fonctions avec paramètres et valeur de retour, en maîtrisant la portée des variables
+  - Manipuler chaînes, listes, tuples, dictionnaires et ensembles, y compris avec des compréhensions
+  - Lire et écrire des fichiers texte et gérer les erreurs avec try/except
+  - Utiliser des modules de la bibliothèque standard et vérifier son code avec des tests assert
+  - Appliquer les conventions de nommage et de style PEP 8 et déboguer un programme de façon méthodique
+prerequisites:
+  - Savoir utiliser un ordinateur et un navigateur web
+  - Aucune connaissance en programmation n'est nécessaire
+  - Des notions de mathématiques de collège suffisent (opérations, pourcentages)
+status: published
+modules:
+  - title: Premiers pas — écrire et exécuter un programme
+    description: Variables, types, expressions, entrées/sorties et conditions.
+    lessons:
+      - 01-premier-programme
+      - 02-types-et-expressions
+      - 03-conditions
+      - 04-quiz-module-1
+  - title: Répéter et structurer — boucles et fonctions
+    description: Boucles for et while, fonctions, portée des variables et premiers tests.
+    lessons:
+      - 05-boucles
+      - 06-fonctions
+      - 07-portee-et-tests
+      - 08-quiz-module-2
+  - title: Organiser les données — chaînes et collections
+    description: Chaînes, listes, tuples, dictionnaires, ensembles et compréhensions.
+    lessons:
+      - 09-chaines
+      - 10-listes-et-tuples
+      - 11-dictionnaires-et-ensembles
+      - 12-comprehensions
+      - 13-quiz-module-3
+  - title: Des programmes robustes — fichiers, erreurs et qualité
+    description: Fichiers texte, exceptions, bibliothèque standard, bonnes pratiques, débogage, projet et quiz final.
+    lessons:
+      - 14-fichiers-texte
+      - 15-exceptions
+      - 16-modules-standard
+      - 17-bonnes-pratiques-debogage
+      - 18-quiz-module-4
+      - 19-mini-projet
+      - 20-quiz-final
+faq:
+  - q: Dois-je installer Python pour suivre ce cours ?
+    a: |-
+      Non. Les blocs de code marqués « exécutable » tournent directement dans votre navigateur : vous pouvez les modifier et les relancer à volonté.
+      Pour programmer en dehors du cours, installez Python 3.12 ou plus récent depuis le site officiel python.org.
+  - q: Je n'ai jamais programmé et je ne suis pas « matheux ». Est-ce pour moi ?
+    a: |-
+      Oui. Programmer demande de la **méthode** et de la **patience** bien plus que des mathématiques. Le cours n'utilise que des opérations de collège,
+      et chaque notion est introduite par un exemple concret avant le vocabulaire.
+  - q: Pourquoi Python plutôt qu'un autre langage pour débuter ?
+    a: |-
+      Sa syntaxe est proche du langage naturel, il demande peu de « cérémonie » pour afficher un résultat, et il est massivement utilisé
+      (web, données, automatisation, enseignement). Les notions apprises ici (variables, boucles, fonctions) se retrouvent dans tous les langages.
+    lesson: premier-programme
+  - q: Quelle différence entre `=` et `==` ?
+    a: |-
+      `=` est l'**affectation** : `age = 17` range la valeur 17 dans la variable `age`. `==` est la **comparaison** : `age == 17` est une expression qui vaut `True` ou `False`.
+    lesson: conditions
+  - q: Mon programme affiche une erreur rouge incompréhensible. Que faire ?
+    a: |-
+      Lisez le message **de bas en haut** : la dernière ligne donne le type d'erreur et la cause, les lignes au-dessus indiquent où elle s'est produite.
+      La leçon sur le débogage détaille une méthode en quatre étapes.
+    lesson: bonnes-pratiques-debogage
+  - q: Quelle est la différence entre une liste et un tuple ?
+    a: |-
+      Une liste est **modifiable** (on peut ajouter, retirer, remplacer des éléments), un tuple est **immuable**. On choisit un tuple pour un groupe fixe de valeurs
+      (des coordonnées, un couple nom/âge) et une liste pour une collection qui évolue.
+    lesson: listes-et-tuples
+  - q: Dois-je apprendre les compréhensions de listes tout de suite ?
+    a: |-
+      Pas dès le premier jour : une boucle `for` classique fait exactement le même travail. Les compréhensions sont une écriture plus compacte, que l'on adopte
+      quand les boucles simples sont à l'aise. Elles sont abordées dans le module 3.
+    lesson: comprehensions
+  - q: Pourquoi écrire des tests alors que je vois bien que mon programme marche ?
+    a: |-
+      Parce qu'on ne voit pas tout. Un test vérifie en une seconde, et à chaque modification, que le comportement attendu n'a pas changé. C'est le meilleur filet de sécurité d'un débutant.
+    lesson: portee-et-tests

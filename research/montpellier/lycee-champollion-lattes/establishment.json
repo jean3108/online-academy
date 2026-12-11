@@ -1,0 +1,61 @@
+{
+  "slug": "lycee-champollion-lattes",
+  "name": "Lycée polyvalent Jean-François Champollion",
+  "kind": "lycée",
+  "sector": "public",
+  "city": "Lattes",
+  "website": "https://jean-francois-champollion-lattes.mon-ent-occitanie.fr/",
+  "summary": "Lycée public polyvalent labellisé lycée des métiers de la communication et des usages du numérique. Informatique : spécialité NSI (voie générale) et STI2D SIN ; BTS orientés audiovisuel/communication (pas de BTS informatique).",
+  "programs": [
+    {
+      "name": "Bac techno STI2D enseignement spécifique SIN",
+      "level": "bac",
+      "certification": "Baccalauréat technologique STI2D",
+      "nationalReference": "STI2D SIN",
+      "modality": "présentiel temps plein",
+      "duration": "1 an (terminale ; 1re STI2D en amont)",
+      "url": "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-polyvalent-champollion/bac-techno-sti2d-sciences-et-technologies-de-l-industrie-et-du-developpement-durable-enseignement-specifique-systemes-d-information-et-numerique",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/onisep-liste-formations.md",
+        "sources/diplomeo-sti2d-sin.md"
+      ],
+      "courses": []
+    },
+    {
+      "name": "Spécialité NSI (1re/Tle générale)",
+      "level": "bac",
+      "certification": "Baccalauréat général",
+      "nationalReference": "NSI Première/Terminale",
+      "url": "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-polyvalent-champollion/classe-de-1re-generale",
+      "courses": [],
+      "savedFiles": [
+        "sources/onisep-liste-formations.md"
+      ]
+    },
+    {
+      "name": "BTS métiers de l'audiovisuel (gestion de production ; montage et postproduction)",
+      "level": "bac+2",
+      "certification": "BTS",
+      "modality": "temps plein",
+      "duration": "2 ans",
+      "url": "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-polyvalent-champollion"
+    },
+    {
+      "name": "BTS ERPC option A plurimédia / option B imprimés",
+      "level": "bac+2",
+      "certification": "BTS",
+      "modality": "apprentissage",
+      "duration": "2 ans",
+      "url": "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-polyvalent-champollion/bts-etudes-de-realisation-d-un-projet-de-communication-option-a-etudes-de-realisation-de-produits-plurimedia"
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Établissement public : enseignement assuré par des personnels de l'Éducation nationale (concours, contractuels via le rectorat de Montpellier). Pas de recrutement d'intervenants à distance observé. Contact secrétariat : 04 67 13 67 13, ce.0341794r@ac-montpellier.fr.",
+  "sources": [
+    "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-polyvalent-champollion",
+    "https://diplomeo.com/diplomes/159104",
+    "https://jean-francois-champollion-lattes.mon-ent-occitanie.fr/ (inaccessible)"
+  ],
+  "dataQuality": "faible : seule la liste des formations (Onisep) est confirmée ; aucun programme ni maquette locale ; liste de cours vide."
+}

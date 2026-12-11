@@ -52,7 +52,7 @@ export const users = sqliteTable(
     /** Dernier jour d'activité au format YYYY-MM-DD (fuseau Europe/Paris). */
     streakLastDay: text("streak_last_day"),
     preferences: text("preferences", { mode: "json" })
-      .$type<{ theme?: "light" | "dark" | "system"; emailNotifications?: boolean; dailyGoalMinutes?: number }>()
+      .$type<{ theme?: "light" | "dark" | "system"; emailNotifications?: boolean; dailyGoalMinutes?: number; leaderboardOptOut?: boolean }>()
       .notNull()
       .default({}),
     disabledAt: integer("disabled_at", { mode: "timestamp" }),

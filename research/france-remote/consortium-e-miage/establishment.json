@@ -1,0 +1,281 @@
+{
+  "slug": "consortium-e-miage",
+  "name": "Consortium e-MIAGE (Lyon 1, Nantes, Grenoble, Toulouse...)",
+  "kind": "université (consortium de masters MIAGE à distance)",
+  "sector": "public",
+  "city": "Multi-sites (détail : Nantes Université, Lyon 1)",
+  "website": "https://polytech.univ-lyon1.fr/english-version/programs/computer-science/e-miage",
+  "summary": "Master MIAGE (informatique appliquée à la gestion) 100 % à distance proposé par un consortium d'universités. Sélection au niveau du consortium national e-MIAGE ; à Nantes, seul le M1 est décrit (ouvert depuis 2017, M2 en construction), chaque module est enseigné à distance (40 h EAD) et porte un code de module e-miage (C106, C307...). Lyon 1 présente un master e-MIAGE réservé à la formation continue.",
+  "programs": [
+    {
+      "name": "M1 MIAGE parcours e-MIAGE (Nantes Université)",
+      "level": "bac+4 (M1)",
+      "certification": "Master mention MIAGE, M1 (diplôme national)",
+      "nationalReference": null,
+      "modality": "100 % à distance",
+      "duration": "1 an, 60 ECTS (S1 30 + S2 30)",
+      "url": "https://sciences-techniques.univ-nantes.fr/programme-du-m1-miage-e-miage",
+      "maquetteUrls": [
+        "https://sciences-techniques.univ-nantes.fr/programme-du-m1-miage-e-miage"
+      ],
+      "savedFiles": [
+        "sources/m1-miage-nantes.pdf",
+        "sources/m1-miage-emiage-nantes-extrait.md"
+      ],
+      "detailed": true,
+      "localSpecifics": "Modules mutualisés du consortium (codes e-miage). Note seuil 10/20 pour le bloc professionnalisation, note plancher 8/20 pour les autres modules.",
+      "courses": [
+        {
+          "name": "Analyse et fouille des données (XMS1IU680, module e-miage C106)",
+          "semesterOrBlock": "Semestre 1 (UE fondamentales)",
+          "hours": 40,
+          "ects": 3,
+          "description": "Extraire des informations non connues des bases de données.",
+          "topics": [
+            "analyse en composantes principales",
+            "analyse des correspondances",
+            "méthodes de classification",
+            "réseaux neuronaux",
+            "arbres de décision",
+            "méthodes de segmentation",
+            "caractéristiques d'un nuage de points"
+          ]
+        },
+        {
+          "name": "Anglais (XMS1AU020, C507)",
+          "semesterOrBlock": "Semestre 1 (UE fondamentales)",
+          "hours": 40,
+          "ects": 2,
+          "description": "Anglais professionnel et technique, oral et écrit.",
+          "topics": [
+            "vocabulaire préprofessionnel et professionnel",
+            "rédaction de resort reports à partir de documents audio-visuels et écrits"
+          ]
+        },
+        {
+          "name": "Gestion financière et contrôle de gestion (XMS1IU640, C409)",
+          "semesterOrBlock": "Semestre 1 (UE fondamentales)",
+          "hours": 40,
+          "ects": 3,
+          "description": "Gouvernance du SI et outils de pilotage de la performance économique.",
+          "topics": [
+            "information comptable et financière",
+            "analyse financière",
+            "sources de financement",
+            "choix des investissements informatiques",
+            "budget et contrôle"
+          ]
+        },
+        {
+          "name": "Intégration d'applications (XMS1IU630, C307)",
+          "semesterOrBlock": "Semestre 1 (UE fondamentales)",
+          "hours": 40,
+          "ects": 3,
+          "description": "Principes d'un ERP, techniques de gestion de projet, schémas d'intégration.",
+          "topics": [
+            "EDI",
+            "CRM",
+            "SCM",
+            "EAI",
+            "ERP : du concept à la démarche d'intégration"
+          ]
+        },
+        {
+          "name": "Ingénierie du logiciel (XMS1IU610, C306)",
+          "semesterOrBlock": "Semestre 1 (UE fondamentales)",
+          "hours": 40,
+          "ects": 3,
+          "description": "Méthodes et techniques de développement de gros logiciels.",
+          "topics": [
+            "cycle de vie",
+            "cahier des charges",
+            "normes ISO de qualité",
+            "patrons de conception",
+            "programmation par composants",
+            "gestion des exceptions",
+            "stratégies de tests",
+            "gestion de configurations",
+            "CMMI",
+            "TP en C, ADA, Java"
+          ]
+        },
+        {
+          "name": "Processus de conception de systèmes d'information (XMS1IU620, B350)",
+          "semesterOrBlock": "Semestre 1 (UE fondamentales)",
+          "hours": 40,
+          "ects": 3,
+          "description": "Modélisation à objets et UML.",
+          "topics": [
+            "approche objet, des modèles au code",
+            "notation UML",
+            "modélisation des exigences et des processus métiers",
+            "modèles d'analyse aux modèles de code"
+          ]
+        },
+        {
+          "name": "Architectures client-serveur (XMS1IU650, C216)",
+          "semesterOrBlock": "Semestre 1 (UE fondamentales)",
+          "hours": 40,
+          "ects": 3,
+          "description": "Architectures réparties.",
+          "topics": [
+            "client/serveur de données et distribué",
+            "transactionnel",
+            "architecture n niveaux",
+            "serveurs d'applications",
+            "middlewares",
+            "RPC, DCE",
+            "couplage serveur Web / base de données",
+            "HTML et XML"
+          ]
+        },
+        {
+          "name": "Bases de données avancées (XMS1IU600, C215)",
+          "semesterOrBlock": "Semestre 1 (UE fondamentales)",
+          "hours": 40,
+          "ects": 3,
+          "description": "Évolutions vers l'objet, bases distribuées et décisionnel.",
+          "topics": [
+            "relationnel-objet",
+            "bases distribuées",
+            "bases déductives",
+            "XML et données semi-structurées",
+            "bases multimédia",
+            "entrepôts de données",
+            "structures multidimensionnelles"
+          ]
+        },
+        {
+          "name": "Réseaux et Protocoles (XMS1IU660, C214)",
+          "semesterOrBlock": "Semestre 1 (UE fondamentales)",
+          "hours": 40,
+          "ects": 3,
+          "description": "Organisation physique et logique d'un réseau, protocoles.",
+          "topics": [
+            "réseaux locaux",
+            "TCP/IP",
+            "réseaux longue distance",
+            "commutation de paquets",
+            "interconnexion",
+            "routage statique et dynamique",
+            "équipements actifs et passifs"
+          ]
+        },
+        {
+          "name": "Processus stochastiques et simulation (XMS1IU670, C107)",
+          "semesterOrBlock": "Semestre 1 (UE fondamentales)",
+          "hours": 40,
+          "ects": 2,
+          "description": "Fondements des processus stochastiques et de la simulation.",
+          "topics": [
+            "processus de Markov",
+            "processus de Poisson",
+            "phénomènes d'attente",
+            "gestion de stocks",
+            "usure et renouvellement",
+            "démarche de simulation, vérification et validation"
+          ]
+        },
+        {
+          "name": "Techniques de base de l'intelligence artificielle (XMS1IU690, C217)",
+          "semesterOrBlock": "Semestre 1 (UE fondamentales)",
+          "hours": 40,
+          "ects": 2,
+          "description": "Concepts et techniques de base de l'IA.",
+          "topics": [
+            "logique des propositions et des prédicats",
+            "unification, Herbrand",
+            "Prolog (GNU-Prolog)",
+            "programmation par contraintes",
+            "ontologies",
+            "algorithmes de recherche",
+            "algorithmes génétiques",
+            "réseaux de neurones",
+            "systèmes experts"
+          ]
+        },
+        {
+          "name": "Unix avancé (XMS2IU610, C224) - au choix",
+          "semesterOrBlock": "Semestre 2 (UE au choix)",
+          "hours": 40,
+          "ects": 3,
+          "description": "Programmation répartie dans le monde Unix.",
+          "topics": [
+            "processus",
+            "signaux",
+            "tubes",
+            "sockets",
+            "RPC"
+          ]
+        },
+        {
+          "name": "Jeux d'entreprise (XMS2IU600, C410) - au choix",
+          "semesterOrBlock": "Semestre 2 (UE au choix)",
+          "hours": 40,
+          "ects": 3,
+          "description": "Simulation d'entreprise pour illustrer la prise de décision.",
+          "topics": [
+            "élaboration de stratégies",
+            "décisions sur périodes successives",
+            "analyse des informations de gestion"
+          ]
+        },
+        {
+          "name": "Stage (XMS2IU620, C603)",
+          "semesterOrBlock": "Semestre 2 (professionnalisation)",
+          "hours": 40,
+          "ects": 15,
+          "description": "Projet transdisciplinaire mobilisant les compétences acquises.",
+          "topics": [
+            "livret de compétences MIAGE"
+          ]
+        },
+        {
+          "name": "Projet de conception (XMS2IU640)",
+          "semesterOrBlock": "Semestre 2",
+          "hours": 40,
+          "ects": 4,
+          "description": "Intitulé et volume figurant au programme ; description non extraite.",
+          "topics": []
+        },
+        {
+          "name": "Etudes et Recherche (XMS2IU650)",
+          "semesterOrBlock": "Semestre 2",
+          "hours": 40,
+          "ects": 4,
+          "description": "Intitulé et volume figurant au programme ; description non extraite.",
+          "topics": []
+        },
+        {
+          "name": "Projet de Programmation (XMS2IU630)",
+          "semesterOrBlock": "Semestre 2",
+          "hours": 40,
+          "ects": 4,
+          "description": "Intitulé et volume figurant au programme ; description non extraite.",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "name": "Master MIAGE e-MIAGE (Université Claude Bernard Lyon 1), M1 et M2",
+      "level": "bac+4 / bac+5",
+      "certification": "Master MIAGE (diplôme national)",
+      "modality": "100 % à distance, formation continue uniquement",
+      "duration": "2 ans, crédits au choix par semestre",
+      "url": "https://polytech.univ-lyon1.fr/english-version/programs/computer-science/e-miage",
+      "savedFiles": [
+        "sources/lyon1-emiage-presentation.md"
+      ],
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre publiée trouvée. Recrutement via chaque université partenaire : à Nantes, responsable du M1 e-MIAGE Salima Hamma (les UE ont des responsables : P. André, M. Catalo, E. Desmontils, C. Jacquin, C. Suaudeau) ; à Lyon 1, formation continue Ahmed Bounekkar et responsable de formation Stéphanie Chiesa (emiage.univ-lyon1.fr). Statut probable : vacataire ou enseignant-chercheur de l'université partenaire (non confirmé).",
+  "sources": [
+    "https://sciences-techniques.univ-nantes.fr/programme-du-m1-miage-e-miage",
+    "https://polytech.univ-lyon1.fr/english-version/programs/computer-science/e-miage",
+    "recherche web (e-miage recrutement vacataires)"
+  ],
+  "dataQuality": "bonne pour le M1 Nantes (maquette officielle 2025-2026 avec objectifs et contenus de 14 UE ; descriptions de 3 UE de S2 non extraites), faible pour le recrutement (aucune offre)."
+}

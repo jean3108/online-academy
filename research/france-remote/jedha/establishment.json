@@ -1,0 +1,226 @@
+{
+ "slug": "jedha",
+ "name": "Jedha Bootcamp",
+ "kind": "bootcamp",
+ "sector": "privé",
+ "city": "Paris (14 campus France/Europe) + distanciel",
+ "website": "https://www.jedha.co",
+ "summary": "Bootcamp en IA, Data, Cybersécurité et Product Builder ; formations Essentials (75 h), Fullstack (450 h), Lead (150 h), Skills ; présentiel ou distanciel, temps plein ou partiel ; pédagogie 70 % pratique / 30 % théorie. Intervenants majoritairement freelances.",
+ "programs": [
+  {
+   "name": "Data Essentials",
+   "level": "sans niveau (débutant)",
+   "certification": "attestation de fin de formation (pas de titre RNCP indiqué sur la page)",
+   "nationalReference": null,
+   "modality": "présentiel ou distanciel ; temps plein ou partiel",
+   "duration": "75 h",
+   "url": "https://www.jedha.co/formations/formation-data-analyst",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/data-essentials.md"
+   ],
+   "courses": [
+    {
+     "name": "Data visualisation & Data mining",
+     "semesterOrBlock": "Module 1",
+     "hours": null,
+     "ects": null,
+     "description": "Premiers pas en BI avec Tableau.",
+     "topics": [
+      "import de données dans Tableau",
+      "tableaux de bord",
+      "data mining"
+     ]
+    },
+    {
+     "name": "SQL & Cloud Computing",
+     "semesterOrBlock": "Module 2",
+     "hours": null,
+     "ects": null,
+     "description": "SQL et cloud GCP.",
+     "topics": [
+      "WHERE, ORDER BY, DISTINCT",
+      "JOIN, COUNT, SUM, AVG, GROUP BY, HAVING",
+      "Google Cloud Platform, Data Lake",
+      "Data Warehouse, ETL"
+     ]
+    },
+    {
+     "name": "Python & Statistiques",
+     "semesterOrBlock": "Module 3",
+     "hours": null,
+     "ects": null,
+     "description": "Statistiques et Python.",
+     "topics": [
+      "moyenne, médiane, variance, Z-score, intervalle de confiance",
+      "variables, conditions, boucles",
+      "Pandas",
+      "A/B tests"
+     ]
+    },
+    {
+     "name": "Machine Learning",
+     "semesterOrBlock": "Module 4",
+     "hours": null,
+     "ects": null,
+     "description": "Premiers modèles ML.",
+     "topics": [
+      "régression linéaire avec Scikit-learn et matplotlib",
+      "régression logistique, classification",
+      "arbres de décision, Random Forest"
+     ]
+    },
+    {
+     "name": "Projet final",
+     "semesterOrBlock": "Module 5",
+     "hours": null,
+     "ects": null,
+     "description": "Analyse prédictive sur un jeu de données choisi, restitution à la promotion.",
+     "topics": [
+      "ML en Python",
+      "data visualisation"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cybersécurité Lead",
+   "level": "avancé (post-Fullstack ou niveau avancé)",
+   "certification": "attestation de fin de formation",
+   "nationalReference": null,
+   "modality": "présentiel ou distanciel ; temps plein ou partiel",
+   "duration": "150 h",
+   "url": "https://www.jedha.co/formations/formation-expert-en-cybersecurite",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/cybersecurite-lead.md"
+   ],
+   "courses": [
+    {
+     "name": "Risk Management & Gouvernance",
+     "semesterOrBlock": "Module 1",
+     "hours": null,
+     "ects": null,
+     "description": "Gestion des risques et audits de conformité.",
+     "topics": [
+      "ISO 27005, NIST SP 800-30",
+      "ISO 27001, COBIT",
+      "restitution aux parties prenantes"
+     ]
+    },
+    {
+     "name": "Pentest & Offensive Security Avancée",
+     "semesterOrBlock": "Module 2",
+     "hours": null,
+     "ects": null,
+     "description": "Audit en conditions réelles d'une entreprise fictive sur labs.",
+     "topics": [
+      "analyse de code source",
+      "sécurité des API",
+      "pipelines CI/CD",
+      "sécurité Cloud",
+      "IAM",
+      "rapports d'audit"
+     ]
+    },
+    {
+     "name": "Privacy Protection",
+     "semesterOrBlock": "Module 3",
+     "hours": null,
+     "ects": null,
+     "description": "Normes sur les données utilisateurs.",
+     "topics": [
+      "GDPR, CCPA",
+      "privacy by design / by default",
+      "DPIA"
+     ]
+    },
+    {
+     "name": "Incident Management",
+     "semesterOrBlock": "Module 4",
+     "hours": null,
+     "ects": null,
+     "description": "Réponse aux crises cyber.",
+     "topics": [
+      "ransomware, DDoS",
+      "plan de réponse aux incidents",
+      "analyse forensique",
+      "reverse engineering : IDA Pro, Ghidra, Radare 2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IA / Data / Cybersécurité / Product Builder (Essentials, Fullstack 450 h, Lead 150 h)",
+   "level": "n/a",
+   "certification": null,
+   "nationalReference": null,
+   "modality": "mixte",
+   "duration": "75 h / 450 h / 150 h",
+   "url": "https://www.jedha.co",
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "courses": []
+  },
+  {
+   "name": "Skills : IA Générative 42 h, Cloud DevOps 187 h, Power BI PL-300 42 h, ISO 27001 42 h",
+   "level": "n/a",
+   "certification": null,
+   "nationalReference": null,
+   "modality": "mixte",
+   "duration": "42-187 h",
+   "url": "https://www.jedha.co",
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "courses": []
+  },
+  {
+   "name": "Bachelors & Mastères IA & Data (post-bac, moins de 25 ans)",
+   "level": "post-bac",
+   "certification": null,
+   "nationalReference": null,
+   "modality": "non vérifiée",
+   "duration": null,
+   "url": "https://www.jedha.co",
+   "maquetteUrls": [],
+   "savedFiles": [],
+   "courses": []
+  }
+ ],
+ "jobOffers": [
+  {
+   "title": "Teacher AI-Essential (remote/hybride)",
+   "url": "https://www.collective.work/jobs/en/teacher-ai-essential-pprk",
+   "date": "19/03/2026",
+   "contract": "freelance (2 400 EUR/jour)",
+   "remote": "remote / hybride",
+   "subjects": [
+    "IA"
+   ],
+   "savedFile": "offers/1-teacher-ai-essential.md"
+  },
+  {
+   "title": "Teacher Assistant AI Essential / Cybersécurité",
+   "url": "https://www.wizbii.com/company/collective-work",
+   "date": "2026",
+   "contract": "freelance (800 / 400 EUR)",
+   "remote": "présentiel Paris",
+   "subjects": [
+    "IA",
+    "cybersécurité"
+   ],
+   "savedFile": "offers/2-teacher-assistants-paris.md"
+  }
+ ],
+ "teachingOpportunities": "Page « Devenir professeur » sur https://www.jedha.co/professeurs (formulaire de prise de rendez-vous /lp/teacher-call-booking) ; recrutement via Collective.work en freelance (missions ponctuelles, parfois remote) et Welcome to the Jungle. Profils recherchés : experts en activité (data, IA, cyber) avec capacité de vulgarisation. Aucune offre 100 % distancielle ouverte vérifiée.",
+ "sources": [
+  "https://www.jedha.co",
+  "https://www.jedha.co/formations/formation-data-analyst",
+  "https://www.jedha.co/formations/formation-expert-en-cybersecurite",
+  "https://www.jedha.co/formations/formation-ia",
+  "https://www.jedha.co/professeurs",
+  "https://www.collective.work/jobs/en/teacher-ai-essential-pprk",
+  "https://www.wizbii.com/company/collective-work/job/teacher-cloud-devops-freelance"
+ ],
+ "dataQuality": "moyenne : deux cursus détaillés d'après les pages officielles ; pas de volume horaire par module ni de titre RNCP ; offres via résumé de recherche (Collective.work bloqué)"
+}

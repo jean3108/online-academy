@@ -1,0 +1,93 @@
+title: SQL et bases de données relationnelles
+subtitle: Interroger, modifier et concevoir une base de données, de la première requête à la sécurité
+description: |-
+  Ce cours vous apprend à parler à une base de données. Vous partez de zéro : qu'est-ce qu'une table, une clé, une relation ? Puis vous écrivez de vrais ordres SQL sur une base de librairie en ligne, de la simple lecture jusqu'aux jointures, agrégats et sous-requêtes.
+
+  Vous apprenez ensuite à modifier les données, à créer un schéma avec ses contraintes, à le concevoir avec le modèle entité-association et à le normaliser jusqu'à la troisième forme normale. Le dernier module aborde ce qui distingue un travail amateur d'un travail professionnel : index, transactions, vues et protection contre les injections SQL.
+
+  Tout s'exécute dans votre navigateur (SQLite), sans installation. Environ la moitié du temps est consacrée à la pratique : bacs à sable, exercices corrigés automatiquement, quiz et un mini-projet final. Aucune connaissance préalable des bases de données n'est nécessaire.
+level: debutant
+durationHours: 14
+category: bases-de-donnees
+emoji: 🗄️
+tags: [sql, sqlite, bases-de-donnees, modele-relationnel, jointures, normalisation, transactions, securite]
+objectives:
+  - Décrire une base relationnelle avec ses tables, clés primaires, clés étrangères et règles d'intégrité
+  - Écrire des requêtes SELECT avec filtres, tris, expressions, fonctions et gestion de NULL
+  - Résumer des données avec les agrégats, GROUP BY et HAVING
+  - Combiner plusieurs tables avec des jointures internes et externes et des sous-requêtes
+  - Modifier des données (INSERT, UPDATE, DELETE) et créer un schéma avec des contraintes (CREATE TABLE)
+  - Concevoir un schéma à partir d'un besoin (modèle entité-association, passage au relationnel, formes normales 1NF à 3NF)
+  - Expliquer et utiliser les index, les transactions (ACID) et les vues, et se protéger des injections SQL avec des requêtes paramétrées
+prerequisites:
+  - Savoir utiliser un navigateur web et un tableur (lignes, colonnes, filtres)
+  - Avoir des bases de logique (conditions « et », « ou », « non »)
+  - Aucune connaissance en programmation ou en bases de données n'est requise
+status: published
+modules:
+  - title: Lire les données d'une table
+    description: Comprendre le modèle relationnel, puis écrire vos premières requêtes SELECT avec filtres, tris, expressions et fonctions.
+    lessons:
+      - 01-modele-relationnel
+      - 02-select-et-where
+      - 03-tri-limit-distinct
+      - 04-expressions-et-fonctions
+      - 05-quiz-module-1
+  - title: Résumer et croiser les données
+    description: Agrégats, regroupements, jointures internes et externes, sous-requêtes.
+    lessons:
+      - 06-agregats-et-group-by
+      - 07-jointures-internes
+      - 08-jointures-externes
+      - 09-sous-requetes
+      - 10-quiz-module-2
+  - title: Modifier, créer et concevoir
+    description: Écrire dans la base, définir un schéma avec ses contraintes, modéliser un besoin et normaliser.
+    lessons:
+      - 11-insert-update-delete
+      - 12-create-table-contraintes
+      - 13-modelisation-entite-association
+      - 14-formes-normales
+      - 15-quiz-module-3
+  - title: Performance, fiabilité et sécurité
+    description: Index, transactions ACID, vues, requêtes paramétrées, puis mini-projet et quiz final.
+    lessons:
+      - 16-index-performance
+      - 17-transactions-acid
+      - 18-vues
+      - 19-securite-injections-sql
+      - 20-quiz-module-4
+      - 21-mini-projet
+      - 22-quiz-final
+faq:
+  - q: Dois-je installer un logiciel de base de données ?
+    a: |-
+      Non. Les exemples et exercices s'exécutent dans votre navigateur avec **SQLite**, un moteur de base de données complet. Chaque exercice repart d'une base neuve : vous ne pouvez rien casser.
+    lesson: modele-relationnel
+  - q: "SQL, MySQL, PostgreSQL, SQLite : quelle différence ?"
+    a: |-
+      **SQL** est le langage. MySQL, PostgreSQL, SQLite, SQL Server ou Oracle sont des **SGBD** (systèmes de gestion de bases de données) qui comprennent ce langage. Le cœur (`SELECT`, `JOIN`, `GROUP BY`…) est identique partout ; seuls quelques détails changent (fonctions de dates, types, `LIMIT`).
+    lesson: select-et-where
+  - q: Pourquoi `WHERE colonne = NULL` ne renvoie-t-il jamais rien ?
+    a: |-
+      `NULL` veut dire « valeur inconnue », et une comparaison avec une valeur inconnue n'est ni vraie ni fausse : elle est inconnue. Il faut écrire `IS NULL` ou `IS NOT NULL`.
+    lesson: expressions-et-fonctions
+  - q: Quelle jointure choisir, `INNER JOIN` ou `LEFT JOIN` ?
+    a: |-
+      Posez-vous la question « veux-je garder les lignes de gauche qui n'ont **aucune** correspondance ? ». Si oui, `LEFT JOIN` (par exemple les clients sans commande). Sinon, `INNER JOIN`.
+    lesson: jointures-externes
+  - q: Pourquoi découper les données en plusieurs tables au lieu d'une grande table ?
+    a: |-
+      Pour ne stocker chaque information qu'**une seule fois**. Une grande table qui répète le nom de l'auteur sur chaque livre oblige à corriger des dizaines de lignes pour une simple faute de frappe, et finit par se contredire. C'est le rôle de la normalisation.
+    lesson: formes-normales
+  - q: Faut-il créer un index sur toutes les colonnes ?
+    a: |-
+      Non. Un index accélère la lecture mais ralentit les écritures et occupe de la place. On indexe les colonnes souvent utilisées dans `WHERE`, `JOIN` et `ORDER BY` sur des tables volumineuses, pas toutes les colonnes.
+    lesson: index-performance
+  - q: Comment éviter les injections SQL ?
+    a: |-
+      Ne construisez jamais une requête en collant du texte venant de l'utilisateur. Utilisez des **requêtes paramétrées** (`?` ou `:nom`) : le moteur reçoit la requête et les valeurs séparément, donc une valeur ne peut jamais devenir du code.
+    lesson: securite-injections-sql
+  - q: Peut-on utiliser ce cours pour réviser un examen ou une certification ?
+    a: |-
+      Oui : le cours couvre le modèle relationnel, l'interrogation, la mise à jour, la conception (entité-association, formes normales), les transactions et la sécurité d'accès aux données, soit le socle attendu en début de cursus informatique.

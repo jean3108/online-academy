@@ -1,0 +1,14 @@
+{
+ "slug":"insa-lyon-if-distanciel","name":"INSA Lyon - Ingénieur informatique distanciel","kind":"école d'ingénieurs","sector":"public","city":"Villeurbanne",
+ "website":"https://www.insa-lyon.fr",
+ "summary":"Diplôme d'ingénieur en informatique de l'INSA Lyon suivi à distance (formation continue, 24 mois, environ 80 % à distance et 20 % sur le campus), selon des résumés de recherche web non vérifiés ; les documents officiels n'ont pas pu être ouverts.",
+ "programs":[{
+  "name":"Diplôme d'ingénieur INSA Lyon spécialité Informatique, parcours à distance (IFD)","level":"bac+5 (grade de master)","certification":"Diplôme d'ingénieur accrédité CTI (code RNCP non vérifié)","nationalReference":"",
+  "modality":"Majoritairement à distance, semaines en présentiel à Lyon (non vérifié)","duration":"24 mois (18 mois d'enseignements + 6 mois de PFE, non vérifié)",
+  "url":"https://www.insa-lyon.fr/sites/www.insa-lyon.fr/files/diplome_if_distanciel.pdf","maquetteUrls":["https://www.insa-lyon.fr/sites/www.insa-lyon.fr/files/diplome_if_distanciel.pdf","https://www.insa-lyon.fr/sites/www.insa-lyon.fr/files/2021-brochure-if-parcours-a-distance.pdf"],
+  "savedFiles":["sources/notes-recherche-web.md"],"courses":[]}],
+ "jobOffers":[],
+ "teachingOpportunities":"Aucune information vérifiée. Contacts repérés par recherche web : département Informatique if.distanciel@listes.insa-lyon.fr ; direction de la formation continue dfc@insa-lyon.fr. Statut d'intervenant (vacataire ou autre) non documenté.",
+ "sources":["https://www.insa-lyon.fr/sites/www.insa-lyon.fr/files/diplome_if_distanciel.pdf (renvoie la page d'accueil)","https://www.insa-lyon.fr/sites/www.insa-lyon.fr/files/2021-brochure-if-parcours-a-distance.pdf (idem)","https://www.insa-lyon.fr/en/formation/parcours/726/3/2 (page d'accueil)","recherches web"],
+ "dataQuality":"faible : PDF officiels inaccessibles (le serveur renvoie la page d'accueil), aucun cours vérifié, informations issues de résumés de moteur de recherche."
+}

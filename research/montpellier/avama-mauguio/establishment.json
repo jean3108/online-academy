@@ -1,0 +1,141 @@
+{
+  "slug": "avama-mauguio",
+  "name": "AVAMA Association - campus Montpellier (Mauguio)",
+  "kind": "CFA",
+  "sector": "associatif",
+  "city": "Mauguio",
+  "website": "https://www.avama.org/",
+  "summary": "CFA / école supérieure privée associative (380 rue du Salaison, Mauguio) : BTS CIEL, Bachelor ASRC, Mastère ERIS, Bachelor DWFS. Formations à distance via Microsoft Teams pour les intervenants (FAQ). Page de recrutement d'intervenants permanente.",
+  "programs": [
+    {
+      "name": "Bachelor ASRC - Administrateur Systèmes, Réseaux et Cybersécurité",
+      "level": "bac+3",
+      "certification": "Titre RNCP 39611 niveau 6 (certificateur : Association pour la gestion de 3IL), enregistré 01/10/2024, échéance 01/10/2029",
+      "nationalReference": "Titre RNCP 39611 ASRC (certificateur 3IL) : blocs de compétences non recopiés, seulement spécificités AVAMA",
+      "modality": "Année 1 en initial (525 h) ; années 2-3 en alternance (455 h/an ; 1 semaine en cours / 3 en entreprise) ; parcours 1 an possible avec titre niveau 5 informatique",
+      "duration": "3 ans (ou 1 an)",
+      "url": "https://www.avama.org/formation-superieure/informatique-reseau-cyberdefense/bachelor-asrc/",
+      "maquetteUrls": [
+        "https://www.avama.org/wp-content/uploads/2026/11/AVAMA-plaquette-de-formation-bachelor-asrc.pdf"
+      ],
+      "savedFiles": [
+        "sources/plaquette-bachelor-asrc.pdf",
+        "sources/bachelor-asrc-page.md",
+        "sources/onisep-asrc.md"
+      ],
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Bloc 01 - Administrer et optimiser les systèmes d'exploitation et la virtualisation pour la sécurité et la performance",
+          "semesterOrBlock": "bloc de compétences",
+          "hours": null,
+          "ects": null,
+          "description": "Conception et administration avancée (topologies systèmes, annuaires, environnements virtualisés on-premise/cloud) ; performance, continuité (réplication, clustering), optimisation OS et SGBD relationnels et NoSQL ; industrialisation par scripting (Python, Shell, Bash) et gestion des incidents (SLA)",
+          "topics": [
+            "annuaires",
+            "virtualisation",
+            "cloud",
+            "réplication et clustering",
+            "SGBD relationnels et NoSQL",
+            "scripting Python/Shell/Bash",
+            "gestion des incidents et SLA"
+          ]
+        },
+        {
+          "name": "Bloc 02 - Configurer et administrer l'infrastructure réseau et les solutions cloud",
+          "semesterOrBlock": "bloc de compétences",
+          "hours": null,
+          "ects": null,
+          "description": "Configuration et maintenance réseau (données et voix) ; conteneurisation et orchestration ; DevSecOps (sécurité dans les pipelines CI/CD)",
+          "topics": [
+            "réseau données et voix",
+            "conteneurs",
+            "orchestration",
+            "DevSecOps",
+            "CI/CD"
+          ]
+        },
+        {
+          "name": "Bloc 03 - Élaborer et mettre en oeuvre des stratégies de cybersécurité et de protection des données",
+          "semesterOrBlock": "bloc de compétences",
+          "hours": null,
+          "ects": null,
+          "description": "Gouvernance et audit de sécurité (RGPD, analyse de risques) ; défense du système (pare-feux, IDS/IPS, IAM/MFA, sauvegarde/restauration, PRA/PCA) ; gestion des accès et incidents (RTO/RPO)",
+          "topics": [
+            "RGPD",
+            "audit de sécurité",
+            "pare-feux",
+            "IDS/IPS",
+            "IAM/MFA",
+            "PRA/PCA",
+            "RTO/RPO"
+          ]
+        },
+        {
+          "name": "Bloc 04 - Conduire la gestion de projets d'infrastructure systèmes et réseaux sécurisée",
+          "semesterOrBlock": "bloc de compétences",
+          "hours": null,
+          "ects": null,
+          "description": "Conception et planification (études de faisabilité, spécifications, budget) ; méthodes agiles (JIRA/Trello) ; veille technologique et réglementaire (anglais inclus)",
+          "topics": [
+            "études de faisabilité",
+            "gestion de budget",
+            "méthodes agiles",
+            "veille technologique"
+          ]
+        }
+      ],
+      "note": "Le site ne publie que les 4 blocs de compétences (pas de volumes horaires par matière). Coût 7 500 EUR/an en initial (Onisep : 7 500 EUR en 2026), gratuit en apprentissage. Classes de 15 max. Poursuite : Mastère ERIS (bac+5)."
+    },
+    {
+      "name": "BTS CIEL (Cybersécurité, Informatique et réseaux, Électronique)",
+      "level": "bac+2",
+      "certification": "BTS",
+      "nationalReference": "BTS CIEL",
+      "detailed": false,
+      "courses": [],
+      "url": "https://www.avama.org/formation-superieure/informatique-reseau-cyberdefense/bts-ciel/"
+    },
+    {
+      "name": "Mastère ERIS (Expert Réseaux, Infrastructures et Sécurité)",
+      "level": "bac+5",
+      "certification": "non vérifié",
+      "detailed": false,
+      "courses": [],
+      "url": "https://www.avama.org/"
+    },
+    {
+      "name": "Bachelor DWFS (développement / DevOps)",
+      "level": "bac+3",
+      "certification": "non vérifié",
+      "detailed": false,
+      "courses": [],
+      "url": "https://www.avama.org/"
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Page Carrières & Intervenants (recrutement permanent, sans offre datée)",
+      "url": "https://www.avama.org/carrieres-intervenants/",
+      "date": "consultée 2026-12-11",
+      "contract": "non précisé",
+      "remote": "oui possible (cours à distance via Teams ; hybride aussi)",
+      "subjects": [
+        "cybersécurité",
+        "systèmes et réseaux",
+        "développement (non listé précisément)"
+      ],
+      "savedFile": "offers/1-page-carrieres-intervenants.md"
+    }
+  ],
+  "teachingOpportunities": "Page https://www.avama.org/carrieres-intervenants/ et formulaire https://www.avama.org/contact/. Profils issus de l'entreprise privilégiés ; l'intervenant conçoit et anime ses contenus avec le responsable pédagogique. Pas de licence ni matériel fourni (compte Teams/Zoom, PC, webcam à la charge du formateur). Statut contractuel et rémunération non indiqués.",
+  "sources": [
+    "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/avama-campus-de-montpellier/administrateur-systemes-reseaux-et-cybersecurite",
+    "https://www.avama.org/",
+    "https://www.avama.org/formation-superieure/informatique-reseau-cyberdefense/bachelor-asrc/",
+    "https://www.avama.org/carrieres-intervenants/",
+    "https://www.avama.org/wp-content/uploads/2026/11/AVAMA-plaquette-de-formation-bachelor-asrc.pdf",
+    "https://www.orientation.com/etablissements/avama-formations"
+  ],
+  "dataQuality": "moyenne : site officiel ouvert, 4 blocs de compétences du titre détaillés mais pas de matières/heures ; recrutement d'intervenants confirmé (page générale), pas d'offre datée ni rémunération"
+}
