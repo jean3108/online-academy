@@ -1,4 +1,3 @@
-import "server-only";
 import { and, desc, eq, inArray, like } from "drizzle-orm";
 import { db } from "@/db";
 import * as s from "@/db/schema";
