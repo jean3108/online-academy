@@ -1,5 +1,4 @@
 import { and, desc, eq, gte, isNotNull, isNull, or, sql, type SQL } from "drizzle-orm";
-import { db } from "@/db";
 import * as s from "@/db/schema";
 
 export interface UserFilters {

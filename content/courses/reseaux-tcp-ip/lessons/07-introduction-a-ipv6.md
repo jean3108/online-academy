@@ -5,12 +5,12 @@ duration: 30
 kind: lesson
 ---
 
-IPv4 offre environ 4,3 milliards d'adresses. Cela paraissait immense en 1981, mais avec des smartphones, des montres, des caméras et des capteurs, la réserve publique est épuisée depuis plus de dix ans. La solution durable s'appelle **IPv6** : des adresses de 128 bits, soit de quoi donner un réseau complet à chaque grain de sable. Voyons comment la lire sans paniquer.
+IPv4 offre environ 4,3 milliards d'adresses. Cela paraissait immense en 1981, mais avec des smartphones, des montres, des caméras et des capteurs, la réserve publique est épuisée depuis plus de dix ans. La solution durable s'appelle **IPv6** : des adresses de 128 bits, soit de quoi donner un réseau complet à chaque grain de sable. Voyons comment la lire sans paniquer.
 
 **Objectifs de la leçon**
 
 - Lire et abréger une adresse IPv6.
-- Reconnaître les principaux types d'adresses : globale, lien-local, unique locale, multicast.
+- Reconnaître les principaux types d'adresses : globale, lien-local, unique locale, multicast.
 - Expliquer comment IPv4 et IPv6 cohabitent et ce qui change par rapport à IPv4.
 
 ## Une adresse de 128 bits
@@ -19,9 +19,9 @@ Une adresse IPv6 est écrite en **8 groupes de 16 bits** (4 chiffres hexadécima
 
 `2001:0db8:0000:0000:0000:ff00:0042:8329`
 
-Deux règles permettent de l'abréger :
+Deux règles permettent de l'abréger :
 
-1. dans chaque groupe, on supprime les **zéros de tête** : `0db8` devient `db8`, `0042` devient `42` ;
+1. dans chaque groupe, on supprime les **zéros de tête** : `0db8` devient `db8`, `0042` devient `42` ;
 2. **une seule fois** par adresse, on remplace la plus longue suite de groupes nuls consécutifs par `::`.
 
 Cela donne `2001:db8::ff00:42:8329`.
@@ -42,7 +42,7 @@ print("Bouclage  :", ipaddress.ip_address("::1").is_loopback)
 
 ## Préfixes et types d'adresses
 
-Comme en IPv4, on utilise un **préfixe** noté `/n`. La convention est simple : un réseau local utilise en pratique un **/64** : les 64 premiers bits identifient le sous-réseau, les 64 derniers l'interface.
+Comme en IPv4, on utilise un **préfixe** noté `/n`. La convention est simple : un réseau local utilise en pratique un **/64** : les 64 premiers bits identifient le sous-réseau, les 64 derniers l'interface.
 
 Un fournisseur d'accès attribue souvent un **/56** ou un **/48** à un client, ce qui laisse 256 ou 65 536 sous-réseaux /64. On ne se demande plus si on a assez d'adresses, on organise les réseaux de manière claire.
 
@@ -61,13 +61,13 @@ Chaque interface IPv6 se donne automatiquement une adresse commençant par `fe80
 
 ## Ce qui change par rapport à IPv4
 
-- **Plus de diffusion** : elle est remplacée par le multicast. Les messages ne dérangent que les machines concernées.
-- **Plus d'ARP** : le protocole **NDP** (*Neighbor Discovery Protocol*, fondé sur ICMPv6) découvre les voisins et les routeurs.
-- **Autoconfiguration** : avec **SLAAC**, une machine fabrique sa propre adresse à partir du préfixe annoncé par le routeur. Le DHCPv6 reste possible.
-- **En-tête simplifié** de taille fixe (40 octets) : le routage est plus rapide.
-- **Pas de NAT nécessaire** : chaque machine peut avoir une adresse globale. La protection repose alors sur le pare-feu, non sur la traduction d'adresses.
+- **Plus de diffusion** : elle est remplacée par le multicast. Les messages ne dérangent que les machines concernées.
+- **Plus d'ARP** : le protocole **NDP** (*Neighbor Discovery Protocol*, fondé sur ICMPv6) découvre les voisins et les routeurs.
+- **Autoconfiguration** : avec **SLAAC**, une machine fabrique sa propre adresse à partir du préfixe annoncé par le routeur. Le DHCPv6 reste possible.
+- **En-tête simplifié** de taille fixe (40 octets) : le routage est plus rapide.
+- **Pas de NAT nécessaire** : chaque machine peut avoir une adresse globale. La protection repose alors sur le pare-feu, non sur la traduction d'adresses.
 
-Pendant la transition, la plupart des réseaux utilisent la **double pile** (*dual stack*) : chaque machine a une adresse IPv4 et une adresse IPv6, et choisit selon la disponibilité.
+Pendant la transition, la plupart des réseaux utilisent la **double pile** (*dual stack*) : chaque machine a une adresse IPv4 et une adresse IPv6, et choisit selon la disponibilité.
 
 ```mermaid
 %% caption: Une machine en double pile choisit IPv6 ou IPv4 selon le serveur
@@ -76,6 +76,21 @@ graph TD
   Q -- oui --> V6[Connexion en IPv6]
   Q -- non --> V4[Connexion en IPv4]
 ```
+
+## Comment une machine obtient son adresse
+
+Avec **SLAAC**, le déroulement est le suivant. La machine commence par se donner une adresse lien-local `fe80::…`. Elle envoie ensuite un message *Router Solicitation* en multicast, auquel le routeur répond par un *Router Advertisement* qui annonce le préfixe du réseau (par exemple `2001:db8:1:2::/64`) et la passerelle. La machine complète le préfixe par un identifiant d'interface de 64 bits, et vérifie par NDP qu'aucune autre machine n'utilise déjà cette adresse.
+
+Autrefois, l'identifiant était calculé à partir de l'adresse MAC (méthode EUI-64), ce qui permettait de suivre un appareil d'un réseau à l'autre. Les systèmes actuels génèrent plutôt des identifiants **aléatoires et temporaires** (les « extensions de confidentialité »). Il est donc normal de voir **plusieurs adresses IPv6** sur une même interface : une lien-local, une globale stable et une ou plusieurs temporaires.
+
+```text
+$ ip -6 addr show dev eth0
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP qlen 1000
+    inet6 2001:db8:1:2:a00:27ff:fe4e:66a1/64 scope global dynamic mngtmpaddr
+    inet6 fe80::a00:27ff:fe4e:66a1/64 scope link
+```
+
+Lisez cette sortie : `scope global` indique une adresse routable, `scope link` une adresse valable uniquement sur le lien, et `/64` le préfixe du réseau local. Pour tester la connectivité, `ping -6 adresse` (ou `ping6` sur de vieux systèmes) joue le rôle du `ping` IPv4 ; pour joindre une adresse lien-local, il faut préciser l'interface, par exemple `ping fe80::1%eth0`, car la même adresse `fe80::1` peut exister sur chaque lien de la machine.
 
 ```exercise
 title: Reconnaître le type d'une adresse IPv6
@@ -187,12 +202,12 @@ questions:
   - type: single
     prompt: Quelle est la forme abrégée correcte de `2001:0db8:0000:0000:0000:0000:0000:0001` ?
     choices:
-      - text: "`2001:db8::1`"
-        correct: true
-      - text: "`2001:db8:0:1`"
-        feedback: Cette adresse n'a que 4 groupes, la compression doit conserver 8 groupes une fois développée.
       - text: "`2001::db8::1`"
         feedback: On ne peut utiliser `::` qu'une seule fois.
+      - text: "`2001:db8:0:1`"
+        feedback: Cette adresse n'a que 4 groupes, la compression doit conserver 8 groupes une fois développée.
+      - text: "`2001:db8::1`"
+        correct: true
       - text: "`2001:db8:1`"
     explanation: On supprime les zéros de tête et on remplace la suite de 5 groupes nuls par `::`.
     difficulty: moyen
@@ -210,9 +225,9 @@ questions:
   - type: single
     prompt: Quel protocole remplace ARP en IPv6 ?
     choices:
-      - text: DHCPv6
       - text: NDP, fondé sur ICMPv6
         correct: true
+      - text: DHCPv6
       - text: DNS
       - text: SLAAC
         feedback: SLAAC sert à configurer l'adresse d'une machine, non à découvrir l'adresse de niveau 2 d'un voisin.
@@ -233,10 +248,10 @@ questions:
 ```
 
 :::remember À retenir
-- Une adresse IPv6 fait **128 bits** (8 groupes hexadécimaux) ; on abrège les zéros de tête et un seul `::`.
-- Un réseau local utilise un **/64** ; types principaux : globale `2000::/3`, lien-local `fe80::/10`, unique locale `fc00::/7`, multicast `ff00::/8`.
-- Plus de diffusion ni d'ARP : multicast et **NDP**. L'autoconfiguration se fait avec **SLAAC**.
+- Une adresse IPv6 fait **128 bits** (8 groupes hexadécimaux) ; on abrège les zéros de tête et un seul `::`.
+- Un réseau local utilise un **/64** ; types principaux : globale `2000::/3`, lien-local `fe80::/10`, unique locale `fc00::/7`, multicast `ff00::/8`.
+- Plus de diffusion ni d'ARP : multicast et **NDP**. L'autoconfiguration se fait avec **SLAAC**.
 - IPv4 et IPv6 cohabitent en **double pile**.
 
-Le quiz de module vous attend : calculs de sous-réseaux, VLSM et IPv6.
+Le quiz de module vous attend : calculs de sous-réseaux, VLSM et IPv6.
 :::

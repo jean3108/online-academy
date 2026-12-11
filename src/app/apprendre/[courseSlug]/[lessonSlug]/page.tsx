@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { and, asc, eq, isNull, or } from "drizzle-orm";
 import { ArrowLeft, ArrowRight, Clock } from "lucide-react";
+import { AiTutor } from "@/components/ai/ai-tutor";
 import { BlockRenderer } from "@/components/blocks";
 import { CourseCompletion } from "@/components/learning/course-completion";
 import { FaqSearch } from "@/components/learning/faq-search";
@@ -91,7 +92,11 @@ export default async function LessonPage({ params, searchParams }: Props) {
       lesson.blocks.length === 0 ? (
         <EmptyState title="Cette leçon est en cours de rédaction" description="Revenez bientôt : le contenu sera publié prochainement." />
       ) : (
-        <BlockRenderer blocks={lesson.blocks} context={ctx} />
+        <>
+          <BlockRenderer blocks={lesson.blocks} context={ctx} />
+          {/* Tuteur IA : ne s'affiche que si un fournisseur d'IA réel est configuré. */}
+          <AiTutor courseId={course.id} lessonId={lesson.id} className="mt-10" />
+        </>
       );
   } else if (tab === "questions") {
     content = (

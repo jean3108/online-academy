@@ -1,0 +1,90 @@
+title: Cybersécurité — les fondamentaux
+subtitle: Comprendre les menaces, protéger les systèmes et réagir aux incidents
+description: |-
+  Un cours pratique et strictement défensif pour acquérir les bases de la sécurité informatique. Vous apprendrez le vocabulaire de référence (actif, menace, vulnérabilité, risque), les quatre critères de sécurité (disponibilité, intégrité, confidentialité, preuve) et le panorama des menaces actuelles.
+
+  Vous manipulerez ensuite les briques techniques essentielles : mots de passe et double authentification, contrôle d'accès, hachage, chiffrement, signatures, certificats et TLS, puis la sécurité des réseaux, des postes, des serveurs et des applications web. Des exercices Python (`hashlib`, `hmac`, `secrets`) et des bacs à sable SQL vous montrent concrètement pourquoi une requête paramétrée protège là où une requête concaténée échoue.
+
+  Le cours se termine par la gestion des incidents, la continuité d'activité, le cadre juridique (RGPD, CNIL, ANSSI) et un mini-projet guidé : auditer une petite entreprise fictive et proposer un plan d'action. Aucun outil d'attaque n'est fourni : on explique les attaques pour mieux s'en défendre.
+level: debutant
+durationHours: 14
+category: cybersecurite
+emoji: 🛡️
+tags: [cybersécurité, sécurité, cryptographie, réseau, rgpd, owasp, authentification]
+objectives:
+  - Distinguer actif, menace, vulnérabilité et risque, et rattacher un scénario aux critères DICP
+  - Reconnaître les grandes familles d'attaques (hameçonnage, rançongiciel, ingénierie sociale, déni de service) et choisir les parades adaptées
+  - Appliquer l'hygiène informatique de base (mots de passe, MFA, mises à jour, sauvegardes 3-2-1) et le principe de moindre privilège
+  - Utiliser en Python le hachage salé, la comparaison en temps constant et les jetons aléatoires sécurisés
+  - Expliquer le fonctionnement du chiffrement symétrique et asymétrique, de la signature, des certificats et de TLS
+  - Décrire une architecture réseau segmentée et les mesures de durcissement d'un poste ou d'un serveur
+  - Corriger une injection SQL, limiter les risques XSS et CSRF et protéger les secrets d'une application web
+  - Conduire une première analyse de risques et réagir à un incident en respectant le cadre légal (RGPD, notification de violation)
+prerequisites:
+  - Notions de réseau (adresse IP, port, DNS, HTTP)
+  - Notions de système (fichiers, utilisateurs, droits)
+  - Avoir déjà lu quelques lignes de Python (aucune expertise requise)
+status: published
+modules:
+  - title: Comprendre les enjeux et les menaces
+    description: Vocabulaire, critères DICP, panorama des attaques et première analyse de risques.
+    lessons:
+      - 01-enjeux-et-vocabulaire
+      - 02-criteres-dicp
+      - 03-panorama-des-menaces
+      - 04-analyse-de-risques
+      - 05-quiz-module-1
+  - title: Identités, accès et cryptographie
+    description: Mots de passe, MFA, moindre privilège, hachage, chiffrement, signatures et TLS.
+    lessons:
+      - 06-mots-de-passe-et-mfa
+      - 07-controle-d-acces
+      - 08-hachage-et-integrite
+      - 09-chiffrement-signature-tls
+      - 10-quiz-module-2
+  - title: Sécuriser réseaux, postes et serveurs
+    description: Segmentation, pare-feu, VPN, Wi-Fi, durcissement, EDR, sauvegardes et journaux.
+    lessons:
+      - 11-securite-des-reseaux
+      - 12-postes-et-serveurs
+      - 13-sauvegardes-et-journalisation
+      - 14-quiz-module-3
+  - title: Applications web, incidents et cadre légal
+    description: OWASP Top 10, gestion des secrets, réponse aux incidents, PRA/PCA, RGPD et mini-projet.
+    lessons:
+      - 15-vulnerabilites-web
+      - 16-secrets-et-acces-web
+      - 17-incidents-pra-pca
+      - 18-cadre-juridique
+      - 19-quiz-module-4
+      - 20-mini-projet
+      - 21-quiz-final
+faq:
+  - q: Ce cours apprend-il à pirater des systèmes ?
+    a: |-
+      Non. Le contenu est strictement défensif : on explique le principe des attaques pour comprendre comment s'en protéger, mais aucun code d'attaque opérationnel n'est fourni. Tester la sécurité d'un système dont vous n'êtes pas propriétaire, sans autorisation écrite, est une infraction pénale.
+  - q: Dois-je être expert en programmation ?
+    a: |-
+      Non. Les exercices Python sont courts et guidés (quelques lignes). Le code s'exécute dans votre navigateur, sans rien installer. Les notions de base (variables, fonctions, chaînes) suffisent.
+  - q: Quelle différence entre chiffrement et hachage ?
+    a: |-
+      Le chiffrement est **réversible** avec la clé : on peut retrouver le message d'origine. Le hachage est à **sens unique** : on obtient une empreinte de taille fixe dont on ne peut pas retrouver l'entrée. On chiffre pour protéger la confidentialité, on hache pour vérifier l'intégrité ou stocker des mots de passe.
+    lesson: hachage-et-integrite
+  - q: Pourquoi ne pas stocker les mots de passe chiffrés plutôt que hachés ?
+    a: |-
+      Un mot de passe chiffré peut être déchiffré par quiconque obtient la clé (et la clé se trouve souvent près des données). Avec un hachage salé et lent, même l'administrateur ne peut pas relire les mots de passe : on se contente de comparer des empreintes.
+    lesson: mots-de-passe-et-mfa
+  - q: Un antivirus suffit-il à protéger mon ordinateur ?
+    a: |-
+      Non. Il ne couvre qu'une partie des menaces. La protection repose sur plusieurs couches : mises à jour, moindre privilège, sauvegardes, vigilance face à l'hameçonnage, pare-feu et, en entreprise, supervision (EDR, journaux).
+    lesson: postes-et-serveurs
+  - q: Faut-il obligatoirement déclarer une cyberattaque ?
+    a: |-
+      Si des données personnelles sont concernées, le RGPD impose de notifier la CNIL dans les 72 heures suivant la découverte d'une violation présentant un risque. Un dépôt de plainte est aussi recommandé en cas d'attaque. Des obligations sectorielles peuvent s'ajouter.
+    lesson: cadre-juridique
+  - q: Ce cours prépare-t-il à une certification ?
+    a: |-
+      Il couvre les notions de base communes aux formations de sensibilisation et d'initiation en cybersécurité (vocabulaire, cryptographie, réseaux, web, gestion des risques, droit). Il constitue un socle solide avant de vous spécialiser.
+  - q: Où puis-je m'entraîner légalement à la sécurité offensive ?
+    a: |-
+      Uniquement sur des environnements prévus pour cela (plateformes d'entraînement, machines virtuelles que vous possédez, défis encadrés). Ce cours se limite à la défense ; il vous donne les bases avant d'aborder ces environnements.

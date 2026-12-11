@@ -5,7 +5,7 @@ duration: 15
 kind: quiz
 ---
 
-Ce quiz de synthèse porte sur le chemin des paquets (routage, ICMP) et leur transport (TCP, UDP). Lisez bien les énoncés : plusieurs questions demandent d'appliquer une règle à un cas concret.
+Ce quiz de synthèse porte sur le chemin des paquets (routage, ICMP) et leur transport (TCP, UDP). Lisez bien les énoncés : plusieurs questions demandent d'appliquer une règle à un cas concret.
 
 ```quiz
 id: quiz-module-3
@@ -66,10 +66,10 @@ questions:
   - type: single
     prompt: Quel est le rôle principal d'un numéro de port ?
     choices:
-      - text: Identifier la machine de destination
-        feedback: C'est le rôle de l'adresse IP. Le port désigne un service sur cette machine.
       - text: Identifier le programme ou service destinataire sur une machine
         correct: true
+      - text: Identifier la machine de destination
+        feedback: C'est le rôle de l'adresse IP. Le port désigne un service sur cette machine.
       - text: Désigner le câble utilisé
       - text: Chiffrer la communication
     explanation: L'adresse IP désigne la machine, le port désigne le programme visé sur celle-ci.
@@ -107,14 +107,14 @@ questions:
     choices:
       - text: La carte réseau est en panne
         feedback: Si la carte était en panne, la machine ne joindrait pas non plus son voisin.
+      - text: Le port source est trop élevé
+      - text: Le câble est trop long
       - text: La passerelle par défaut est absente ou incorrecte
         correct: true
-      - text: Le câble est trop long
-      - text: Le port source est trop élevé
     explanation: Le trafic local fonctionne, donc couches 1 et 2 sont saines. Ce qui sort du réseau dépend de la passerelle par défaut.
     difficulty: difficile
 ```
 
 :::remember À retenir
-Au prochain module, vous découvrirez les **services** qui rendent le réseau utilisable au quotidien : DNS, DHCP, HTTP, TLS, NAT, ainsi que la sécurité et le diagnostic.
+Au prochain module, vous découvrirez les **services** qui rendent le réseau utilisable au quotidien : DNS, DHCP, HTTP, TLS, NAT, ainsi que la sécurité et le diagnostic.
 :::

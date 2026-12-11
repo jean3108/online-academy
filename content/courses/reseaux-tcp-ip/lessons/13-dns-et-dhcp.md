@@ -5,7 +5,7 @@ duration: 35
 kind: lesson
 ---
 
-Vous branchez un ordinateur neuf et, quelques secondes plus tard, vous tapez un nom de site dans le navigateur : la page s'affiche. Deux services invisibles ont travaillé : **DHCP** a fourni à la machine son adresse IP, son masque, sa passerelle et le serveur de noms ; **DNS** a transformé le nom du site en adresse IP. Sans eux, il faudrait tout saisir à la main et retenir des suites de chiffres.
+Vous branchez un ordinateur neuf et, quelques secondes plus tard, vous tapez un nom de site dans le navigateur : la page s'affiche. Deux services invisibles ont travaillé : **DHCP** a fourni à la machine son adresse IP, son masque, sa passerelle et le serveur de noms ; **DNS** a transformé le nom du site en adresse IP. Sans eux, il faudrait tout saisir à la main et retenir des suites de chiffres.
 
 **Objectifs de la leçon**
 
@@ -13,11 +13,11 @@ Vous branchez un ordinateur neuf et, quelques secondes plus tard, vous tapez un 
 - Lire le résultat d'une requête `dig` ou `nslookup`.
 - Décrire les quatre étapes de DHCP (DORA) et la notion de bail.
 
-## DNS : l'annuaire d'Internet
+## DNS : l'annuaire d'Internet
 
 Les machines communiquent avec des adresses IP, les humains préfèrent les noms. Le **DNS** (*Domain Name System*) est un annuaire **distribué** et **hiérarchique** qui traduit un nom en adresse. Il utilise le port **53**, en UDP pour les requêtes courtes (et TCP pour les réponses volumineuses ou les transferts de zone).
 
-Un nom se lit **de droite à gauche** :
+Un nom se lit **de droite à gauche** :
 
 ```text
 www . exemple . fr .
@@ -92,10 +92,10 @@ Name:     www.exemple.fr
 Address:  203.0.113.10
 ```
 
-Dans la réponse de `dig`, lisez de gauche à droite : le nom, le **TTL** (300 s), la classe `IN` (Internet), le **type** et la **valeur**. La mention « *Non-authoritative answer* » de `nslookup` signifie que la réponse vient du cache d'un résolveur et non du serveur autoritaire.
+Dans la réponse de `dig`, lisez de gauche à droite : le nom, le **TTL** (300 s), la classe `IN` (Internet), le **type** et la **valeur**. La mention « *Non-authoritative answer* » de `nslookup` signifie que la réponse vient du cache d'un résolveur et non du serveur autoritaire.
 
 :::tip Isoler une panne DNS
-Si `ping 8.8.8.8` répond mais que `ping www.exemple.fr` échoue en « nom inconnu », le réseau fonctionne : c'est la **résolution de noms** qui est en cause (serveur DNS mal configuré ou inaccessible).
+Si `ping 8.8.8.8` répond mais que `ping www.exemple.fr` échoue en « nom inconnu », le réseau fonctionne : c'est la **résolution de noms** qui est en cause (serveur DNS mal configuré ou inaccessible).
 :::
 
 ```exercise
@@ -141,9 +141,19 @@ pairs:
   - [NS, Serveur de noms du domaine]
 ```
 
-## DHCP : la configuration automatique
+### Qui interroge-t-on, et où est le cache ?
 
-Quand une machine se connecte, elle n'a **aucune adresse**. Elle ne sait pas où est le serveur, alors elle appelle tout le monde : c'est le protocole **DHCP** (*Dynamic Host Configuration Protocol*), qui utilise UDP, le port **67** côté serveur et le port **68** côté client. La conversation se déroule en quatre messages, connus sous l'acronyme **DORA**.
+Votre machine ne connaît pas les serveurs racine : elle connaît seulement l'adresse de **son résolveur**, fournie par DHCP (souvent votre box) ou saisie à la main. Sous Linux, ce choix est visible avec `resolvectl status` ou dans `/etc/resolv.conf`. Le résultat d'une résolution est conservé à plusieurs niveaux : dans le **navigateur**, dans le **système d'exploitation**, puis dans le **résolveur**. Une modification récente d'un enregistrement peut donc mettre du temps à se voir, au plus la durée du TTL.
+
+La résolution d'un nom inexistant renvoie le code **NXDOMAIN** (« ce nom n'existe pas »), à distinguer d'un **timeout** (« personne n'a répondu »). `dig` affiche le code dans la ligne `status:` de sa sortie complète, ce qui permet de séparer une faute de frappe d'une panne de serveur.
+
+:::warning DNS et sécurité
+Le DNS classique circule **en clair** et sans signature : un attaquant qui contrôle le réseau peut falsifier une réponse. DNSSEC authentifie les enregistrements, tandis que DNS sur HTTPS ou sur TLS chiffrent la requête entre vous et le résolveur. Ces protections se déploient progressivement.
+:::
+
+## DHCP : la configuration automatique
+
+Quand une machine se connecte, elle n'a **aucune adresse**. Elle ne sait pas où est le serveur, alors elle appelle tout le monde : c'est le protocole **DHCP** (*Dynamic Host Configuration Protocol*), qui utilise UDP, le port **67** côté serveur et le port **68** côté client. La conversation se déroule en quatre messages, connus sous l'acronyme **DORA**.
 
 ```mermaid
 %% caption: Obtention d'une adresse par DHCP (DORA)
@@ -156,13 +166,15 @@ sequenceDiagram
   S->>C: ACK, adresse confirmée pour 24 heures
 ```
 
-Le serveur ne fournit pas qu'une adresse : l'**offre** contient aussi le **masque**, la **passerelle par défaut**, les **serveurs DNS** et la durée du **bail** (*lease*). Le client **renouvelle** son bail avant son expiration, généralement à la moitié de la durée.
+Le serveur ne fournit pas qu'une adresse : l'**offre** contient aussi le **masque**, la **passerelle par défaut**, les **serveurs DNS** et la durée du **bail** (*lease*). Le client **renouvelle** son bail avant son expiration, généralement à la moitié de la durée.
 
 :::warning Un seul serveur DHCP par réseau
 Deux serveurs DHCP qui répondent sur le même réseau (une box oubliée dans un coin, par exemple) distribuent des adresses incohérentes. C'est une panne classique en salle de TP, et une attaque possible (faux serveur DHCP).
 :::
 
-Si le client n'obtient pas de réponse, il s'attribue une adresse **APIPA** en `169.254.x.x`. Commandes utiles pour renouveler le bail : `sudo dhclient -r` puis `sudo dhclient` sous Linux, `ipconfig /release` puis `ipconfig /renew` sous Windows.
+Si le client n'obtient pas de réponse, il s'attribue une adresse **APIPA** en `169.254.x.x`. Commandes utiles pour renouveler le bail : `sudo dhclient -r` puis `sudo dhclient` sous Linux, `ipconfig /release` puis `ipconfig /renew` sous Windows.
+
+Un administrateur ne souhaite pas toujours une adresse « au hasard » pour une imprimante ou un serveur. Deux approches existent : fixer l'adresse sur l'équipement lui-même (configuration **statique**, en dehors de la plage DHCP pour éviter les conflits), ou créer une **réservation DHCP**, qui associe une adresse à la MAC de l'équipement. La seconde garde la gestion au même endroit. Enfin, comme les diffusions ne traversent pas les routeurs, un **relais DHCP** (*DHCP relay*) installé sur le routeur transmet les requêtes d'un sous-réseau vers un serveur central situé ailleurs.
 
 ```parsons
 title: Obtenir une adresse par DHCP
@@ -197,9 +209,9 @@ questions:
     prompt: Quel type d'enregistrement DNS indique le serveur de messagerie d'un domaine ?
     choices:
       - text: A
+      - text: CNAME
       - text: MX
         correct: true
-      - text: CNAME
       - text: PTR
         feedback: PTR sert à la résolution inverse, de l'adresse vers le nom.
     explanation: Un enregistrement MX désigne le ou les serveurs qui reçoivent le courriel du domaine, avec une priorité.
@@ -230,10 +242,10 @@ questions:
   - type: single
     prompt: "`ping 8.8.8.8` fonctionne mais `ping www.exemple.fr` répond « nom inconnu ». Quelle est la cause la plus probable ?"
     choices:
-      - text: La passerelle par défaut est incorrecte
-        feedback: Si la passerelle était en cause, `ping 8.8.8.8` échouerait aussi.
       - text: Le service de résolution de noms est défaillant ou mal configuré
         correct: true
+      - text: La passerelle par défaut est incorrecte
+        feedback: Si la passerelle était en cause, `ping 8.8.8.8` échouerait aussi.
       - text: Le câble est débranché
       - text: Le serveur web est éteint
     explanation: Le réseau joint Internet par adresse, c'est donc la résolution des noms (DNS) qui échoue.
@@ -241,10 +253,10 @@ questions:
 ```
 
 :::remember À retenir
-- **DNS** traduit les noms en adresses (port 53) par une hiérarchie : racine, TLD, serveur autoritaire ; les réponses sont mises en **cache** selon leur **TTL**.
-- Types à connaître : A, AAAA, CNAME, MX, NS, TXT, PTR.
-- **DHCP** (UDP 67/68) fournit adresse, masque, passerelle et DNS en 4 messages **DORA** ; l'adresse est prêtée pour la durée du **bail**.
+- **DNS** traduit les noms en adresses (port 53) par une hiérarchie : racine, TLD, serveur autoritaire ; les réponses sont mises en **cache** selon leur **TTL**.
+- Types à connaître : A, AAAA, CNAME, MX, NS, TXT, PTR.
+- **DHCP** (UDP 67/68) fournit adresse, masque, passerelle et DNS en 4 messages **DORA** ; l'adresse est prêtée pour la durée du **bail**.
 - Sans DHCP, la machine prend une adresse `169.254.x.x`.
 
-Ensuite, nous suivons ce qui circule sur le web : HTTP, TLS, et la traduction d'adresses NAT.
+Ensuite, nous suivons ce qui circule sur le web : HTTP, TLS, et la traduction d'adresses NAT.
 :::

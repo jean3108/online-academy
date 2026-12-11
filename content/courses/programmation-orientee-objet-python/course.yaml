@@ -1,0 +1,85 @@
+title: Programmation orientée objet en Python
+subtitle: Concevoir, écrire et tester des classes propres, de l'encapsulation aux patrons de conception
+description: |-
+  Vous savez écrire des fonctions, manipuler des listes et des dictionnaires, et gérer des exceptions : il est temps de structurer vos programmes pour qu'ils restent lisibles quand ils grossissent. Ce cours vous fait construire, module après module, une petite application de gestion de bibliothèque : classes, encapsulation, méthodes spéciales, composition, héritage, polymorphisme, classes abstraites, dataclasses et exceptions personnalisées.
+  Vous apprenez aussi à représenter vos choix de conception par des diagrammes de classes, à organiser le code en modules et paquets, et à tester vos classes avec `unittest`. Les principes de conception (responsabilité unique, ouvert/fermé) et quelques patrons simples (fabrique, stratégie, observateur) vous donnent des repères pour décider *quand* utiliser quoi.
+  Tout le code s'exécute dans votre navigateur, avec des exercices auto-corrigés, un mini-projet guidé et un quiz final. Le cours est exigeant mais progressif : chaque notion est introduite par un problème concret avant d'être nommée.
+level: intermediaire
+durationHours: 14
+category: programmation
+emoji: 🧱
+tags: [python, poo, objet, classes, uml, tests, conception]
+objectives:
+  - Identifier les limites d'une conception procédurale et décider ce qui doit devenir une classe
+  - Écrire des classes Python avec constructeur, attributs, méthodes, propriétés et encapsulation
+  - Enrichir vos classes avec les méthodes spéciales (__str__, __repr__, __eq__, __lt__, __len__, __iter__), les attributs et méthodes de classe et les méthodes statiques
+  - Relier des classes par composition, agrégation et héritage, redéfinir des méthodes avec super() et exploiter le polymorphisme et les classes abstraites
+  - Modéliser une application par un diagramme de classes UML et le traduire en code Python annoté de types
+  - Utiliser les dataclasses et définir des exceptions personnalisées pour exprimer les règles métier
+  - Organiser un projet en modules et paquets, écrire des tests unitaires d'une classe et appliquer les principes de responsabilité unique et ouvert/fermé
+prerequisites:
+  - Maîtriser les fondamentaux de Python (variables, conditions, boucles, fonctions)
+  - Savoir manipuler listes, dictionnaires et chaînes de caractères
+  - Connaître la gestion des exceptions (try / except / raise)
+status: published
+modules:
+  - title: Des fonctions aux objets
+    description: Comprendre pourquoi on regroupe données et comportements, et écrire vos premières classes bien encapsulées.
+    lessons:
+      - 01-limites-du-procedural
+      - 02-classes-et-objets
+      - 03-encapsulation-et-proprietes
+      - 04-quiz-module-1
+  - title: Des objets qui se comportent comme du Python
+    description: Méthodes spéciales, conteneurs, attributs de classe et méthodes statiques.
+    lessons:
+      - 05-methodes-speciales
+      - 06-conteneurs-et-iteration
+      - 07-attributs-de-classe-et-methodes-statiques
+      - 08-quiz-module-2
+  - title: Relier les classes entre elles
+    description: Composition, agrégation, héritage, polymorphisme, classes abstraites et diagrammes de classes.
+    lessons:
+      - 09-composition-et-agregation
+      - 10-heritage-et-super
+      - 11-polymorphisme-et-classes-abstraites
+      - 12-diagrammes-de-classes
+      - 13-quiz-module-3
+  - title: Concevoir, tester et organiser
+    description: Dataclasses, types, exceptions métier, tests unitaires, paquets et patrons de conception.
+    lessons:
+      - 14-dataclasses-et-annotations
+      - 15-exceptions-personnalisees
+      - 16-modules-paquets-et-tests
+      - 17-principes-et-patrons
+      - 18-quiz-module-4
+  - title: Projet et évaluation finale
+    description: Assembler tout le cours dans un mini-projet guidé puis valider vos acquis.
+    lessons:
+      - 19-mini-projet-mediatheque
+      - 20-quiz-final
+faq:
+  - q: Dois-je installer Python pour suivre ce cours ?
+    a: Non. Les blocs de code et les exercices s'exécutent directement dans votre navigateur. Installer Python 3.12 ou plus récent reste utile pour la leçon sur les modules, les paquets et les tests, afin de reproduire l'organisation de fichiers sur votre machine.
+  - q: Pourquoi utiliser des classes alors que des fonctions et des dictionnaires suffisent ?
+    a: |-
+      Pour de petits scripts, ils suffisent. Dès que plusieurs fonctions manipulent les mêmes données, une classe garantit que les données restent cohérentes (validation, règles métier) et rassemble le code qui les concerne. Voir la première leçon pour un exemple qui casse.
+    lesson: limites-du-procedural
+  - q: "Quelle est la différence entre une classe et un objet ?"
+    a: Une classe est le plan de construction ; un objet (ou instance) est une réalisation concrète de ce plan, avec ses propres valeurs d'attributs. On peut créer autant d'objets que l'on veut à partir d'une même classe.
+    lesson: classes-et-objets
+  - q: "Python n'a pas de vrai `private` : l'encapsulation est-elle alors utile ?"
+    a: "Oui. En Python, l'encapsulation repose sur des conventions (`_attribut`) et sur les propriétés, qui permettent de contrôler l'accès et de valider les valeurs. C'est un contrat entre développeurs plutôt qu'une interdiction technique."
+    lesson: encapsulation-et-proprietes
+  - q: Quand préférer la composition à l'héritage ?
+    a: |-
+      Dès que la relation se lit « a un » plutôt que « est un ». L'héritage couple fortement la classe fille à sa mère ; la composition est plus souple et plus facile à tester. Une règle pratique : héritez pour spécialiser un comportement, composez pour réutiliser un service.
+    lesson: heritage-et-super
+  - q: Que faut-il utiliser entre une classe classique et une dataclass ?
+    a: "Une dataclass convient quand la classe sert surtout à porter des données (`__init__`, `__repr__` et `__eq__` sont générés). Une classe classique reste préférable quand elle porte beaucoup de logique ou des invariants forts."
+    lesson: dataclasses-et-annotations
+  - q: Les annotations de types sont-elles vérifiées par Python ?
+    a: "Non, Python les ignore à l'exécution. Elles servent à la documentation, aux éditeurs et à des outils de vérification statique comme `mypy` ou `pyright`."
+    lesson: dataclasses-et-annotations
+  - q: Ce cours prépare-t-il à Java ou C# ?
+    a: "Les concepts (encapsulation, héritage, polymorphisme, interfaces) sont les mêmes. La syntaxe change, et ces langages imposent davantage de règles à la compilation, mais le raisonnement de conception se transpose directement."

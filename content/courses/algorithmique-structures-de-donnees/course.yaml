@@ -1,0 +1,106 @@
+title: Algorithmique et structures de données
+subtitle: Concevoir, analyser et comparer des algorithmes en Python
+description: |-
+  Écrire un programme qui marche ne suffit plus dès que les données grossissent : il faut savoir **choisir** la bonne méthode
+  et la bonne structure. Ce cours vous apprend à spécifier un problème, à prouver qu'un algorithme est correct, à estimer
+  son coût avec la notation O, puis à parcourir les grands classiques : recherches, tris, récursivité, piles, files, tas,
+  tables de hachage, arbres, graphes, algorithmes gloutons et programmation dynamique.
+
+  Tout est en Python exécutable dans le navigateur : vous modifiez, mesurez et comparez. Chaque leçon propose des exercices
+  auto-corrigés, des remises en ordre de code et un quiz. Le cours se termine par un mini-projet guidé (un moteur de
+  recherche d'itinéraires) et un quiz final de 15 questions.
+level: intermediaire
+durationHours: 14
+category: programmation
+emoji: 🧠
+tags:
+  - algorithmique
+  - structures de données
+  - python
+  - complexité
+  - récursivité
+  - graphes
+objectives:
+  - Spécifier un problème et justifier la correction d'un algorithme avec un invariant de boucle et un variant de terminaison
+  - Estimer la complexité en temps et en espace d'un programme et la classer avec la notation O
+  - Implémenter et comparer les recherches séquentielle et dichotomique ainsi que les tris par sélection, insertion, fusion et rapide
+  - Écrire des fonctions récursives correctes (cas de base, pile d'appels, diviser pour régner)
+  - Choisir et implémenter la bonne structure de données (liste chaînée, pile, file, tas, table de hachage, arbre binaire de recherche, graphe)
+  - Parcourir un arbre ou un graphe (profondeur, largeur) et calculer un plus court chemin avec Dijkstra
+  - Résoudre un problème d'optimisation par une approche gloutonne ou par programmation dynamique avec mémoïsation
+  - Valider un algorithme par des tests et mesurer ses performances avec timeit
+prerequisites:
+  - "Bases de Python : variables, boucles, fonctions, listes et dictionnaires"
+  - Savoir lire un message d'erreur Python simple
+status: published
+modules:
+  - title: Raisonner sur un algorithme
+    description: Spécifier, prouver, mesurer le coût et tester.
+    lessons:
+      - 01-notion-algorithme-specification
+      - 02-invariants-et-terminaison
+      - 03-complexite-notation-o
+      - 04-tester-et-mesurer
+      - 05-quiz-module-1
+  - title: Chercher, trier, se rappeler soi-même
+    description: Recherches, tris quadratiques, récursivité et diviser pour régner.
+    lessons:
+      - 06-recherches
+      - 07-tris-simples
+      - 08-recursivite
+      - 09-tris-diviser-pour-regner
+      - 10-quiz-module-2
+  - title: Structures de données linéaires et tables de hachage
+    description: Listes chaînées, piles, files, tas et dictionnaires.
+    lessons:
+      - 11-tableaux-listes-chainees
+      - 12-piles-et-files
+      - 13-files-de-priorite-et-tas
+      - 14-dictionnaires-hachage
+      - 15-quiz-module-3
+  - title: Arbres, graphes et optimisation
+    description: Parcours d'arbres et de graphes, plus courts chemins, gloutons, programmation dynamique, projet.
+    lessons:
+      - 16-arbres-binaires
+      - 17-graphes-parcours
+      - 18-dijkstra-et-gloutons
+      - 19-programmation-dynamique
+      - 20-quiz-module-4
+      - 21-projet-itineraires
+      - 22-quiz-final
+faq:
+  - q: Dois-je connaître les mathématiques pour suivre ce cours ?
+    a: |-
+      Non, seulement les opérations usuelles et les puissances. La notation O est introduite pas à pas, avec des mesures réelles
+      avant toute formule. Les rares preuves (invariants) se font en français, ligne par ligne.
+    lesson: complexite-notation-o
+  - q: Pourquoi réécrire une pile ou une file alors que Python en propose déjà ?
+    a: |-
+      Pour comprendre **ce que coûte** chaque opération et pouvoir choisir. En pratique, vous utiliserez `list`, `collections.deque`,
+      `heapq` et `dict`, mais vous saurez pourquoi `list.pop(0)` est lent et pourquoi `deque` règle le problème.
+    lesson: piles-et-files
+  - q: La complexité O(n) veut-elle dire que le programme prend n secondes ?
+    a: |-
+      Non. La notation O décrit la **manière dont le temps croît** quand la taille n des données augmente, pas un temps absolu.
+      Un programme en O(n) sur 1 000 éléments en met environ dix fois plus sur 10 000, quelle que soit la machine.
+    lesson: complexite-notation-o
+  - q: "Python a `sorted` et `list.sort` : à quoi bon apprendre les tris ?"
+    a: |-
+      En pratique, utilisez toujours `sorted`. Étudier les tris sert à comprendre l'analyse de complexité, la récursivité
+      et le diviser pour régner, que vous réutiliserez dans bien d'autres problèmes.
+    lesson: tris-diviser-pour-regner
+  - q: La récursivité est-elle toujours meilleure qu'une boucle ?
+    a: |-
+      Non. Elle est élégante pour les structures récursives (arbres, partitions), mais Python limite la profondeur
+      (environ 1 000 appels) et ne fait pas d'optimisation des appels terminaux. Une boucle est souvent plus sûre.
+    lesson: recursivite
+  - q: Quelle différence entre algorithme glouton et programmation dynamique ?
+    a: |-
+      Un glouton fait à chaque étape le choix qui semble le meilleur et ne revient jamais en arrière : rapide, mais pas toujours
+      optimal. La programmation dynamique mémorise les solutions de sous-problèmes et garantit l'optimum quand le problème s'y prête.
+    lesson: programmation-dynamique
+  - q: Comment savoir quelle structure de données choisir ?
+    a: |-
+      Listez les opérations dont vous avez besoin (accès par position, recherche par clé, ajout en tête, extraction du minimum…)
+      puis comparez leur coût dans chaque structure. Le tableau récapitulatif de la leçon sur les dictionnaires vous aide à décider.
+    lesson: dictionnaires-hachage

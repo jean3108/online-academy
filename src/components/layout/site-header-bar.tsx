@@ -27,8 +27,10 @@ const linkClass = "rounded-md px-3 py-2 text-sm font-medium text-muted transitio
 
 export function SiteHeaderBar({ logo, links, user, homeHref, otherSpaces, leaveBrandHref, brandName }: SiteHeaderBarProps) {
   const pathname = usePathname();
-  const [open, setOpen] = React.useState(false);
-  React.useEffect(() => setOpen(false), [pathname]);
+  // Le menu mobile se referme de lui-même à chaque navigation : il n'est « ouvert » que pour le chemin où on l'a ouvert.
+  const [openPath, setOpenPath] = React.useState<string | null>(null);
+  const open = openPath === pathname;
+  const setOpen = (value: boolean) => setOpenPath(value ? pathname : null);
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-bg/90 backdrop-blur supports-[backdrop-filter]:bg-bg/75">

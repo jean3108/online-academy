@@ -5,7 +5,7 @@ duration: 40
 kind: lesson
 ---
 
-« Internet ne marche plus ! » Face à cette phrase, deux attitudes : redémarrer tout au hasard, ou mener une enquête méthodique. Un bon technicien pose des questions précises, une couche après l'autre, et chaque commande répond à l'une d'elles. Quand les commandes ne suffisent plus, on regarde ce qui passe réellement sur le fil, avec un analyseur de paquets comme Wireshark.
+« Internet ne marche plus ! » Face à cette phrase, deux attitudes : redémarrer tout au hasard, ou mener une enquête méthodique. Un bon technicien pose des questions précises, une couche après l'autre, et chaque commande répond à l'une d'elles. Quand les commandes ne suffisent plus, on regarde ce qui passe réellement sur le fil, avec un analyseur de paquets comme Wireshark.
 
 **Objectifs de la leçon**
 
@@ -13,7 +13,7 @@ kind: lesson
 - Utiliser `ip`, `ping`, `traceroute`, `dig`/`nslookup` et `ss` (ou leurs équivalents) et lire leurs résultats.
 - Lire une capture Wireshark et utiliser des filtres d'affichage.
 
-## La méthode : du bas vers le haut
+## La méthode : du bas vers le haut
 
 ```mermaid
 %% caption: Un diagnostic méthodique, étape par étape
@@ -31,18 +31,18 @@ flowchart TD
   F -->|non| F1[Pare-feu, service arrêté, mauvais port]
 ```
 
-Chaque question correspond à une commande :
+Chaque question correspond à une commande :
 
 | Question | Linux / macOS | Windows |
 | --- | --- | --- |
-| Le lien est-il actif ? Quelle est mon adresse ? | `ip addr` (ou `ip -br addr`) | `ipconfig` |
-| Quelle est ma passerelle ? | `ip route` | `ipconfig`, `route print` |
-| Qui sont mes voisins (ARP) ? | `ip neigh` | `arp -a` |
-| La cible répond-elle ? | `ping -c 4 cible` | `ping -n 4 cible` |
-| Par où passe-t-on ? | `traceroute cible` (ou `tracepath`) | `tracert cible` |
-| Quel est le DNS de ce nom ? | `dig nom` | `nslookup nom` |
-| Quels ports sont à l'écoute ? | `ss -tuln` | `netstat -an` |
-| Le service web répond-il ? | `curl -I https://site` | `curl.exe -I https://site` |
+| Le lien est-il actif ? Quelle est mon adresse ? | `ip addr` (ou `ip -br addr`) | `ipconfig` |
+| Quelle est ma passerelle ? | `ip route` | `ipconfig`, `route print` |
+| Qui sont mes voisins (ARP) ? | `ip neigh` | `arp -a` |
+| La cible répond-elle ? | `ping -c 4 cible` | `ping -n 4 cible` |
+| Par où passe-t-on ? | `traceroute cible` (ou `tracepath`) | `tracert cible` |
+| Quel est le DNS de ce nom ? | `dig nom` | `nslookup nom` |
+| Quels ports sont à l'écoute ? | `ss -tuln` | `netstat -an` |
+| Le service web répond-il ? | `curl -I https://site` | `curl.exe -I https://site` |
 
 ## Lire les sorties
 
@@ -56,9 +56,9 @@ eth0    UP       192.168.1.37/24 fe80::a00:27ff:fe4e:66a1/64
 
 L'interface `eth0` est active (`UP`) et possède l'adresse `192.168.1.37/24` : couches 1, 2 et 3 sont en place. L'adresse `169.254.x.x` à cet endroit signalerait un échec de DHCP.
 
-### `ss -tuln` : qui écoute ?
+### `ss -tuln` : qui écoute ?
 
-Les options : `-t` TCP, `-u` UDP, `-l` ports à l'**écoute**, `-n` ports numériques.
+Les options : `-t` TCP, `-u` UDP, `-l` ports à l'**écoute**, `-n` ports numériques.
 
 ```text
 $ ss -tuln
@@ -69,10 +69,10 @@ tcp   LISTEN 0      511    0.0.0.0:80          0.0.0.0:*
 tcp   LISTEN 0      128    [::]:22             [::]:*
 ```
 
-Ce serveur accepte les connexions TCP sur les ports 22 (SSH) et 80 (HTTP). L'adresse `0.0.0.0` signifie « sur toutes les interfaces », tandis que `127.0.0.53` n'est joignable que depuis la machine elle-même. Un service qui écoute uniquement sur `127.0.0.1` ne peut pas être contacté depuis un autre poste, une confusion fréquente.
+Ce serveur accepte les connexions TCP sur les ports 22 (SSH) et 80 (HTTP). L'adresse `0.0.0.0` signifie « sur toutes les interfaces », tandis que `127.0.0.53` n'est joignable que depuis la machine elle-même. Un service qui écoute uniquement sur `127.0.0.1` ne peut pas être contacté depuis un autre poste, une confusion fréquente.
 
 :::tip Test rapide d'un port distant
-`curl -v telnet://serveur:443` ou `nc -zv serveur 443` indiquent si un port TCP accepte la connexion. Un `Connection refused` signifie « machine joignable mais personne n'écoute » (réponse RST), tandis qu'un délai dépassé évoque un pare-feu qui jette les paquets.
+`curl -v telnet://serveur:443` ou `nc -zv serveur 443` indiquent si un port TCP accepte la connexion. Un `Connection refused` signifie « machine joignable mais personne n'écoute » (réponse RST), tandis qu'un délai dépassé évoque un pare-feu qui jette les paquets.
 :::
 
 ```exercise
@@ -112,15 +112,15 @@ hints:
   - Un ensemble (`set`) évite les doublons, `sorted()` trie le résultat.
 ```
 
-## Wireshark : voir passer les paquets
+## Wireshark : voir passer les paquets
 
-**Wireshark** (gratuit) capture le trafic d'une interface et l'affiche trame par trame. Son interface comprend trois panneaux : la **liste des paquets**, le **détail** d'un paquet couche par couche (Ethernet, IP, TCP…), et les **octets bruts**.
+**Wireshark** (gratuit) capture le trafic d'une interface et l'affiche trame par trame. Son interface comprend trois panneaux : la **liste des paquets**, le **détail** d'un paquet couche par couche (Ethernet, IP, TCP…), et les **octets bruts**.
 
 :::warning Capturer, oui ; espionner, non
 Ne capturez que sur votre propre machine ou un réseau que vous administrez, et avec autorisation. Une capture peut contenir des mots de passe en clair ou des informations personnelles.
 :::
 
-Voici une capture simplifiée, au format texte, de l'ouverture d'une page HTTPS :
+Voici une capture simplifiée, au format texte, de l'ouverture d'une page HTTPS :
 
 ```text
 No. Time     Source         Destination    Protocol Info
@@ -133,11 +133,11 @@ No. Time     Source         Destination    Protocol Info
 7   0.042000 203.0.113.10   192.168.1.37   TLSv1.3  Server Hello, Change Cipher Spec
 ```
 
-Lecture de cette capture :
+Lecture de cette capture :
 
-1. paquets 1 et 2 : la résolution **DNS** de `www.exemple.fr`, réponse `203.0.113.10` ;
-2. paquets 3 à 5 : la **poignée de main TCP** (SYN, SYN-ACK, ACK), du port éphémère 51514 vers le port 443 ;
-3. paquets 6 et 7 : le début de la poignée de main **TLS** ; le contenu est chiffré ensuite.
+1. paquets 1 et 2 : la résolution **DNS** de `www.exemple.fr`, réponse `203.0.113.10` ;
+2. paquets 3 à 5 : la **poignée de main TCP** (SYN, SYN-ACK, ACK), du port éphémère 51514 vers le port 443 ;
+3. paquets 6 et 7 : le début de la poignée de main **TLS** ; le contenu est chiffré ensuite.
 
 On retrouve, dans l'ordre, tout ce que vous avez étudié dans ce cours.
 
@@ -231,9 +231,9 @@ questions:
     choices:
       - text: Vérifier le câble réseau
         feedback: Le câble fonctionne, puisque `ping 8.8.8.8` réussit.
+      - text: Remplacer le commutateur
       - text: Interroger le DNS avec `dig` ou `nslookup`
         correct: true
-      - text: Remplacer le commutateur
       - text: Redémarrer le serveur web
     explanation: La connectivité IP fonctionne, il reste la résolution de noms. `dig` indique si le serveur DNS répond et ce qu'il renvoie.
     difficulty: moyen
@@ -252,9 +252,9 @@ questions:
   - type: single
     prompt: Un service web écoute sur `127.0.0.1:8080`. Pourquoi un autre poste du réseau ne peut-il pas s'y connecter ?
     choices:
-      - text: Le port 8080 est interdit sur les réseaux
       - text: L'adresse 127.0.0.1 est l'adresse de bouclage, joignable seulement depuis la machine elle-même
         correct: true
+      - text: Le port 8080 est interdit sur les réseaux
       - text: HTTP ne fonctionne pas en dehors de la machine
         feedback: HTTP fonctionne sur le réseau, c'est l'adresse d'écoute qui limite l'accès.
       - text: Le service utilise forcément UDP
@@ -283,10 +283,10 @@ questions:
 ```
 
 :::remember À retenir
-- Diagnostiquez **de bas en haut** : lien, adresse IP, passerelle, Internet par adresse, DNS, service.
-- Commandes : `ip addr`, `ip route`, `ip neigh`, `ping`, `traceroute`, `dig`/`nslookup`, `ss -tuln`, `curl -I`.
-- Un service à l'écoute sur `127.0.0.1` n'est pas joignable depuis l'extérieur ; `Connection refused` et délai dépassé n'ont pas la même cause.
-- Wireshark : liste, détail couche par couche, octets ; **filtres d'affichage** (`dns`, `tcp.port == 443`, `ip.addr == …`) et **Suivre le flux TCP**.
+- Diagnostiquez **de bas en haut** : lien, adresse IP, passerelle, Internet par adresse, DNS, service.
+- Commandes : `ip addr`, `ip route`, `ip neigh`, `ping`, `traceroute`, `dig`/`nslookup`, `ss -tuln`, `curl -I`.
+- Un service à l'écoute sur `127.0.0.1` n'est pas joignable depuis l'extérieur ; `Connection refused` et délai dépassé n'ont pas la même cause.
+- Wireshark : liste, détail couche par couche, octets ; **filtres d'affichage** (`dns`, `tcp.port == 443`, `ip.addr == …`) et **Suivre le flux TCP**.
 
-Vous avez vu toutes les notions : passez au quiz du module 4, puis au mini-projet.
+Vous avez vu toutes les notions : passez au quiz du module 4, puis au mini-projet.
 :::

@@ -18,7 +18,8 @@
     "db:studio": "drizzle-kit studio",
     "content:validate": "tsx scripts/content-validate.ts",
     "content:sync": "tsx scripts/content-sync.ts",
-    "content:export": "tsx scripts/content-export.ts"
+    "content:export": "tsx scripts/content-export.ts",
+    "vercel-build": "npm run db:migrate && npm run db:seed && (npm run content:sync || echo \"⚠ Import partiel du contenu : les cours en erreur ont été ignorés (voir ci-dessus)\") && next build"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",

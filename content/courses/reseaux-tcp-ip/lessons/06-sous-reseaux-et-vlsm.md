@@ -5,7 +5,7 @@ duration: 40
 kind: lesson
 ---
 
-Une entreprise reçoit le réseau `192.168.1.0/24` et doit l'organiser : un sous-réseau pour la comptabilité, un pour les développeurs, un pour les serveurs. Mettre tout le monde dans le même réseau serait simple, mais il serait aussi bruyant et peu sûr. Découper un réseau en sous-réseaux est l'un des gestes les plus courants du métier, et l'un des plus fréquents en examen.
+Une entreprise reçoit le réseau `192.168.1.0/24` et doit l'organiser : un sous-réseau pour la comptabilité, un pour les développeurs, un pour les serveurs. Mettre tout le monde dans le même réseau serait simple, mais il serait aussi bruyant et peu sûr. Découper un réseau en sous-réseaux est l'un des gestes les plus courants du métier, et l'un des plus fréquents en examen.
 
 **Objectifs de la leçon**
 
@@ -13,20 +13,20 @@ Une entreprise reçoit le réseau `192.168.1.0/24` et doit l'organiser : un sous
 - Déterminer le plus petit préfixe qui accueille un nombre d'hôtes donné.
 - Construire un plan d'adressage VLSM sans chevauchement.
 
-## Pourquoi découper ?
+## Pourquoi découper ?
 
-Un réseau plus petit offre plusieurs avantages :
+Un réseau plus petit offre plusieurs avantages :
 
-- **moins de diffusions** : chaque sous-réseau est un domaine de diffusion distinct ;
-- **sécurité** : on filtre le trafic entre services avec un pare-feu ou des règles du routeur ;
-- **organisation** : un sous-réseau par service, par étage ou par fonction ;
-- **économie d'adresses** : on évite de gaspiller un /24 pour 5 machines.
+- **moins de diffusions** : chaque sous-réseau est un domaine de diffusion distinct ;
+- **sécurité** : on filtre le trafic entre services avec un pare-feu ou des règles du routeur ;
+- **organisation** : un sous-réseau par service, par étage ou par fonction ;
+- **économie d'adresses** : on évite de gaspiller un /24 pour 5 machines.
 
 ## Découpage en sous-réseaux égaux
 
 Pour obtenir plusieurs sous-réseaux, on **emprunte des bits** à la partie hôte, ce qui allonge le préfixe. Avec $n$ bits empruntés, on obtient $2^n$ sous-réseaux.
 
-Découpons `192.168.1.0/24` en **4 sous-réseaux** : $2^2 = 4$, donc on emprunte 2 bits, le préfixe passe de /24 à /26. Chaque sous-réseau compte 64 adresses (62 hôtes).
+Découpons `192.168.1.0/24` en **4 sous-réseaux** : $2^2 = 4$, donc on emprunte 2 bits, le préfixe passe de /24 à /26. Chaque sous-réseau compte 64 adresses (62 hôtes).
 
 | Sous-réseau | Adresse réseau | Hôtes utilisables | Diffusion |
 | --- | --- | --- | --- |
@@ -45,19 +45,19 @@ for i, sous_reseau in enumerate(reseau.subnets(new_prefix=26), start=1):
 ```
 
 :::tip Trois questions, dans cet ordre
-1. **Combien de sous-réseaux** me faut-il ? Cela donne le nombre de bits à emprunter.
-2. **Combien d'hôtes** par sous-réseau ? Il faut qu'il reste assez de bits d'hôte.
-3. **Quel est le pas** (la taille du bloc) ? C'est 256 moins la valeur de l'octet du masque, ou 2 puissance le nombre de bits d'hôte.
+1. **Combien de sous-réseaux** me faut-il ? Cela donne le nombre de bits à emprunter.
+2. **Combien d'hôtes** par sous-réseau ? Il faut qu'il reste assez de bits d'hôte.
+3. **Quel est le pas** (la taille du bloc) ? C'est 256 moins la valeur de l'octet du masque, ou 2 puissance le nombre de bits d'hôte.
 :::
 
 ## Trouver le préfixe pour un besoin en hôtes
 
-Si on vous dit « il faut 50 machines », cherchez la plus petite puissance de 2 qui, diminuée de 2, couvre le besoin.
+Si on vous dit « il faut 50 machines », cherchez la plus petite puissance de 2 qui, diminuée de 2, couvre le besoin.
 
-- $2^5 - 2 = 30$ : trop petit ;
+- $2^5 - 2 = 30$ : trop petit ;
 - $2^6 - 2 = 62$ : convient. Il faut **6 bits d'hôte**, donc un préfixe de $32 - 6 = 26$.
 
-Quelques repères à connaître par cœur :
+Quelques repères à connaître par cœur :
 
 | Hôtes à loger | Bits d'hôte | Préfixe |
 | --- | --- | --- |
@@ -101,7 +101,7 @@ hints:
   - Le préfixe vaut 32 moins le nombre de bits d'hôte.
 ```
 
-## VLSM : des sous-réseaux de tailles différentes
+## VLSM : des sous-réseaux de tailles différentes
 
 Avec un découpage égal, un sous-réseau de 62 hôtes pour une liaison de 2 routeurs gaspille 60 adresses. Le **VLSM** (*Variable Length Subnet Masks*) autorise des masques différents au sein d'un même plan d'adressage.
 
@@ -113,7 +113,7 @@ Avec un découpage égal, un sous-réseau de 62 hôtes pour une liaison de 2 rou
 4. Vérifier qu'aucun bloc ne chevauche un autre et que tout tient dans le réseau d'origine.
 
 :::example Plan d'adressage de 172.16.0.0/24
-Besoins : service A, 100 postes ; service B, 50 postes ; service C, 20 postes ; liaison routeur à routeur, 2 adresses.
+Besoins : service A, 100 postes ; service B, 50 postes ; service C, 20 postes ; liaison routeur à routeur, 2 adresses.
 
 | Besoin | Préfixe | Taille du bloc | Réseau attribué | Plage d'hôtes |
 | --- | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ Besoins : service A, 100 postes ; service B, 50 postes ; service C, 20 postes ; 
 | 20 postes | /27 | 32 | 172.16.0.192/27 | .193 à .222 |
 | 2 adresses | /30 | 4 | 172.16.0.224/30 | .225 à .226 |
 
-Total utilisé : 128 + 64 + 32 + 4 = 228 adresses sur 256. Le reste, de `172.16.0.228` à `172.16.0.255`, est libre pour la croissance.
+Total utilisé : 128 + 64 + 32 + 4 = 228 adresses sur 256. Le reste, de `172.16.0.228` à `172.16.0.255`, est libre pour la croissance.
 :::
 
 ```mermaid
@@ -136,7 +136,7 @@ graph LR
 ```
 
 :::warning Pourquoi trier du plus grand au plus petit ?
-Un grand bloc doit commencer à une adresse multiple de sa taille. Si vous placez d'abord de petits blocs, vous risquez de « casser » l'alignement et de ne plus trouver de place pour un grand bloc, même s'il reste assez d'adresses au total.
+Un grand bloc doit commencer à une adresse multiple de sa taille. Si vous placez d'abord de petits blocs, vous risquez de « casser » l'alignement et de ne plus trouver de place pour un grand bloc, même s'il reste assez d'adresses au total.
 :::
 
 ```exercise
@@ -224,10 +224,10 @@ questions:
     prompt: On découpe `192.168.5.0/24` en 8 sous-réseaux égaux. Quel est le nouveau préfixe ?
     choices:
       - text: /26
-      - text: /27
-        correct: true
       - text: /28
         feedback: Un /28 donnerait 16 sous-réseaux, non 8.
+      - text: /27
+        correct: true
       - text: /25
     explanation: 8 = 2³, donc on emprunte 3 bits, ce qui fait 24 + 3 = /27 (32 adresses par sous-réseau).
     difficulty: facile
@@ -247,9 +247,9 @@ questions:
   - type: single
     prompt: Pourquoi un plan VLSM commence-t-il par le plus grand besoin ?
     choices:
-      - text: Pour que les adresses soient plus faciles à retenir
       - text: Pour garantir que chaque bloc reste aligné sur sa taille et éviter les chevauchements
         correct: true
+      - text: Pour que les adresses soient plus faciles à retenir
       - text: Parce que les routeurs l'exigent
         feedback: Aucune règle de protocole ne l'impose. C'est une méthode de conception qui évite de fragmenter l'espace.
       - text: Parce que les grands blocs consomment moins d'adresses
@@ -270,9 +270,9 @@ questions:
 ```
 
 :::remember À retenir
-- Pour découper en $2^n$ sous-réseaux, on **emprunte $n$ bits** : le préfixe augmente de $n$.
-- Le plus petit préfixe pour $N$ hôtes : cherchez le plus petit $h$ tel que $2^h - 2 \ge N$, puis préfixe = 32 − $h$.
-- **VLSM** : trier les besoins du plus grand au plus petit, aligner chaque bloc sur sa taille, vérifier l'absence de chevauchement.
+- Pour découper en $2^n$ sous-réseaux, on **emprunte $n$ bits** : le préfixe augmente de $n$.
+- Le plus petit préfixe pour $N$ hôtes : cherchez le plus petit $h$ tel que $2^h - 2 \ge N$, puis préfixe = 32 − $h$.
+- **VLSM** : trier les besoins du plus grand au plus petit, aligner chaque bloc sur sa taille, vérifier l'absence de chevauchement.
 - Une liaison entre deux routeurs utilise un **/30** (2 hôtes).
 
 Dans la leçon suivante, vous découvrirez IPv6, dont l'espace d'adressage supprime ces calculs d'économie.

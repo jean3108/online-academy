@@ -5,7 +5,7 @@ duration: 15
 kind: quiz
 ---
 
-Ce quiz de synthèse couvre le rôle d'un réseau, les modèles en couches, Ethernet, les adresses MAC et ARP. Prenez votre temps : l'explication de chaque réponse vous aide à consolider les notions.
+Ce quiz de synthèse couvre le rôle d'un réseau, les modèles en couches, Ethernet, les adresses MAC et ARP. Prenez votre temps : l'explication de chaque réponse vous aide à consolider les notions.
 
 ```quiz
 id: quiz-module-1
@@ -20,11 +20,11 @@ questions:
   - type: single
     prompt: Quelle est la différence essentielle entre un commutateur et un routeur ?
     choices:
-      - text: Le commutateur relie des machines d'un même réseau, le routeur relie des réseaux différents
-        correct: true
-      - text: Le commutateur est sans fil, le routeur est filaire
       - text: Le routeur travaille en couche 2, le commutateur en couche 3
         feedback: C'est l'inverse, un commutateur lit les MAC (couche 2) et un routeur lit les adresses IP (couche 3).
+      - text: Le commutateur est sans fil, le routeur est filaire
+      - text: Le commutateur relie des machines d'un même réseau, le routeur relie des réseaux différents
+        correct: true
       - text: Il n'y en a aucune, ce sont des synonymes
     explanation: Le commutateur travaille avec les adresses MAC à l'intérieur d'un réseau, le routeur avec les adresses IP entre réseaux.
     difficulty: facile
@@ -106,16 +106,16 @@ questions:
     choices:
       - text: Couche 7, vérifier l'application
       - text: Couche 4, vérifier les ports
-      - text: Couche 1, vérifier le câble et le branchement
-        correct: true
       - text: Couche 3, vérifier la table de routage
         feedback: Sans lien physique, rien de ce qui est au-dessus ne peut fonctionner. On remonte les couches en partant du bas.
+      - text: Couche 1, vérifier le câble et le branchement
+        correct: true
     explanation: Un voyant éteint pointe d'abord vers un problème physique (câble, prise, carte). On remonte ensuite les couches.
     difficulty: facile
 ```
 
 :::remember À retenir
-Si vous avez moins de 70 %, relisez les leçons 2 et 3 : l'encapsulation et le rôle exact de ARP sont des classiques d'examen.
+Si vous avez moins de 70 %, relisez les leçons 2 et 3 : l'encapsulation et le rôle exact de ARP sont des classiques d'examen.
 
-Le module suivant traite de l'**adressage IP** : vous allez enfin calculer.
+Le module suivant traite de l'**adressage IP** : vous allez enfin calculer.
 :::

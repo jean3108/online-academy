@@ -5,7 +5,7 @@ duration: 20
 kind: quiz
 ---
 
-Ce quiz mélange des calculs et des questions de compréhension. Prenez un brouillon : les calculs de réseau se font en quelques lignes, avec la méthode du bloc.
+Ce quiz mélange des calculs et des questions de compréhension. Prenez un brouillon : les calculs de réseau se font en quelques lignes, avec la méthode du bloc.
 
 ```quiz
 id: quiz-module-2
@@ -35,9 +35,9 @@ questions:
     choices:
       - text: 255.255.240.0
         feedback: C'est le masque d'un /20. Comptez 8 + 8 + 5 = 21 bits à 1.
+      - text: 255.255.252.0
       - text: 255.255.248.0
         correct: true
-      - text: 255.255.252.0
       - text: 255.255.255.248
     explanation: 21 = 8 + 8 + 5. Le troisième octet contient 5 bits à 1 (11111000), soit 248.
     difficulty: moyen
@@ -117,7 +117,7 @@ questions:
 ```
 
 :::remember À retenir
-Les calculs d'adressage s'apprennent par répétition : refaites les exemples avec d'autres préfixes et vérifiez-les avec le module `ipaddress`.
+Les calculs d'adressage s'apprennent par répétition : refaites les exemples avec d'autres préfixes et vérifiez-les avec le module `ipaddress`.
 
-Le module suivant s'intéresse à la manière dont les paquets **traversent** les réseaux : routage, ICMP, TCP et UDP.
+Le module suivant s'intéresse à la manière dont les paquets **traversent** les réseaux : routage, ICMP, TCP et UDP.
 :::

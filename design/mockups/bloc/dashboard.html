@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord — Online Academy</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4M22 5h-4M4 17v2M5 18H3"/></symbol><symbol id="i-terminal" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 12h16M4 6h16M4 18h16"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol><symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v4M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol><symbol id="i-pencil" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol><symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-circle-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></symbol><symbol id="i-palette" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></symbol></defs></svg>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header"><div class="wrap"><a class="logo" href="index.html"><svg class="logo-mark" viewBox="0 0 36 36" aria-hidden="true"><rect class="fp" x="2" y="2" width="14" height="14" rx="3"/><rect class="fa" x="20" y="2" width="14" height="14" rx="3"/><rect class="fc" x="2" y="20" width="14" height="14" rx="3"/><rect class="fw" x="20" y="20" width="14" height="14" rx="3"/></svg>Online&nbsp;Academy</a><nav class="nav" aria-label="Navigation principale"><a href="dashboard.html" aria-current="page">Tableau de bord</a><a href="course.html">Mes cours</a><a href="#">Révisions</a><a href="#">Classement</a></nav><div class="header-end"><span class="xp-pill hide-m" title="Points d'expérience"><svg class="icon " aria-hidden="true"><use href="#i-zap"/></svg>2&nbsp;480&nbsp;XP</span><span class="avatar" role="img" aria-label="Profil de Camille Moreau">CM</span><button class="btn btn-icon theme-toggle" type="button" data-theme-toggle aria-label="Basculer entre thème clair et sombre" title="Thème clair / sombre"><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg></button><details class="mnav"><summary class="btn btn-icon" aria-label="Menu"><svg class="icon " aria-hidden="true"><use href="#i-menu"/></svg></summary><div class="mnav-panel"><a href="dashboard.html" aria-current="page">Tableau de bord</a><a href="course.html">Mes cours</a><a href="#">Révisions</a><a href="#">Classement</a></div></details></div></div></header>
+<main id="main">
+<section class="dash-head grid-bg" aria-labelledby="h-hi">
+  <div class="halftone tr" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Jeudi 11 décembre · Semaine 50</span>
+      <h1 id="h-hi">Salut Camille, on <span class="hl">continue</span> ?</h1>
+      <p>Vous avez progressé 5 jours de suite. Encore une leçon et la série passe à 13.</p>
+    </div>
+    <div style="display:flex;gap:1rem;flex-wrap:wrap"><a class="btn" href="#"><svg class="icon " aria-hidden="true"><use href="#i-calendar"/></svg> Mon planning</a><a class="btn btn-accent" href="course.html"><svg class="icon " aria-hidden="true"><use href="#i-play"/></svg> Reprendre</a></div>
+  </div>
+</section>
+
+<div class="wrap dash">
+  <div class="col">
+    <section aria-labelledby="h-res">
+      <div class="h-sec"><h2 id="h-res">Reprendre où vous étiez</h2></div>
+      <div class="card resume">
+        <div class="halftone" aria-hidden="true"></div>
+        <div>
+          <span class="label">Python — les fondamentaux · Module 2</span>
+          <h3>Parcourir une liste avec for</h3>
+          <p>Leçon 4 sur 6 · il reste environ 12 minutes</p>
+          <div class="progress-row"><span>Cours</span><span>36&nbsp;%</span></div>
+          <div class="progress" role="progressbar" aria-label="Progression du cours Python" aria-valuenow="36" aria-valuemin="0" aria-valuemax="100"><span style="--v:36%"></span></div>
+          <a class="btn btn-accent" href="course.html">Reprendre la leçon <svg class="icon " aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+        <svg class="resume-art" viewBox="0 0 150 150" aria-hidden="true"><polygon class="s fa" points="75.0,7.0 90.5,27.4 115.0,20.0 115.5,45.6 139.7,54.0 125.0,75.0 139.7,96.0 115.5,104.4 115.0,130.0 90.5,122.6 75.0,143.0 59.5,122.6 35.0,130.0 34.5,104.4 10.3,96.0 25.0,75.0 10.3,54.0 34.5,45.6 35.0,20.0 59.5,27.4"/><circle class="s fw" cx="75" cy="75" r="30"/><path class="s fn" d="M63 62l26 13-26 13z" style="fill:var(--primary)"/></svg>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-par">
+      <div class="h-sec"><h2 id="h-par">Mes parcours</h2><a href="index.html#parcours">Explorer le catalogue</a></div>
+      <article class="card path" style="--cv:var(--deco-lilac)">
+        <span class="path-ico" aria-hidden="true">&lt;/&gt;</span>
+        <div><h3>Développeur web full-stack</h3>
+          <div class="progress thin" role="progressbar" aria-label="Progression du parcours full-stack" aria-valuenow="42" aria-valuemin="0" aria-valuemax="100"><span style="--v:42%"></span></div>
+          <div class="meta"><span><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg>4 / 9 cours</span><span><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg>61 h faites</span></div></div>
+        <span class="pct">42%</span>
+      </article>
+      <article class="card path" style="--cv:var(--deco-mint)">
+        <span class="path-ico" aria-hidden="true">SQL</span>
+        <div><h3>SQL et bases de données</h3>
+          <div class="progress thin mint" role="progressbar" aria-label="Progression du cours SQL" aria-valuenow="71" aria-valuemin="0" aria-valuemax="100"><span style="--v:71%"></span></div>
+          <div class="meta"><span><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg>17 / 24 leçons</span><span><svg class="icon " aria-hidden="true"><use href="#i-award"/></svg>Certificat à 100&nbsp;%</span></div></div>
+        <span class="pct">71%</span>
+      </article>
+      <article class="card path" style="--cv:var(--deco-coral)">
+        <span class="path-ico" aria-hidden="true">IP</span>
+        <div><h3>Réseaux &amp; TCP/IP</h3>
+          <div class="progress thin coral" role="progressbar" aria-label="Progression du cours Réseaux" aria-valuenow="12" aria-valuemin="0" aria-valuemax="100"><span style="--v:12%"></span></div>
+          <div class="meta"><span><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg>4 / 30 leçons</span><span><span class="sticker plain" style="transform:rotate(-2deg)">Débuté</span></span></div></div>
+        <span class="pct">12%</span>
+      </article>
+    </section>
+
+    <section aria-labelledby="h-qa">
+      <div class="h-sec"><h2 id="h-qa">Activité Questions &amp; réponses</h2><a href="course.html">Voir tout</a></div>
+      <div class="card card-pad">
+        <ul class="activity">
+          <li><span class="avatar" style="background:var(--deco-mint)" aria-hidden="true">PD</span><div><p><strong>Pr Dubois</strong> a répondu à votre question <em>« Mon exercice 2 passe en local… »</em></p><time>il y a 25 min</time> <span class="pill ok" style="margin-top:.4rem"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg>Résolu</span></div></li>
+          <li><span class="avatar" style="background:var(--deco-sky)" aria-hidden="true">LB</span><div><p><strong>Lucas B.</strong> a commenté votre réponse sur <em>range(3) et la borne exclue</em></p><time>il y a 2 h</time></div></li>
+          <li><span class="avatar" style="background:var(--deco-coral)" aria-hidden="true">ST</span><div><p><strong>Sarah T.</strong> a posé une question dans <em>Réseaux &amp; TCP/IP</em>, leçon 4</p><time>hier</time></div></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <div class="col">
+    <section aria-labelledby="h-st">
+      <div class="h-sec"><h2 id="h-st">Ma série</h2></div>
+      <div class="stats">
+        <div class="card stat"><span class="icon-b" style="background:var(--deco-coral)"><svg class="icon " aria-hidden="true"><use href="#i-flame"/></svg></span><b>12</b><span>jours de suite</span></div>
+        <div class="card stat"><span class="icon-b"><svg class="icon " aria-hidden="true"><use href="#i-zap"/></svg></span><b>2&nbsp;480</b><span>XP au total</span></div>
+        <div class="card stat wide">
+          <div class="progress-row"><span>Niveau 7</span><span>520 XP avant le niveau 8</span></div>
+          <div class="progress thin accent" role="progressbar" aria-label="Progression vers le niveau 8" aria-valuenow="83" aria-valuemin="0" aria-valuemax="100"><span style="--v:83%"></span></div>
+          <ul class="week" aria-label="Activité de la semaine">
+            <li class="on"><span>L</span><i><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></i></li><li class="on"><span>M</span><i><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></i></li><li class="on"><span>M</span><i><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></i></li><li class="on"><span>J</span><i><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></i></li><li class="on"><span>V</span><i><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></i></li><li><span>S</span><i></i></li><li class="today"><span>D</span><i><span class="sr-only">Aujourd'hui</span></i></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-bd">
+      <div class="h-sec"><h2 id="h-bd">Badges</h2><a href="#">6 sur 24</a></div>
+      <div class="card card-pad">
+        <ul class="badges">
+          <li class="badge"><svg viewBox="0 0 70 70" aria-hidden="true"><polygon class="s fa" points="35.0,4.0 43.8,13.8 56.9,13.1 56.2,26.2 66.0,35.0 56.2,43.8 56.9,56.9 43.8,56.2 35.0,66.0 26.2,56.2 13.1,56.9 13.8,43.8 4.0,35.0 13.8,26.2 13.1,13.1 26.2,13.8"/><circle class="s fw" cx="35" cy="35" r="11"/></svg><span>Première leçon</span></li>
+          <li class="badge"><svg viewBox="0 0 70 70" aria-hidden="true"><circle class="s fc" cx="35" cy="35" r="30"/><path class="s fw" d="M37 12 20 38h14l-3 20 19-28H36z"/></svg><span>Série de 10</span></li>
+          <li class="badge"><svg viewBox="0 0 70 70" aria-hidden="true"><rect class="s fm" x="6" y="6" width="58" height="58" rx="10"/><path class="s fn" d="M20 36l11 11 20-24" stroke-width="7" style="stroke:var(--deco-ink)"/></svg><span>Quiz parfait</span></li>
+          <li class="badge"><svg viewBox="0 0 70 70" aria-hidden="true"><polygon class="s fl" points="35,6 64,58 6,58"/><circle class="s fw" cx="35" cy="42" r="8"/></svg><span>Curieux</span></li>
+          <li class="badge locked"><svg viewBox="0 0 70 70" aria-hidden="true"><circle class="s fw" cx="35" cy="35" r="30" stroke-dasharray="6 6"/><circle class="s fw" cx="35" cy="35" r="10"/></svg><span>Mentor</span></li>
+          <li class="badge locked"><svg viewBox="0 0 70 70" aria-hidden="true"><rect class="s fw" x="6" y="6" width="58" height="58" rx="10" stroke-dasharray="6 6"/></svg><span>Certifié</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-due">
+      <div class="h-sec"><h2 id="h-due">Prochaines échéances</h2></div>
+      <ul class="due">
+        <li class="urgent"><time datetime="2026-12-12"><span><small>déc.</small>12</span></time><div><b>Quiz du module 2 — Python</b><span class="s">Demain · 23 h 59</span></div><span class="sticker coral">J-1</span></li>
+        <li><time datetime="2026-12-16"><span><small>déc.</small>16</span></time><div><b>Atelier : nombre mystère</b><span class="s">Mardi · à rendre à Pr Dubois</span></div></li>
+        <li><time datetime="2026-12-19"><span><small>déc.</small>19</span></time><div><b>Examen blanc SQL</b><span class="s">Vendredi · 45 min</span></div></li>
+      </ul>
+    </section>
+  </div>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap"><div><a class="logo" href="index.html"><svg class="logo-mark" viewBox="0 0 36 36" aria-hidden="true"><rect class="fp" x="2" y="2" width="14" height="14" rx="3"/><rect class="fa" x="20" y="2" width="14" height="14" rx="3"/><rect class="fc" x="2" y="20" width="14" height="14" rx="3"/><rect class="fw" x="20" y="20" width="14" height="14" rx="3"/></svg>Online&nbsp;Academy</a><p>La plateforme de formation en informatique qui se lit, se pratique et se partage. Faite pour apprendre en construisant.</p></div>
+<nav aria-label="Apprendre"><h2>Apprendre</h2><ul><li><a href="#">Parcours</a></li><li><a href="#">Catalogue de cours</a></li><li><a href="#">Entraînement</a></li><li><a href="#">Certificats</a></li></ul></nav>
+<nav aria-label="Écoles"><h2>Écoles &amp; équipes</h2><ul><li><a href="#">Devenir école partenaire</a></li><li><a href="#">Espace enseignant</a></li><li><a href="#">Thèmes &amp; branding</a></li><li><a href="#">Tarifs</a></li></ul></nav>
+<nav aria-label="Aide"><h2>Aide</h2><ul><li><a href="#">FAQ</a></li><li><a href="#">Contact</a></li><li><a href="#">Mentions légales</a></li><li><a href="#">Confidentialité</a></li></ul></nav>
+<div class="footer-bottom"><span>© 2026 Online Academy — Fait à Lyon avec de l'encre et du café.</span><span>v0.9 · maquette « Bloc »</span></div></div></footer>
+</body>
+</html>

@@ -5,7 +5,7 @@ duration: 30
 kind: quiz
 ---
 
-Ce quiz final porte sur tout le cours : couches et encapsulation, Ethernet et ARP, adressage et sous-réseaux, routage, ICMP, TCP et UDP, DNS et DHCP, HTTP, TLS, NAT, sécurité et diagnostic. Le seuil de réussite est de 70 %. Prenez un brouillon pour les calculs, et vérifiez-les ensuite avec le module `ipaddress` si vous le souhaitez.
+Ce quiz final porte sur tout le cours : couches et encapsulation, Ethernet et ARP, adressage et sous-réseaux, routage, ICMP, TCP et UDP, DNS et DHCP, HTTP, TLS, NAT, sécurité et diagnostic. Le seuil de réussite est de 70 %. Prenez un brouillon pour les calculs, et vérifiez-les ensuite avec le module `ipaddress` si vous le souhaitez.
 
 ```quiz
 id: quiz-final
@@ -22,9 +22,9 @@ questions:
     choices:
       - text: Couche 2, liaison de données
         feedback: C'est la couche d'un commutateur, qui raisonne sur les adresses MAC.
+      - text: Couche 4, transport
       - text: Couche 3, réseau
         correct: true
-      - text: Couche 4, transport
       - text: Couche 7, application
     explanation: Un routeur décide à partir des adresses IP, qui appartiennent à la couche réseau.
     difficulty: facile
@@ -56,10 +56,10 @@ questions:
   - type: single
     prompt: Quel est le masque d'un préfixe /29 ?
     choices:
-      - text: 255.255.255.240
-        feedback: C'est le masque d'un /28.
       - text: 255.255.255.248
         correct: true
+      - text: 255.255.255.240
+        feedback: C'est le masque d'un /28.
       - text: 255.255.255.252
       - text: 255.255.255.224
     explanation: 29 = 8 + 8 + 8 + 5. Le dernier octet contient 5 bits à 1 (11111000), soit 248.
@@ -78,18 +78,18 @@ questions:
       - text: 172.32.10.5
         feedback: La plage privée 172.16.0.0/12 s'arrête à 172.31.255.255.
       - text: 11.0.0.9
+      - text: 192.169.1.1
       - text: 172.31.255.1
         correct: true
-      - text: 192.169.1.1
     explanation: 172.31.255.1 est dans 172.16.0.0/12. Les autres adresses sont publiques.
     difficulty: facile
   - type: single
     prompt: Quel préfixe utilise-t-on en pratique pour un réseau local IPv6 ?
     choices:
       - text: /48
-      - text: /56
       - text: /64
         correct: true
+      - text: /56
       - text: /128
         feedback: Un /128 désigne une seule adresse.
     explanation: Les 64 premiers bits identifient le réseau, les 64 derniers l'interface, ce qui permet notamment l'autoconfiguration SLAAC.
@@ -100,10 +100,10 @@ questions:
     choices:
       - text: Vers A
       - text: Vers B
+      - text: Il est rejeté
       - text: Vers C
         correct: true
         feedback: 172.16.8.0/21 couvre 172.16.8.0 à 172.16.15.255, le 12 est bien dedans.
-      - text: Il est rejeté
     explanation: "Les trois routes correspondent. La plus précise (/21) l'emporte. Remarque : 172.16.8.0/21 couvre de 172.16.8.0 à 172.16.15.255, et 12 y est inclus. C'est donc C."
     difficulty: moyen
   - type: ordering
@@ -140,9 +140,9 @@ questions:
     choices:
       - text: Refusé par la règle 2
         feedback: La règle 1 correspond d'abord, la lecture s'arrête à la première correspondance.
+      - text: Refusé par la règle 3
       - text: Autorisé par la règle 1
         correct: true
-      - text: Refusé par la règle 3
       - text: Autorisé par défaut, faute de règle précise
     explanation: Les règles sont évaluées dans l'ordre. La règle 1 correspond, la connexion est donc autorisée. Pour bloquer Telnet, il faudrait placer la règle 2 avant la règle 1.
     difficulty: difficile
@@ -150,17 +150,17 @@ questions:
     prompt: |-
       Depuis un poste, `ping 203.0.113.10` répond, la résolution du nom du site donne bien `203.0.113.10`, mais `curl https://site` aboutit à « Connection timed out » après un long délai. Quelle est la cause la plus probable ?
     choices:
-      - text: Le serveur DNS est défaillant
-        feedback: Le nom est résolu correctement, ce n'est pas le DNS.
-      - text: La passerelle par défaut est absente
-        feedback: Le ping vers l'adresse réussit, la passerelle fonctionne.
       - text: Un pare-feu laisse passer ICMP mais jette les paquets vers le port 443
         correct: true
+      - text: La passerelle par défaut est absente
+        feedback: Le ping vers l'adresse réussit, la passerelle fonctionne.
+      - text: Le serveur DNS est défaillant
+        feedback: Le nom est résolu correctement, ce n'est pas le DNS.
       - text: Le câble est débranché
     explanation: Le chemin IP fonctionne et le nom est résolu, il reste le port. Un délai dépassé évoque un filtrage silencieux, alors qu'un refus immédiat (`Connection refused`) évoquerait un service arrêté.
     difficulty: difficile
 ```
 
 :::remember Félicitations
-Si vous avez dépassé 70 %, vous maîtrisez les fondamentaux de TCP/IP : couches, adressage, routage, transport, services et sécurité. Pour continuer, essayez de **capturer vos propres paquets** avec Wireshark, de configurer un petit réseau virtuel, et de passer au routage et à la commutation avancés (VLAN, OSPF).
+Si vous avez dépassé 70 %, vous maîtrisez les fondamentaux de TCP/IP : couches, adressage, routage, transport, services et sécurité. Pour continuer, essayez de **capturer vos propres paquets** avec Wireshark, de configurer un petit réseau virtuel, et de passer au routage et à la commutation avancés (VLAN, OSPF).
 :::

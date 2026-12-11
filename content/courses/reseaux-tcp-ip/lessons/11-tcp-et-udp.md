@@ -5,7 +5,7 @@ duration: 35
 kind: lesson
 ---
 
-L'adresse IP permet d'arriver à la bonne **machine**. Mais cette machine exécute en même temps un navigateur, une messagerie, un jeu et une visioconférence : à quel **programme** remettre chaque paquet ? Et si un paquet se perd en chemin, qui le renvoie ? C'est le travail de la couche transport, avec deux protocoles aux philosophies opposées : TCP, le fiable, et UDP, le rapide.
+L'adresse IP permet d'arriver à la bonne **machine**. Mais cette machine exécute en même temps un navigateur, une messagerie, un jeu et une visioconférence : à quel **programme** remettre chaque paquet ? Et si un paquet se perd en chemin, qui le renvoie ? C'est le travail de la couche transport, avec deux protocoles aux philosophies opposées : TCP, le fiable, et UDP, le rapide.
 
 **Objectifs de la leçon**
 
@@ -13,9 +13,9 @@ L'adresse IP permet d'arriver à la bonne **machine**. Mais cette machine exécu
 - Comparer TCP et UDP et choisir le bon selon l'usage.
 - Décrire la poignée de main TCP en trois temps et les numéros de séquence.
 
-## Les ports : l'adresse d'un programme
+## Les ports : l'adresse d'un programme
 
-Un **port** est un nombre de 16 bits (de 0 à 65 535) qui identifie un programme ou un service sur une machine. Le couple **adresse IP + port** s'appelle un **socket** : `93.184.216.34:443`.
+Un **port** est un nombre de 16 bits (de 0 à 65 535) qui identifie un programme ou un service sur une machine. Le couple **adresse IP + port** s'appelle un **socket** : `93.184.216.34:443`.
 
 | Plage | Nom | Utilisation |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Un **port** est un nombre de 16 bits (de 0 à 65 535) qui identifie un programme
 | 1 024 à 49 151 | ports enregistrés | applications (3306 pour MySQL, 5432 pour PostgreSQL) |
 | 49 152 à 65 535 | ports dynamiques (éphémères) | choisis par le client pour une connexion |
 
-Quand votre navigateur ouvre `https://example.org`, il contacte le port **443** du serveur et choisit lui-même un **port source** éphémère, par exemple 53712. Chaque connexion est identifiée par les **quatre valeurs** : IP source, port source, IP destination, port destination.
+Quand votre navigateur ouvre `https://example.org`, il contacte le port **443** du serveur et choisit lui-même un **port source** éphémère, par exemple 53712. Chaque connexion est identifiée par les **quatre valeurs** : IP source, port source, IP destination, port destination.
 
 | Port | Protocole | Service |
 | --- | --- | --- |
@@ -76,21 +76,21 @@ hints:
   - Pour `plage`, comparez le port aux bornes avec des `if` successifs.
 ```
 
-## UDP : simple et rapide
+## UDP : simple et rapide
 
-**UDP** (*User Datagram Protocol*) est minimaliste. Son en-tête fait **8 octets** : ports source et destination, longueur, somme de contrôle. Il n'établit **aucune connexion**, ne garantit ni la livraison, ni l'ordre, ni l'absence de doublons.
+**UDP** (*User Datagram Protocol*) est minimaliste. Son en-tête fait **8 octets** : ports source et destination, longueur, somme de contrôle. Il n'établit **aucune connexion**, ne garantit ni la livraison, ni l'ordre, ni l'absence de doublons.
 
-Cela peut sembler un défaut, mais c'est un atout quand la **rapidité** compte plus que la perfection : une image perdue dans un appel vidéo ne vaut pas la peine d'être renvoyée, elle serait déjà périmée. UDP convient aussi aux petits échanges question-réponse comme le DNS.
+Cela peut sembler un défaut, mais c'est un atout quand la **rapidité** compte plus que la perfection : une image perdue dans un appel vidéo ne vaut pas la peine d'être renvoyée, elle serait déjà périmée. UDP convient aussi aux petits échanges question-réponse comme le DNS.
 
-## TCP : fiable et ordonné
+## TCP : fiable et ordonné
 
-**TCP** (*Transmission Control Protocol*) offre un service de connexion fiable. Son en-tête fait **20 octets** au minimum, et il garantit :
+**TCP** (*Transmission Control Protocol*) offre un service de connexion fiable. Son en-tête fait **20 octets** au minimum, et il garantit :
 
-- l'**établissement** d'une connexion avant tout échange ;
-- la **numérotation** des octets (numéros de séquence) pour remettre les données dans l'ordre ;
-- les **accusés de réception** (ACK) et la **retransmission** des segments perdus ;
-- le **contrôle de flux** : le récepteur annonce sa *fenêtre* (la quantité qu'il peut recevoir) ;
-- le **contrôle de congestion** : l'émetteur ralentit si le réseau est saturé.
+- l'**établissement** d'une connexion avant tout échange ;
+- la **numérotation** des octets (numéros de séquence) pour remettre les données dans l'ordre ;
+- les **accusés de réception** (ACK) et la **retransmission** des segments perdus ;
+- le **contrôle de flux** : le récepteur annonce sa *fenêtre* (la quantité qu'il peut recevoir) ;
+- le **contrôle de congestion** : l'émetteur ralentit si le réseau est saturé.
 
 | Critère | TCP | UDP |
 | --- | --- | --- |
@@ -127,12 +127,12 @@ sequenceDiagram
   S->>C: ACK, ack = 1101
 ```
 
-Retenez la règle : le numéro d'accusé de réception (`ack`) est **le prochain octet attendu**. Un `SYN` consomme un numéro de séquence, d'où `ack = 1001` après `seq = 1000`. Après 100 octets de données à partir de `seq = 1001`, l'accusé vaut `1001 + 100 = 1101`.
+Retenez la règle : le numéro d'accusé de réception (`ack`) est **le prochain octet attendu**. Un `SYN` consomme un numéro de séquence, d'où `ack = 1001` après `seq = 1000`. Après 100 octets de données à partir de `seq = 1001`, l'accusé vaut `1001 + 100 = 1101`.
 
 La fermeture utilise les drapeaux **FIN** (je n'ai plus rien à envoyer), chaque sens étant fermé séparément, ou **RST** pour une coupure brutale (par exemple vers un port fermé).
 
 :::definition Drapeaux TCP
-**SYN** : synchroniser les numéros de séquence (ouverture). **ACK** : l'accusé de réception est valide. **FIN** : fermeture ordonnée. **RST** : réinitialisation immédiate de la connexion. **PSH** : livrer sans attendre les données à l'application.
+**SYN** : synchroniser les numéros de séquence (ouverture). **ACK** : l'accusé de réception est valide. **FIN** : fermeture ordonnée. **RST** : réinitialisation immédiate de la connexion. **PSH** : livrer sans attendre les données à l'application.
 :::
 
 ```parsons
@@ -189,9 +189,9 @@ questions:
     choices:
       - text: TCP, car il garantit la livraison
         feedback: La retransmission des paquets perdus provoquerait des à-coups, car les données seraient déjà périmées à l'arrivée.
+      - text: ICMP
       - text: UDP, car il est léger et sans retransmission
         correct: true
-      - text: ICMP
       - text: ARP
     explanation: En temps réel, mieux vaut perdre un paquet que le retransmettre trop tard. UDP laisse l'application gérer ces pertes.
     difficulty: moyen
@@ -224,10 +224,10 @@ questions:
 ```
 
 :::remember À retenir
-- Un **port** (16 bits) désigne un programme ; **IP + port** forment un socket. 0 à 1023 : bien connus ; 49152 et plus : éphémères.
-- **TCP** : connexion, ordre, accusés, retransmission, contrôle de flux et de congestion. **UDP** : sans connexion, léger, sans garantie.
-- Poignée de main : **SYN, SYN-ACK, ACK**. Le `ack` désigne le prochain octet attendu.
-- Web, SSH, courriel : TCP. DNS, voix, vidéo : UDP.
+- Un **port** (16 bits) désigne un programme ; **IP + port** forment un socket. 0 à 1023 : bien connus ; 49152 et plus : éphémères.
+- **TCP** : connexion, ordre, accusés, retransmission, contrôle de flux et de congestion. **UDP** : sans connexion, léger, sans garantie.
+- Poignée de main : **SYN, SYN-ACK, ACK**. Le `ack` désigne le prochain octet attendu.
+- Web, SSH, courriel : TCP. DNS, voix, vidéo : UDP.
 
 Place au quiz de module pour consolider routage, ICMP, TCP et UDP.
 :::

@@ -5,7 +5,7 @@ duration: 35
 kind: lesson
 ---
 
-Dans une salle de TP, vingt postes sont branchés sur le même commutateur. Quand le poste 3 envoie un message au poste 12, comment le commutateur sait-il vers quel câble l'envoyer ? Et comment le poste 3 découvre-t-il, à partir d'une adresse IP, l'adresse physique du poste 12 ? Ces deux mystères se résolvent dans la couche 2, celle d'Ethernet.
+Dans une salle de TP, vingt postes sont branchés sur le même commutateur. Quand le poste 3 envoie un message au poste 12, comment le commutateur sait-il vers quel câble l'envoyer ? Et comment le poste 3 découvre-t-il, à partir d'une adresse IP, l'adresse physique du poste 12 ? Ces deux mystères se résolvent dans la couche 2, celle d'Ethernet.
 
 **Objectifs de la leçon**
 
@@ -23,27 +23,27 @@ Dans une salle de TP, vingt postes sont branchés sur le même commutateur. Quan
 | Fibre multimode | 10 Gb/s et plus | quelques centaines de mètres | liaisons dans un bâtiment |
 | Fibre monomode | 10 Gb/s et plus | plusieurs dizaines de kilomètres | liaisons entre sites, opérateurs |
 
-Le connecteur des câbles en cuivre est le **RJ45**. La fibre transmet de la lumière : elle est insensible aux perturbations électromagnétiques et supporte de longues distances.
+Le connecteur des câbles en cuivre est le **RJ45**. La fibre transmet de la lumière : elle est insensible aux perturbations électromagnétiques et supporte de longues distances.
 
 ## La trame Ethernet et l'adresse MAC
 
-Une **trame** Ethernet contient, dans cet ordre :
+Une **trame** Ethernet contient, dans cet ordre :
 
-1. l'adresse MAC de **destination** (6 octets) ;
-2. l'adresse MAC **source** (6 octets) ;
-3. le **type** du contenu (2 octets) : `0x0800` pour IPv4, `0x0806` pour ARP, `0x86DD` pour IPv6 ;
-4. les **données** (46 à 1 500 octets) ;
+1. l'adresse MAC de **destination** (6 octets) ;
+2. l'adresse MAC **source** (6 octets) ;
+3. le **type** du contenu (2 octets) : `0x0800` pour IPv4, `0x0806` pour ARP, `0x86DD` pour IPv6 ;
+4. les **données** (46 à 1 500 octets) ;
 5. la séquence de contrôle **FCS** (4 octets) pour détecter les erreurs de transmission.
 
 :::definition Adresse MAC
-Une adresse MAC (*Media Access Control*) identifie une interface réseau sur 48 bits, écrits en 6 octets hexadécimaux : `3c:52:82:1a:b4:07`. Les 3 premiers octets désignent le constructeur (OUI), les 3 derniers sont attribués par lui. Elle n'a de sens que **dans le réseau local** : elle n'est jamais conservée au-delà d'un routeur.
+Une adresse MAC (*Media Access Control*) identifie une interface réseau sur 48 bits, écrits en 6 octets hexadécimaux : `3c:52:82:1a:b4:07`. Les 3 premiers octets désignent le constructeur (OUI), les 3 derniers sont attribués par lui. Elle n'a de sens que **dans le réseau local** : elle n'est jamais conservée au-delà d'un routeur.
 :::
 
-Trois familles d'adresses MAC existent :
+Trois familles d'adresses MAC existent :
 
-- **unicast** : une seule machine destinataire ;
-- **broadcast** (diffusion) : `ff:ff:ff:ff:ff:ff`, toutes les machines du réseau local ;
-- **multicast** : un groupe de machines ; le **bit de poids faible du premier octet** vaut 1.
+- **unicast** : une seule machine destinataire ;
+- **broadcast** (diffusion) : `ff:ff:ff:ff:ff:ff`, toutes les machines du réseau local ;
+- **multicast** : un groupe de machines ; le **bit de poids faible du premier octet** vaut 1.
 
 ```python run
 def type_mac(mac):
@@ -98,12 +98,12 @@ hints:
 
 Un **concentrateur** (*hub*, couche 1) répète chaque signal reçu sur **tous** ses ports. Tout le monde entend tout, les collisions sont fréquentes et la confidentialité est nulle. Il n'est plus utilisé.
 
-Un **commutateur** (*switch*, couche 2) est plus malin : il construit une **table d'adresses MAC** (table CAM) en observant les trames qui passent.
+Un **commutateur** (*switch*, couche 2) est plus malin : il construit une **table d'adresses MAC** (table CAM) en observant les trames qui passent.
 
-1. Une trame arrive sur le port 3 avec l'adresse source `AA` : le commutateur note « `AA` est derrière le port 3 ».
+1. Une trame arrive sur le port 3 avec l'adresse source `AA` : le commutateur note « `AA` est derrière le port 3 ».
 2. Il cherche l'adresse de destination dans sa table.
-3. Si elle y figure : il envoie la trame **uniquement** sur le port correspondant.
-4. Sinon, ou si c'est une diffusion : il envoie la trame sur **tous les autres ports** (c'est l'**inondation**).
+3. Si elle y figure : il envoie la trame **uniquement** sur le port correspondant.
+4. Sinon, ou si c'est une diffusion : il envoie la trame sur **tous les autres ports** (c'est l'**inondation**).
 
 | Critère | Concentrateur | Commutateur |
 | --- | --- | --- |
@@ -113,10 +113,10 @@ Un **commutateur** (*switch*, couche 2) est plus malin : il construit une **tabl
 | Table MAC | non | oui |
 
 :::warning La diffusion franchit le commutateur, pas le routeur
-Un commutateur laisse passer les diffusions : tous les ports d'un même réseau local reçoivent un message `ff:ff:ff:ff:ff:ff`. Un **routeur** les arrête. Un réseau local correspond donc à un **domaine de diffusion**.
+Un commutateur laisse passer les diffusions : tous les ports d'un même réseau local reçoivent un message `ff:ff:ff:ff:ff:ff`. Un **routeur** les arrête. Un réseau local correspond donc à un **domaine de diffusion**.
 :::
 
-## ARP : de l'adresse IP à l'adresse MAC
+## ARP : de l'adresse IP à l'adresse MAC
 
 Votre machine connaît l'adresse IP du destinataire (par exemple `192.168.1.20`), mais pour fabriquer la trame elle a besoin de sa **MAC**. Le protocole **ARP** (*Address Resolution Protocol*) fait la traduction, en deux messages.
 
@@ -133,7 +133,7 @@ sequenceDiagram
   A->>B: Trame IP envoyée à la MAC de B
 ```
 
-Le résultat est stocké dans le **cache ARP** pendant quelques minutes. Sur une machine Linux, `ip neigh` l'affiche ; sous Windows, `arp -a`.
+Le résultat est stocké dans le **cache ARP** pendant quelques minutes. Sur une machine Linux, `ip neigh` l'affiche ; sous Windows, `arp -a`.
 
 ```text
 $ ip neigh
@@ -142,10 +142,10 @@ $ ip neigh
 ```
 
 :::danger ARP ne vérifie rien
-N'importe quelle machine peut répondre à une requête ARP, même pour une adresse qui n'est pas la sienne. Cette faiblesse permet l'**usurpation ARP** (*ARP spoofing*) : un attaquant se fait passer pour la passerelle et intercepte le trafic. Nous y reviendrons dans la leçon sur la sécurité.
+N'importe quelle machine peut répondre à une requête ARP, même pour une adresse qui n'est pas la sienne. Cette faiblesse permet l'**usurpation ARP** (*ARP spoofing*) : un attaquant se fait passer pour la passerelle et intercepte le trafic. Nous y reviendrons dans la leçon sur la sécurité.
 :::
 
-Et pour joindre une machine d'un **autre** réseau ? La machine ne cherche pas la MAC du lointain destinataire : elle fait une requête ARP pour l'adresse de sa **passerelle** (le routeur) et lui remet la trame. Le routeur s'occupe de la suite.
+Et pour joindre une machine d'un **autre** réseau ? La machine ne cherche pas la MAC du lointain destinataire : elle fait une requête ARP pour l'adresse de sa **passerelle** (le routeur) et lui remet la trame. Le routeur s'occupe de la suite.
 
 ```parsons
 title: Le dialogue ARP
@@ -183,9 +183,9 @@ questions:
     prompt: Un commutateur reçoit une trame dont l'adresse MAC de destination n'est pas dans sa table. Que fait-il ?
     choices:
       - text: Il la supprime
+      - text: Il envoie une erreur à l'émetteur
       - text: Il l'envoie sur tous les ports sauf celui de réception
         correct: true
-      - text: Il envoie une erreur à l'émetteur
       - text: Il l'envoie uniquement vers le routeur
         feedback: Un commutateur ne sait pas ce qu'est un routeur, il ne raisonne qu'avec des adresses MAC.
     explanation: Une destination inconnue provoque une inondation sur tous les ports sauf celui d'arrivée. La réponse du destinataire permettra ensuite d'apprendre son emplacement.
@@ -222,10 +222,10 @@ questions:
   - type: single
     prompt: Votre machine veut joindre `8.8.8.8`, hors de son réseau local. Pour quelle adresse envoie-t-elle une requête ARP ?
     choices:
-      - text: 8.8.8.8
-        feedback: L'adresse MAC ne traverse jamais un routeur, on ne peut donc pas la demander pour une machine distante.
       - text: L'adresse IP de la passerelle par défaut
         correct: true
+      - text: 8.8.8.8
+        feedback: L'adresse MAC ne traverse jamais un routeur, on ne peut donc pas la demander pour une machine distante.
       - text: L'adresse IP du serveur DNS
       - text: Aucune, ARP n'est pas utilisé
     explanation: La trame est remise au routeur local, donc on résout la MAC de la passerelle. Le routeur transmettra ensuite le paquet.
@@ -234,8 +234,8 @@ questions:
 
 :::remember À retenir
 - Une trame Ethernet contient MAC destination, MAC source, type, données et FCS.
-- Une adresse MAC (48 bits) n'a de sens que dans le **réseau local** ; `ff:ff:ff:ff:ff:ff` est la diffusion.
-- Un **commutateur** apprend les MAC sources et n'envoie la trame que vers le bon port ; un hub répète tout partout.
+- Une adresse MAC (48 bits) n'a de sens que dans le **réseau local** ; `ff:ff:ff:ff:ff:ff` est la diffusion.
+- Un **commutateur** apprend les MAC sources et n'envoie la trame que vers le bon port ; un hub répète tout partout.
 - **ARP** fait la liaison entre l'adresse IP et l'adresse MAC, par une requête en diffusion et une réponse en unicast.
 
 Passez maintenant au quiz de module pour vérifier l'ensemble, avant d'attaquer l'adressage IP.

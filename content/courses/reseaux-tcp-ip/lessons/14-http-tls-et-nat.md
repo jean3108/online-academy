@@ -13,11 +13,11 @@ Vous tapez une adresse dans votre navigateur et appuyez sur Entrée. En une frac
 - Expliquer ce qu'apporte TLS (chiffrement, authentification, intégrité) sans entrer dans les mathématiques.
 - Décrire le fonctionnement du NAT et du PAT, et leurs conséquences.
 
-## HTTP : le dialogue du web
+## HTTP : le dialogue du web
 
-**HTTP** (*HyperText Transfer Protocol*) est un protocole de la couche application, de type **requête-réponse** : le client demande, le serveur répond. Il est **sans état** : chaque requête est indépendante, et ce sont les **cookies** qui permettent de reconnaître un utilisateur d'une requête à l'autre.
+**HTTP** (*HyperText Transfer Protocol*) est un protocole de la couche application, de type **requête-réponse** : le client demande, le serveur répond. Il est **sans état** : chaque requête est indépendante, et ce sont les **cookies** qui permettent de reconnaître un utilisateur d'une requête à l'autre.
 
-Une requête est du texte, que le navigateur envoie sur une connexion TCP :
+Une requête est du texte, que le navigateur envoie sur une connexion TCP :
 
 ```text
 GET /cours/reseaux HTTP/1.1
@@ -26,11 +26,11 @@ User-Agent: Mozilla/5.0
 Accept: text/html
 ```
 
-- la **ligne de requête** : méthode, chemin, version ;
-- les **en-têtes** (`Host`, `User-Agent`, `Accept`…) ;
+- la **ligne de requête** : méthode, chemin, version ;
+- les **en-têtes** (`Host`, `User-Agent`, `Accept`…) ;
 - une ligne vide, puis éventuellement un **corps** (pour `POST`, par exemple).
 
-La réponse a la même structure :
+La réponse a la même structure :
 
 ```text
 HTTP/1.1 200 OK
@@ -57,10 +57,10 @@ Content-Length: 1256
 | 5xx | erreur du **serveur** | 500 Internal Server Error, 502, 503 |
 
 :::tip 404 ou 500 : qui est responsable ?
-Un 4xx dit « votre demande est incorrecte ou interdite ». Un 5xx dit « j'ai eu un problème de mon côté ». Cela oriente tout de suite le diagnostic.
+Un 4xx dit « votre demande est incorrecte ou interdite ». Un 5xx dit « j'ai eu un problème de mon côté ». Cela oriente tout de suite le diagnostic.
 :::
 
-Les versions évoluent : **HTTP/1.1** (texte), **HTTP/2** (binaire, plusieurs requêtes sur une même connexion TCP), **HTTP/3** (fondé sur **QUIC**, au-dessus d'**UDP**, plus rapide en cas de pertes).
+Les versions évoluent : **HTTP/1.1** (texte), **HTTP/2** (binaire, plusieurs requêtes sur une même connexion TCP), **HTTP/3** (fondé sur **QUIC**, au-dessus d'**UDP**, plus rapide en cas de pertes).
 
 ```exercise
 title: Décortiquer une requête HTTP
@@ -105,15 +105,15 @@ hints:
   - Le chiffre des centaines d'un code s'obtient avec `code // 100`.
 ```
 
-## TLS : un canal sûr
+## TLS : un canal sûr
 
-En **HTTP** simple, tout circule en clair : un routeur intermédiaire, un Wi-Fi public ou un attaquant sur le trajet peut lire et modifier les échanges. **HTTPS** (HTTP au-dessus de **TLS**, port 443) règle ce problème. TLS apporte trois garanties :
+En **HTTP** simple, tout circule en clair : un routeur intermédiaire, un Wi-Fi public ou un attaquant sur le trajet peut lire et modifier les échanges. **HTTPS** (HTTP au-dessus de **TLS**, port 443) règle ce problème. TLS apporte trois garanties :
 
-- **confidentialité** : les données sont **chiffrées** ;
-- **authenticité** : le serveur prouve son identité grâce à un **certificat** signé par une autorité de certification reconnue par votre navigateur ;
-- **intégrité** : toute modification en route est détectée.
+- **confidentialité** : les données sont **chiffrées** ;
+- **authenticité** : le serveur prouve son identité grâce à un **certificat** signé par une autorité de certification reconnue par votre navigateur ;
+- **intégrité** : toute modification en route est détectée.
 
-La poignée de main TLS 1.3, schématisée :
+La poignée de main TLS 1.3, schématisée :
 
 ```mermaid
 %% caption: Poignée de main TLS 1.3 simplifiée
@@ -130,10 +130,10 @@ sequenceDiagram
 ```
 
 :::warning Cadenas n'est pas synonyme de site honnête
-Le cadenas garantit que vous parlez bien au site **dont le nom est dans la barre d'adresse**, et que personne n'écoute en chemin. Il ne dit rien de l'honnêteté du site : un site de hameçonnage peut avoir un certificat valide, d'où l'importance de vérifier le nom de domaine.
+Le cadenas garantit que vous parlez bien au site **dont le nom est dans la barre d'adresse**, et que personne n'écoute en chemin. Il ne dit rien de l'honnêteté du site : un site de hameçonnage peut avoir un certificat valide, d'où l'importance de vérifier le nom de domaine.
 :::
 
-Au total, ouvrir une page en HTTPS fait intervenir presque tout ce que vous avez appris :
+Au total, ouvrir une page en HTTPS fait intervenir presque tout ce que vous avez appris :
 
 ```mermaid
 %% caption: Les étapes pour afficher une page HTTPS
@@ -143,9 +143,9 @@ flowchart LR
   C --> D[HTTP<br/>requête et réponse]
 ```
 
-## NAT : une adresse publique pour tout un réseau
+## NAT : une adresse publique pour tout un réseau
 
-Les adresses privées (`192.168.x.x`…) ne sont pas routées sur Internet. Comment votre téléphone, en `192.168.1.20`, peut-il alors consulter un site ? Grâce au **NAT** (*Network Address Translation*) : votre box **remplace** l'adresse privée source par son adresse **publique**.
+Les adresses privées (`192.168.x.x`…) ne sont pas routées sur Internet. Comment votre téléphone, en `192.168.1.20`, peut-il alors consulter un site ? Grâce au **NAT** (*Network Address Translation*) : votre box **remplace** l'adresse privée source par son adresse **publique**.
 
 Pour que plusieurs appareils partagent la même adresse publique, la box traduit aussi les **ports** (c'est le **PAT**, ou NAT avec surcharge) et conserve une **table de traduction**.
 
@@ -168,11 +168,11 @@ sequenceDiagram
   B->>T: réponse retraduite vers 192.168.1.20:51514
 ```
 
-Conséquences à connaître :
+Conséquences à connaître :
 
-- les machines internes **ne sont pas joignables depuis Internet** sans règle spéciale (c'est un effet protecteur, mais pas un pare-feu) ;
-- pour exposer un serveur interne, on configure une **redirection de port** (*port forwarding*) : tout ce qui arrive sur `203.0.113.5:443` est envoyé vers `192.168.1.50:443` ;
-- le NAT consomme de la mémoire dans la table et complique certains protocoles (téléphonie, jeux) ;
+- les machines internes **ne sont pas joignables depuis Internet** sans règle spéciale (c'est un effet protecteur, mais pas un pare-feu) ;
+- pour exposer un serveur interne, on configure une **redirection de port** (*port forwarding*) : tout ce qui arrive sur `203.0.113.5:443` est envoyé vers `192.168.1.50:443` ;
+- le NAT consomme de la mémoire dans la table et complique certains protocoles (téléphonie, jeux) ;
 - les opérateurs mutualisent parfois une adresse entre plusieurs abonnés (**CGNAT**), avec les mêmes limites.
 
 ```exercise
@@ -291,9 +291,9 @@ questions:
   - type: single
     prompt: Dans un PAT, comment la box distingue-t-elle les réponses destinées à deux appareils internes ?
     choices:
-      - text: Par l'adresse MAC de chaque appareil
       - text: Par le numéro de port externe attribué à chaque connexion
         correct: true
+      - text: Par l'adresse MAC de chaque appareil
       - text: Par l'adresse IP publique, différente pour chaque appareil
         feedback: Tous les appareils partagent la même adresse publique, c'est justement l'intérêt du PAT.
       - text: Par le TTL
@@ -302,10 +302,10 @@ questions:
 ```
 
 :::remember À retenir
-- **HTTP** est un protocole requête-réponse sans état : méthode + chemin + en-têtes, puis code de statut (2xx succès, 3xx redirection, 4xx erreur client, 5xx erreur serveur).
-- **HTTPS = HTTP + TLS** (port 443) : confidentialité, authenticité (certificat) et intégrité, mais pas honnêteté du site.
+- **HTTP** est un protocole requête-réponse sans état : méthode + chemin + en-têtes, puis code de statut (2xx succès, 3xx redirection, 4xx erreur client, 5xx erreur serveur).
+- **HTTPS = HTTP + TLS** (port 443) : confidentialité, authenticité (certificat) et intégrité, mais pas honnêteté du site.
 - Une page web mobilise **DNS, TCP, TLS puis HTTP**.
-- Le **NAT/PAT** remplace l'adresse privée par l'adresse publique et mémorise la correspondance par port ; il impose une redirection de port pour exposer un serveur.
+- Le **NAT/PAT** remplace l'adresse privée par l'adresse publique et mémorise la correspondance par port ; il impose une redirection de port pour exposer un serveur.
 
-Reste à protéger tout cela : pare-feu, bonnes pratiques de sécurité et Wi-Fi.
+Reste à protéger tout cela : pare-feu, bonnes pratiques de sécurité et Wi-Fi.
 :::

@@ -5,7 +5,7 @@ duration: 35
 kind: lesson
 ---
 
-Dès qu'une machine est reliée à un réseau, elle peut être sondée, écoutée ou attaquée. Un serveur connecté à Internet reçoit des tentatives de connexion malveillantes en quelques minutes. La sécurité réseau n'est pas une option que l'on ajoute à la fin : c'est un état d'esprit qui commence par une question simple, *qui a le droit de parler à qui, et sur quel port ?*
+Dès qu'une machine est reliée à un réseau, elle peut être sondée, écoutée ou attaquée. Un serveur connecté à Internet reçoit des tentatives de connexion malveillantes en quelques minutes. La sécurité réseau n'est pas une option que l'on ajoute à la fin : c'est un état d'esprit qui commence par une question simple, *qui a le droit de parler à qui, et sur quel port ?*
 
 **Objectifs de la leçon**
 
@@ -13,21 +13,21 @@ Dès qu'une machine est reliée à un réseau, elle peut être sondée, écouté
 - Citer les attaques réseau courantes et la parade associée.
 - Choisir une configuration Wi-Fi sûre.
 
-## Le pare-feu : un contrôle aux frontières
+## Le pare-feu : un contrôle aux frontières
 
 Un **pare-feu** (*firewall*) examine le trafic et décide de le **laisser passer** ou de le **bloquer** selon des règles. On en trouve dans les routeurs, sur chaque système d'exploitation (le pare-feu local) et sous forme d'appliances dédiées.
 
 | Type | Examine | Exemple de règle |
 | --- | --- | --- |
-| Sans état (*stateless*) | chaque paquet isolément : adresses, ports, protocole | « refuser tout TCP vers le port 23 » |
-| Avec état (*stateful*) | chaque paquet **et** l'état de la connexion | « autoriser les réponses aux connexions initiées de l'intérieur » |
-| Applicatif / proxy | le contenu applicatif (URL, commandes) | « bloquer cette catégorie de sites » |
+| Sans état (*stateless*) | chaque paquet isolément : adresses, ports, protocole | « refuser tout TCP vers le port 23 » |
+| Avec état (*stateful*) | chaque paquet **et** l'état de la connexion | « autoriser les réponses aux connexions initiées de l'intérieur » |
+| Applicatif / proxy | le contenu applicatif (URL, commandes) | « bloquer cette catégorie de sites » |
 
-Un pare-feu **avec état** suit les connexions TCP : si votre machine ouvre une connexion vers un site web, les paquets de retour sont acceptés automatiquement, sans ouvrir de brèche aux connexions entrantes non sollicitées.
+Un pare-feu **avec état** suit les connexions TCP : si votre machine ouvre une connexion vers un site web, les paquets de retour sont acceptés automatiquement, sans ouvrir de brèche aux connexions entrantes non sollicitées.
 
 ### Des règles évaluées dans l'ordre
 
-Les règles sont lues **de haut en bas** ; la **première qui correspond** s'applique. Si aucune ne correspond, la **politique par défaut** s'applique. La bonne pratique est **« tout refuser, autoriser le nécessaire »** (*default deny*).
+Les règles sont lues **de haut en bas** ; la **première qui correspond** s'applique. Si aucune ne correspond, la **politique par défaut** s'applique. La bonne pratique est **« tout refuser, autoriser le nécessaire »** (*default deny*).
 
 | N° | Action | Protocole | Source | Port de destination | Remarque |
 | --- | --- | --- | --- | --- | --- |
@@ -37,10 +37,10 @@ Les règles sont lues **de haut en bas** ; la **première qui correspond** s'app
 | 4 | Refuser | tous | n'importe laquelle | tous | politique par défaut |
 
 :::warning L'ordre compte
-Une règle « autoriser tout » placée trop haut rend les suivantes inutiles. Placez toujours les règles **les plus spécifiques en premier** et le refus général en dernier.
+Une règle « autoriser tout » placée trop haut rend les suivantes inutiles. Placez toujours les règles **les plus spécifiques en premier** et le refus général en dernier.
 :::
 
-Avec le pare-feu simplifié `ufw` d'Ubuntu, la même politique s'écrit :
+Avec le pare-feu simplifié `ufw` d'Ubuntu, la même politique s'écrit :
 
 ```bash
 sudo ufw default deny incoming
@@ -111,7 +111,7 @@ graph TD
   FW --- LAN[Réseau interne<br/>postes et serveurs de fichiers]
 ```
 
-Règles typiques : Internet peut joindre la DMZ en HTTPS ; la DMZ ne peut **pas** initier de connexion vers le réseau interne ; le réseau interne peut joindre la DMZ pour l'administration. Les **VLAN** permettent la même séparation logique sur des commutateurs partagés.
+Règles typiques : Internet peut joindre la DMZ en HTTPS ; la DMZ ne peut **pas** initier de connexion vers le réseau interne ; le réseau interne peut joindre la DMZ pour l'administration. Les **VLAN** permettent la même séparation logique sur des commutateurs partagés.
 
 ## Les attaques courantes et leurs parades
 
@@ -125,16 +125,16 @@ Règles typiques : Internet peut joindre la DMZ en HTTPS ; la DMZ ne peut **pas*
 | Faux serveur DHCP ou DNS | donner une fausse configuration | DHCP snooping, DNS validé (DNSSEC) |
 
 :::tip Les bonnes pratiques de base
-- **Moindre privilège** : n'ouvrir que ce qui est nécessaire.
-- **Segmenter** : VLAN, DMZ, pare-feu entre zones.
+- **Moindre privilège** : n'ouvrir que ce qui est nécessaire.
+- **Segmenter** : VLAN, DMZ, pare-feu entre zones.
 - **Mettre à jour** systèmes et équipements.
-- **Chiffrer** : HTTPS, SSH par clé plutôt que mot de passe, VPN pour les accès distants.
+- **Chiffrer** : HTTPS, SSH par clé plutôt que mot de passe, VPN pour les accès distants.
 - **Surveiller** les journaux.
 :::
 
 ## Wi-Fi en bref
 
-Le **Wi-Fi** (norme IEEE 802.11) remplace le câble par des ondes radio. Il agit sur les couches 1 et 2, et se présente aux couches supérieures comme un Ethernet sans fil. Un **point d'accès** diffuse un **SSID** (nom du réseau) ; les clients s'y associent.
+Le **Wi-Fi** (norme IEEE 802.11) remplace le câble par des ondes radio. Il agit sur les couches 1 et 2, et se présente aux couches supérieures comme un Ethernet sans fil. Un **point d'accès** diffuse un **SSID** (nom du réseau) ; les clients s'y associent.
 
 | Appellation | Norme | Bandes | Remarque |
 | --- | --- | --- | --- |
@@ -142,10 +142,10 @@ Le **Wi-Fi** (norme IEEE 802.11) remplace le câble par des ondes radio. Il agit
 | Wi-Fi 5 | 802.11ac | 5 GHz | répandu |
 | Wi-Fi 6 / 6E | 802.11ax | 2,4, 5 et 6 GHz (6E) | meilleur en environnement dense |
 
-- **2,4 GHz** : portée plus grande, traverse mieux les murs, mais débit plus faible et bande encombrée (les canaux 1, 6 et 11 sont les trois qui ne se recouvrent pas).
-- **5 GHz** : débits supérieurs, portée plus courte, plus de canaux.
+- **2,4 GHz** : portée plus grande, traverse mieux les murs, mais débit plus faible et bande encombrée (les canaux 1, 6 et 11 sont les trois qui ne se recouvrent pas).
+- **5 GHz** : débits supérieurs, portée plus courte, plus de canaux.
 
-Pour la sécurité, ce qui compte est le **protocole de chiffrement** :
+Pour la sécurité, ce qui compte est le **protocole de chiffrement** :
 
 | Protocole | État |
 | --- | --- |
@@ -200,9 +200,9 @@ questions:
     choices:
       - text: Autorisé, car la règle 2 est plus précise
         feedback: Les règles sont lues dans l'ordre, la règle 2 n'est jamais atteinte.
+      - text: Autorisé par défaut
       - text: Refusé, car la règle 1 correspond en premier
         correct: true
-      - text: Autorisé par défaut
       - text: La décision dépend du client
     explanation: "La première règle correspondante s'applique. Le refus général étant en tête, la règle 2 est inopérante : il faut inverser l'ordre."
     difficulty: moyen
@@ -249,10 +249,10 @@ questions:
 ```
 
 :::remember À retenir
-- Un pare-feu applique **la première règle correspondante** ; adoptez **default deny** et placez les règles précises en premier.
-- Un pare-feu **avec état** accepte automatiquement les réponses aux connexions autorisées ; la **DMZ** isole les serveurs exposés.
-- Attaques courantes : sniffing, usurpation ARP, scan, DoS, MITM ; parades : chiffrement, segmentation, mises à jour, surveillance.
-- Wi-Fi : **WPA3** (ou WPA2), phrase de passe longue, WPS désactivé ; WEP est à proscrire.
+- Un pare-feu applique **la première règle correspondante** ; adoptez **default deny** et placez les règles précises en premier.
+- Un pare-feu **avec état** accepte automatiquement les réponses aux connexions autorisées ; la **DMZ** isole les serveurs exposés.
+- Attaques courantes : sniffing, usurpation ARP, scan, DoS, MITM ; parades : chiffrement, segmentation, mises à jour, surveillance.
+- Wi-Fi : **WPA3** (ou WPA2), phrase de passe longue, WPS désactivé ; WEP est à proscrire.
 
 La dernière leçon technique vous apprend à **diagnostiquer** et à lire une capture Wireshark.
 :::

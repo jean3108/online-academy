@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcourir une liste avec for — Python, les fondamentaux — Online Academy</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4M22 5h-4M4 17v2M5 18H3"/></symbol><symbol id="i-terminal" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 12h16M4 6h16M4 18h16"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol><symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v4M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol><symbol id="i-pencil" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol><symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-circle-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></symbol><symbol id="i-palette" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></symbol></defs></svg>
+<a class="skip" href="#lecon">Aller à la leçon</a>
+<header class="site-header"><div class="wrap"><a class="logo" href="index.html"><svg class="logo-mark" viewBox="0 0 36 36" aria-hidden="true"><rect class="fp" x="2" y="2" width="14" height="14" rx="3"/><rect class="fa" x="20" y="2" width="14" height="14" rx="3"/><rect class="fc" x="2" y="20" width="14" height="14" rx="3"/><rect class="fw" x="20" y="20" width="14" height="14" rx="3"/></svg>Online&nbsp;Academy</a><nav class="nav" aria-label="Navigation principale"><a href="dashboard.html">Tableau de bord</a><a href="course.html" aria-current="page">Mes cours</a><a href="#">Révisions</a><a href="#">Classement</a></nav><div class="header-end"><span class="xp-pill hide-m" title="Points d'expérience"><svg class="icon " aria-hidden="true"><use href="#i-zap"/></svg>2&nbsp;480&nbsp;XP</span><span class="avatar" role="img" aria-label="Profil de Camille Moreau">CM</span><button class="btn btn-icon theme-toggle" type="button" data-theme-toggle aria-label="Basculer entre thème clair et sombre" title="Thème clair / sombre"><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg></button><details class="mnav"><summary class="btn btn-icon" aria-label="Menu"><svg class="icon " aria-hidden="true"><use href="#i-menu"/></svg></summary><div class="mnav-panel"><a href="dashboard.html">Tableau de bord</a><a href="course.html" aria-current="page">Mes cours</a><a href="#">Révisions</a><a href="#">Classement</a></div></details></div></div></header>
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Fil d'Ariane"><a href="dashboard.html">Tableau de bord</a><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><a href="#">Développeur web full-stack</a><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><span aria-current="page">Python — les fondamentaux</span></nav>
+
+  <div class="reader">
+    <aside aria-label="Plan du cours">
+      <details class="mobile-plan"><summary><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg> Plan du cours · 34&nbsp;%<span style="margin-left:auto"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg></span></summary>
+      <div class="card outline" id="plan-m"></div></details>
+      <div class="card outline" id="plan">
+        <div class="outline-head">
+          <span class="label">Cours · 28 leçons</span>
+          <h2>Python — les fondamentaux</h2>
+          <div class="progress-row"><span>Progression</span><span>10 / 28</span></div>
+          <div class="progress" role="progressbar" aria-label="Progression du cours" aria-valuenow="36" aria-valuemin="0" aria-valuemax="100"><span style="--v:36%"></span></div>
+        </div>
+        <div class="modules">
+          <details class="module">
+            <summary><span class="num">1</span>Premiers pas<span class="count">5/5</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <ol>
+              <li><a class="lesson-link done" href="#"><span class="st"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></span>Installer Python<span class="dur">6 min</span></a></li>
+              <li><a class="lesson-link done" href="#"><span class="st"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></span>Votre premier programme<span class="dur">8 min</span></a></li>
+              <li><a class="lesson-link done" href="#"><span class="st"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></span>Variables et types<span class="dur">14 min</span></a></li>
+              <li><a class="lesson-link done" href="#"><span class="st"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></span>Opérations et chaînes<span class="dur">12 min</span></a></li>
+              <li><a class="lesson-link done" href="#"><span class="st"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></span>Quiz du module 1<span class="dur">5 min</span></a></li>
+            </ol>
+          </details>
+          <details class="module" open>
+            <summary><span class="num">2</span>Structures de contrôle<span class="count">3/6</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <ol>
+              <li><a class="lesson-link done" href="#"><span class="st"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></span>Conditions : if, elif, else<span class="dur">13 min</span></a></li>
+              <li><a class="lesson-link done" href="#"><span class="st"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></span>Booléens et comparaisons<span class="dur">9 min</span></a></li>
+              <li><a class="lesson-link done" href="#"><span class="st"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></span>La boucle while<span class="dur">11 min</span></a></li>
+              <li><a class="lesson-link current" href="#" aria-current="page"><span class="st"><svg class="icon " aria-hidden="true"><use href="#i-play"/></svg></span>Parcourir une liste avec for<span class="dur">12 min</span></a></li>
+              <li><a class="lesson-link" href="#"><span class="st"></span>Atelier : jeu du nombre mystère<span class="dur">25 min</span></a></li>
+              <li><a class="lesson-link" href="#"><span class="st"></span>Quiz du module 2<span class="dur">6 min</span></a></li>
+            </ol>
+          </details>
+          <details class="module">
+            <summary><span class="num">3</span>Fonctions<span class="count">0/6</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <ol>
+              <li><a class="lesson-link" href="#"><span class="st"></span>Définir une fonction<span class="dur">12 min</span></a></li>
+              <li><a class="lesson-link" href="#"><span class="st"></span>Paramètres et retours<span class="dur">14 min</span></a></li>
+              <li><a class="lesson-link locked" href="#"><span class="st"><svg class="icon " aria-hidden="true"><use href="#i-lock"/></svg></span>Portée des variables<span class="dur">10 min</span></a></li>
+            </ol>
+          </details>
+          <details class="module">
+            <summary><span class="num">4</span>Structures de données<span class="count">0/7</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <ol><li><a class="lesson-link locked" href="#"><span class="st"><svg class="icon " aria-hidden="true"><use href="#i-lock"/></svg></span>Listes et tuples<span class="dur">15 min</span></a></li></ol>
+          </details>
+        </div>
+      </div>
+    </aside>
+
+    <article id="lecon">
+      <header class="lesson-head grid-bg" style="margin:0 0 1.5rem">
+        <div class="lesson-top">
+          <span class="label">Module 2 · Leçon 4 sur 28</span>
+          <span class="sticker mint">Débutant</span>
+          <span class="meta"><span><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg>12 min de lecture</span><span><svg class="icon " aria-hidden="true"><use href="#i-terminal"/></svg>2 exercices</span></span>
+        </div>
+        <h1>Parcourir une liste avec <span class="hl">for</span></h1>
+      </header>
+
+      <div class="tabs" role="tablist" aria-label="Sections de la leçon">
+        <button class="tab" role="tab" id="t-lecon" aria-controls="p-lecon" aria-selected="true" type="button"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg>Leçon</button>
+        <button class="tab" role="tab" id="t-qa" aria-controls="p-qa" aria-selected="false" tabindex="-1" type="button"><svg class="icon " aria-hidden="true"><use href="#i-message"/></svg>Questions<span class="count">4</span></button>
+        <button class="tab" role="tab" id="t-faq" aria-controls="p-faq" aria-selected="false" tabindex="-1" type="button"><svg class="icon " aria-hidden="true"><use href="#i-bulb"/></svg>FAQ</button>
+        <button class="tab" role="tab" id="t-notes" aria-controls="p-notes" aria-selected="false" tabindex="-1" type="button"><svg class="icon " aria-hidden="true"><use href="#i-pencil"/></svg>Notes<span class="count">2</span></button>
+      </div>
+
+      <section class="tabpanel" role="tabpanel" id="p-lecon" aria-labelledby="t-lecon">
+        <div class="prose">
+          <h2>À quoi sert une boucle for&nbsp;?</h2>
+          <p>Répéter la même action pour chaque élément d'une collection est l'une des tâches les plus fréquentes en programmation. Plutôt que d'écrire dix fois la même ligne, vous décrivez <strong>une seule fois</strong> ce qu'il faut faire, et Python s'occupe du reste.</p>
+          <p>La boucle <code>for</code> parcourt les éléments d'une séquence — une liste, une chaîne, un intervalle — un par un, dans l'ordre. À chaque tour, la variable de boucle prend la valeur de l'élément courant.</p>
+
+          <h3>Votre première boucle</h3>
+          <p>Imaginons une liste de langages à apprendre. Nous voulons afficher un message pour chacun d'eux&nbsp;:</p>
+
+          <div class="code" role="group" aria-label="Exemple de code Python">
+            <div class="code-bar"><span class="code-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="code-name">langages.py</span><button class="code-copy" type="button" data-copy="code1"><svg class="icon " aria-hidden="true"><use href="#i-copy"/></svg><span class="t">Copier</span></button></div>
+<pre><code id="code1"><span class="tc"># Une liste de langages</span>
+langages = [<span class="ts">"Python"</span>, <span class="ts">"SQL"</span>, <span class="ts">"JavaScript"</span>]
+
+<span class="tk">for</span> langage <span class="tk">in</span> langages:
+    <span class="tf">print</span>(<span class="ts">f"J'apprends {langage} !"</span>)
+
+<span class="tc"># Compter de 0 à 2 avec range()</span>
+<span class="tk">for</span> i <span class="tk">in</span> <span class="tf">range</span>(<span class="tn">3</span>):
+    <span class="tf">print</span>(<span class="ts">"Tour numéro"</span>, i)</code></pre>
+            <div class="code-out"><span class="label">Sortie</span>J'apprends Python !<br>J'apprends SQL !<br>J'apprends JavaScript !<br>Tour numéro 0<br>Tour numéro 1<br>Tour numéro 2</div>
+          </div>
+
+          <div class="callout" role="note"><span class="ico"><svg class="icon " aria-hidden="true"><use href="#i-bulb"/></svg></span><span class="label">Astuce</span>Le nom de la variable de boucle est libre, mais choisissez-le avec soin&nbsp;: <code>for langage in langages</code> se lit presque comme une phrase. Évitez <code>x</code> ou <code>truc</code> dès que le code dépasse deux lignes.</div>
+
+          <h3>Ce qu'il faut retenir</h3>
+          <ul class="bul">
+            <li>La syntaxe est <code>for variable in séquence:</code> — sans oublier les deux-points.</li>
+            <li>Le <strong>bloc indenté</strong> est répété à chaque tour&nbsp;; l'indentation fait partie de la syntaxe.</li>
+            <li><code>range(n)</code> produit les entiers de <code>0</code> à <code>n - 1</code>&nbsp;: la borne de fin est exclue.</li>
+          </ul>
+        </div>
+
+        <form class="quiz" id="quiz" aria-labelledby="quiz-q">
+          <div class="quiz-head"><span class="label">Vérifiez-vous · Question 1 / 1</span><span class="sticker">+20 XP</span></div>
+          <h3 id="quiz-q">Quelle sortie produit <code>for i in range(3): print(i)</code>&nbsp;?</h3>
+          <fieldset class="opts"><legend class="sr-only">Choisissez une réponse</legend>
+            <label class="opt"><input type="radio" name="r" value="a"><span class="key" aria-hidden="true">A</span><span class="txt">1 2 3</span><span class="verdict"></span></label>
+            <label class="opt"><input type="radio" name="r" value="b"><span class="key" aria-hidden="true">B</span><span class="txt">0 1 2</span><span class="verdict"></span></label>
+            <label class="opt"><input type="radio" name="r" value="c"><span class="key" aria-hidden="true">C</span><span class="txt">0 1 2 3</span><span class="verdict"></span></label>
+            <label class="opt"><input type="radio" name="r" value="d"><span class="key" aria-hidden="true">D</span><span class="txt">Une erreur de syntaxe</span><span class="verdict"></span></label>
+          </fieldset>
+          <div class="quiz-foot"><button class="btn btn-primary" type="submit">Valider ma réponse</button><button class="btn btn-ghost" type="button" id="retry" hidden>Réessayer</button></div>
+          <div class="feedback" id="fb" role="status" aria-live="polite"></div>
+        </form>
+
+        <div class="pager">
+          <a class="btn" href="#"><small><svg class="icon " aria-hidden="true"><use href="#i-arrow-left"/></svg>Précédent</small><span class="t">La boucle while</span></a>
+          <a class="btn btn-primary next" href="#"><small>Suivant<svg class="icon " aria-hidden="true"><use href="#i-arrow-right"/></svg></small><span class="t">Atelier : le nombre mystère</span></a>
+        </div>
+      </section>
+
+      <section class="tabpanel" role="tabpanel" id="p-qa" aria-labelledby="t-qa" hidden>
+        <div class="qa-top">
+          <div class="seg" role="group" aria-label="Visibilité des questions"><button type="button" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg>Publiques</button><button type="button" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-lock"/></svg>Mes questions privées</button></div>
+          <span class="hint">Les réponses de l'enseignant sont marquées d'une pastille.</span>
+        </div>
+        <div class="thread">
+          <article class="q">
+            <div class="q-head"><span class="avatar" style="background:var(--deco-mint)" aria-hidden="true">LB</span><b>Lucas B.</b><span class="pill"><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg>Public</span><time>il y a 2 h</time></div>
+            <h3>Pourquoi range(3) s'arrête-t-il à 2 et pas à 3&nbsp;?</h3>
+            <p>Je m'attendais à voir 1, 2, 3. Est-ce un bug ou une règle&nbsp;?</p>
+            <div class="answer"><div class="who"><span class="pill teacher">Enseignant</span>Pr Dubois<span class="pill ok"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg>Résolu</span></div><p style="color:var(--text)">C'est voulu&nbsp;: <code>range(n)</code> génère <code>n</code> valeurs en partant de 0. La borne de fin est toujours exclue, comme dans les tranches <code>liste[0:3]</code>.</p></div>
+          </article>
+          <article class="q">
+            <div class="q-head"><span class="avatar" style="background:var(--deco-coral)" aria-hidden="true">ST</span><b>Sarah T.</b><span class="pill"><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg>Public</span><time>hier</time></div>
+            <h3>Peut-on modifier la liste pendant la boucle&nbsp;?</h3>
+            <p>J'ai essayé d'y supprimer un élément et certains ont été sautés.</p>
+          </article>
+          <article class="q">
+            <div class="q-head"><span class="avatar" aria-hidden="true">CM</span><b>Vous</b><span class="pill priv"><svg class="icon " aria-hidden="true"><use href="#i-lock"/></svg>Privé</span><time>il y a 3 jours</time></div>
+            <h3>Mon exercice 2 passe en local mais pas ici</h3>
+            <p>Seul l'enseignant voit cette question.</p>
+          </article>
+        </div>
+        <form class="ask" onsubmit="return false">
+          <div class="field"><label for="qtitle">Votre question</label><input class="input" id="qtitle" placeholder="Résumez en une phrase…"></div>
+          <div class="field"><label for="qbody">Détails</label><textarea class="input" id="qbody" placeholder="Collez votre code ou décrivez ce que vous avez essayé."></textarea></div>
+          <div style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center"><button class="btn btn-primary" type="submit"><svg class="icon " aria-hidden="true"><use href="#i-send"/></svg>Publier la question</button><div class="seg" role="group" aria-label="Visibilité"><button type="button" aria-pressed="true"><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg>Publique</button><button type="button" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-lock"/></svg>Privée</button></div></div>
+        </form>
+      </section>
+
+      <section class="tabpanel" role="tabpanel" id="p-faq" aria-labelledby="t-faq" hidden>
+        <div class="faq">
+          <details open><summary>Quelle différence entre for et while ?<span class="plus"><svg class="icon " aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="ans">Utilisez <code>for</code> quand vous savez sur quoi itérer (une liste, un intervalle) et <code>while</code> quand la répétition dépend d'une condition qui évolue.</div></details>
+          <details><summary>Comment parcourir une liste avec les indices ?<span class="plus"><svg class="icon " aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="ans">Avec <code>enumerate(liste)</code>, qui fournit à chaque tour l'indice et l'élément.</div></details>
+          <details><summary>Puis-je sortir d'une boucle avant la fin ?<span class="plus"><svg class="icon " aria-hidden="true"><use href="#i-plus"/></svg></span></summary><div class="ans">Oui, avec l'instruction <code>break</code>. Pour passer au tour suivant, utilisez <code>continue</code>.</div></details>
+        </div>
+      </section>
+
+      <section class="tabpanel" role="tabpanel" id="p-notes" aria-labelledby="t-notes" hidden>
+        <div class="notes-grid">
+          <div class="note"><span class="label">Mes notes · 12 min 40 s</span>range(n) = 0 → n-1. Toujours penser à la borne exclue.</div>
+          <div class="note"><span class="label">Mes notes · 8 min 05 s</span>Penser à utiliser enumerate() pour avoir l'indice.</div>
+          <div class="field"><label for="note">Nouvelle note</label><textarea class="input" id="note" placeholder="Vos notes sont privées et liées à cette leçon."></textarea></div>
+          <div><button class="btn btn-sm" type="button"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg>Enregistrer</button></div>
+        </div>
+      </section>
+    </article>
+  </div>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap"><div><a class="logo" href="index.html"><svg class="logo-mark" viewBox="0 0 36 36" aria-hidden="true"><rect class="fp" x="2" y="2" width="14" height="14" rx="3"/><rect class="fa" x="20" y="2" width="14" height="14" rx="3"/><rect class="fc" x="2" y="20" width="14" height="14" rx="3"/><rect class="fw" x="20" y="20" width="14" height="14" rx="3"/></svg>Online&nbsp;Academy</a><p>La plateforme de formation en informatique qui se lit, se pratique et se partage. Faite pour apprendre en construisant.</p></div>
+<nav aria-label="Apprendre"><h2>Apprendre</h2><ul><li><a href="#">Parcours</a></li><li><a href="#">Catalogue de cours</a></li><li><a href="#">Entraînement</a></li><li><a href="#">Certificats</a></li></ul></nav>
+<nav aria-label="Écoles"><h2>Écoles &amp; équipes</h2><ul><li><a href="#">Devenir école partenaire</a></li><li><a href="#">Espace enseignant</a></li><li><a href="#">Thèmes &amp; branding</a></li><li><a href="#">Tarifs</a></li></ul></nav>
+<nav aria-label="Aide"><h2>Aide</h2><ul><li><a href="#">FAQ</a></li><li><a href="#">Contact</a></li><li><a href="#">Mentions légales</a></li><li><a href="#">Confidentialité</a></li></ul></nav>
+<div class="footer-bottom"><span>© 2026 Online Academy — Fait à Lyon avec de l'encre et du café.</span><span>v0.9 · maquette « Bloc »</span></div></div></footer>
+<script>
+(function(){
+  // Plan mobile = copie du plan desktop
+  var p=document.getElementById('plan'),m=document.getElementById('plan-m');
+  if(p&&m){m.innerHTML=p.innerHTML;m.querySelectorAll('[id]').forEach(function(n){n.removeAttribute('id');});}
+  // Onglets accessibles
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function show(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t);});
+    t.addEventListener('keydown',function(e){var n=null;
+      if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+      if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+      if(e.key==='Home')n=tabs[0]; if(e.key==='End')n=tabs[tabs.length-1];
+      if(n){e.preventDefault();n.focus();show(n);}
+    });
+  });
+  // Bascules de visibilité (segmented)
+  document.querySelectorAll('.seg').forEach(function(s){s.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;s.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b);});});});
+  // Quiz QCM
+  var quiz=document.getElementById('quiz'),fb=document.getElementById('fb'),retry=document.getElementById('retry');
+  var ok='<svg class="icon" aria-hidden="true"><use href="#i-circle-check"/></svg>',ko='<svg class="icon" aria-hidden="true"><use href="#i-circle-x"/></svg>';
+  var good='<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span class="vt">Correct</span>',bad='<svg class="icon" aria-hidden="true"><use href="#i-x"/></svg><span class="vt">Incorrect</span>';
+  quiz.addEventListener('submit',function(e){
+    e.preventDefault();
+    var c=quiz.querySelector('input:checked');
+    if(!c){fb.className='feedback ko show';fb.innerHTML=ko+'<div><strong>Choisissez une réponse</strong>Sélectionnez une option avant de valider.</div>';return;}
+    quiz.classList.add('done');
+    quiz.querySelectorAll('.opt').forEach(function(o){var i=o.querySelector('input');i.disabled=true;
+      if(i.value==='b'){o.classList.add('is-correct');o.querySelector('.verdict').innerHTML=good;}
+      else if(i===c){o.classList.add('is-wrong');o.querySelector('.verdict').innerHTML=bad;}});
+    if(c.value==='b'){fb.className='feedback ok show';fb.innerHTML=ok+'<div><strong>Bravo, +20 XP !</strong>range(3) produit 0, 1 puis 2 : la borne de fin est exclue.</div>';}
+    else{fb.className='feedback ko show';fb.innerHTML=ko+'<div><strong>Pas tout à fait.</strong>range(3) commence à 0 et s\'arrête avant 3 : la bonne réponse est « 0 1 2 ».</div>';}
+    quiz.querySelector('[type=submit]').hidden=true;retry.hidden=false;
+  });
+  retry.addEventListener('click',function(){
+    quiz.classList.remove('done');
+    quiz.querySelectorAll('.opt').forEach(function(o){o.classList.remove('is-correct','is-wrong');o.querySelector('.verdict').innerHTML='';var i=o.querySelector('input');i.disabled=false;i.checked=false;});
+    fb.className='feedback';fb.innerHTML='';quiz.querySelector('[type=submit]').hidden=false;retry.hidden=true;
+  });
+})();
+</script>
+</body>
+</html>

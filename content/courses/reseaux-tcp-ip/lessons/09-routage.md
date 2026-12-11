@@ -5,20 +5,20 @@ duration: 35
 kind: lesson
 ---
 
-Votre paquet doit aller de votre salon à un serveur situé à l'autre bout du monde. Aucun routeur ne connaît le chemin complet : chacun ne sait que **le prochain saut**. Et pourtant, le paquet arrive. Le secret tient dans un tableau très simple, la table de routage, que vous allez apprendre à lire.
+Votre paquet doit aller de votre salon à un serveur situé à l'autre bout du monde. Aucun routeur ne connaît le chemin complet : chacun ne sait que **le prochain saut**. Et pourtant, le paquet arrive. Le secret tient dans un tableau très simple, la table de routage, que vous allez apprendre à lire.
 
 **Objectifs de la leçon**
 
-- Expliquer la décision d'envoi d'une machine : remise directe ou passage par la passerelle.
+- Expliquer la décision d'envoi d'une machine : remise directe ou passage par la passerelle.
 - Lire une table de routage et appliquer la règle de la route la plus spécifique.
 - Écrire une route statique et distinguer routage statique et dynamique (RIP, OSPF).
 
 ## Remise directe ou passerelle
 
-Quand une machine veut envoyer un paquet, elle se pose une seule question : **le destinataire est-il dans mon réseau ?** Elle compare l'adresse de destination à sa propre adresse en appliquant le masque.
+Quand une machine veut envoyer un paquet, elle se pose une seule question : **le destinataire est-il dans mon réseau ?** Elle compare l'adresse de destination à sa propre adresse en appliquant le masque.
 
-- **Oui** : elle trouve sa MAC par ARP et envoie directement la trame (remise **directe**).
-- **Non** : elle envoie le paquet à sa **passerelle par défaut** (le routeur), dont elle obtient la MAC par ARP.
+- **Oui** : elle trouve sa MAC par ARP et envoie directement la trame (remise **directe**).
+- **Non** : elle envoie le paquet à sa **passerelle par défaut** (le routeur), dont elle obtient la MAC par ARP.
 
 ```mermaid
 %% caption: Décision d'envoi d'une machine
@@ -46,9 +46,9 @@ print(meme_reseau("192.168.1.37", "192.168.2.200", 22))   # True : /22 couvre 19
 
 ## La table de routage
 
-Chaque routeur (et chaque machine) possède une **table de routage** : une liste de lignes « pour atteindre ce réseau, passer par tel voisin ou telle interface ».
+Chaque routeur (et chaque machine) possède une **table de routage** : une liste de lignes « pour atteindre ce réseau, passer par tel voisin ou telle interface ».
 
-Sous Linux, la commande `ip route` l'affiche :
+Sous Linux, la commande `ip route` l'affiche :
 
 ```text
 $ ip route
@@ -57,20 +57,20 @@ default via 192.168.1.1 dev eth0 proto dhcp metric 100
 192.168.1.0/24 dev eth0 proto kernel scope link src 192.168.1.37
 ```
 
-Lecture ligne par ligne :
+Lecture ligne par ligne :
 
-1. `192.168.1.0/24 dev eth0` : le réseau local est directement relié à l'interface `eth0` (remise directe) ;
+1. `192.168.1.0/24 dev eth0` : le réseau local est directement relié à l'interface `eth0` (remise directe) ;
 2. `10.2.0.0/16 via 192.168.1.254` : pour atteindre `10.2.x.x`, il faut passer par le routeur `192.168.1.254` ;
 3. `default via 192.168.1.1` : pour **tout le reste**, on passe par `192.168.1.1`. La route par défaut s'écrit `0.0.0.0/0`.
 
 ### La règle de la route la plus spécifique
 
-Plusieurs lignes peuvent correspondre à une même destination. Le routeur applique alors le **plus long préfixe** : la route dont le masque est le plus précis l'emporte.
+Plusieurs lignes peuvent correspondre à une même destination. Le routeur applique alors le **plus long préfixe** : la route dont le masque est le plus précis l'emporte.
 
-Pour la destination `10.2.5.9` avec la table ci-dessus :
+Pour la destination `10.2.5.9` avec la table ci-dessus :
 
-- `10.2.0.0/16` correspond (préfixe 16) ;
-- `0.0.0.0/0` correspond aussi (préfixe 0) ;
+- `10.2.0.0/16` correspond (préfixe 16) ;
+- `0.0.0.0/0` correspond aussi (préfixe 0) ;
 - c'est `10.2.0.0/16` qui est retenue.
 
 ```exercise
@@ -113,24 +113,40 @@ hints:
   - L'opérateur `in` teste si une adresse appartient à un réseau.
 ```
 
+## Ce qui change à chaque saut
+
+Suivons un paquet de `192.168.1.37` vers `8.8.8.8`. À chaque routeur traversé, trois choses se produisent.
+
+1. Le routeur reçoit la trame, **retire l'en-tête Ethernet**, lit l'adresse IP de destination et consulte sa table de routage.
+2. Il **décrémente le TTL** de 1 et recalcule la somme de contrôle de l'en-tête IP.
+3. Il **fabrique une nouvelle trame** pour le saut suivant : les adresses MAC source et destination changent à chaque lien, alors que les **adresses IP source et destination restent identiques** de bout en bout (hors NAT, que nous verrons plus loin).
+
+Retenez cette phrase : *les adresses IP désignent les extrémités du voyage, les adresses MAC seulement le prochain pas*. C'est la raison pour laquelle la MAC d'un serveur lointain n'apparaît jamais dans votre cache ARP.
+
+Quand une destination ne correspond à aucune route et qu'il n'existe pas de route par défaut, le routeur **jette** le paquet et renvoie à l'émetteur un message ICMP *Destination unreachable*. La table de routage d'un poste de travail est en général minuscule (réseau local et route par défaut) ; celle d'un routeur de cœur de réseau d'opérateur contient des centaines de milliers de lignes.
+
+:::info La métrique
+Lorsque deux routes de même préfixe mènent à la même destination, le routeur départage avec la **métrique** (le coût) : la plus faible gagne. Le plus long préfixe passe toujours avant la métrique.
+:::
+
 ## Routage statique
 
-Le **routage statique** consiste à saisir les routes à la main. Il est simple, prévisible, léger, mais ne s'adapte pas aux pannes : si le lien tombe, la route reste.
+Le **routage statique** consiste à saisir les routes à la main. Il est simple, prévisible, léger, mais ne s'adapte pas aux pannes : si le lien tombe, la route reste.
 
-Ajouter une route sous Linux :
+Ajouter une route sous Linux :
 
 ```bash
 sudo ip route add 10.2.0.0/16 via 192.168.1.254
 ```
 
-L'équivalent sur un routeur d'entreprise (syntaxe de type Cisco) :
+L'équivalent sur un routeur d'entreprise (syntaxe de type Cisco) :
 
 ```text
 ip route 10.2.0.0 255.255.0.0 192.168.1.254
 ```
 
 :::warning Aller ne suffit pas, il faut revenir
-Le routeur de destination doit lui aussi savoir **comment répondre**. Une route aller sans route retour est la cause la plus fréquente de « le ping part mais ne revient pas ».
+Le routeur de destination doit lui aussi savoir **comment répondre**. Une route aller sans route retour est la cause la plus fréquente de « le ping part mais ne revient pas ».
 :::
 
 Voici un exemple de petit réseau d'entreprise à trois routeurs.
@@ -147,13 +163,13 @@ graph LR
 
 Pour que `LAN1` joigne `LAN3`, R1 doit avoir une route vers `192.168.3.0/24` via R2, R2 une route vers ce même réseau via R3, et le chemin inverse doit exister aussi.
 
-## Routage dynamique : un aperçu
+## Routage dynamique : un aperçu
 
 Dans un grand réseau, saisir toutes les routes est impraticable. Les routeurs échangent alors leurs informations grâce à des **protocoles de routage dynamique**.
 
 | Protocole | Famille | Principe | Particularité |
 | --- | --- | --- | --- |
-| RIP | vecteur de distance | chaque routeur annonce sa table à ses voisins | métrique = nombre de sauts, maximum 15 : adapté aux petits réseaux |
+| RIP | vecteur de distance | chaque routeur annonce sa table à ses voisins | métrique = nombre de sauts, maximum 15 : adapté aux petits réseaux |
 | OSPF | état de liens | chaque routeur connaît la carte complète et calcule le plus court chemin | convergence rapide, découpage en aires, standard en entreprise |
 | BGP | vecteur de chemins | échange de routes **entre opérateurs** | colonne vertébrale d'Internet |
 
@@ -219,9 +235,9 @@ questions:
   - type: single
     prompt: Quel protocole de routage utilise le nombre de sauts comme métrique, avec une limite à 15 ?
     choices:
-      - text: OSPF
       - text: RIP
         correct: true
+      - text: OSPF
       - text: BGP
       - text: ARP
     explanation: RIP compte les sauts et considère 16 comme « inaccessible ». OSPF utilise un coût, et BGP des attributs de chemin.
@@ -243,9 +259,9 @@ questions:
 
 :::remember À retenir
 - Une machine envoie **en direct** dans son réseau, sinon à sa **passerelle par défaut**.
-- Une table de routage associe un réseau à un prochain saut ; le **plus long préfixe** gagne ; `0.0.0.0/0` est la route par défaut.
-- Routage **statique** : simple mais figé. **Dynamique** : RIP (sauts), OSPF (état de liens), BGP (entre opérateurs).
+- Une table de routage associe un réseau à un prochain saut ; le **plus long préfixe** gagne ; `0.0.0.0/0` est la route par défaut.
+- Routage **statique** : simple mais figé. **Dynamique** : RIP (sauts), OSPF (état de liens), BGP (entre opérateurs).
 - Le **TTL** limite la vie d'un paquet.
 
-Comment savoir si le chemin fonctionne ? C'est le rôle d'ICMP, `ping` et `traceroute`, dans la leçon suivante.
+Comment savoir si le chemin fonctionne ? C'est le rôle d'ICMP, `ping` et `traceroute`, dans la leçon suivante.
 :::

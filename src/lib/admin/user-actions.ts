@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { randomInt } from "node:crypto";
-import { and, count, eq, isNull } from "drizzle-orm";
+import { eq } from "drizzle-orm";
 import { z } from "zod";
 import { db } from "@/db";
 import { users, type Role } from "@/db/schema";
@@ -81,8 +81,6 @@ export async function deleteUser(userId: string): Promise<ActionResult> {
   if (target.role === "admin" && !target.disabledAt && (await countOtherActiveAdmins(target.id)) === 0) {
     return fail("Impossible de supprimer le dernier administrateur actif.");
   }
-  const [{ n: admins }] = await db.select({ n: count() }).from(users).where(and(eq(users.role, "admin"), isNull(users.disabledAt)));
-  if (target.role === "admin" && admins <= 1 && !target.disabledAt) return fail("Impossible de supprimer le dernier administrateur.");
   await invalidateAllUserSessions(target.id);
   await db.delete(users).where(eq(users.id, target.id));
   await logAudit(admin.id, "user.deleted", "user", target.id, { email: target.email, role: target.role });

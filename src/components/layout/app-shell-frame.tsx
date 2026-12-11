@@ -97,16 +97,20 @@ function SidebarNav({ space, spaces, collapsed, onNavigate }: { space: Space; sp
 export function AppShellFrame({ space, user, spaces, unreadCount, notifications, children }: AppShellFrameProps) {
   const pathname = usePathname();
   const [collapsed, setCollapsed] = React.useState(false);
-  const [mobileOpen, setMobileOpen] = React.useState(false);
+  // Le menu mobile se referme de lui-même à chaque navigation.
+  const [mobileOpenPath, setMobileOpenPath] = React.useState<string | null>(null);
+  const mobileOpen = mobileOpenPath === pathname;
+  const setMobileOpen = (value: boolean) => setMobileOpenPath(value ? pathname : null);
 
   React.useEffect(() => {
     try {
+      // Lecture de la préférence après hydratation (localStorage indisponible côté serveur).
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setCollapsed(localStorage.getItem(COLLAPSE_KEY) === "1");
     } catch {
       /* ignoré */
     }
   }, []);
-  React.useEffect(() => setMobileOpen(false), [pathname]);
 
   const toggle = () => {
     setCollapsed((c) => {

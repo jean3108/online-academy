@@ -5,7 +5,7 @@ duration: 30
 kind: lesson
 ---
 
-« Ça ne marche pas. » La première réaction d'un technicien réseau est toujours la même : taper `ping`. Cette commande vieille de plus de quarante ans répond à une question simple : *l'autre machine est-elle joignable, et en combien de temps ?* Derrière elle se cache ICMP, le protocole de messagerie du réseau, et son cousin `traceroute` qui révèle chaque routeur traversé.
+« Ça ne marche pas. » La première réaction d'un technicien réseau est toujours la même : taper `ping`. Cette commande vieille de plus de quarante ans répond à une question simple : *l'autre machine est-elle joignable, et en combien de temps ?* Derrière elle se cache ICMP, le protocole de messagerie du réseau, et son cousin `traceroute` qui révèle chaque routeur traversé.
 
 **Objectifs de la leçon**
 
@@ -13,17 +13,17 @@ kind: lesson
 - Lire une sortie de `ping` : temps de réponse, TTL, perte de paquets.
 - Expliquer le fonctionnement de `traceroute` grâce au TTL, et interpréter ses résultats.
 
-## ICMP : le protocole des messages de contrôle
+## ICMP : le protocole des messages de contrôle
 
-**ICMP** (*Internet Control Message Protocol*) est un protocole de la couche 3, transporté **directement dans les paquets IP**, sans passer par TCP ni UDP. Il n'échange pas de données utilisateur : il signale des **erreurs** et permet des **tests**.
+**ICMP** (*Internet Control Message Protocol*) est un protocole de la couche 3, transporté **directement dans les paquets IP**, sans passer par TCP ni UDP. Il n'échange pas de données utilisateur : il signale des **erreurs** et permet des **tests**.
 
 | Type | Nom | Rôle |
 | --- | --- | --- |
-| 8 | Echo request | « Es-tu là ? » (envoyé par `ping`) |
-| 0 | Echo reply | « Oui, je suis là » |
+| 8 | Echo request | « Es-tu là ? » (envoyé par `ping`) |
+| 0 | Echo reply | « Oui, je suis là » |
 | 3 | Destination unreachable | réseau, machine ou port inaccessible |
 | 11 | Time exceeded | le TTL est tombé à 0 en route |
-| 5 | Redirect | « il existe un meilleur routeur pour cette destination » |
+| 5 | Redirect | « il existe un meilleur routeur pour cette destination » |
 
 ```mermaid
 %% caption: Un ping, c'est une demande d'écho et une réponse
@@ -39,7 +39,7 @@ sequenceDiagram
 
 ## Lire la sortie de ping
 
-Observons une sortie typique sous Linux :
+Observons une sortie typique sous Linux :
 
 ```text
 $ ping -c 3 example.org
@@ -53,14 +53,14 @@ PING example.org (93.184.216.34) 56(84) bytes of data.
 rtt min/avg/max/mdev = 13.000/14.000/15.000/0.816 ms
 ```
 
-- `icmp_seq` : numéro d'ordre de la requête ;
-- `time` : le **RTT** (*Round Trip Time*), délai aller-retour en millisecondes ;
-- `ttl=56` : la valeur de TTL restante dans la réponse ;
-- `packet loss` : pourcentage de requêtes sans réponse. Une perte de 0 % est le signe d'un lien sain ;
-- `-c 3` : envoyer 3 requêtes (sous Windows : `ping -n 3`).
+- `icmp_seq` : numéro d'ordre de la requête ;
+- `time` : le **RTT** (*Round Trip Time*), délai aller-retour en millisecondes ;
+- `ttl=56` : la valeur de TTL restante dans la réponse ;
+- `packet loss` : pourcentage de requêtes sans réponse. Une perte de 0 % est le signe d'un lien sain ;
+- `-c 3` : envoyer 3 requêtes (sous Windows : `ping -n 3`).
 
 :::tip Deviner la distance grâce au TTL
-Les systèmes démarrent avec un TTL initial classique : **64** (Linux, macOS), **128** (Windows), **255** (beaucoup d'équipements réseau). Si vous recevez `ttl=56`, le TTL initial était probablement 64, et la réponse a traversé 64 − 56 = **8 routeurs**.
+Les systèmes démarrent avec un TTL initial classique : **64** (Linux, macOS), **128** (Windows), **255** (beaucoup d'équipements réseau). Si vous recevez `ttl=56`, le TTL initial était probablement 64, et la réponse a traversé 64 − 56 = **8 routeurs**.
 :::
 
 :::warning Pas de réponse ne veut pas dire « en panne »
@@ -135,12 +135,32 @@ hints:
   - "`re.search` renvoie un objet dont `group(1)` donne le premier groupe capturé."
 ```
 
-## traceroute : le chemin pas à pas
+## Interpréter les résultats d'un ping
 
-`traceroute` (sous Windows : `tracert`) liste **tous les routeurs traversés** jusqu'à la destination. Il exploite le TTL.
+La valeur d'un `ping` tient moins à un chiffre isolé qu'à son **profil** sur plusieurs requêtes. Quelques situations types :
 
-1. Il envoie un paquet avec un **TTL de 1**. Le premier routeur le décrémente à 0, le jette et renvoie un message ICMP *Time exceeded* : on connaît le saut 1.
-2. Il envoie un paquet avec un **TTL de 2** : il passe le premier routeur, meurt au deuxième, qui se signale à son tour.
+| Observation | Interprétation probable |
+| --- | --- |
+| 0 % de perte, RTT stable (quelques millisecondes en local) | liaison saine |
+| RTT très variable (de 5 à 300 ms) | congestion ou Wi-Fi perturbé : on parle de **gigue** |
+| Perte de 5 à 30 % | lien dégradé : câble défectueux, Wi-Fi saturé, interface surchargée |
+| 100 % de perte, « Destination Host Unreachable » | le routeur local sait qu'il ne peut pas joindre la cible (ARP sans réponse, pas de route) |
+| 100 % de perte, silence total (*timeout*) | filtrage, cible éteinte ou route retour absente |
+
+Deux options sont très utiles : `-c n` (Linux) limite le nombre de requêtes, sinon `ping` tourne jusqu'à `Ctrl+C` ; `-s taille` change la taille des données, ce qui permet de tester si de gros paquets passent. Sous Windows, `ping -t` joue le rôle de l'envoi continu.
+
+:::example Ordre de grandeur des temps
+Entre deux machines d'un même réseau local, un RTT dépasse rarement 1 ms. Vers un serveur situé dans le même pays, on observe typiquement 10 à 30 ms ; vers un autre continent, 80 à 250 ms. Au-delà, la **vitesse de la lumière dans la fibre** (environ 200 000 km/s) impose une limite physique que nul réglage ne contourne.
+:::
+
+Une règle de diagnostic en découle : on teste **de proche en proche**. On commence par `ping 127.0.0.1` (la pile réseau de la machine), puis la passerelle, puis une adresse publique, puis un nom. Le premier maillon qui ne répond pas désigne la zone à examiner.
+
+## traceroute : le chemin pas à pas
+
+`traceroute` (sous Windows : `tracert`) liste **tous les routeurs traversés** jusqu'à la destination. Il exploite le TTL.
+
+1. Il envoie un paquet avec un **TTL de 1**. Le premier routeur le décrémente à 0, le jette et renvoie un message ICMP *Time exceeded* : on connaît le saut 1.
+2. Il envoie un paquet avec un **TTL de 2** : il passe le premier routeur, meurt au deuxième, qui se signale à son tour.
 3. Et ainsi de suite, en augmentant le TTL, jusqu'à ce que la destination elle-même réponde.
 
 ```mermaid
@@ -161,7 +181,7 @@ sequenceDiagram
   B-->>A: Réponse de la destination
 ```
 
-Voici une sortie commentée :
+Voici une sortie commentée :
 
 ```text
 $ traceroute example.org
@@ -172,8 +192,8 @@ traceroute to example.org (93.184.216.34), 30 hops max, 60 byte packets
  4  93.184.216.34 (93.184.216.34)  14.0 ms  14.2 ms  13.9 ms
 ```
 
-- saut 1 : votre box ; saut 2 : le réseau de l'opérateur ;
-- saut 3 : `* * *` signifie **aucune réponse** : ce routeur ne renvoie pas d'ICMP (filtré). Ce n'est pas forcément une panne, car la suite du chemin répond au saut 4 ;
+- saut 1 : votre box ; saut 2 : le réseau de l'opérateur ;
+- saut 3 : `* * *` signifie **aucune réponse** : ce routeur ne renvoie pas d'ICMP (filtré). Ce n'est pas forcément une panne, car la suite du chemin répond au saut 4 ;
 - une augmentation brutale du temps entre deux sauts localise souvent une liaison lente.
 
 ```fill
@@ -206,10 +226,10 @@ questions:
     prompt: Quel message ICMP les routeurs renvoient-ils à `traceroute` quand le TTL tombe à 0 ?
     choices:
       - text: Echo reply
-      - text: Time exceeded
-        correct: true
       - text: Destination unreachable
         feedback: Ce message signale un réseau, une machine ou un port inaccessible, non l'expiration du TTL.
+      - text: Time exceeded
+        correct: true
       - text: Redirect
     explanation: Le message Time exceeded (type 11) est la clé du fonctionnement de traceroute.
     difficulty: moyen
@@ -246,10 +266,10 @@ questions:
 ```
 
 :::remember À retenir
-- **ICMP** transporte des messages de contrôle (couche 3) : Echo request (8) / reply (0), Destination unreachable (3), Time exceeded (11).
-- `ping` mesure le **RTT** et la **perte** ; le TTL reçu donne une idée du nombre de routeurs traversés.
-- `traceroute` augmente le TTL de 1 en 1 et exploite les messages *Time exceeded* ; `* * *` signale un saut muet.
+- **ICMP** transporte des messages de contrôle (couche 3) : Echo request (8) / reply (0), Destination unreachable (3), Time exceeded (11).
+- `ping` mesure le **RTT** et la **perte** ; le TTL reçu donne une idée du nombre de routeurs traversés.
+- `traceroute` augmente le TTL de 1 en 1 et exploite les messages *Time exceeded* ; `* * *` signale un saut muet.
 - L'absence de réponse n'est pas une preuve de panne, car ICMP est souvent filtré.
 
-Il reste à voir comment les données sont **transportées** de bout en bout : TCP et UDP.
+Il reste à voir comment les données sont **transportées** de bout en bout : TCP et UDP.
 :::

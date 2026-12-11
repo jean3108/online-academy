@@ -5,7 +5,7 @@ duration: 75
 kind: project
 ---
 
-Vous êtes technicien réseau dans une petite société d'impression 3D, « Atelier Lumière ». Elle emménage dans de nouveaux locaux et vous confie la conception du réseau. L'opérateur lui a attribué un bloc d'adresses privées : `172.20.0.0/24`. À vous de le découper, d'attribuer les passerelles, de prévoir DHCP et DNS, puis de définir les règles du pare-feu. Ce projet réunit tout le cours.
+Vous êtes technicien réseau dans une petite société d'impression 3D, « Atelier Lumière ». Elle emménage dans de nouveaux locaux et vous confie la conception du réseau. L'opérateur lui a attribué un bloc d'adresses privées : `172.20.0.0/24`. À vous de le découper, d'attribuer les passerelles, de prévoir DHCP et DNS, puis de définir les règles du pare-feu. Ce projet réunit tout le cours.
 
 **Objectifs du projet**
 
@@ -14,7 +14,7 @@ Vous êtes technicien réseau dans une petite société d'impression 3D, « Atel
 - Écrire une table de routage et une politique de pare-feu cohérentes.
 - Vérifier le tout avec un script Python utilisant `ipaddress`.
 
-## Étape 0 : le cahier des charges
+## Étape 0 : le cahier des charges
 
 | Sous-réseau | Contenu | Besoin en adresses (hôtes) |
 | --- | --- | --- |
@@ -24,11 +24,11 @@ Vous êtes technicien réseau dans une petite société d'impression 3D, « Atel
 | Serveurs | fichiers, impression, intranet | 10 |
 | Liaison | lien entre le routeur interne et le pare-feu de bordure | 2 |
 
-Contraintes de l'entreprise :
+Contraintes de l'entreprise :
 
-- les invités doivent pouvoir accéder à Internet, **et à rien d'autre** ;
-- les bureaux et l'atelier accèdent aux serveurs et à Internet ;
-- seuls les bureaux (administration) peuvent administrer les serveurs en SSH ;
+- les invités doivent pouvoir accéder à Internet, **et à rien d'autre** ;
+- les bureaux et l'atelier accèdent aux serveurs et à Internet ;
+- seuls les bureaux (administration) peuvent administrer les serveurs en SSH ;
 - tout trafic non prévu est refusé.
 
 ```mermaid
@@ -42,9 +42,9 @@ graph TD
   R --- SRV[Serveurs<br/>DNS, fichiers, impression]
 ```
 
-## Étape 1 : le plan d'adressage VLSM
+## Étape 1 : le plan d'adressage VLSM
 
-Appliquez la méthode de la leçon 6 : trier les besoins du plus grand au plus petit, calculer le préfixe, attribuer les blocs consécutifs depuis `172.20.0.0`.
+Appliquez la méthode de la leçon 6 : trier les besoins du plus grand au plus petit, calculer le préfixe, attribuer les blocs consécutifs depuis `172.20.0.0`.
 
 ```parsons
 title: Les étapes du plan d'adressage
@@ -124,7 +124,7 @@ hints:
   - Pour parcourir chaque paire une seule fois, utilisez deux boucles imbriquées, la seconde commençant après l'indice de la première.
 ```
 
-Utilisez cette fonction avec **votre** plan : elle doit renvoyer une liste vide.
+Utilisez cette fonction avec **votre** plan : elle doit renvoyer une liste vide.
 
 ```accordion
 items:
@@ -141,7 +141,7 @@ items:
       Les adresses `172.20.0.244` à `172.20.0.255` restent libres pour la croissance. La convention « la passerelle est la première adresse utilisable » est courante, mais d'autres conventions (dernière adresse) sont valables, pourvu qu'elle soit la même partout.
 ```
 
-## Étape 2 : passerelles et plages DHCP
+## Étape 2 : passerelles et plages DHCP
 
 Dans chaque sous-réseau, la **première adresse utilisable** est celle de l'interface du routeur (la passerelle). Quelques adresses suivantes sont **réservées** à des équipements fixes (imprimantes, bornes Wi-Fi), et le reste est distribué par **DHCP**.
 
@@ -197,9 +197,9 @@ hints:
 Les serveurs de noms internes se trouvent dans le sous-réseau Serveurs (par exemple `172.20.0.226`). Le DHCP annonce cette adresse aux postes des Bureaux et de l'Atelier. Les invités reçoivent plutôt un DNS public, car ils n'ont pas à connaître les noms internes.
 :::
 
-## Étape 3 : la table de routage du routeur interne
+## Étape 3 : la table de routage du routeur interne
 
-Le routeur interne possède cinq interfaces : une dans chaque sous-réseau. Les réseaux directement connectés sont ajoutés automatiquement. Il lui faut une **route par défaut** vers le pare-feu de bordure, à l'autre bout de la liaison.
+Le routeur interne possède cinq interfaces : une dans chaque sous-réseau. Les réseaux directement connectés sont ajoutés automatiquement. Il lui faut une **route par défaut** vers le pare-feu de bordure, à l'autre bout de la liaison.
 
 ````accordion
 items:
@@ -216,9 +216,9 @@ items:
       Les cinq premières lignes sont les réseaux connectés ; la dernière envoie tout le reste (Internet) vers `172.20.0.242`, l'interface du pare-feu de bordure. Le pare-feu, lui, doit connaître le chemin **retour** vers `172.20.0.0/24` : une route statique `172.20.0.0/24 via 172.20.0.241`.
 ````
 
-## Étape 4 : la politique de pare-feu
+## Étape 4 : la politique de pare-feu
 
-Traduisez le cahier des charges en règles ordonnées sur le routeur interne. Rappel : la première règle qui correspond s'applique, et la politique finale est **refuser**.
+Traduisez le cahier des charges en règles ordonnées sur le routeur interne. Rappel : la première règle qui correspond s'applique, et la politique finale est **refuser**.
 
 ```match
 title: Règle et intention
@@ -246,23 +246,23 @@ items:
       La règle 3 est placée **avant** la règle 4 : la règle 4 autorise tout le bloc `172.20.0.0/24`, invités compris, à joindre n'importe quelle destination. Sans la règle 3 placée avant, les invités atteindraient donc les serveurs. Le pare-feu de bordure applique en plus le **NAT/PAT** pour les sorties vers Internet.
 ```
 
-## Étape 5 : valider la conception
+## Étape 5 : valider la conception
 
-Avant de rendre votre dossier, parcourez cette liste :
+Avant de rendre votre dossier, parcourez cette liste :
 
 - [ ] Le plan d'adressage passe `verifier_plan` sans problème.
 - [ ] Chaque sous-réseau a sa passerelle, sa diffusion et sa plage DHCP documentées.
 - [ ] La table de routage du routeur interne contient les réseaux connectés et une route par défaut.
-- [ ] Le pare-feu applique « refuser par défaut » et les invités ne joignent pas les réseaux internes.
+- [ ] Le pare-feu applique « refuser par défaut » et les invités ne joignent pas les réseaux internes.
 - [ ] Vous pouvez expliquer, avec Wireshark, ce que verrait un poste des Bureaux qui ouvre `https://exemple.org` : DNS, SYN vers le port 443, TLS puis HTTP.
 
 :::success Pour aller plus loin
-Que se passe-t-il si l'entreprise embauche 40 personnes de plus ? Quel sous-réseau doit grandir, et lequel peut absorber la croissance sans toucher aux autres ? Les adresses libres de `172.20.0.244` à `172.20.0.255` suffisent-elles ? (Indice : non, il faudrait réattribuer un bloc plus grand, d'où l'intérêt de prévoir une marge dès le départ.)
+Que se passe-t-il si l'entreprise embauche 40 personnes de plus ? Quel sous-réseau doit grandir, et lequel peut absorber la croissance sans toucher aux autres ? Les adresses libres de `172.20.0.244` à `172.20.0.255` suffisent-elles ? (Indice : non, il faudrait réattribuer un bloc plus grand, d'où l'intérêt de prévoir une marge dès le départ.)
 :::
 
 :::remember À retenir
-- Un projet réseau suit toujours la même démarche : **besoins**, **plan d'adressage**, **routage**, **services** (DHCP, DNS), **sécurité**.
-- Un plan VLSM se **vérifie par un script** : tailles suffisantes, aucun chevauchement, tout dans le bloc d'origine.
+- Un projet réseau suit toujours la même démarche : **besoins**, **plan d'adressage**, **routage**, **services** (DHCP, DNS), **sécurité**.
+- Un plan VLSM se **vérifie par un script** : tailles suffisantes, aucun chevauchement, tout dans le bloc d'origine.
 - Les règles de pare-feu s'ordonnent du plus spécifique au plus général, avec un refus final.
 
 Vous pouvez maintenant passer le quiz final pour valider l'ensemble du cours.

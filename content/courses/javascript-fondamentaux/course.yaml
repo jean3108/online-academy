@@ -1,0 +1,100 @@
+title: JavaScript — les fondamentaux et le DOM
+subtitle: De la première ligne de code à une page web interactive qui dialogue avec une API
+description: |-
+  JavaScript est le langage qui donne vie aux pages web : sans lui, une page reste un document figé. Ce cours vous prend par la main, sans prérequis autre que HTML et CSS, pour construire des bases solides : variables, conditions, boucles, fonctions, tableaux, objets, chaînes et modules.
+  Vous apprenez ensuite à manipuler le **DOM** (sélectionner, créer et modifier des éléments), à réagir aux événements, à valider un formulaire et à conserver des données dans le navigateur.
+  Le dernier module aborde l'asynchronisme (promesses, `async`/`await`), la consommation d'une API REST avec `fetch` et le débogage avec les outils du navigateur.
+  Chaque leçon propose du code modifiable en direct, des exercices auto-corrigés et des quiz, sans aucune installation. Le cours se termine par un mini-projet guidé : une liste de tâches complète, qui mémorise vos données.
+level: debutant
+durationHours: 18
+category: developpement-web
+emoji: ⚡
+tags:
+  - javascript
+  - web
+  - dom
+  - es2023
+  - fetch
+  - asynchrone
+  - front-end
+objectives:
+  - Écrire des programmes JavaScript avec variables, conditions, boucles et fonctions, en choisissant le bon type et l'égalité stricte
+  - Manipuler tableaux et objets avec map, filter, reduce, find, sort, la déstructuration et l'opérateur spread
+  - Expliquer la portée des variables et les fermetures, et organiser son code en modules ES
+  - Sélectionner, créer et modifier des éléments du DOM, puis réagir aux événements avec la délégation
+  - Valider un formulaire côté client et conserver des données avec le stockage local et JSON
+  - Gérer les erreurs avec try/catch et écrire du code asynchrone avec les promesses et async/await
+  - Consommer une API REST avec fetch et déboguer une page avec les outils du navigateur
+prerequisites:
+  - Savoir écrire une page simple en HTML et la mettre en forme avec CSS
+  - Utiliser un navigateur web récent (Firefox, Chrome, Edge ou Safari)
+  - Aucune expérience préalable en programmation n'est nécessaire
+status: published
+modules:
+  - title: Écrire ses premiers programmes
+    description: Le rôle de JavaScript dans le navigateur, puis variables, types, conditions, boucles et fonctions.
+    lessons:
+      - 01-role-de-javascript
+      - 02-variables-types-operateurs
+      - 03-conditions-et-boucles
+      - 04-fonctions
+      - 05-quiz-module-1
+  - title: Organiser et transformer les données
+    description: Portée et fermetures, tableaux et leurs méthodes, objets, déstructuration, spread, chaînes et gabarits.
+    lessons:
+      - 06-portee-et-fermetures
+      - 07-tableaux-et-methodes
+      - 08-objets-destructuration-spread
+      - 09-chaines-et-gabarits
+      - 10-quiz-module-2
+  - title: Rendre la page vivante avec le DOM
+    description: Sélectionner et modifier des éléments, créer du contenu, réagir aux événements et valider des formulaires.
+    lessons:
+      - 11-dom-selection-modification
+      - 12-evenements-et-delegation
+      - 13-formulaires-et-validation
+      - 14-quiz-module-3
+  - title: Erreurs, asynchronisme et API
+    description: Gérer les erreurs, manipuler JSON et le stockage local, comprendre l'asynchronisme, appeler une API et déboguer.
+    lessons:
+      - 15-erreurs-json-stockage
+      - 16-asynchronisme
+      - 17-fetch-et-api-rest
+      - 18-modules-debogage-bonnes-pratiques
+      - 19-quiz-module-4
+  - title: Projet et évaluation finale
+    description: Assembler toutes les notions dans un projet guidé, puis valider vos acquis.
+    lessons:
+      - 20-projet-liste-de-taches
+      - 21-quiz-final
+faq:
+  - q: Quelle différence entre Java et JavaScript ?
+    a: |-
+      Aucune, malgré la ressemblance des noms : ce sont deux langages distincts. Java est un langage compilé, très utilisé côté serveur et sur Android. JavaScript est le langage des navigateurs (et, avec Node.js, des serveurs). Le nom est un héritage marketing des années 1990.
+    lesson: role-de-javascript
+  - q: Dois-je installer quelque chose pour suivre ce cours ?
+    a: |-
+      Non. Les blocs de code marqués « exécutable » tournent directement dans votre navigateur et vous pouvez les modifier. Pour vos propres projets, un éditeur de texte (par exemple Visual Studio Code) et un navigateur suffisent.
+  - q: Pourquoi utiliser `let` et `const` plutôt que `var` ?
+    a: |-
+      `var` a une portée de fonction et se comporte de façon surprenante (remontée, absence de portée de bloc). `let` et `const` ont une portée de bloc, plus prévisible. Utilisez `const` par défaut et `let` uniquement quand la valeur doit être réaffectée.
+    lesson: variables-types-operateurs
+  - q: Pourquoi préférer `===` à `==` ?
+    a: |-
+      `==` convertit les valeurs avant de les comparer, ce qui produit des résultats déroutants (`0 == ""` est vrai). `===` compare sans conversion : le type et la valeur doivent être identiques. C'est l'égalité à privilégier systématiquement.
+    lesson: variables-types-operateurs
+  - q: Pourquoi mon script ne trouve-t-il pas mon élément (`null`) ?
+    a: |-
+      Le plus souvent, le script s'exécute avant que le navigateur ait construit l'élément. Placez la balise `<script>` à la fin du `<body>`, ou utilisez l'attribut `defer` (ou `type="module"`, qui diffère automatiquement). Vérifiez aussi l'orthographe du sélecteur.
+    lesson: dom-selection-modification
+  - q: Que signifie « asynchrone » et pourquoi est-ce si important ?
+    a: |-
+      Une opération asynchrone (requête réseau, minuteur) se termine plus tard, sans bloquer le reste du programme. Sans cela, la page serait gelée pendant chaque appel réseau. Les promesses et `async`/`await` permettent d'écrire ce code presque comme du code séquentiel.
+    lesson: asynchronisme
+  - q: Comment savoir ce qui ne va pas quand mon code ne fonctionne pas ?
+    a: |-
+      Ouvrez la console du navigateur (touche F12) : les erreurs y sont affichées avec le fichier et la ligne concernés. Ajoutez des `console.log`, posez des points d'arrêt dans l'onglet « Débogueur » et lisez le message d'erreur en entier avant de modifier quoi que ce soit.
+    lesson: modules-debogage-bonnes-pratiques
+  - q: JavaScript est-il adapté aux grands projets ?
+    a: |-
+      Oui, à condition d'adopter de bonnes pratiques : modules, code découpé en petites fonctions, vérifications automatiques. Beaucoup d'équipes ajoutent ensuite TypeScript, qui ajoute des types à JavaScript. Les fondamentaux de ce cours restent entièrement valables.

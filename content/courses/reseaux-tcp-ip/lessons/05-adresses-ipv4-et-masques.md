@@ -5,7 +5,7 @@ duration: 35
 kind: lesson
 ---
 
-Votre ordinateur affiche `192.168.1.37/24`. Que signifie ce « /24 » ? Pourquoi `192.168.1.200` est joignable directement, alors que `192.168.2.200` demande de passer par le routeur ? Tout se joue dans un calcul binaire simple, qu'un technicien réseau doit pouvoir faire de tête. Cette leçon vous le fait maîtriser.
+Votre ordinateur affiche `192.168.1.37/24`. Que signifie ce « /24 » ? Pourquoi `192.168.1.200` est joignable directement, alors que `192.168.2.200` demande de passer par le routeur ? Tout se joue dans un calcul binaire simple, qu'un technicien réseau doit pouvoir faire de tête. Cette leçon vous le fait maîtriser.
 
 **Objectifs de la leçon**
 
@@ -14,17 +14,17 @@ Votre ordinateur affiche `192.168.1.37/24`. Que signifie ce « /24 » ? Pourquoi
 - Calculer l'adresse réseau, l'adresse de diffusion et la plage d'hôtes d'une adresse.
 - Reconnaître les adresses privées et spéciales.
 
-## Une adresse IPv4 : 32 bits
+## Une adresse IPv4 : 32 bits
 
-Une adresse **IPv4** est un nombre de **32 bits**, découpé en 4 octets de 8 bits et écrit en décimal, séparés par des points : c'est la **notation décimale pointée**. Chaque octet va de 0 à 255.
+Une adresse **IPv4** est un nombre de **32 bits**, découpé en 4 octets de 8 bits et écrit en décimal, séparés par des points : c'est la **notation décimale pointée**. Chaque octet va de 0 à 255.
 
-Pour convertir un octet, on utilise les poids des bits :
+Pour convertir un octet, on utilise les poids des bits :
 
 | Bit | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Poids | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
 
-Exemple : 192 = 128 + 64, soit `11000000`. Et 168 = 128 + 32 + 8, soit `10101000`.
+Exemple : 192 = 128 + 64, soit `11000000`. Et 168 = 128 + 32 + 8, soit `10101000`.
 
 ```python run
 adresse = "192.168.10.77"
@@ -33,14 +33,14 @@ print(adresse)
 print(binaire)
 ```
 
-## Réseau et hôte : le rôle du masque
+## Réseau et hôte : le rôle du masque
 
-Une adresse IP se compose de deux parties : la **partie réseau** (commune à toutes les machines d'un même réseau) et la **partie hôte** (qui identifie la machine dans ce réseau). Le **masque de sous-réseau** indique où se situe la frontière : les bits à `1` désignent le réseau, les bits à `0` désignent l'hôte.
+Une adresse IP se compose de deux parties : la **partie réseau** (commune à toutes les machines d'un même réseau) et la **partie hôte** (qui identifie la machine dans ce réseau). Le **masque de sous-réseau** indique où se situe la frontière : les bits à `1` désignent le réseau, les bits à `0` désignent l'hôte.
 
-On l'écrit de deux manières équivalentes :
+On l'écrit de deux manières équivalentes :
 
-- en décimal : `255.255.255.0` ;
-- en **notation CIDR** (*Classless Inter-Domain Routing*) : `/24`, le nombre de bits à 1.
+- en décimal : `255.255.255.0` ;
+- en **notation CIDR** (*Classless Inter-Domain Routing*) : `/24`, le nombre de bits à 1.
 
 | Préfixe | Masque | Bits d'hôte | Adresses | Hôtes utilisables |
 | --- | --- | --- | --- | --- |
@@ -54,18 +54,18 @@ On l'écrit de deux manières équivalentes :
 | /30 | 255.255.255.252 | 2 | 4 | 2 |
 
 :::definition Adresse réseau et adresse de diffusion
-Dans chaque réseau, deux adresses sont **réservées** : celle dont tous les bits d'hôte valent 0 (l'**adresse réseau**, qui désigne le réseau lui-même) et celle dont tous les bits d'hôte valent 1 (l'**adresse de diffusion**, ou *broadcast*, qui désigne toutes les machines). Le nombre d'hôtes utilisables est donc $2^h - 2$, où $h$ est le nombre de bits d'hôte.
+Dans chaque réseau, deux adresses sont **réservées** : celle dont tous les bits d'hôte valent 0 (l'**adresse réseau**, qui désigne le réseau lui-même) et celle dont tous les bits d'hôte valent 1 (l'**adresse de diffusion**, ou *broadcast*, qui désigne toutes les machines). Le nombre d'hôtes utilisables est donc $2^h - 2$, où $h$ est le nombre de bits d'hôte.
 :::
 
 ## Calculer le réseau d'une adresse
 
-La méthode : l'**adresse réseau** s'obtient par un **ET logique** bit à bit entre l'adresse et le masque ; la **diffusion** met à 1 tous les bits d'hôte.
+La méthode : l'**adresse réseau** s'obtient par un **ET logique** bit à bit entre l'adresse et le masque ; la **diffusion** met à 1 tous les bits d'hôte.
 
-Prenons `192.168.10.77/26`. Le masque `/26` fait 26 bits : trois octets complets, plus 2 bits dans le dernier. Le dernier octet du masque est `11000000`, soit 192, et sa **taille de bloc** est 256 − 192 = **64**.
+Prenons `192.168.10.77/26`. Le masque `/26` fait 26 bits : trois octets complets, plus 2 bits dans le dernier. Le dernier octet du masque est `11000000`, soit 192, et sa **taille de bloc** est 256 − 192 = **64**.
 
 1. Les blocs du dernier octet commencent à 0, 64, 128, 192.
-2. 77 est compris entre 64 et 127 : le réseau est `192.168.10.64`.
-3. La diffusion est la dernière adresse du bloc : `192.168.10.127`.
+2. 77 est compris entre 64 et 127 : le réseau est `192.168.10.64`.
+3. La diffusion est la dernière adresse du bloc : `192.168.10.127`.
 4. Les hôtes vont de `192.168.10.65` à `192.168.10.126`, soit 62 machines.
 
 :::tip La méthode du « bloc »
@@ -165,7 +165,7 @@ Avant 1993, on découpait l'espace IPv4 en **classes** selon les premiers bits d
 
 (`127.x.x.x` est réservé au bouclage.)
 
-Certaines plages ne sont **jamais routées sur Internet** : ce sont les adresses **privées** (RFC 1918), utilisables librement dans un réseau d'entreprise ou domestique.
+Certaines plages ne sont **jamais routées sur Internet** : ce sont les adresses **privées** (RFC 1918), utilisables librement dans un réseau d'entreprise ou domestique.
 
 | Plage | Notation CIDR |
 | --- | --- |
@@ -173,11 +173,11 @@ Certaines plages ne sont **jamais routées sur Internet** : ce sont les adresses
 | 172.16.0.0 à 172.31.255.255 | 172.16.0.0/12 |
 | 192.168.0.0 à 192.168.255.255 | 192.168.0.0/16 |
 
-Quelques autres adresses spéciales :
+Quelques autres adresses spéciales :
 
-- `127.0.0.1` (réseau `127.0.0.0/8`) : l'adresse de **bouclage** (*loopback*), la machine elle-même ;
-- `169.254.0.0/16` : adresse **APIPA** attribuée automatiquement quand aucun serveur DHCP ne répond ;
-- `0.0.0.0` : « n'importe quelle adresse » ou « adresse inconnue » ;
+- `127.0.0.1` (réseau `127.0.0.0/8`) : l'adresse de **bouclage** (*loopback*), la machine elle-même ;
+- `169.254.0.0/16` : adresse **APIPA** attribuée automatiquement quand aucun serveur DHCP ne répond ;
+- `0.0.0.0` : « n'importe quelle adresse » ou « adresse inconnue » ;
 - `255.255.255.255` : diffusion limitée au réseau local.
 
 :::warning Piège sur 172.16.0.0/12
@@ -242,9 +242,9 @@ questions:
   - type: single
     prompt: Quel est le masque d'un préfixe /19 ?
     choices:
-      - text: 255.255.192.0
       - text: 255.255.224.0
         correct: true
+      - text: 255.255.192.0
       - text: 255.255.240.0
       - text: 255.255.255.224
         feedback: Cela correspond à un /27, il ne s'agit pas du bon octet.
@@ -258,10 +258,10 @@ questions:
 ```
 
 :::remember À retenir
-- Une adresse IPv4 fait **32 bits** ; le masque ou le préfixe CIDR sépare la partie réseau de la partie hôte.
+- Une adresse IPv4 fait **32 bits** ; le masque ou le préfixe CIDR sépare la partie réseau de la partie hôte.
 - Hôtes utilisables = $2^h - 2$ ; l'adresse réseau et la diffusion sont réservées.
-- Méthode du bloc : taille du bloc = 256 − octet du masque ; le réseau est le multiple de bloc le plus proche en dessous.
-- Adresses privées : `10/8`, `172.16/12`, `192.168/16`. Bouclage : `127.0.0.1`.
+- Méthode du bloc : taille du bloc = 256 − octet du masque ; le réseau est le multiple de bloc le plus proche en dessous.
+- Adresses privées : `10/8`, `172.16/12`, `192.168/16`. Bouclage : `127.0.0.1`.
 
 Dans la leçon suivante, vous allez découper un réseau en plusieurs sous-réseaux, y compris de tailles différentes (VLSM).
 :::

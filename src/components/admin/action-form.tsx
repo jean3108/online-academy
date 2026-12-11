@@ -140,8 +140,13 @@ export function ActionButton({ action, children, variant = "outline", size = "sm
 /** Liste déroulante qui exécute une action dès qu'on change la valeur (rôle, statut, auteur…). */
 export function ActionSelect({ value, options, action, label, disabled, className }: { value: string; options: { value: string; label: string }[]; action: (value: string) => Promise<ActionResult>; label: string; disabled?: boolean; className?: string }) {
   const [current, setCurrent] = React.useState(value);
+  const [seen, setSeen] = React.useState(value);
   const [pending, startTransition] = React.useTransition();
-  React.useEffect(() => setCurrent(value), [value]);
+  // La valeur serveur fait foi : on la reprend quand elle change (après revalidation).
+  if (seen !== value) {
+    setSeen(value);
+    setCurrent(value);
+  }
   return (
     <select
       aria-label={label}

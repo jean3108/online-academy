@@ -5,7 +5,7 @@ duration: 30
 kind: lesson
 ---
 
-Quand vous envoyez un courriel, vous ne vous préoccupez ni du câble, ni de la façon dont les bits sont codés, ni du chemin suivi. Cette simplicité existe parce que la communication est **découpée en couches** : chacune rend un service à la couche du dessus et s'appuie sur celle du dessous. Savoir dans quelle couche se situe une panne, c'est déjà la moitié du diagnostic.
+Quand vous envoyez un courriel, vous ne vous préoccupez ni du câble, ni de la façon dont les bits sont codés, ni du chemin suivi. Cette simplicité existe parce que la communication est **découpée en couches** : chacune rend un service à la couche du dessus et s'appuie sur celle du dessous. Savoir dans quelle couche se situe une panne, c'est déjà la moitié du diagnostic.
 
 **Objectifs de la leçon**
 
@@ -13,15 +13,15 @@ Quand vous envoyez un courriel, vous ne vous préoccupez ni du câble, ni de la 
 - Associer un protocole ou un équipement à sa couche.
 - Décrire l'encapsulation et calculer la taille d'une trame.
 
-## Pourquoi des couches ?
+## Pourquoi des couches ?
 
-Imaginez l'envoi d'un colis : vous écrivez la lettre, vous la mettez dans une enveloppe avec l'adresse, la poste la place dans un sac, le transporteur charge le sac dans un camion. Chaque acteur ne s'occupe que de son étape et ignore le détail des autres. Les réseaux fonctionnent pareil.
+Imaginez l'envoi d'un colis : vous écrivez la lettre, vous la mettez dans une enveloppe avec l'adresse, la poste la place dans un sac, le transporteur charge le sac dans un camion. Chaque acteur ne s'occupe que de son étape et ignore le détail des autres. Les réseaux fonctionnent pareil.
 
-Les avantages de cette organisation :
+Les avantages de cette organisation :
 
-- **Indépendance** : on peut changer le Wi-Fi par de la fibre sans modifier le navigateur.
-- **Simplicité** : chaque couche résout un problème précis.
-- **Interopérabilité** : des constructeurs différents fabriquent des équipements compatibles.
+- **Indépendance** : on peut changer le Wi-Fi par de la fibre sans modifier le navigateur.
+- **Simplicité** : chaque couche résout un problème précis.
+- **Interopérabilité** : des constructeurs différents fabriquent des équipements compatibles.
 
 ## Le modèle OSI à 7 couches
 
@@ -68,10 +68,10 @@ graph TB
   O1 --- T1
 ```
 
-Retenez : **application = couches 5 à 7**, **transport = 4**, **internet = 3**, **accès réseau = 1 et 2**.
+Retenez : **application = couches 5 à 7**, **transport = 4**, **internet = 3**, **accès réseau = 1 et 2**.
 
 :::tip Où situer un équipement ?
-Un câble ou un répéteur : couche 1. Un commutateur : couche 2. Un routeur : couche 3. Un pare-feu applicatif, lui, peut aller jusqu'à la couche 7.
+Un câble ou un répéteur : couche 1. Un commutateur : couche 2. Un routeur : couche 3. Un pare-feu applicatif, lui, peut aller jusqu'à la couche 7.
 :::
 
 ```match
@@ -87,7 +87,7 @@ pairs:
 
 ## L'encapsulation
 
-Quand une application envoie des données, chaque couche **ajoute son propre en-tête** (parfois aussi une fin) avant de passer le tout à la couche inférieure. C'est l'**encapsulation**. À la réception, chaque couche retire son en-tête : c'est la **désencapsulation**.
+Quand une application envoie des données, chaque couche **ajoute son propre en-tête** (parfois aussi une fin) avant de passer le tout à la couche inférieure. C'est l'**encapsulation**. À la réception, chaque couche retire son en-tête : c'est la **désencapsulation**.
 
 ```mermaid
 %% caption: Encapsulation d'une requête web
@@ -98,16 +98,16 @@ graph TD
   D --> E["Bits sur le câble"]
 ```
 
-Les tailles typiques des en-têtes sans option :
+Les tailles typiques des en-têtes sans option :
 
-- en-tête **TCP** : 20 octets ;
-- en-tête **IPv4** : 20 octets ;
-- en-tête **Ethernet** : 14 octets, suivi d'une séquence de contrôle (**FCS**) de 4 octets.
+- en-tête **TCP** : 20 octets ;
+- en-tête **IPv4** : 20 octets ;
+- en-tête **Ethernet** : 14 octets, suivi d'une séquence de contrôle (**FCS**) de 4 octets.
 
-Ainsi, une trame Ethernet transporte au maximum **1 500 octets** de charge utile (la **MTU**, *Maximum Transmission Unit*). Comme l'en-tête IP (20) et l'en-tête TCP (20) occupent 40 octets, il reste **1 460 octets** de données applicatives par segment : c'est le **MSS**.
+Ainsi, une trame Ethernet transporte au maximum **1 500 octets** de charge utile (la **MTU**, *Maximum Transmission Unit*). Comme l'en-tête IP (20) et l'en-tête TCP (20) occupent 40 octets, il reste **1 460 octets** de données applicatives par segment : c'est le **MSS**.
 
 :::definition MTU et MSS
-La **MTU** est la taille maximale d'un paquet IP sur une liaison (1 500 octets en Ethernet). Le **MSS** est la taille maximale des données TCP dans un segment : MTU − 20 − 20 = 1 460 octets.
+La **MTU** est la taille maximale d'un paquet IP sur une liaison (1 500 octets en Ethernet). Le **MSS** est la taille maximale des données TCP dans un segment : MTU − 20 − 20 = 1 460 octets.
 :::
 
 ```python run
@@ -177,14 +177,14 @@ lines:
 
 ## Diagnostiquer avec les couches
 
-Le modèle en couches est un excellent outil de diagnostic : on remonte ou on descend les couches jusqu'à trouver la panne.
+Le modèle en couches est un excellent outil de diagnostic : on remonte ou on descend les couches jusqu'à trouver la panne.
 
 :::example Le site ne s'affiche pas
-1. **Couche 1** : le câble est-il branché, le voyant allumé ? 
-2. **Couche 2** : la carte réseau est-elle active, la machine voit-elle le commutateur ?
-3. **Couche 3** : avez-vous une adresse IP, arrivez-vous à joindre la passerelle ?
-4. **Couche 4** : le port du service est-il ouvert ?
-5. **Couche 7** : le service web répond-il correctement ?
+1. **Couche 1** : le câble est-il branché, le voyant allumé ? 
+2. **Couche 2** : la carte réseau est-elle active, la machine voit-elle le commutateur ?
+3. **Couche 3** : avez-vous une adresse IP, arrivez-vous à joindre la passerelle ?
+4. **Couche 4** : le port du service est-il ouvert ?
+5. **Couche 7** : le service web répond-il correctement ?
 :::
 
 ```fill
@@ -209,10 +209,10 @@ questions:
     prompt: Dans quelle couche du modèle OSI travaille un commutateur Ethernet classique ?
     choices:
       - text: Couche 1, physique
-      - text: Couche 2, liaison de données
-        correct: true
       - text: Couche 3, réseau
         feedback: C'est le routeur qui travaille en couche 3. Le commutateur lit les adresses MAC, qui sont de couche 2.
+      - text: Couche 2, liaison de données
+        correct: true
       - text: Couche 4, transport
     explanation: Le commutateur décide à partir des adresses MAC des trames, donc en couche 2.
     difficulty: facile
@@ -250,8 +250,8 @@ questions:
 :::remember À retenir
 - OSI compte **7 couches**, TCP/IP **4** (application, transport, internet, accès réseau).
 - Commutateur = couche 2, routeur = couche 3, TCP/UDP = couche 4, HTTP/DNS = couche 7.
-- L'**encapsulation** ajoute un en-tête par couche ; MTU Ethernet = 1 500 octets, MSS TCP = 1 460.
+- L'**encapsulation** ajoute un en-tête par couche ; MTU Ethernet = 1 500 octets, MSS TCP = 1 460.
 - Pour diagnostiquer, on remonte les couches une à une.
 
-La leçon suivante descend dans les couches basses : la trame Ethernet, l'adresse MAC et le protocole ARP.
+La leçon suivante descend dans les couches basses : la trame Ethernet, l'adresse MAC et le protocole ARP.
 :::

@@ -5,7 +5,7 @@ duration: 20
 kind: quiz
 ---
 
-Ce quiz de synthèse couvre les services réseau, la sécurité et le diagnostic. Plusieurs questions sont des scénarios de panne : appuyez-vous sur la méthode « du bas vers le haut ».
+Ce quiz de synthèse couvre les services réseau, la sécurité et le diagnostic. Plusieurs questions sont des scénarios de panne : appuyez-vous sur la méthode « du bas vers le haut ».
 
 ```quiz
 id: quiz-module-4
@@ -43,9 +43,9 @@ questions:
     choices:
       - text: A
         feedback: Un enregistrement A associe un nom directement à une adresse IPv4, sans alias.
+      - text: MX
       - text: CNAME
         correct: true
-      - text: MX
       - text: PTR
     explanation: Un CNAME renvoie vers un autre nom. Le client résout ensuite ce nom.
     difficulty: moyen
@@ -57,9 +57,9 @@ questions:
   - type: single
     prompt: Dans un PAT, trois machines internes accèdent au même serveur web. Qu'est-ce qui permet à la box de distinguer les réponses ?
     choices:
-      - text: L'adresse IP publique, différente pour chaque machine
       - text: Le port source externe attribué à chaque connexion
         correct: true
+      - text: L'adresse IP publique, différente pour chaque machine
       - text: L'adresse MAC du serveur
       - text: Le numéro de VLAN
         feedback: Les VLAN séparent des réseaux locaux et n'interviennent pas dans la traduction d'adresses.
@@ -79,10 +79,10 @@ questions:
     choices:
       - text: Refusé par la règle 2
         feedback: La règle 1 correspond avant la règle 2, et la lecture s'arrête à la première correspondance.
+      - text: Autorisé par défaut
+      - text: Refusé par la règle 3
       - text: Autorisé par la règle 1
         correct: true
-      - text: Refusé par la règle 3
-      - text: Autorisé par défaut
     explanation: Les règles sont lues de haut en bas. La règle 1 correspond (source 10.1.2.3), donc le trafic est autorisé, l'interdiction de SSH n'est jamais évaluée.
     difficulty: difficile
   - type: multiple
@@ -103,9 +103,9 @@ questions:
     choices:
       - text: WEP avec une clé de 128 bits
         feedback: WEP est cassé, quelle que soit la taille de la clé.
-      - text: Réseau ouvert avec une page de connexion
       - text: WPA3 (ou WPA2) avec une phrase de passe longue
         correct: true
+      - text: Réseau ouvert avec une page de connexion
       - text: Masquer le SSID et filtrer les adresses MAC
     explanation: WPA3 ou WPA2 avec phrase de passe longue. Masquer le SSID ou filtrer les MAC n'offre qu'une protection illusoire.
     difficulty: facile
@@ -127,14 +127,14 @@ questions:
     choices:
       - text: Un pare-feu jette silencieusement les paquets
         feedback: Avec un pare-feu qui jette les paquets, on observe plutôt un délai dépassé (timeout).
+      - text: Le DNS est défaillant
+      - text: Le certificat TLS est expiré
       - text: Aucun service n'écoute sur ce port, la machine répond par un RST
         correct: true
-      - text: Le certificat TLS est expiré
-      - text: Le DNS est défaillant
     explanation: Un refus immédiat indique que la machine répond mais qu'aucun programme n'écoute sur le port. Le DNS n'est pas en cause puisque la machine est joignable.
     difficulty: difficile
 ```
 
 :::remember À retenir
-Il ne reste que la mise en pratique : le **mini-projet** vous fait concevoir le réseau d'une petite entreprise avec tout ce que vous avez appris.
+Il ne reste que la mise en pratique : le **mini-projet** vous fait concevoir le réseau d'une petite entreprise avec tout ce que vous avez appris.
 :::

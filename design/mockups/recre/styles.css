@@ -751,3 +751,22 @@ button { cursor: pointer; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .confetti { display: none; }
 }
+
+@media (max-width: 1100px) { .lesson-layout .outline { order: 2; } }
+@media (max-width: 760px) { .hide-sm { display: none; } }
+.path-line small { display: block; }
+.c-side { grid-template-rows: auto 1fr; }
+.c-side .badges { display: flex; flex-direction: column; }
+.c-side .badge-grid { flex: 1; align-content: center; row-gap: 2rem; }
+.brand span { white-space: nowrap; }
+.link-more { white-space: nowrap; }
+@media (max-width: 760px) {
+  .brand { font-size: 1.1rem; }
+  .brand svg { width: 34px; height: 34px; }
+  .code-head .btn-secondary { display: none; }
+  .resume .c { display: none; }
+  .dash-hello .bip-wrap { width: 72px; }
+  .dash-hello .grow { min-width: 200px; }
+  .panel-head h2 { font-size: 1.25rem; }
+  .paths-card { padding: 1.25rem 1rem 1.5rem; }
+}
