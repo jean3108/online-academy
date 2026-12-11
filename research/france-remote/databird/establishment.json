@@ -1,0 +1,187 @@
+{
+  "slug": "databird",
+  "name": "DataBird",
+  "kind": "bootcamp / organisme de formation",
+  "sector": "privé",
+  "city": "Paris (75011)",
+  "website": "https://www.data-bird.co",
+  "summary": "Organisme de formation créé en 2020 à Paris, 100 % data et IA, formations à Paris et à distance (Qualiopi), ~21 formations, 70 % pratique.",
+  "programs": [
+    {
+      "name": "Bootcamp Data Analyst (400 h au catalogue)",
+      "level": "bac+2 requis (niveau 5) ; niveau visé : titre niveau 6",
+      "certification": "Titre RNCP 37827 niveau 6 (certification Simplon « Développeur.euse en Intelligence Artificielle », bloc A1 BC01) ; préparation PL-300",
+      "nationalReference": "",
+      "modality": "100 % à distance ou présentiel Paris 11e ; temps plein 9 sem. ou 12-24 sem. temps plein/partiel",
+      "duration": "9 à 24 semaines (400 h)",
+      "url": "https://www.data-bird.co",
+      "maquetteUrls": [
+        "https://www.maformation.fr/formation/data-analyst-formation-certifiante-a-paris-170469",
+        "https://lexpress-education.com/organismes-formation/databird/programme/bootcamp-data-analyst/"
+      ],
+      "savedFiles": [
+        "sources/maformation-data-analyst.md",
+        "sources/lexpress-bootcamp-data-analyst.md"
+      ],
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Module 1 : S'acculturer à la Data et bases SQL",
+          "semesterOrBlock": "Module 1",
+          "hours": null,
+          "ects": null,
+          "description": "Le programme annonce 5 modules ; 4 intitulés sont détaillés sur la page consultée (le 5e n'apparaît pas sous « Voir plus »).",
+          "topics": [
+            "métiers et rôles d'un projet data-driven",
+            "outils des environnements data",
+            "interroger des bases relationnelles",
+            "requêtes SQL : sélection, filtres, agrégations",
+            "entrepôts de données et BigQuery",
+            "premier modèle dbt, architecture médaillon"
+          ]
+        },
+        {
+          "name": "Module 2 : Approfondir SQL et débuter en Python",
+          "semesterOrBlock": "Module 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "jointures, unions, window functions",
+            "documenter/optimiser son code avec ChatGPT ou Copilot",
+            "nettoyage et transformation des données",
+            "Python : Pandas, NumPy",
+            "analyses simples sur cas pratiques"
+          ]
+        },
+        {
+          "name": "Module 3 : Automatiser et enrichir ses analyses",
+          "semesterOrBlock": "Module 3",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "automatisation de traitements en Python",
+            "API et web scraping",
+            "déploiement cloud (BigQuery, Cloud Functions)",
+            "assistants IA (ChatGPT, Gemini, Copilot) pour code et requêtes",
+            "analyses de cohortes et d'acquisition"
+          ]
+        },
+        {
+          "name": "Module 4 : Data Visualisation et projet final",
+          "semesterOrBlock": "Module 4",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "bonnes pratiques de dataviz et storytelling",
+            "dashboards Power BI",
+            "DAX et indicateurs",
+            "comparaison Power BI / Tableau / Looker Studio",
+            "projet complet sur données réelles ou open data",
+            "portfolio et soutenance devant jury"
+          ]
+        }
+      ],
+      "price": "6890 EUR (CPF possible)"
+    },
+    {
+      "name": "Data Scientist",
+      "level": "",
+      "url": "https://www.data-bird.co",
+      "duration": "formation 480 h",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Data Analytics Essentials",
+      "level": "",
+      "url": "https://www.data-bird.co",
+      "duration": "50 h",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Data Analytics Champion",
+      "level": "",
+      "url": "https://www.data-bird.co",
+      "duration": "120 h",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Analytics Engineering (dbt)",
+      "level": "",
+      "url": "https://www.data-bird.co",
+      "duration": "90 h",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Data science & IA",
+      "level": "",
+      "url": "https://www.data-bird.co",
+      "duration": "80 h",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "AI Product builder",
+      "level": "",
+      "url": "https://www.data-bird.co",
+      "duration": "420 h",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "AI Agent builder",
+      "level": "",
+      "url": "https://www.data-bird.co",
+      "duration": "120 h",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "IA Générative",
+      "level": "",
+      "url": "https://www.data-bird.co",
+      "duration": "35-40 h",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "IA Champion",
+      "level": "",
+      "url": "https://www.data-bird.co",
+      "duration": "80 h",
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Formateur/rice & Teacher Assistant Data Analyst - Freelance",
+      "url": "https://www.welcometothejungle.com/fr/companies/data-bird/jobs/formateur-rice-data-analyst-freelance-presentiel_paris",
+      "date": "~3 mois avant 2026-12 (expirée)",
+      "contract": "Freelance",
+      "remote": "mixte présentiel Paris + sessions à distance ; télétravail occasionnel",
+      "subjects": [
+        "SQL",
+        "Python",
+        "Power BI",
+        "Excel"
+      ],
+      "savedFile": "offers/1-formateur-data-analyst-freelance.md"
+    }
+  ],
+  "teachingOpportunities": "Formateurs et teaching assistants freelance (supports fournis) ; candidature via Welcome to the Jungle (offre expirée, à re-surveiller) ou page Carrière du site ; process : appel, test technique écrit, second entretien. Rémunération non publiée. Présence à Paris probablement requise pour partie.",
+  "sources": [
+    "https://www.data-bird.co",
+    "https://www.maformation.fr/formation/data-analyst-formation-certifiante-a-paris-170469",
+    "https://lexpress-education.com/organismes-formation/databird/programme/bootcamp-data-analyst/",
+    "https://www.welcometothejungle.com/fr/companies/data-bird/jobs/formateur-rice-data-analyst-freelance-presentiel_paris",
+    "https://www.data-bird.co/formations/data-analyst (404)"
+  ],
+  "dataQuality": "moyenne : modules issus de pages tierces (MaFormation, L'Express Éducation) sans volumes horaires par module ; offre expirée"
+}

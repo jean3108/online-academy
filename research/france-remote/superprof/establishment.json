@@ -1,0 +1,17 @@
+{
+  "slug": "superprof",
+  "name": "Superprof",
+  "kind": "plateforme e-learning",
+  "sector": "privé",
+  "city": "En ligne",
+  "website": "https://www.superprof.fr",
+  "summary": "Place de marché de cours particuliers : le professeur publie sa propre annonce (dont informatique/programmation en ligne). Pas de recrutement ni de programmes.",
+  "programs": [],
+  "jobOffers": [],
+  "teachingOpportunities": "Création d'un profil/annonce sur https://www.superprof.fr/devenir-professeur.html ; statut indépendant (micro-entreprise, société ou CESU) ; tarifs libres ; commission : Superprof dit aucune, un tiers évoque 10 % (à vérifier).",
+  "sources": [
+    "https://www.superprof.fr/cours/langages-informatiques/online/ (HTTP 403)",
+    "https://www.superprof.fr/devenir-professeur.html (HTTP 405)"
+  ],
+  "dataQuality": "faible : pages bloquées, informations issues de la recherche web ; pas de cursus"
+}

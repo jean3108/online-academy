@@ -2,8 +2,8 @@ import Link from "next/link";
 import { Clock, Layers } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import type { ProgramSummary } from "@/lib/catalog/types";
-import { formatHours } from "@/lib/catalog/format";
-import { pluralize } from "@/lib/utils";
+import { formatHours, plural } from "@/lib/catalog/format";
+
 import { LevelBadge } from "./level-badge";
 
 export function ProgramCard({ program, headingLevel = "h3" }: { program: ProgramSummary; headingLevel?: "h2" | "h3" }) {
@@ -29,7 +29,7 @@ export function ProgramCard({ program, headingLevel = "h3" }: { program: Program
         {program.school ? <Badge variant="outline">{program.school.shortName ?? program.school.name}</Badge> : null}
         {!program.school?.isPublic && program.school ? <Badge variant="warning">Privé</Badge> : null}
         <span className="inline-flex items-center gap-1 text-xs text-muted">
-          <Layers aria-hidden="true" className="size-3.5" /> {program.courseCount} {pluralize(program.courseCount, "cours", "cours")}
+          <Layers aria-hidden="true" className="size-3.5" /> {program.courseCount} {plural(program.courseCount, "cours", "cours")}
         </span>
         {program.durationHours ? (
           <span className="inline-flex items-center gap-1 text-xs text-muted">

@@ -2,8 +2,8 @@ import Link from "next/link";
 import { BookOpen, Clock, Users } from "lucide-react";
 import { Progress } from "@/components/ui/progress";
 import type { CourseSummary } from "@/lib/catalog/types";
-import { formatNumber, pluralize } from "@/lib/utils";
-import { formatHours } from "@/lib/catalog/format";
+import { formatNumber } from "@/lib/utils";
+import { formatHours, plural } from "@/lib/catalog/format";
 import { LevelBadge } from "./level-badge";
 import { RatingStars } from "./rating-stars";
 
@@ -46,10 +46,10 @@ export function CourseCard({ course, progressPct, eyebrow, headingLevel = "h3" }
           <RatingStars rating={course.ratingAvg} count={course.ratingCount} />
           <ul className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted">
             <li className="inline-flex items-center gap-1">
-              <BookOpen aria-hidden="true" className="size-3.5" /> {course.lessonCount} {pluralize(course.lessonCount, "leçon")}
+              <BookOpen aria-hidden="true" className="size-3.5" /> {course.lessonCount} {plural(course.lessonCount, "leçon")}
             </li>
             <li className="inline-flex items-center gap-1">
-              <Users aria-hidden="true" className="size-3.5" /> {formatNumber(course.enrollmentCount)} {pluralize(course.enrollmentCount, "inscrit")}
+              <Users aria-hidden="true" className="size-3.5" /> {formatNumber(course.enrollmentCount)} {plural(course.enrollmentCount, "inscrit")}
             </li>
           </ul>
           {progressPct != null ? <Progress value={progressPct} size="sm" label={`Progression dans ${course.title}`} /> : null}

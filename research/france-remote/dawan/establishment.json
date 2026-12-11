@@ -1,0 +1,630 @@
+{
+ "slug": "dawan",
+ "name": "Dawan",
+ "kind": "organisme formation continue",
+ "sector": "privé",
+ "city": "Paris (agences régionales : Bordeaux, Lille, Lyon, Marseille, Montpellier, Nantes, Nice, Paris, Rennes, Strasbourg, Toulouse)",
+ "website": "https://www.dawan.fr",
+ "summary": "Organisme de formation continue en informatique, management et gestion de projet (créé en 2000 à Nantes), formations en présentiel et en distanciel synchrone via Microsoft Teams (méthode Active Learning, 75 % de pratique). Cursus certifiants (titres professionnels par CCP), POE, formations inter/intra. Recrute des formateurs indépendants par région.",
+ "programs": [
+  {
+   "name": "Technicien supérieur systèmes et réseaux (TSSR) - CCP1 à CCP3",
+   "level": "bac+2 (niveau 5)",
+   "certification": "Titre pro Technicien supérieur systèmes et réseaux, RNCP42463 (blocs BC01-BC03)",
+   "nationalReference": "TP TSSR",
+   "modality": "présentiel ou distanciel synchrone (Teams)",
+   "duration": "117 jours (25 + 59 + 33), soit 819 h d'après addition des modules (CCP2 = 413 h, CCP3 = 231 h)",
+   "url": "https://www.dawan.fr/formation/cursus/ccp-titre-pro/technicien-sup-systemes-reseaux",
+   "maquetteUrls": [
+    "https://www.dawan.fr/formation/cursus/ccp-titre-pro/technicien-sup-systemes-reseaux/tssr-ccp1-assurer-le-support-aux-utilisateurs-rncp42463",
+    "https://www.dawan.fr/formation/cursus/ccp-titre-pro/technicien-sup-systemes-reseaux/tssr-ccp2-exploiter-les-elements-de-l-infrastructure-rncp42463",
+    "https://www.dawan.fr/formation/cursus/ccp-titre-pro/technicien-sup-systemes-reseaux/tssr-ccp3-maintenir-en-conditions-operationnelles-l-infrastructure-rncp42463"
+   ],
+   "savedFiles": [
+    "sources/tssr-ccp1.md",
+    "sources/tssr-ccp2.md",
+    "sources/tssr-ccp3.md"
+   ],
+   "detailed": true,
+   "localSpecifics": "Spécificités locales : modules de préparation à l'examen, ateliers dossier professionnel, module IA, RGPD, Proxmox, Veeam, Nagios (liste des modules ci-dessous). Tarifs inter : CCP1 2 275 € HT, CCP2 5 369 € HT.",
+   "courses": [
+    {
+     "name": "Configuration et maintenance PC",
+     "semesterOrBlock": "CCP1 Assurer le support aux utilisateurs",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP1 Assurer le support aux utilisateurs (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Exploiter l'IA et encadrer son usage",
+     "semesterOrBlock": "CCP1 Assurer le support aux utilisateurs",
+     "hours": 7,
+     "description": "Module de 1.00 jour(s) du bloc CCP1 Assurer le support aux utilisateurs (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Windows 11 : Administration + Déploiement",
+     "semesterOrBlock": "CCP1 Assurer le support aux utilisateurs",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP1 Assurer le support aux utilisateurs (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Découverte d'ITIL",
+     "semesterOrBlock": "CCP1 Assurer le support aux utilisateurs",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP1 Assurer le support aux utilisateurs (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "GLPI : Initiation",
+     "semesterOrBlock": "CCP1 Assurer le support aux utilisateurs",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP1 Assurer le support aux utilisateurs (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Mise en situation finale Administration Support",
+     "semesterOrBlock": "CCP1 Assurer le support aux utilisateurs",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP1 Assurer le support aux utilisateurs (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Comprendre le RGPD - Partie 1 : Sensibilisation au Règlement Général sur la Protection des Données",
+     "semesterOrBlock": "CCP1 Assurer le support aux utilisateurs",
+     "hours": 7,
+     "description": "Module de 1.00 jour(s) du bloc CCP1 Assurer le support aux utilisateurs (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Atelier Rédaction du dossier professionnel",
+     "semesterOrBlock": "CCP1 Assurer le support aux utilisateurs",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP1 Assurer le support aux utilisateurs (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Travaux pratiques : Révisions examens",
+     "semesterOrBlock": "CCP1 Assurer le support aux utilisateurs",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP1 Assurer le support aux utilisateurs (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Réseaux : Fondamentaux et Mises en situation",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Windows Server 2022 Administration : Initiation + Approfondissement",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Active Directory : Initiation + Approfondissement",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Linux : Initiation pour informaticien",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Linux Administration : Bases + Services",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Cisco CCNA Routing and Switching : Partie 1",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Mise en situation : projet global",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Sécurité systèmes et réseaux – Mise en œuvre (Cybersécurité - Fondamentaux)",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Antivirus - EDR - NDR / NIDS - HIDS / IPS",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Azure : Initiation",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Proxmox VE",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Windows Server 2022 : Infrastructure réseau",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "MS Windows Server 2022 : Hyper-V",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Travaux pratiques : Révisions examens",
+     "semesterOrBlock": "CCP2 Exploiter les éléments de l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Exploiter les éléments de l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Exploiter l'IA et encadrer son usage",
+     "semesterOrBlock": "CCP3 Maintenir en conditions opérationnelles l'infrastructure",
+     "hours": 7,
+     "description": "Module de 1.00 jour(s) du bloc CCP3 Maintenir en conditions opérationnelles l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Linux : Scripting Shell en Bash",
+     "semesterOrBlock": "CCP3 Maintenir en conditions opérationnelles l'infrastructure",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP3 Maintenir en conditions opérationnelles l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Nagios",
+     "semesterOrBlock": "CCP3 Maintenir en conditions opérationnelles l'infrastructure",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP3 Maintenir en conditions opérationnelles l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Mise en situation : projet global",
+     "semesterOrBlock": "CCP3 Maintenir en conditions opérationnelles l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP3 Maintenir en conditions opérationnelles l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "PowerShell Initiation + Approfondissement",
+     "semesterOrBlock": "CCP3 Maintenir en conditions opérationnelles l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP3 Maintenir en conditions opérationnelles l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Mise en situation finale Administration Support",
+     "semesterOrBlock": "CCP3 Maintenir en conditions opérationnelles l'infrastructure",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP3 Maintenir en conditions opérationnelles l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Antivirus - EDR - NDR / NIDS - HIDS / IPS",
+     "semesterOrBlock": "CCP3 Maintenir en conditions opérationnelles l'infrastructure",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP3 Maintenir en conditions opérationnelles l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Comprendre le RGPD - Partie 1 : Sensibilisation au Règlement Général sur la Protection des Données",
+     "semesterOrBlock": "CCP3 Maintenir en conditions opérationnelles l'infrastructure",
+     "hours": 7,
+     "description": "Module de 1.00 jour(s) du bloc CCP3 Maintenir en conditions opérationnelles l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Atelier Rédaction du dossier professionnel",
+     "semesterOrBlock": "CCP3 Maintenir en conditions opérationnelles l'infrastructure",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP3 Maintenir en conditions opérationnelles l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Découverte Veeam",
+     "semesterOrBlock": "CCP3 Maintenir en conditions opérationnelles l'infrastructure",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP3 Maintenir en conditions opérationnelles l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Travaux pratiques : Révisions examens",
+     "semesterOrBlock": "CCP3 Maintenir en conditions opérationnelles l'infrastructure",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP3 Maintenir en conditions opérationnelles l'infrastructure (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "name": "Concepteur développeur d'applications PHP (CDA PHP) - CCP1 à CCP3",
+   "level": "bac+3/4 (titre CDA, niveau 6)",
+   "certification": "Titre pro Concepteur développeur d'applications, RNCP37873 (blocs BC01-BC03)",
+   "nationalReference": "TP CDA",
+   "modality": "présentiel ou distanciel synchrone (Teams)",
+   "duration": "88 jours (32 + 36 + 20)",
+   "url": "https://www.dawan.fr/formation/cursus/ccp-titre-pro/concepteur-developpeur-applications-php",
+   "maquetteUrls": [
+    "https://www.dawan.fr/formation/cursus/ccp-titre-pro/concepteur-developpeur-applications-php/cda-php-ccp1-developper-une-application-securisee",
+    "https://www.dawan.fr/formation/cursus/ccp-titre-pro/concepteur-developpeur-applications-php/cda-php-ccp2-concevoir-et-developper-une-application-securisee-organisee-en-couches",
+    "https://www.dawan.fr/formation/cursus/ccp-titre-pro/concepteur-developpeur-applications-php/cda-php-ccp3-preparer-le-deploiement-d-une-application-securisee"
+   ],
+   "savedFiles": [
+    "sources/cda-php.md"
+   ],
+   "detailed": true,
+   "localSpecifics": "Spécificités locales : stack PHP/Symfony, Angular, MongoDB, Docker/Kubernetes, GitLab-CI, ISTQB Foundation.",
+   "courses": [
+    {
+     "name": "Git : Gestion de dépôts",
+     "semesterOrBlock": "CCP1 Développer une application sécurisée",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP1 Développer une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Angular (anciennes versions) : Initiation",
+     "semesterOrBlock": "CCP1 Développer une application sécurisée",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP1 Développer une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "RGPD pour les sites web",
+     "semesterOrBlock": "CCP1 Développer une application sécurisée",
+     "hours": 7,
+     "description": "Module de 1.00 jour(s) du bloc CCP1 Développer une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Accessibilité : Fondamentaux",
+     "semesterOrBlock": "CCP1 Développer une application sécurisée",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP1 Développer une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "PHP - MySQL Initiation + Approfondissement",
+     "semesterOrBlock": "CCP1 Développer une application sécurisée",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP1 Développer une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "PHP Intermédiaire : Programmation Orientée Objet + Exception, PDO",
+     "semesterOrBlock": "CCP1 Développer une application sécurisée",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP1 Développer une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Agile Scrum : Approfondissement",
+     "semesterOrBlock": "CCP1 Développer une application sécurisée",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP1 Développer une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Communication Projet : Fondamentaux",
+     "semesterOrBlock": "CCP1 Développer une application sécurisée",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP1 Développer une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "UX Design Fondamentaux",
+     "semesterOrBlock": "CCP1 Développer une application sécurisée",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP1 Développer une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Actualiser et partager ses compétences en conception et développement d'applications",
+     "semesterOrBlock": "CCP1 Développer une application sécurisée",
+     "hours": 7,
+     "description": "Module de 1.00 jour(s) du bloc CCP1 Développer une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Anglais pour l’IT  : Initiation",
+     "semesterOrBlock": "CCP1 Développer une application sécurisée",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP1 Développer une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "RGPD pour les sites web",
+     "semesterOrBlock": "CCP2 Concevoir et développer une application sécurisée organisée en couches",
+     "hours": 7,
+     "description": "Module de 1.00 jour(s) du bloc CCP2 Concevoir et développer une application sécurisée organisée en couches (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "PHP Intermédiaire : Programmation Orientée Objet + Exception, PDO",
+     "semesterOrBlock": "CCP2 Concevoir et développer une application sécurisée organisée en couches",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Concevoir et développer une application sécurisée organisée en couches (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Symfony : Initiation + Approfondissement",
+     "semesterOrBlock": "CCP2 Concevoir et développer une application sécurisée organisée en couches",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Concevoir et développer une application sécurisée organisée en couches (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "UML 2 - Initiation",
+     "semesterOrBlock": "CCP2 Concevoir et développer une application sécurisée organisée en couches",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP2 Concevoir et développer une application sécurisée organisée en couches (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Architecture logicielle : Fondamentaux",
+     "semesterOrBlock": "CCP2 Concevoir et développer une application sécurisée organisée en couches",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP2 Concevoir et développer une application sécurisée organisée en couches (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Méthodes d'analyse : Merise - Concevoir une base de données",
+     "semesterOrBlock": "CCP2 Concevoir et développer une application sécurisée organisée en couches",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP2 Concevoir et développer une application sécurisée organisée en couches (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "SQL : Initiation + Approfondissement",
+     "semesterOrBlock": "CCP2 Concevoir et développer une application sécurisée organisée en couches",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Concevoir et développer une application sécurisée organisée en couches (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Symfony Avancé",
+     "semesterOrBlock": "CCP2 Concevoir et développer une application sécurisée organisée en couches",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Concevoir et développer une application sécurisée organisée en couches (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "MongoDB Développement : Initiation + Approfondissement",
+     "semesterOrBlock": "CCP2 Concevoir et développer une application sécurisée organisée en couches",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP2 Concevoir et développer une application sécurisée organisée en couches (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Actualiser et partager ses compétences en conception et développement d'applications",
+     "semesterOrBlock": "CCP2 Concevoir et développer une application sécurisée organisée en couches",
+     "hours": 7,
+     "description": "Module de 1.00 jour(s) du bloc CCP2 Concevoir et développer une application sécurisée organisée en couches (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Anglais pour l’IT  : Initiation",
+     "semesterOrBlock": "CCP2 Concevoir et développer une application sécurisée organisée en couches",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP2 Concevoir et développer une application sécurisée organisée en couches (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Git : Gestion de dépôts",
+     "semesterOrBlock": "CCP3 Préparer le déploiement d'une application sécurisée",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP3 Préparer le déploiement d'une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "PHP Avancé : Déploiement, Tests, Frameworks",
+     "semesterOrBlock": "CCP3 Préparer le déploiement d'une application sécurisée",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP3 Préparer le déploiement d'une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "ISTQB v4 : Foundation",
+     "semesterOrBlock": "CCP3 Préparer le déploiement d'une application sécurisée",
+     "hours": 21,
+     "description": "Module de 3.00 jour(s) du bloc CCP3 Préparer le déploiement d'une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Intégration et déploiement continue avec Gitlab-CI",
+     "semesterOrBlock": "CCP3 Préparer le déploiement d'une application sécurisée",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP3 Préparer le déploiement d'une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "DevOps : Architecture et mise en pratique avec Docker/Kubernetes",
+     "semesterOrBlock": "CCP3 Préparer le déploiement d'une application sécurisée",
+     "hours": 35,
+     "description": "Module de 5.00 jour(s) du bloc CCP3 Préparer le déploiement d'une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Actualiser et partager ses compétences en conception et développement d'applications",
+     "semesterOrBlock": "CCP3 Préparer le déploiement d'une application sécurisée",
+     "hours": 7,
+     "description": "Module de 1.00 jour(s) du bloc CCP3 Préparer le déploiement d'une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    },
+    {
+     "name": "Anglais pour l’IT  : Initiation",
+     "semesterOrBlock": "CCP3 Préparer le déploiement d'une application sécurisée",
+     "hours": 14,
+     "description": "Module de 2.00 jour(s) du bloc CCP3 Préparer le déploiement d'une application sécurisée (durée en heures = jours x 7, convention Dawan)",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "name": "Formateur professionnel d'adultes (CCP1-CCP4)",
+   "level": "titre pro",
+   "certification": "TP Formateur professionnel d'adultes",
+   "nationalReference": "TP FPA",
+   "url": "https://www.dawan.fr/formation/cursus/ccp-titre-pro/formateur-professionnel-d-adultes",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Cursus POE Développeur (Java, JavaScript, .NET, PHP, Python fullstack, mobile, front-end, testeur logiciels)",
+   "level": "non précisé",
+   "url": "https://www.dawan.fr/formation/cursus/poe/developpeur",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Cursus POE Systèmes et réseaux (Administrateur Linux, support, systèmes d'information, cloud, Windows Server)",
+   "level": "non précisé",
+   "url": "https://www.dawan.fr/formation/cursus/poe/systemes-reseaux/administrateur-linux",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Formateur : Animer une formation à distance (2 j, 14 h, Teams)",
+   "level": "formation courte",
+   "certification": "attestation de fin de formation",
+   "url": "https://www.dawan.fr/formations/formateurs/formateurs-avance/formateur-animer-une-formation-a-distance.pdf",
+   "savedFiles": [
+    "sources/formateur-animer-formation-a-distance.pdf"
+   ],
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [
+  {
+   "title": "Formateurs Bases de données / Business Intelligence",
+   "url": "https://www.dawan.fr/recrutements/offres",
+   "date": "",
+   "contract": "Indépendant",
+   "remote": "non précisé",
+   "subjects": [
+    "Bases de données / Business Intelligence"
+   ],
+   "savedFile": "offers/1-bases-de-donnees-business-intelligence.md"
+  },
+  {
+   "title": "Formateurs Administration Systèmes Linux / Ansible / Docker",
+   "url": "https://www.dawan.fr/recrutements/offres",
+   "date": "",
+   "contract": "Indépendant",
+   "remote": "non précisé",
+   "subjects": [
+    "Administration Systèmes Linux / Ansible / Docker"
+   ],
+   "savedFile": "offers/2-administration-syst-mes-linux-ansible-do.md"
+  },
+  {
+   "title": "Formateurs Intégrateur front-end",
+   "url": "https://www.dawan.fr/recrutements/offres",
+   "date": "",
+   "contract": "Indépendant",
+   "remote": "non précisé",
+   "subjects": [
+    "Intégrateur front-end"
+   ],
+   "savedFile": "offers/3-integrateur-front-end.md"
+  },
+  {
+   "title": "Formateurs Windows Server / Active Directory / Powershell",
+   "url": "https://www.dawan.fr/recrutements/offres",
+   "date": "",
+   "contract": "Indépendant",
+   "remote": "non précisé",
+   "subjects": [
+    "Windows Server / Active Directory / Powershell"
+   ],
+   "savedFile": "offers/4-windows-server-active-directory-powershe.md"
+  },
+  {
+   "title": "Formateurs Python / Django",
+   "url": "https://www.dawan.fr/recrutements/offres",
+   "date": "",
+   "contract": "Indépendant",
+   "remote": "non précisé",
+   "subjects": [
+    "Python / Django"
+   ],
+   "savedFile": "offers/5-python-django.md"
+  },
+  {
+   "title": "Formateurs Java / .NET",
+   "url": "https://www.dawan.fr/recrutements/offres",
+   "date": "",
+   "contract": "Indépendant",
+   "remote": "non précisé",
+   "subjects": [
+    "Java / .NET"
+   ],
+   "savedFile": "offers/6-java-net.md"
+  },
+  {
+   "title": "Formateurs Cloud / Virtualisation",
+   "url": "https://www.dawan.fr/recrutements/offres",
+   "date": "",
+   "contract": "Indépendant",
+   "remote": "non précisé",
+   "subjects": [
+    "Cloud / Virtualisation"
+   ],
+   "savedFile": "offers/7-cloud-virtualisation.md"
+  },
+  {
+   "title": "Formateurs PHP / Symfony",
+   "url": "https://www.dawan.fr/recrutements/offres",
+   "date": "",
+   "contract": "Indépendant",
+   "remote": "non précisé",
+   "subjects": [
+    "PHP / Symfony"
+   ],
+   "savedFile": "offers/8-php-symfony.md"
+  }
+ ],
+ "teachingOpportunities": "Formateur indépendant (freelance) : CV via https://www.dawan.fr/recrutements/independants ; processus : pré-qualification téléphonique, entretien RH, entretien métier, éventuel entretien Directeur, parcours d'intégration. Offres par région (liste sur /recrutements/offres). Contact : https://www.dawan.fr/contact, 09 72 37 73 73. Distanciel non garanti par les annonces, mais Dawan dispense des formations en distanciel synchrone (Teams).",
+ "sources": [
+  "https://www.dawan.fr/carriere",
+  "https://www.dawan.fr/formation/cursus",
+  "https://www.dawan.fr/formation/cursus/ccp-titre-pro/technicien-sup-systemes-reseaux",
+  "https://www.dawan.fr/formation/cursus/ccp-titre-pro/concepteur-developpeur-applications-php",
+  "https://www.dawan.fr/formations/formateurs/formateurs-avance/formateur-animer-une-formation-a-distance.pdf",
+  "https://fr.indeed.com/cmp/Dawan/jobs"
+ ],
+ "dataQuality": "bonne : liste des modules (intitulés et durées) lue sur les pages officielles TSSR et CDA PHP ; contenus détaillés (notions) par module non ouverts (topics vides) ; offres sans date ni précision de télétravail"
+}

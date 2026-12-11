@@ -345,7 +345,7 @@ Si une requête renvoie des doublons inattendus, le problème vient presque touj
 On écrit les clauses dans un ordre précis, mais le moteur les évalue dans un autre ordre logique :
 
 ```mermaid
-%% caption: Ordre logique d'exécution d'une requête (les parties en pointillé arrivent au module 2)
+%% caption: Ordre logique d'exécution d'une requête
 flowchart LR
   A[FROM : la table] --> B[WHERE : filtrer les lignes]
   B --> C[SELECT : choisir les colonnes]

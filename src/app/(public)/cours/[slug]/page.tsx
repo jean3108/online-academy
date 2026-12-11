@@ -15,11 +15,11 @@ import { LinkButton } from "@/components/ui/link-button";
 import { Progress } from "@/components/ui/progress";
 import { getAppUrl } from "@/lib/auth/app-url";
 import { enrollInCourseAction } from "@/lib/catalog/actions";
-import { formatHours } from "@/lib/catalog/format";
+import { formatHours, plural } from "@/lib/catalog/format";
 import { getCourseBySlug, getEnrollmentState } from "@/lib/catalog/queries";
 import { getCatalogViewer } from "@/lib/catalog/viewer";
 import { safeImageUrl } from "@/lib/theme/brand";
-import { formatDate, formatDuration, formatNumber, pluralize } from "@/lib/utils";
+import { formatDate, formatDuration, formatNumber } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
 
@@ -111,7 +111,7 @@ export default async function CoursePage({ params, searchParams }: Props) {
                 <RatingStars rating={course.ratingAvg} count={course.ratingCount} />
               </li>
               <li className="inline-flex items-center gap-1.5">
-                <Users aria-hidden="true" className="size-4" /> {formatNumber(course.enrollmentCount)} {pluralize(course.enrollmentCount, "inscrit")}
+                <Users aria-hidden="true" className="size-4" /> {formatNumber(course.enrollmentCount)} {plural(course.enrollmentCount, "inscrit")}
               </li>
               {course.durationHours ? (
                 <li className="inline-flex items-center gap-1.5">
@@ -119,7 +119,7 @@ export default async function CoursePage({ params, searchParams }: Props) {
                 </li>
               ) : null}
               <li className="inline-flex items-center gap-1.5">
-                <BookOpen aria-hidden="true" className="size-4" /> {course.lessonCount} {pluralize(course.lessonCount, "leçon")}
+                <BookOpen aria-hidden="true" className="size-4" /> {course.lessonCount} {plural(course.lessonCount, "leçon")}
               </li>
             </ul>
             {course.author ? (
@@ -180,7 +180,7 @@ export default async function CoursePage({ params, searchParams }: Props) {
               Programme détaillé
             </h2>
             <p className="mb-4 text-sm text-muted">
-              {course.modules.length} {pluralize(course.modules.length, "module")} · {course.lessonCount} {pluralize(course.lessonCount, "leçon")}
+              {course.modules.length} {plural(course.modules.length, "module")} · {course.lessonCount} {plural(course.lessonCount, "leçon")}
               {course.totalMinutes > 0 ? ` · ${formatDuration(course.totalMinutes)} de contenu` : ""}
             </p>
             <CourseSyllabus courseSlug={course.slug} modules={course.modules} />
@@ -240,7 +240,7 @@ export default async function CoursePage({ params, searchParams }: Props) {
         {course.programs.length > 0 ? (
           <section aria-labelledby="parcours-cours">
             <h2 id="parcours-cours" className="mb-4 flex items-center gap-2 font-display text-2xl font-bold">
-              <Layers aria-hidden="true" className="size-6 text-primary" /> Ce cours fait partie de {pluralize(course.programs.length, "ce parcours", "ces parcours")}
+              <Layers aria-hidden="true" className="size-6 text-primary" /> Ce cours fait partie de {plural(course.programs.length, "ce parcours", "ces parcours")}
             </h2>
             <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {course.programs.map((p) => (

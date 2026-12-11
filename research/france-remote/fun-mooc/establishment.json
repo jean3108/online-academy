@@ -1,0 +1,244 @@
+{
+  "slug": "fun-mooc",
+  "name": "France Université Numérique (FUN MOOC)",
+  "kind": "plateforme e-learning publique (GIP)",
+  "sector": "public",
+  "city": "Paris (en ligne)",
+  "website": "https://www.fun-mooc.fr",
+  "summary": "GIP cofinancé par l'État et les établissements ; plateforme de MOOC gratuits (~550 cours, ~140 partenaires) produits par universités et écoles.",
+  "programs": [
+    {
+      "name": "MOOC Python : des fondamentaux aux concepts avancés du langage (UniCA/Inria, réf. 107001)",
+      "level": "initiation à avancé, sans diplôme (badge de réussite)",
+      "certification": "Badge de réussite",
+      "nationalReference": "",
+      "modality": "100 % en ligne, gratuit",
+      "duration": "9 semaines, 81 h",
+      "url": "https://www.fun-mooc.fr/fr/cours/python-3-des-fondamentaux-aux-concepts-avances-du-langage/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/mooc-python-107001.md"
+      ],
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Semaine 1 : Introduction au MOOC et aux outils Python",
+          "semesterOrBlock": "Semaine 1",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "outils Python"
+          ]
+        },
+        {
+          "name": "Semaine 2 : Découverte des types builtins",
+          "semesterOrBlock": "Semaine 2",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "types builtins"
+          ]
+        },
+        {
+          "name": "Semaine 3 : Types builtins (suite), introduction aux modules et classes",
+          "semesterOrBlock": "Semaine 3",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "modules",
+            "classes"
+          ]
+        },
+        {
+          "name": "Semaine 4 : Fonctions",
+          "semesterOrBlock": "Semaine 4",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "fonctions"
+          ]
+        },
+        {
+          "name": "Semaine 5 : Itération et importation",
+          "semesterOrBlock": "Semaine 5",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "itérateurs",
+            "importation"
+          ]
+        },
+        {
+          "name": "Semaine 6 : Conception des classes",
+          "semesterOrBlock": "Semaine 6",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "classes"
+          ]
+        },
+        {
+          "name": "Semaine 7 (optionnelle) : L'écosystème data science Python",
+          "semesterOrBlock": "Semaine 7 (optionnelle)",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "NumPy",
+            "pandas"
+          ]
+        },
+        {
+          "name": "Semaine 8 (optionnelle) : Programmation asynchrone / asyncio",
+          "semesterOrBlock": "Semaine 8 (optionnelle)",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "asyncio"
+          ]
+        },
+        {
+          "name": "Semaine 9 (optionnelle) : Sujets avancés de Python",
+          "semesterOrBlock": "Semaine 9 (optionnelle)",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "méta-classes",
+            "sujets avancés"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MOOC NSI : les fondamentaux (Inria, réf. 41028)",
+      "level": "formation de formateurs (préparation CAPES informatique / enseignement NSI)",
+      "certification": "Open Badge (score 50 %)",
+      "nationalReference": "NSI Première/Terminale (préparation à l'enseigner)",
+      "modality": "100 % en ligne, auto-rythmé, gratuit",
+      "duration": "200 h",
+      "url": "https://www.fun-mooc.fr/fr/cours/numerique-et-sciences-informatiques-les-fondamentaux/",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/mooc-nsi-fondamentaux-41028.md"
+      ],
+      "detailed": true,
+      "courses": [
+        {
+          "name": "Bloc 1 - Data",
+          "semesterOrBlock": "Bloc 1 - Data",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "1.1 Représentation des données : types et valeurs de base",
+            "1.2 types construits",
+            "1.3 Traitement des données en tables",
+            "1.4 Bases de données"
+          ]
+        },
+        {
+          "name": "Bloc 2 - Programmation",
+          "semesterOrBlock": "Bloc 2 - Programmation",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "2.1 Programmation orientée objet",
+            "2.2 Programmation impérative, procédurale",
+            "2.3 Introduction à la complexité de programme"
+          ]
+        },
+        {
+          "name": "Bloc 3 - Algorithmique",
+          "semesterOrBlock": "Bloc 3 - Algorithmique",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "3.1 Algorithme 1",
+            "3.2 Algorithme 2"
+          ]
+        },
+        {
+          "name": "Bloc 4 - Architecture des ordinateurs, réseaux, web",
+          "semesterOrBlock": "Bloc 4 - Architecture des ordinateurs, réseaux, web",
+          "hours": null,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "4.1 Architecture matérielle",
+            "4.2 Système d'exploitation",
+            "4.3 Réseaux",
+            "4.4 Technologies web"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Apprendre à coder avec Python (ULB, 120 h)",
+      "level": "MOOC",
+      "url": "https://www.fun-mooc.fr/fr/cours/apprendre-a-coder-avec-python/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Machine learning in Python with scikit-learn (Inria, 36 h)",
+      "level": "MOOC",
+      "url": "https://www.fun-mooc.fr/fr/cours/machine-learning-python-scikit-learn/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Fondamentaux pour le Big Data (IMT, 24 h)",
+      "level": "MOOC",
+      "url": "https://www.fun-mooc.fr/fr/cours/fondamentaux-pour-le-big-data/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Programmation objet immersive en Pharo (Inria, 40 h)",
+      "level": "MOOC",
+      "url": "https://www.fun-mooc.fr/fr/cours/programmation-objet-immersive-en-pharo/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Sécurité des réseaux informatiques (IMT, 30 h)",
+      "level": "MOOC",
+      "url": "https://www.fun-mooc.fr/fr/cours/securite-des-reseaux-informatiques/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Principes des réseaux de données (IMT, 25 h)",
+      "level": "MOOC",
+      "url": "https://www.fun-mooc.fr/fr/cours/principes-des-reseaux-de-donnees/",
+      "detailed": false,
+      "courses": []
+    },
+    {
+      "name": "Programmer un objet avec MicroPython (IMT, 12 h)",
+      "level": "MOOC",
+      "url": "https://www.fun-mooc.fr/fr/cours/programmer-un-objet-avec-micropython/",
+      "detailed": false,
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Pas d'offre de recrutement trouvée. Les MOOC sont conçus et tutorés par les établissements partenaires : devenir intervenant passe par un établissement membre (ex. Inria, IMT, universités) ; la plateforme propose aussi FormaPro et une page « Organizations » pour les établissements.",
+  "sources": [
+    "https://www.fun-mooc.fr/en/about-fun",
+    "https://www.fun-mooc.fr/api/v1.0/courses/",
+    "https://www.fun-mooc.fr/fr/cours/python-3-des-fondamentaux-aux-concepts-avances-du-langage/",
+    "https://www.fun-mooc.fr/fr/cours/numerique-et-sciences-informatiques-les-fondamentaux/"
+  ],
+  "dataQuality": "bonne pour le contenu des 2 MOOC détaillés (pages officielles) ; aucune offre d'emploi (faible pour le recrutement)"
+}

@@ -12,10 +12,10 @@ import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { Progress } from "@/components/ui/progress";
 import { getAppUrl } from "@/lib/auth/app-url";
 import { enrollInProgramAction } from "@/lib/catalog/actions";
-import { formatHours } from "@/lib/catalog/format";
+import { formatHours, plural } from "@/lib/catalog/format";
 import { getEnrollmentMap, getProgramBySlug, isEnrolledInProgram } from "@/lib/catalog/queries";
 import { getCatalogViewer } from "@/lib/catalog/viewer";
-import { pluralize } from "@/lib/utils";
+
 
 export const dynamic = "force-dynamic";
 
@@ -77,7 +77,7 @@ export default async function ProgramPage({ params, searchParams }: Props) {
           {program.subtitle ? <p className="max-w-2xl text-lg text-muted">{program.subtitle}</p> : null}
           <ul className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted">
             <li className="inline-flex items-center gap-1.5">
-              <Layers aria-hidden="true" className="size-4" /> {program.courseCount} {pluralize(program.courseCount, "cours", "cours")}
+              <Layers aria-hidden="true" className="size-4" /> {program.courseCount} {plural(program.courseCount, "cours", "cours")}
             </li>
             {program.totalHours > 0 ? (
               <li className="inline-flex items-center gap-1.5">
@@ -168,7 +168,7 @@ export default async function ProgramPage({ params, searchParams }: Props) {
                               {!item.isRequired ? <Badge variant="neutral">Optionnel</Badge> : null}
                               {item.course.durationHours ? <span className="text-xs text-muted">{formatHours(item.course.durationHours)}</span> : null}
                               <span className="text-xs text-muted">
-                                {item.course.lessonCount} {pluralize(item.course.lessonCount, "leçon")}
+                                {item.course.lessonCount} {plural(item.course.lessonCount, "leçon")}
                               </span>
                             </div>
                           </div>

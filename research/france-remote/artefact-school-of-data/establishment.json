@@ -1,0 +1,44 @@
+{
+  "slug": "artefact-school-of-data",
+  "name": "Artefact School of Data",
+  "kind": "école privée",
+  "sector": "privé",
+  "city": "Paris",
+  "website": "https://schoolofdata.artefact.com/en",
+  "summary": "École de formation data/IA adossée au cabinet Artefact. Site inaccessible (HTTP 500) pendant l'étude : aucun programme détaillé. Seule offre : formateur/chargé pédagogique en CDI à Paris, hybride.",
+  "programs": [
+    {
+      "name": "Data science",
+      "level": "non vérifié",
+      "url": "https://schoolofdata.artefact.com/en",
+      "courses": []
+    },
+    {
+      "name": "Data engineering",
+      "level": "non vérifié",
+      "url": "https://schoolofdata.artefact.com/en",
+      "courses": []
+    }
+  ],
+  "jobOffers": [
+    {
+      "title": "Formateur / Chargé pédagogique (CDI)",
+      "url": "https://job-boards.greenhouse.io/artefactjobs/jobs/8345555002",
+      "date": "",
+      "contract": "CDI",
+      "remote": "non (Paris 9e, quelques jours de télétravail)",
+      "subjects": [
+        "data",
+        "IA / LLM"
+      ],
+      "savedFile": "offers/1-formateur-charge-pedagogique.md"
+    }
+  ],
+  "teachingOpportunities": "Postes salariés à Paris via le portail Greenhouse d'Artefact ; pas de vacation à distance repérée.",
+  "sources": [
+    "https://schoolofdata.artefact.com/en (HTTP 500)",
+    "https://job-boards.greenhouse.io/artefactjobs/jobs/8345555002",
+    "https://www.artefact.com/wp-content/uploads/2021/07/ASOD-Brochure.pdf (HTTP 429)"
+  ],
+  "dataQuality": "faible : site et brochure inaccessibles, aucun cours listé"
+}

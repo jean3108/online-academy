@@ -178,7 +178,7 @@ export async function getCourseBySlug(slug: string, opts: CatalogViewerOptions =
     id: m.id,
     title: m.title,
     description: m.description,
-    lessons: lessonRows.filter((l) => l.moduleId === m.id).map(({ moduleId: _m, ...l }) => l),
+    lessons: lessonRows.filter((l) => l.moduleId === m.id).map((l) => ({ id: l.id, slug: l.slug, title: l.title, summary: l.summary, kind: l.kind, durationMinutes: l.durationMinutes, isPreview: l.isPreview })),
   }));
   const totalMinutes = lessonRows.reduce((sum, l) => sum + (l.durationMinutes ?? 0), 0);
   const [summary] = await withLessonCounts([{ ...row }]);

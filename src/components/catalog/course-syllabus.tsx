@@ -1,12 +1,13 @@
 "use client";
 
+import { plural } from "@/lib/catalog/format";
 import * as React from "react";
 import Link from "next/link";
 import { ChevronDown, ClipboardCheck, Code2, FileText, FolderGit2, Eye } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import type { SyllabusModule } from "@/lib/catalog/types";
-import { cn, formatDuration, pluralize } from "@/lib/utils";
+import { cn, formatDuration } from "@/lib/utils";
 
 const KIND = {
   lesson: { label: "Leçon", icon: FileText },
@@ -65,7 +66,7 @@ export function CourseSyllabus({ courseSlug, modules }: CourseSyllabusProps) {
                       Module {i + 1} — {mod.title}
                     </span>
                     <span className="block text-xs text-muted">
-                      {mod.lessons.length} {pluralize(mod.lessons.length, "leçon")}
+                      {mod.lessons.length} {plural(mod.lessons.length, "leçon")}
                       {minutes > 0 ? ` · ${formatDuration(minutes)}` : ""}
                     </span>
                   </span>

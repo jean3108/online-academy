@@ -1,0 +1,28 @@
+{
+ "slug": "cegos",
+ "name": "Cegos",
+ "kind": "organisme formation continue",
+ "sector": "privé",
+ "city": "Paris La Défense (réseau national)",
+ "website": "https://www.cegos.com",
+ "summary": "Groupe de formation continue (+1000 formations inter/intra/sur-mesure, présenté comme spécialiste des technologies et métiers du numérique). Travaille avec plus de 4 500 formateurs indépendants. Aucun programme informatique détaillé consulté.",
+ "programs": [],
+ "jobOffers": [
+  {
+   "title": "Réseau de formateurs indépendants (catégorie Informatique SI)",
+   "url": "https://www.cegos.com/en/careers/join-the-trainers-network",
+   "date": "",
+   "contract": "indépendant",
+   "remote": "non précisé",
+   "subjects": [],
+   "savedFile": "offers/1-reseau-formateurs-independants.md"
+  }
+ ],
+ "teachingOpportunities": "Contacter le bureau Cegos le plus proche (mbacarisse@cegos.com ou sfernandes@cegos.com cités sur la page) ; portail France https://recrutement.cegos.com/connect, rubrique « Le réseau de formateurs externes » > Informatique SI ; statut probable : formateur indépendant. Distanciel non confirmé.",
+ "sources": [
+  "https://www.cegos.com/en/careers/join-the-trainers-network",
+  "https://recrutement.cegos.com/connect",
+  "https://static3.cegos.fr/content/uploads/2026/02/20093231/Solutions-digitales.pdf"
+ ],
+ "dataQuality": "faible : aucun cursus ni cours informatique consulté (plaquette générale de modalités digitales uniquement) ; réseau de formateurs sans précision sur IT ni distanciel"
+}

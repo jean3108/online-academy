@@ -176,7 +176,7 @@ tests: |-
   assert capital >= 2000
 hints:
   - On ne connaît pas le nombre de tours à l'avance, donc `while`.
-  - Condition de continuation : le capital est encore inférieur à 2000.
+  - "Condition de continuation : le capital est encore inférieur à 2000."
   - À chaque tour, multipliez le capital par 1.05 et ajoutez 1 à `annees`.
 ```
 
@@ -258,7 +258,7 @@ questions:
         feedback: On ne connaît pas le nombre d'essais à l'avance.
       - text: "`while`, tant que le mot de passe est incorrect"
         correct: true
-    explanation: Le nombre de tours dépend d'un événement (la saisie correcte), pas d'un compte connu : c'est le cas typique de `while`.
+    explanation: "Le nombre de tours dépend d'un événement (la saisie correcte), pas d'un compte connu : c'est le cas typique de `while`."
     difficulty: moyen
 ````
 

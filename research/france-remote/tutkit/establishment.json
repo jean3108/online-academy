@@ -1,0 +1,31 @@
+{
+  "slug": "tutkit",
+  "name": "TutKit.com",
+  "kind": "plateforme e-learning (tutoriels vidéo)",
+  "sector": "privé",
+  "city": "En ligne",
+  "website": "https://www.tutkit.com",
+  "summary": "Plateforme par abonnement de tutoriels vidéo (design, IA, développement/tech) et d'assets ; recrute des créateurs de contenu rémunérés.",
+  "programs": [],
+  "jobOffers": [
+    {
+      "title": "Créateurs de contenu / formateurs",
+      "url": "https://www.tutkit.com/fr/devenir-formateur",
+      "date": "",
+      "contract": "prestation de création de contenu (statut non précisé)",
+      "remote": "oui (livraison de vidéos en ligne)",
+      "subjects": [
+        "design",
+        "IA",
+        "développement et tech"
+      ],
+      "savedFile": "offers/1-createurs-de-contenu-formateurs.md"
+    }
+  ],
+  "teachingOpportunities": "Formulaire de candidature https://www.tutkit.com/en/become-a-trainer/request ; processus en 4 étapes (conception avec l'équipe contenu, vidéos test, relecture, publication et paiement). Montant non publié ; droits d'auteur exclusifs requis.",
+  "sources": [
+    "https://www.tutkit.com/fr/devenir-formateur",
+    "https://www.tutkit.com/en/become-a-trainer/request"
+  ],
+  "dataQuality": "faible : aucune maquette/cursus consultés (formats vidéo à la carte), seule la page recrutement lue"
+}

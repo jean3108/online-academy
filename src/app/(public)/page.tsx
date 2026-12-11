@@ -1,3 +1,4 @@
+import { plural } from "@/lib/catalog/format";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Award, BookOpenCheck, Brain, CheckCircle2, ClipboardCheck, Code2, GraduationCap, MessageCircleQuestion, Palette, Route, Search, Sparkles } from "lucide-react";
@@ -7,7 +8,7 @@ import { HomeDemo } from "@/components/catalog/home-demo";
 import { ProgramCard } from "@/components/catalog/program-card";
 import { LinkButton } from "@/components/ui/link-button";
 import { getHomeData } from "@/lib/catalog/queries";
-import { formatNumber, pluralize } from "@/lib/utils";
+import { formatNumber } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
 
@@ -80,10 +81,10 @@ export default async function HomePage() {
       <section aria-label="Le catalogue en chiffres" className="border-b border-border bg-surface">
         <dl className="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-4 py-8 text-center sm:grid-cols-4 sm:px-6">
           {[
-            { label: pluralize(stats.courses, "cours publié", "cours publiés"), value: stats.courses },
-            { label: pluralize(stats.lessons, "leçon", "leçons"), value: stats.lessons },
-            { label: pluralize(stats.quizzes, "quiz", "quiz"), value: stats.quizzes },
-            { label: pluralize(stats.programs, "parcours", "parcours"), value: stats.programs },
+            { label: plural(stats.courses, "cours publié", "cours publiés"), value: stats.courses },
+            { label: plural(stats.lessons, "leçon", "leçons"), value: stats.lessons },
+            { label: plural(stats.quizzes, "quiz", "quiz"), value: stats.quizzes },
+            { label: plural(stats.programs, "parcours", "parcours"), value: stats.programs },
           ].map((s) => (
             <div key={s.label}>
               <dd className="font-display text-3xl font-bold text-primary">{formatNumber(s.value)}</dd>

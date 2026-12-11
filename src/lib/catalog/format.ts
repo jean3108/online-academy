@@ -5,3 +5,8 @@ export function formatHours(hours: number): string {
   const rounded = Math.round(hours * 10) / 10;
   return `${String(rounded).replace(".", ",")} h`;
 }
+
+/** Accord seul, sans le nombre : `plural(1, "leçon")` → « leçon », `plural(3, "leçon")` → « leçons ». */
+export function plural(count: number, singular: string, pluralForm?: string): string {
+  return Math.abs(count) >= 2 ? (pluralForm ?? `${singular}s`) : singular;
+}

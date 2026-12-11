@@ -1,8 +1,9 @@
+import { plural } from "@/lib/catalog/format";
 import Link from "next/link";
 import { MapPin } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import type { SchoolSummary } from "@/lib/catalog/types";
-import { pluralize } from "@/lib/utils";
+
 import { SchoolMonogram } from "./school-monogram";
 
 export function SchoolCard({ school, headingLevel = "h3" }: { school: SchoolSummary; headingLevel?: "h2" | "h3" }) {
@@ -29,7 +30,7 @@ export function SchoolCard({ school, headingLevel = "h3" }: { school: SchoolSumm
           </span>
         ) : null}
         <span>
-          {school.programCount} {pluralize(school.programCount, "parcours", "parcours")}
+          {school.programCount} {plural(school.programCount, "parcours", "parcours")}
         </span>
       </div>
     </article>

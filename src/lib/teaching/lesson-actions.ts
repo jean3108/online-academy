@@ -7,6 +7,8 @@ import { db } from "@/db";
 import * as s from "@/db/schema";
 import { blocksSchema, type Block } from "@/lib/blocks/types";
 import { newId } from "@/lib/ids";
+import { loadLessonRenderData } from "@/lib/learning/render-data";
+import type { LessonRenderContext } from "@/lib/learning/types";
 import { ActionError, courseOrThrow, run, touchCourseStmt, type ActionResult } from "./access";
 import { lessonMetaSchema, type LessonMetaInput } from "./schemas";
 
@@ -100,5 +102,18 @@ export async function listCourseQuizzesAction(courseId: string): Promise<ActionR
     await courseOrThrow(courseId);
     const rows = await db.select().from(s.quizzes).where(eq(s.quizzes.courseId, courseId));
     return { quizzes: rows.map((q) => ({ id: q.id, title: q.title, status: q.status, questionCount: q.questions.length })) };
+  });
+}
+
+/** Contexte de rendu « aperçu étudiant » pour les blocs en cours d'édition (quiz du cours chargés côté serveur). */
+export async function previewContextAction(courseId: string, lessonId: string, blocks: unknown): Promise<ActionResult<{ context: LessonRenderContext }>> {
+  return run(async () => {
+    await courseOrThrow(courseId);
+    const [lesson] = await db.select({ id: s.lessons.id }).from(s.lessons).where(and(eq(s.lessons.id, lessonId), eq(s.lessons.courseId, courseId))).limit(1);
+    if (!lesson) throw new ActionError("Leçon introuvable.");
+    const parsed = blocksSchema.safeParse(blocks);
+    if (!parsed.success) throw new ActionError("Certains blocs sont incomplets : l'aperçu n'est pas disponible.");
+    const context = await loadLessonRenderData({ id: lessonId, courseId, blocks: parsed.data }, null, "preview");
+    return { context };
   });
 }

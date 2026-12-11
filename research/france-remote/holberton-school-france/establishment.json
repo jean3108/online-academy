@@ -1,0 +1,142 @@
+{
+  "slug": "holberton-school-france",
+  "name": "Holberton School France",
+  "kind": "école privée",
+  "sector": "privé",
+  "city": "7 campus + Virtual Campus",
+  "website": "https://www.holbertonschool.fr",
+  "summary": "École de développement en pédagogie par projets et peer learning (coachs techniques). Cursus Kickstart bac+2 puis bachelors (bac+3) ; présentiel 3 jours/semaine obligatoire : peu compatible avec un intervenant 100 % distanciel.",
+  "programs": [
+    {
+      "name": "KickStart : AI-Augmented FullStack Developer",
+      "level": "bac+2 (RNCP 5)",
+      "certification": "TP Développeur web et web mobile (RNCP37674)",
+      "nationalReference": "TP DWWM (spécificités locales : IA/agentic engineering, DevOps, projets, anglais)",
+      "modality": "Temps plein, présentiel 3 j/semaine obligatoire + stage 3 mois",
+      "duration": "9 mois (1200 h, 70 projets) + stage 3 mois",
+      "url": "https://www.holbertonschool.fr/programme/fullstack-ai-augmented-developper",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/fullstack-ai-augmented-developper.md"
+      ],
+      "courses": [
+        {
+          "name": "Track 1 - Bases & systèmes",
+          "semesterOrBlock": "Trimestre 1",
+          "hours": null,
+          "ects": null,
+          "description": "3 mois",
+          "topics": []
+        },
+        {
+          "name": "Track 2 - FullStack & Web",
+          "semesterOrBlock": "Trimestre 2",
+          "hours": null,
+          "ects": null,
+          "description": "3 mois",
+          "topics": []
+        },
+        {
+          "name": "Track 3 - DevOps & cloud",
+          "semesterOrBlock": "Trimestre 3",
+          "hours": null,
+          "ects": null,
+          "description": "3 mois ; workflows pro Git, CI/CD, DevSecOps",
+          "topics": [
+            "Git",
+            "CI/CD",
+            "DevSecOps"
+          ]
+        },
+        {
+          "name": "Career jump (optionnel)",
+          "semesterOrBlock": "Bonus 3 mois",
+          "hours": null,
+          "ects": null,
+          "description": "Coaching emploi, mini-projet MVP ou Startup Studio, mini-spécialisation",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "name": "Spécialité Agentic AI FullStack (Bachelor en Agentic IA Software Engineering)",
+      "level": "bac+3 (RNCP 6)",
+      "certification": "TP Concepteur développeur d'applications (RNCP37873)",
+      "nationalReference": "TP CDA (spécificités locales : orchestration d'agents IA, Java/Kotlin mobile)",
+      "modality": "Temps plein ou alternance, présentiel 3 j/semaine minimum",
+      "duration": "6 mois temps plein / 12 mois alternance (735 h, 140 projets) + stage",
+      "url": "https://www.holbertonschool.fr/programme/bachelor-ai-augmented-software-engineering",
+      "maquetteUrls": [],
+      "savedFiles": [
+        "sources/bachelor-ai-augmented-software-engineering.md"
+      ],
+      "courses": [
+        {
+          "name": "Track 1 - Frontend avancé & conception produit",
+          "semesterOrBlock": "Track 1",
+          "hours": 175,
+          "ects": null,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Track 2 - Industrialisation, sécurité & architecture applicative",
+          "semesterOrBlock": "Track 2",
+          "hours": 175,
+          "ects": null,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Track 3 - Agentic AI, Python & Data Engineering Orchestration",
+          "semesterOrBlock": "Track 3",
+          "hours": 175,
+          "ects": null,
+          "description": "",
+          "topics": []
+        },
+        {
+          "name": "Track 4 - Backend professionnel, microservices & mobile Java / Kotlin",
+          "semesterOrBlock": "Track 4",
+          "hours": 210,
+          "ects": null,
+          "description": "",
+          "topics": [
+            "microservices",
+            "Java",
+            "Kotlin"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Spécialité Cybersécurité (Bachelor)",
+      "level": "bac+3 (RNCP 6)",
+      "url": "https://www.holbertonschool.fr/programme/bachelor-cyber",
+      "duration": "12 mois / 18 mois alternance",
+      "courses": []
+    },
+    {
+      "name": "Spécialité AI & Big Data (Bachelor IA et Machine Learning)",
+      "level": "bac+3 (RNCP 6)",
+      "url": "https://www.holbertonschool.fr/programme/bachelor-ai-and-big-data",
+      "duration": "12 mois / 18 mois alternance",
+      "courses": []
+    },
+    {
+      "name": "Holberton LaunchPad (incubateur)",
+      "level": "après bachelor",
+      "url": "https://www.holbertonschool.fr/programme/launchpad-lincubateur-dapplications-et-de-startups-tech",
+      "duration": "2 à 6 mois",
+      "courses": []
+    }
+  ],
+  "jobOffers": [],
+  "teachingOpportunities": "Aucune offre identifiée. Pédagogie par projets avec coachs techniques sur campus (présentiel) ; contact via le site (Contact / campus). Candidature spontanée possible, 100 % distanciel non démontré.",
+  "sources": [
+    "https://www.holbertonschool.fr",
+    "https://www.holbertonschool.fr/programme/fullstack-ai-augmented-developper",
+    "https://www.holbertonschool.fr/programme/bachelor-ai-augmented-software-engineering"
+  ],
+  "dataQuality": "moyenne : pages programme lues, mais seulement les tracks (pas de contenu détaillé par cours) ; aucune offre trouvée"
+}

@@ -1,0 +1,37 @@
+{
+ "slug": "malt",
+ "name": "Malt (formateurs freelances)",
+ "kind": "place de marché freelance",
+ "sector": "privé",
+ "city": "En ligne",
+ "website": "https://www.malt.fr",
+ "summary": "Place de marché de freelances : les formateurs informatiques y créent un profil et reçoivent des missions d'organismes, écoles et entreprises. Pas d'offres publiées vérifiées ; profils observés avec TJM 350-450 €.",
+ "programs": [],
+ "jobOffers": [
+  {
+   "title": "Missions de formation informatique (via profil Malt)",
+   "url": "https://www.malt.fr/s/tags/formation-59ca869a6e6c295df40aa55e",
+   "date": "2026-12-11",
+   "contract": "freelance",
+   "remote": "possible (profils majoritairement à distance)",
+   "subjects": [
+    "bureautique",
+    "Windows/serveurs",
+    "TSSR",
+    "web",
+    "Python",
+    "Java/.NET"
+   ],
+   "savedFile": "offers/1-missions-formation-via-profil.md"
+  }
+ ],
+ "teachingOpportunities": "Créer un profil freelance sur https://www.malt.fr (statut indépendant, SIRET) et se positionner sur les tags Formation ; les clients (organismes, écoles) contactent directement. TJM observés 350-450 €/jour.",
+ "sources": [
+  "https://www.malt.fr/profile/pierrerobelot (403)",
+  "https://www.malt.fr/s/tags/formation-59ca869a6e6c295df40aa55e",
+  "https://www.malt.fr/profile/cgilles",
+  "https://www.malt.fr/profile/guillaumesylvestre",
+  "https://www.malt.fr/profile/mickaelmasset"
+ ],
+ "dataQuality": "faible : pages Malt bloquées (403), données issues d'extraits de recherche ; aucun cursus"
+}

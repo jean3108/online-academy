@@ -1,0 +1,22 @@
+https://www.fun-mooc.fr/api/v1.0/courses/ (recherches python, informatique, programmation, cybersécurité, IA)
+
+- Numérique et Sciences Informatiques, NSI : les fondamentaux (41028, 200 heures, Inria) https://www.fun-mooc.fr/fr/cours/numerique-et-sciences-informatiques-les-fondamentaux/
+- Apprendre à enseigner le Numérique et les Sciences Informatiques - NSI (41027, 30 heures, Inria) https://www.fun-mooc.fr/fr/cours/apprendre-a-enseigner-le-numerique-et-les-sciences-informatiques/
+- Diagnostiquer et résoudre les problèmes informatiques (PIX015, 8 heures, NumériSup) https://www.fun-mooc.fr/fr/cours/diagnostiquer-et-resoudre-les-problemes-informatiques/
+- Trouver l'information fiable et organiser sa veille (PIX001, 8 heures, NumériSup) https://www.fun-mooc.fr/fr/cours/trouver-linformation-fiable-et-organiser-sa-veille/
+- Ethics & STICs (71004, 15 heures, Université Paris-Saclay) https://www.fun-mooc.fr/fr/cours/ethics-stics/
+- Définir une architecture de système d’information sécurisée (CYB024, 26 heures, CyberSkills4All) https://www.fun-mooc.fr/fr/cours/definir-une-architecture-de-systeme-dinformation-securisee/
+- Cultivons l'information (176001, 8 heures, L'Ecole Nationale Supérieure de Formation de l'Enseignement Agricole (ENSFEA)) https://www.fun-mooc.fr/fr/cours/cultivons-linformation/
+- Sécurité des Réseaux Informatiques (04037, 30 heures, Institut Mines-Télécom (IMT)) https://www.fun-mooc.fr/fr/cours/securite-des-reseaux-informatiques/
+- Protection de la vie privée dans le monde numérique (41015, 15 heures, Inria) https://www.fun-mooc.fr/fr/cours/protection-de-la-vie-privee-dans-le-monde-numerique/
+- BIG - Introduction à la BioInformatique et à la médecine Génomique (37028, 15 heures, Université Paris Cité) https://www.fun-mooc.fr/fr/cours/big-introduction-bioinformatique-medecine-genomique/
+- S'initier à l'enseignement en Sciences Numériques et Technologie (41018, 25 heures, Inria) https://www.fun-mooc.fr/fr/cours/sinitier-a-lenseignement-en-sciences-numeriques-et-technologie/
+- Cybersécurité : usages et bonnes pratiques (TRA023, 10 heures, UniCamp) https://www.fun-mooc.fr/fr/cours/cybersecurite-usages-et-bonnes-pratiques/
+- Fondamentaux pour le Big Data (04006, 24 heures, Institut Mines-Télécom (IMT)) https://www.fun-mooc.fr/fr/cours/fondamentaux-pour-le-big-data/
+- Principes des réseaux de données (04003, 25 heures, Institut Mines-Télécom (IMT)) https://www.fun-mooc.fr/fr/cours/principes-des-reseaux-de-donnees/
+- Gènes sans gêne (30007, 8 heures, Université de Lorraine) https://www.fun-mooc.fr/fr/cours/genes-sans-gene/
+- Epigenetics (96013, 25 heures, Institut Pasteur) https://www.fun-mooc.fr/fr/cours/epigenetics/
+- Débuter en ingénierie de prompts (IP058, 7 heures, UniCamp) https://www.fun-mooc.fr/fr/cours/debuter-en-ingenierie-de-prompts/
+- AUTISPOC : Socle commun de connaissances sur les Troubles du Spectre de l’Autisme (28011, 15 heures, Université de Bordeaux) https://www.fun-mooc.fr/fr/cours/autispoc-socle-commun-de-connaissance-sur-les-troubles-du-spectr/
+- Visez la réussite, devenez un·e super étudiant·e ! (163001, 12 heures, Université de Namur) https://www.fun-mooc.fr/fr/cours/visez-la-reussite-devenez-un-e-super-etudiant-e/
+- Neglected Tropical Diseases (96024, 23 heures, Institut Pasteur) https://www.fun-mooc.fr/fr/cours/neglected-tropical-diseases/

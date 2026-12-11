@@ -1,3 +1,4 @@
+import { plural } from "@/lib/catalog/format";
 import type { Metadata } from "next";
 import { BookX, Search } from "lucide-react";
 import { CourseCard } from "@/components/catalog/course-card";
@@ -12,7 +13,7 @@ import { getEnrollmentMap, listCourses } from "@/lib/catalog/queries";
 import { DURATION_LABELS, LEVEL_LABELS, SORT_LABELS, type CourseSort, type DurationFilter } from "@/lib/catalog/types";
 import { getCurrentUser } from "@/lib/auth";
 import type { Level } from "@/db/schema";
-import { pluralize } from "@/lib/utils";
+
 
 export const dynamic = "force-dynamic";
 
@@ -128,7 +129,7 @@ export default async function CoursesPage({ searchParams }: { searchParams: Prom
       </form>
 
       <p className="mb-4 text-sm text-muted" role="status" aria-live="polite">
-        {result.total} {pluralize(result.total, "cours trouvé", "cours trouvés")}
+        {result.total} {plural(result.total, "cours trouvé", "cours trouvés")}
         {result.pageCount > 1 ? ` · page ${result.page} sur ${result.pageCount}` : ""}
       </p>
 
