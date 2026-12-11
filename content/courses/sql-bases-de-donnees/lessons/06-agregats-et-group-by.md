@@ -130,7 +130,7 @@ code: |-
 Remarquez `nb_livres` (15) et `nb_avec_annee` (14) : **les agrégats ignorent les `NULL`**, sauf `COUNT(*)` qui compte les lignes. Une moyenne calculée sur une colonne qui contient des `NULL` porte donc seulement sur les valeurs connues.
 
 :::warning Mélanger agrégat et colonne simple
-`SELECT titre, MAX(prix_cents) FROM livres` mélange une valeur par ligne et une valeur pour l'ensemble. Selon le SGBD, c'est une erreur (PostgreSQL) ou un résultat trompeur (SQLite renvoie le titre de la ligne du maximum, ici, mais ce comportement n'est pas portable). Gardez la règle : **sans `GROUP BY`, un `SELECT` n'a que des agrégats, ou aucun**.
+`SELECT titre, MAX(prix_cents) FROM livres` mélange une valeur par ligne et une valeur pour l'ensemble. Selon le SGBD, c'est une erreur (PostgreSQL) ou un résultat à ne pas utiliser (SQLite, lui, renvoie le titre de la ligne du maximum, mais ce comportement particulier n'est pas portable). Gardez la règle : **sans `GROUP BY`, un `SELECT` n'a que des agrégats, ou aucun**.
 :::
 
 ## Regrouper avec GROUP BY
@@ -257,6 +257,114 @@ Dans le `SELECT`, chaque colonne doit être soit **dans le `GROUP BY`**, soit **
 :::
 
 On peut regrouper sur plusieurs colonnes : `GROUP BY genre_id, auteur_id` donne une ligne par couple (genre, auteur). `NULL` forme lui aussi un groupe : essayez `SELECT ville, COUNT(*) FROM clients GROUP BY ville` : le groupe `NULL` apparaît avec 1 client.
+
+## Compter sous condition : CASE dans un agrégat
+
+Un agrégat peut contenir une expression. En combinant `SUM` et `CASE`, vous comptez plusieurs choses différentes en **une seule** lecture de la table : le `CASE` renvoie 1 (ou une quantité) quand la condition est vraie, 0 sinon, et `SUM` additionne.
+
+```playground
+language: sql
+setup: |-
+  CREATE TABLE genres (id INTEGER PRIMARY KEY, libelle TEXT NOT NULL);
+  CREATE TABLE auteurs (id INTEGER PRIMARY KEY, nom TEXT NOT NULL, pays TEXT, annee_naissance INTEGER);
+  CREATE TABLE livres (
+    id INTEGER PRIMARY KEY,
+    titre TEXT NOT NULL,
+    annee INTEGER,
+    prix_cents INTEGER NOT NULL,
+    stock INTEGER NOT NULL DEFAULT 0,
+    auteur_id INTEGER REFERENCES auteurs(id),
+    genre_id INTEGER REFERENCES genres(id)
+  );
+  CREATE TABLE clients (
+    id INTEGER PRIMARY KEY,
+    nom TEXT NOT NULL,
+    email TEXT NOT NULL UNIQUE,
+    ville TEXT,
+    inscrit_le TEXT NOT NULL
+  );
+  CREATE TABLE commandes (
+    id INTEGER PRIMARY KEY,
+    client_id INTEGER NOT NULL REFERENCES clients(id),
+    date_commande TEXT NOT NULL,
+    statut TEXT NOT NULL
+  );
+  CREATE TABLE lignes_commande (
+    commande_id INTEGER NOT NULL REFERENCES commandes(id),
+    livre_id INTEGER NOT NULL REFERENCES livres(id),
+    quantite INTEGER NOT NULL,
+    PRIMARY KEY (commande_id, livre_id)
+  );
+  INSERT INTO genres VALUES (1, 'Roman'), (2, 'Science-fiction'), (3, 'Policier'), (4, 'Jeunesse'), (5, 'Essai');
+  INSERT INTO auteurs VALUES
+    (1, 'Victor Hugo', 'France', 1802),
+    (2, 'Mary Shelley', 'Royaume-Uni', 1797),
+    (3, 'Jules Verne', 'France', 1828),
+    (4, 'Agatha Christie', 'Royaume-Uni', 1890),
+    (5, 'Albert Camus', 'France', 1913),
+    (6, 'Ursula K. Le Guin', 'États-Unis', 1929),
+    (7, 'Marguerite Duras', 'France', 1914),
+    (8, 'Isaac Asimov', 'États-Unis', 1920);
+  INSERT INTO livres VALUES
+    (1, 'Les Misérables', 1862, 1250, 12, 1, 1),
+    (2, 'Notre-Dame de Paris', 1831, 990, 5, 1, 1),
+    (3, 'Frankenstein', 1818, 750, 8, 2, 2),
+    (4, 'Vingt mille lieues sous les mers', 1870, 890, 10, 3, 2),
+    (5, 'Le Tour du monde en quatre-vingts jours', 1872, 690, 15, 3, 1),
+    (6, 'Voyage au centre de la Terre', 1864, 790, 0, 3, 2),
+    (7, 'Le Crime de l''Orient-Express', 1934, 820, 7, 4, 3),
+    (8, 'Mort sur le Nil', 1937, 850, 6, 4, 3),
+    (9, 'L''Étranger', 1942, 780, 20, 5, 1),
+    (10, 'La Peste', 1947, 890, 9, 5, 1),
+    (11, 'La Main gauche de la nuit', 1969, 940, 4, 6, 2),
+    (12, 'Les Dépossédés', 1974, 1050, 3, 6, 2),
+    (13, 'Fondation', 1951, 990, 11, 8, 2),
+    (14, 'Le Mythe de Sisyphe', 1942, 720, 1, 5, 5),
+    (15, 'Contes populaires', NULL, 600, 2, NULL, 4);
+  INSERT INTO clients VALUES
+    (1, 'Alice Martin', 'alice@example.com', 'Lyon', '2023-01-15'),
+    (2, 'Bruno Petit', 'bruno@example.com', 'Paris', '2023-03-02'),
+    (3, 'Chloé Durand', 'chloe@example.com', 'Lille', '2023-05-20'),
+    (4, 'David Leroy', 'david@example.com', 'Paris', '2023-07-11'),
+    (5, 'Emma Moreau', 'emma@example.com', 'Lyon', '2024-01-08'),
+    (6, 'Farid Benali', 'farid@example.com', 'Marseille', '2024-02-14'),
+    (7, 'Gaëlle Roux', 'gaelle@example.com', 'Paris', '2024-04-30'),
+    (8, 'Hugo Faure', 'hugo@example.com', NULL, '2024-06-01');
+  INSERT INTO commandes VALUES
+    (1, 1, '2024-01-10', 'expediee'),
+    (2, 1, '2024-03-05', 'expediee'),
+    (3, 2, '2024-02-18', 'expediee'),
+    (4, 3, '2024-03-22', 'annulee'),
+    (5, 4, '2024-04-02', 'payee'),
+    (6, 4, '2024-04-20', 'expediee'),
+    (7, 5, '2024-05-15', 'payee'),
+    (8, 2, '2024-06-03', 'en_attente'),
+    (9, 6, '2024-06-10', 'expediee'),
+    (10, 1, '2024-06-25', 'payee');
+  INSERT INTO lignes_commande VALUES
+    (1, 1, 1), (1, 9, 2),
+    (2, 3, 1),
+    (3, 13, 1), (3, 11, 1), (3, 12, 1),
+    (4, 5, 1),
+    (5, 7, 2), (5, 8, 1),
+    (6, 10, 1),
+    (7, 1, 1), (7, 4, 1),
+    (8, 9, 1),
+    (9, 13, 2),
+    (10, 11, 1), (10, 2, 1), (10, 9, 1);
+code: |-
+  -- Combien de livres en rupture, parmi tous ?
+  SELECT COUNT(*) AS nb_livres,
+         SUM(CASE WHEN stock = 0 THEN 1 ELSE 0 END) AS nb_ruptures,
+         SUM(CASE WHEN prix_cents >= 1000 THEN stock ELSE 0 END) AS stock_des_livres_chers
+  FROM livres;
+```
+
+Le résultat tient en une ligne : 15 livres, 1 en rupture, et 15 exemplaires en stock parmi les livres à 10 euros ou plus (*Les Misérables* et *Les Dépossédés*). C'est la méthode classique pour fabriquer un petit tableau de bord sans multiplier les requêtes.
+
+:::tip Agrégats sur un ensemble vide
+Sur zéro ligne, `COUNT(*)` renvoie `0`, mais `SUM`, `AVG`, `MIN` et `MAX` renvoient `NULL` (et non `0`). Si vous affichez une somme qui peut être vide, écrivez `COALESCE(SUM(stock), 0)`.
+:::
 
 ## WHERE contre HAVING
 

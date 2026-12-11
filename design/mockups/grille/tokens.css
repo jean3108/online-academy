@@ -96,3 +96,13 @@
   --code-com: #A3A39E;
   --code-fg: #F2F2EE;
 }
+
+/* --------------------------------------------------------------------------
+   Démo « white-label » : trois écoles surchargent uniquement des tokens.
+   -------------------------------------------------------------------------- */
+[data-school="lumiere"] { --primary: #1B3FB8; --primary-hover: #15318F; --primary-fg: #FFFFFF; --primary-soft: #E4E9F8; --accent: #1B3FB8; }
+[data-school="nantes"]  { --primary: #0E6B4D; --primary-hover: #0A5039; --primary-fg: #FFFFFF; --primary-soft: #DDF0E8; --accent: #0E6B4D; }
+[data-school="kepler"]  { --primary: #5A2DB0; --primary-hover: #45228A; --primary-fg: #FFFFFF; --primary-soft: #ECE5F8; --accent: #5A2DB0; }
+[data-theme="dark"] [data-school="lumiere"] { --primary: #8FA8F5; --primary-hover: #B0C2FA; --primary-fg: #0A0A0A; --primary-soft: #1A2447; --accent: #8FA8F5; }
+[data-theme="dark"] [data-school="nantes"]  { --primary: #5FD1A4; --primary-hover: #86E0BC; --primary-fg: #0A0A0A; --primary-soft: #11302A; --accent: #5FD1A4; }
+[data-theme="dark"] [data-school="kepler"]  { --primary: #B79BF2; --primary-hover: #CBB7F7; --primary-fg: #0A0A0A; --primary-soft: #261A45; --accent: #B79BF2; }

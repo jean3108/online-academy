@@ -4,7 +4,7 @@ import { ActionForm, AField } from "@/components/admin/action-form";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { PageHeader } from "@/components/ui/page-header";
-import { NativeSelect } from "@/components/admin/native-select";
+import { SelectField } from "@/components/admin/select-field";
 import { db } from "@/db";
 import * as s from "@/db/schema";
 import { saveAiSettings, saveFeaturedSettings, saveGeneralSettings, saveLegalSettings } from "@/lib/admin/settings-actions";
@@ -41,9 +41,13 @@ export default async function SettingsPage() {
               <AField name="contactEmail" label="E-mail de contact" hint="Affiché aux visiteurs pour joindre l'équipe.">
                 <Input type="email" defaultValue={general.contactEmail} />
               </AField>
-              <AField name="defaultPreset" label="Thème par défaut" hint="Préréglage de départ proposé pour le site et les nouvelles écoles.">
-                <NativeSelect defaultValue={general.defaultPreset} options={THEME_PRESET_LIST.map((x) => ({ value: x.id, label: x.name }))} />
-              </AField>
+              <SelectField
+                name="defaultPreset"
+                label="Thème par défaut"
+                hint="Préréglage de départ proposé pour le site et les nouvelles écoles."
+                defaultValue={general.defaultPreset}
+                options={THEME_PRESET_LIST.map((x) => ({ value: x.id, label: x.name }))}
+              />
               <label className="flex items-center gap-2 text-sm">
                 <input type="checkbox" name="registrationOpen" defaultChecked={general.registrationOpen} className={check} />
                 Inscriptions ouvertes (les nouveaux visiteurs peuvent créer un compte)
@@ -128,4 +132,3 @@ export default async function SettingsPage() {
     </>
   );
 }
-

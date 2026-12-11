@@ -925,7 +925,7 @@ questions:
       - text: Un livre a un `auteur_id` à `NULL`, donc aucune correspondance, et la ligne est écartée
         correct: true
       - text: "`INNER JOIN` supprime toujours une ligne"
-    explanation: "`NULL = quelquechose` n'est jamais vrai : la condition `ON` échoue pour ce livre, et `INNER JOIN` ne garde que les correspondances."
+    explanation: "`NULL = n'importe quelle valeur` n'est jamais vrai : la condition `ON` échoue pour ce livre, et `INNER JOIN` ne garde que les correspondances."
     difficulty: moyen
   - type: single
     prompt: |-
@@ -943,8 +943,8 @@ questions:
       - text: Il faut remplacer `JOIN` par `FROM`
     explanation: Sans condition, la jointure ne relie rien (SQLite l'accepte comme produit cartésien, d'autres SGBD la refusent). Dans tous les cas, le résultat ne correspond pas à ce que l'on veut.
     difficulty: moyen
-  - type: multiple
-    prompt: Quelles colonnes doivent être préfixées par un alias dans `livres l JOIN genres g ON ...` pour éviter une ambiguïté ?
+  - type: single
+    prompt: Dans `livres l JOIN genres g ON ...`, quelle colonne doit absolument être préfixée par un alias pour éviter une ambiguïté ?
     choices:
       - text: "`id` (présente dans les deux tables)"
         correct: true
