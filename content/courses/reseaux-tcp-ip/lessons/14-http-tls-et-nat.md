@@ -149,7 +149,7 @@ Les adresses privées (`192.168.x.x`…) ne sont pas routées sur Internet. Comm
 
 Pour que plusieurs appareils partagent la même adresse publique, la box traduit aussi les **ports** (c'est le **PAT**, ou NAT avec surcharge) et conserve une **table de traduction**.
 
-| Direction | Adresse:port interne | Adresse:port externe (vue d'Internet) |
+| Appareil | Adresse:port interne | Adresse:port externe (vue d'Internet) |
 | --- | --- | --- |
 | Téléphone | 192.168.1.20:51514 | 203.0.113.5:40001 |
 | Portable | 192.168.1.30:51514 | 203.0.113.5:40002 |

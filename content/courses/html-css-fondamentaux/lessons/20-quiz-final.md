@@ -1,11 +1,11 @@
 ---
 title: Quiz final — HTML et CSS
-summary: Quinze questions pour valider l'ensemble du cours.
+summary: Dix-neuf questions pour valider l'ensemble du cours.
 duration: 25
 kind: quiz
 ---
 
-Quinze questions couvrent tout le cours : web, HTML sémantique, formulaires, accessibilité, CSS, mise en page, responsive et qualité. Le seuil de réussite est de 70 %.
+Dix-neuf questions couvrent tout le cours : web, HTML sémantique, formulaires, accessibilité, CSS, mise en page, responsive et qualité. Le seuil de réussite est de 70 %.
 
 ````quiz
 id: quiz-final
@@ -55,13 +55,13 @@ questions:
       - '""'
       - "alt=\"\""
     explanation: Un `alt` vide (présent mais sans contenu) indique que l'image doit être ignorée par les lecteurs d'écran.
-    difficulty: moyen
+    difficulty: facile
   - type: numeric
-    prompt: "Quel est le rapport de contraste minimal (niveau AA) pour un texte normal ? Donnez le premier nombre du rapport « X : 1 »."
+    prompt: "Quel est le rapport de contraste minimal (niveau AA) pour un texte normal ? Donnez le premier nombre du rapport « X : 1 », avec un point comme séparateur décimal."
     answer: 4.5
     tolerance: 0
     explanation: Le niveau AA exige 4,5 pour 1 pour le texte normal.
-    difficulty: moyen
+    difficulty: facile
   - type: single
     prompt: |-
       Quelle couleur aura le titre ?
@@ -81,7 +81,7 @@ questions:
         feedback: Une classe est moins spécifique qu'un identifiant.
       - text: Vert
     explanation: "`#haut` vaut (1, 0, 0), `.titre` (0, 1, 0) et `h1` (0, 0, 1) : l'identifiant l'emporte."
-    difficulty: moyen
+    difficulty: difficile
   - type: multiple
     prompt: Quelles propriétés sont héritées par défaut ?
     choices:
@@ -118,7 +118,7 @@ questions:
         feedback: Cela centre sur l'axe principal, ici horizontal.
       - text: "`vertical-align: center`"
     explanation: "`align-items` agit sur l'axe transversal, vertical en `row`."
-    difficulty: moyen
+    difficulty: facile
   - type: single
     prompt: Quelle déclaration crée une galerie dont le nombre de colonnes s'adapte, chacune d'au moins 12 rem ?
     choices:
@@ -147,6 +147,42 @@ questions:
       - Tester sur plusieurs largeurs
     explanation: On prépare le viewport, on écrit la base mobile, on enrichit pour les grands écrans, puis on teste.
     difficulty: moyen
+  - type: single
+    prompt: Quel attribut interdit l'envoi d'un champ de formulaire laissé vide, sans écrire de JavaScript ?
+    choices:
+      - text: "`required`"
+        correct: true
+      - text: "`placeholder`"
+        feedback: Le texte indicatif guide la saisie mais ne bloque rien.
+      - text: "`minlength=\"0\"`"
+      - text: "`name`"
+    explanation: "`required` active la validation native : le navigateur refuse l'envoi tant que le champ est vide. Le serveur doit malgré tout revalider les données."
+    difficulty: facile
+  - type: single
+    prompt: Dans un tableau de données, comment indiquer qu'une cellule d'en-tête décrit toute sa ligne ?
+    choices:
+      - text: "`<td scope=\"row\">`"
+        feedback: "`scope` se place sur une cellule d'en-tête `<th>`, pas sur une cellule de données."
+      - text: "`<th scope=\"row\">`"
+        correct: true
+      - text: "`<caption scope=\"row\">`"
+    explanation: "`<th scope=\"row\">` permet au lecteur d'écran d'annoncer l'en-tête de ligne avant chaque valeur."
+    difficulty: moyen
+  - type: truefalse
+    prompt: Une variable CSS déclarée sur `:root` est utilisable dans toute la page, et peut être redéfinie localement sur un composant.
+    answer: true
+    explanation: Les propriétés personnalisées sont héritées. Déclarée sur `:root`, elle atteint tous les éléments ; la redéfinir sur un élément ne change que ses descendants.
+    difficulty: moyen
+  - type: single
+    prompt: Un bouton ne contient que l'icône ✕. Quelle solution rend son nom accessible, en priorité ?
+    choices:
+      - text: "`aria-label=\"Fermer\"` sur le `<button>`"
+        correct: true
+      - text: "`aria-hidden=\"true\"` sur le `<button>`"
+        feedback: Cela cacherait le bouton aux lecteurs d'écran au lieu de le nommer.
+      - text: "`title` seul sur un `<div>` cliquable"
+    explanation: Un vrai `<button>` reçoit le focus au clavier ; `aria-label` lui donne un nom que le lecteur d'écran annonce. Un `div` cliquable ne serait pas atteignable au clavier.
+    difficulty: difficile
   - type: matching
     prompt: Associez chaque élément du cours à son usage.
     pairs:

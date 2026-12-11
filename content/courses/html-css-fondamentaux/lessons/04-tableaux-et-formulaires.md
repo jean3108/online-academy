@@ -253,13 +253,6 @@ questions:
         correct: true
     explanation: "`pattern` applique une expression régulière : `[0-9]{5}` signifie exactement cinq chiffres."
     difficulty: moyen
-  - type: short
-    prompt: Quel attribut de `<input>` nomme la donnée envoyée au serveur ?
-    answers:
-      - name
-      - "`name`"
-    explanation: "`name` est la clé de la donnée dans la requête. Sans lui, le champ n'est pas envoyé."
-    difficulty: moyen
   - type: truefalse
     prompt: Si le navigateur valide un formulaire, le serveur n'a plus besoin de contrôler les données.
     answer: false

@@ -142,7 +142,7 @@ Le **Wi-Fi** (norme IEEE 802.11) remplace le câble par des ondes radio. Il agit
 | Wi-Fi 5 | 802.11ac | 5 GHz | répandu |
 | Wi-Fi 6 / 6E | 802.11ax | 2,4, 5 et 6 GHz (6E) | meilleur en environnement dense |
 
-- **2,4 GHz** : portée plus grande, traverse mieux les murs, mais débit plus faible et bande encombrée (trois canaux sans recouvrement en Europe : 1, 6 et 11, usuels).
+- **2,4 GHz** : portée plus grande, traverse mieux les murs, mais débit plus faible et bande encombrée (les canaux 1, 6 et 11 sont les trois qui ne se recouvrent pas).
 - **5 GHz** : débits supérieurs, portée plus courte, plus de canaux.
 
 Pour la sécurité, ce qui compte est le **protocole de chiffrement** :
