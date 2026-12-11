@@ -72,6 +72,8 @@ const clean = (s: string) =>
     .trim();
 const stripBold = (s: string) => s.replace(/\*\*([^*]+)\*\*/g, "$1");
 const plain = (s: string) => clean(stripBold(s));
+/** Phrases dont le sens dépend du contexte voisin (anaphores) : inutilisables isolées. */
+const ANAPHORIC = /^(c'est|ici|là|cela|ça|il|elle|ils|elles|ce|cet|cette|ces|ceci|voici|voilà|donc|ainsi|puis|alors|mais|et|or|en effet|par exemple|dans ce cas|dans cet|dans cette)\b/i;
 
 function splitSentences(paragraph: string): string[] {
   return paragraph
@@ -172,11 +174,11 @@ function extractFacts(lessons: readonly SourceLesson[]): Facts {
             }
             for (const sentence of splitSentences(clean(p))) {
               const bolds = [...sentence.matchAll(/\*\*([^*]{2,40})\*\*/g)].map((m) => m[1]!);
-              if (bolds.length === 1 && sentence.length >= 40 && sentence.length <= 260 && !sentence.includes("?")) {
+              if (bolds.length === 1 && !ANAPHORIC.test(sentence) && sentence.length >= 40 && sentence.length <= 260 && !sentence.includes("?")) {
                 facts.clozes.push({ sentence, term: plain(bolds[0]!), lesson: title });
               }
               const ps = plain(sentence);
-              if (ps.length >= 50 && ps.length <= 220 && /[.]$/.test(ps) && !ps.includes("?") && !/^(essayez|testez|modifiez|exécutez|regardez|observez|notez|remarquez)/i.test(ps) && !ps.includes(":")) {
+              if (!ANAPHORIC.test(ps) && ps.length >= 50 && ps.length <= 220 && /[.]$/.test(ps) && !ps.includes("?") && !/^(essayez|testez|modifiez|exécutez|regardez|observez|notez|remarquez)/i.test(ps) && !ps.includes(":")) {
                 facts.statements.push({ text: ps, lesson: title });
               }
             }
@@ -472,7 +474,7 @@ function buildCandidates(facts: Facts, lessonsCount: number): Candidate[] {
           return {
             id: newId(),
             type: "single",
-            prompt: c.front.endsWith("?") ? c.front : `${c.front} ?`,
+            prompt: c.front.endsWith("?") ? c.front : `À quoi correspond « ${c.front} » ?`,
             choices: mkChoices([c.back], wrong, rng),
             explanation: `Réponse : ${c.back} (leçon « ${c.lesson} »).`,
             points: 1,

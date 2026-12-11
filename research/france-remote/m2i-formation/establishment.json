@@ -1,0 +1,101 @@
+{
+ "slug": "m2i-formation",
+ "name": "M2i Formation",
+ "kind": "organisme de formation continue",
+ "sector": "privé",
+ "city": "Paris (réseau national, ~40 centres)",
+ "website": "https://www.m2iformation.fr",
+ "summary": "Leader de la formation professionnelle IT/digital/management (3000 formations, plus de 100 000 apprenants/an). Toute l'offre est disponible en présentiel et en classe à distance. Une page « Devenir formateur expert » recrute des formateurs partenaires. Pas de maquettes détaillées par cours pour les formations courtes ; parcours métiers diplômants à distance listés.",
+ "programs": [
+  {
+   "name": "Administrateur·rice d'Infrastructures Sécurisées (parcours métier diplômant)",
+   "level": "bac+3/4 (titre niveau 6)",
+   "certification": "Titre professionnel AIS (niveau non indiqué sur la page ouverte)",
+   "nationalReference": "TP AIS",
+   "modality": "À distance, éligible CPF",
+   "duration": "108 jours (756 h)",
+   "url": "https://macarriere.m2iformation.fr/offres/",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/parcours-metiers-offres.md"
+   ],
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Technicien·ne Supérieur·e Systèmes et Réseaux",
+   "level": "bac+2",
+   "nationalReference": "TP TSSR",
+   "modality": "Sur site (Lyon 791 h ; Saint-Denis 680 h)",
+   "url": "https://macarriere.m2iformation.fr/offres/",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Technicien·ne Informatique de Proximité",
+   "level": "bac+2 (prérequis)",
+   "nationalReference": "TP TIP",
+   "modality": "Sur site à Lyon, 700 h",
+   "url": "https://macarriere.m2iformation.fr/offres/",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Développeur·se Cobol Grand Système (POE)",
+   "level": "prérequis bac+2",
+   "modality": "À distance, 64 jours (448 h)",
+   "url": "https://macarriere.m2iformation.fr/offres/",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Consultant·e SAP Finance",
+   "level": "aucun prérequis",
+   "modality": "À distance, 57 jours (399 h)",
+   "url": "https://macarriere.m2iformation.fr/offres/",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Concepteur·trice de solutions Data",
+   "level": "bac+5",
+   "modality": "Sur site Villeneuve-d'Ascq, 187 jours (1498 h)",
+   "url": "https://macarriere.m2iformation.fr/offres/",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Catalogue IT en classe virtuelle (3000 formations : cloud, cybersécurité, data, DevOps, langages, réseaux, systèmes, IA…)",
+   "level": "formation continue",
+   "modality": "présentiel, classe à distance, blended, e-learning",
+   "url": "https://www.m2iformation.fr/",
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [
+  {
+   "title": "Devenir Formateur Expert M2i Formation",
+   "url": "https://www.m2iformation.fr/devenir-formateur-expert-m2i-formation/",
+   "date": null,
+   "contract": "non précisé (partenariat formateur expert)",
+   "remote": "classe à distance disponible pour toute l'offre",
+   "subjects": [
+    "IT",
+    "IA",
+    "digital",
+    "management"
+   ],
+   "savedFile": "offers/1-devenir-formateur-expert.md"
+  }
+ ],
+ "teachingOpportunities": "Page « Devenir formateur expert » (partenariats pérennes, formation de formateurs proposée), espace formateurs mon-compte/formateurs, standard 01 40 26 09 90. Les offres de la page Recrutement (Conseiller Formation à Bordeaux, Grenoble, Montpellier, Toulouse) sont commerciales, hors enseignement. Statut (indépendant / salarié) non précisé.",
+ "sources": [
+  "https://www.m2iformation.fr/",
+  "https://www.m2iformation.fr/devenir-formateur-expert-m2i-formation/",
+  "https://www.m2iformation.fr/recrutement/",
+  "https://macarriere.m2iformation.fr/offres/",
+  "recherche web (aucune page de conditions formateur indépendant trouvée)"
+ ],
+ "dataQuality": "faible pour les cursus (aucun programme de cours ouvert, liste des parcours seulement) ; moyenne pour le recrutement (page officielle formateur expert ouverte)."
+}

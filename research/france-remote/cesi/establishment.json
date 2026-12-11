@@ -1,0 +1,230 @@
+{
+ "slug": "cesi",
+ "name": "CESI École d'Ingénieurs",
+ "kind": "école d'ingénieurs",
+ "sector": "privé (association)",
+ "city": "Nanterre / multi-campus",
+ "website": "https://www.cesi.fr",
+ "summary": "École d'ingénieurs multi-campus proposant aussi des formations professionnelles à temps partiel. Le cursus informatique « Manager en infrastructures et cybersécurité des SI en distanciel » est 100 % à distance (2 séminaires en présentiel). Recrute des intervenants occasionnels (10 ans d'expérience, 30 interventions/an max).",
+ "programs": [
+  {
+   "name": "Manager en infrastructures et cybersécurité des SI en distanciel",
+   "level": "bac+5 (niveau 7)",
+   "certification": "Certification professionnelle CESI « Manager en infrastructures et cybersécurité des systèmes d'information », RNCP38779, niveau 7 (JO du 12/04/2024)",
+   "nationalReference": null,
+   "modality": "100 % distanciel avec 2 séminaires en présentiel ; formation continue / VAE",
+   "duration": "43 jours sur 12 mois",
+   "url": "https://www.cesi.fr/formation/manager-en-infrastructures-et-cybersecurite-des-si-en-distanciel-2552124/",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/manager-infra-cybersecurite-distanciel.md"
+   ],
+   "detailed": true,
+   "notes": "Prérequis : bac+3 informatique + 3 ans d'expérience ; 18 060 € TTC (2026) ; évaluation : blocs en centre, grand oral, validation en entreprise ; centres Arras, Orléans, Rouen. Heures par module non publiées sur la page.",
+   "courses": [
+    {
+     "name": "Design des infrastructures réseaux",
+     "semesterOrBlock": "Bloc 1 – Concevoir l'infrastructure du SI",
+     "hours": null,
+     "ects": null,
+     "description": "Module du bloc 1 (titre seul sur la page).",
+     "topics": []
+    },
+    {
+     "name": "Design des infrastructures virtuelles et cloud",
+     "semesterOrBlock": "Bloc 1",
+     "hours": null,
+     "ects": null,
+     "description": "Module du bloc 1 (titre seul).",
+     "topics": []
+    },
+    {
+     "name": "Transformation DevSecOps",
+     "semesterOrBlock": "Bloc 1",
+     "hours": null,
+     "ects": null,
+     "description": "Module du bloc 1 (titre seul).",
+     "topics": []
+    },
+    {
+     "name": "Approche augmentée soft skills : Efficacité",
+     "semesterOrBlock": "Bloc 1",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "LOTJ : Concevoir l'infrastructure du système d'information",
+     "semesterOrBlock": "Bloc 1",
+     "hours": null,
+     "ects": null,
+     "description": "Mise en situation professionnelle (LOTJ).",
+     "topics": []
+    },
+    {
+     "name": "Design des infrastructures sécurisées",
+     "semesterOrBlock": "Bloc 2 – Sécuriser les infrastructures du SI",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Audit, normes et règlementation en cybersécurité",
+     "semesterOrBlock": "Bloc 2",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Sécurité du cloud",
+     "semesterOrBlock": "Bloc 2",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Approche augmentée soft skills : Esprit entrepreneur",
+     "semesterOrBlock": "Bloc 2",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "LOTJ : Sécuriser les infrastructures du système d'information",
+     "semesterOrBlock": "Bloc 2",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Supervision du portefeuille projet",
+     "semesterOrBlock": "Bloc 3 – Superviser le portefeuille projets de la DSI",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Plan de management de projet",
+     "semesterOrBlock": "Bloc 3",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Méthodes agiles",
+     "semesterOrBlock": "Bloc 3",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Approche augmentée soft skills : Créativité",
+     "semesterOrBlock": "Bloc 3",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "LOTJ : Superviser le portefeuille projets de la DSI",
+     "semesterOrBlock": "Bloc 3",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Posture du manager",
+     "semesterOrBlock": "Bloc 4 – Manager les équipes et la transformation du SI",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Management du changement",
+     "semesterOrBlock": "Bloc 4",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Urbanisation et gouvernance du SI",
+     "semesterOrBlock": "Bloc 4",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Approche augmentée soft skills : Engagement",
+     "semesterOrBlock": "Bloc 4",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "LOTJ : Manager les équipes et la transformation du SI",
+     "semesterOrBlock": "Bloc 4",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    },
+    {
+     "name": "Team building : cohésion d'équipe",
+     "semesterOrBlock": "Bloc 5 – Certification",
+     "hours": null,
+     "ects": null,
+     "description": "",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "name": "Ingénieur informatique (cycle ingénieur)",
+   "level": "bac+5",
+   "certification": "non vérifié sur page ouverte",
+   "modality": "non précisé",
+   "url": "https://www.cesi.fr",
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [
+  {
+   "title": "Devenir intervenant ou formateur occasionnel",
+   "url": "https://www.cesi.fr/carrieres/devenir-intervenant-cesi/",
+   "date": null,
+   "contract": "formateur occasionnel (convention de formation / portage salarial, facturation, 30 interventions/an max)",
+   "remote": "non précisé",
+   "subjects": [
+    "Informatique",
+    "BTP",
+    "RH",
+    "Management",
+    "Industrie",
+    "QSE"
+   ],
+   "savedFile": "offers/1-devenir-intervenant.md"
+  }
+ ],
+ "teachingOpportunities": "Page « Devenir intervenant » : 10 ans d'expérience requis, profil entreprise, statut formateur occasionnel via convention de formation ou portage salarial, rémunération sur facture, 30 interventions/an. Bouton « Postulez » sur la page. Contact national indiqué dans les résultats de recherche : 0 800 054 568, contact@cesi.fr (non vérifié sur page ouverte). Distanciel non garanti : à demander.",
+ "sources": [
+  "https://www.cesi.fr/carrieres/devenir-intervenant-cesi/",
+  "https://www.cesi.fr/formation/manager-en-infrastructures-et-cybersecurite-des-si-en-distanciel-2552124/",
+  "recherche web (résultats uniquement, non ouverts) : fiches PDF programme détaillée CESI (404 au téléchargement)"
+ ],
+ "dataQuality": "moyenne : modules du cursus distanciel réels (page ouverte) mais sans heures ni contenus ; fiche PDF détaillée inaccessible (404) ; pas d'offre distancielle explicite."
+}

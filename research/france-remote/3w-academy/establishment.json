@@ -1,0 +1,178 @@
+{
+ "slug": "3w-academy",
+ "name": "3W Academy",
+ "kind": "école privée d'informatique",
+ "sector": "privé",
+ "city": "Paris",
+ "website": "https://3wacademy.fr/",
+ "summary": "École informatique parisienne (créée en 2012) : bachelors (bac à bac+3) dont 3e année en classe virtuelle, et MBA spécialisés (bac+4/+5) 100 % en ligne en alternance. Aucune offre d'intervenant publiée.",
+ "programs": [
+  {
+   "name": "Bachelor Développeur Full-stack",
+   "level": "bac+3 (niveau 6)",
+   "certification": "Titre Pro Concepteur développeur d'applications niveau 6, RNCP 37873 (Ministère du Travail)",
+   "nationalReference": "TP CDA (Concepteur Développeur d'Applications)",
+   "modality": "Années 1-2 présentiel Paris ; année 3 en alternance, 80 % distanciel (classe virtuelle Teams, Moodle) / 20 % présentiel",
+   "duration": "3 ans (603 h + 567 h + 455 h)",
+   "url": "https://3wacademy.fr/formations/parcours-post-bac/cycle-bachelor/bachelor-developpeur-full-stack",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/bachelor-full-stack.md"
+   ],
+   "detailed": true,
+   "notes": "Spécificités locales : écoconception/numérique responsable, IA frugale, React/Node/TypeScript, Symfony. La page ne détaille pas le référentiel TP CDA ; contenu par année listé ci-dessous.",
+   "courses": [
+    {
+     "name": "Année 1 – Fondamentaux",
+     "semesterOrBlock": "Année 1 (présentiel)",
+     "hours": 603,
+     "ects": null,
+     "description": "Bases web, programmation, UI/UX, Git, sensibilisation cybersécurité.",
+     "topics": [
+      "Programmation orientée objet (JavaScript, PHP)",
+      "Écoconception UX/UI et interfaces frugales (HTML/CSS, UI/UX)",
+      "Développement front-end et back-end",
+      "Architecture logicielle MVC",
+      "Modélisation de base de données sobres (Merise)",
+      "Fondamentaux du numérique responsable et impacts environnementaux",
+      "Introduction à l'audit et au diagnostic d'un système numérique",
+      "Gestion de projet et écoconception",
+      "Veille, analyse des besoins et conduite du changement responsable",
+      "Mise en ligne d'un site web et gestion de versions avec Git",
+      "RGPD et découverte de la cybersécurité",
+      "Soft skills : communication, culture numérique, langues",
+      "Maquettes avec Figma",
+      "Cybersécurité par challenges (lock picking, hacking éthique) et réseaux"
+     ]
+    },
+    {
+     "name": "Année 2 – Approfondissement",
+     "semesterOrBlock": "Année 2 (présentiel)",
+     "hours": 567,
+     "ects": null,
+     "description": "Frameworks, API, conteneurisation, bases de données, IA légère, cybersécurité.",
+     "topics": [
+      "Frameworks front (React, TypeScript)",
+      "Back-end Node.js et Express (API performantes et sobres)",
+      "TypeScript et applications multicouches",
+      "Programmation IA frugale et Python",
+      "Bases de données NoSQL (MongoDB) et gestion responsable des données",
+      "Conteneurisation et déploiements sobres (Docker)",
+      "Architecture logicielle avancée et UML",
+      "Audit et recommandations d'amélioration",
+      "Diagnostic environnemental d'un SI",
+      "Méthodes agiles, tests unitaires",
+      "Modèles légers d'IA (implémenter, optimiser, utiliser)",
+      "Symfony (PHP)",
+      "Cybersécurité : cryptographie, pentest"
+     ]
+    },
+    {
+     "name": "Année 3 – Spécialisation",
+     "semesterOrBlock": "Année 3 (alternance, 80 % distanciel)",
+     "hours": 455,
+     "ects": null,
+     "description": "Application full stack complète, sécurité, CI/CD, cloud ; spécialisation mobile et API.",
+     "topics": [
+      "Développement complet d'une application full stack performante et sobre",
+      "Architecture React + API Express avec TypeScript",
+      "Gestion de projet agile (Scrum, backlog, Kanban)",
+      "Sécurité avancée (authentification, XSS, SQLi, RGPD)",
+      "Intégration continue et déploiement (CI/CD, GitHub Actions, Docker, tests)",
+      "Bases de données hybrides SQL/NoSQL (PostgreSQL)",
+      "Hébergement et cloud : supervision, sécurité, sauvegarde responsable",
+      "Reporting et pilotage environnemental du numérique",
+      "API robustes (React Native)",
+      "PostgreSQL et Python"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MBA Spécialisé Expert Cybersécurité",
+   "level": "bac+5 (niveau 7)",
+   "certification": "Titre RNCP niveau 7 (code non précisé sur la page ouverte)",
+   "nationalReference": null,
+   "modality": "100 % en ligne (distanciel) et en alternance",
+   "duration": "2 ans (455 h + 455 h)",
+   "url": "https://3wacademy.fr/formations/parcours-post-bac/cycle-expert/mba-cybersecurite",
+   "maquetteUrls": [],
+   "savedFiles": [
+    "sources/mba-cybersecurite.md"
+   ],
+   "detailed": true,
+   "courses": [
+    {
+     "name": "MBA 1 (année 1)",
+     "semesterOrBlock": "Année 1 – distanciel",
+     "hours": 455,
+     "ects": null,
+     "description": "Stratégie SI, analyse des risques, gestion de projet, conception et tests.",
+     "topics": [
+      "Stratégie des SI : gouvernance, architecture, cybersécurité, open data",
+      "Veille technologique et analyse du besoin : risques, RGPD, recommandations",
+      "Gestion de projet SI : agile (Scrum, Kanban), cahier des charges, planification",
+      "Conception et tests : architecture applicative, modélisation des processus, plan de tests",
+      "Analyse des risques et cartographie du SI",
+      "Plans de sécurisation et indicateurs de suivi",
+      "Audit technique et fonctionnel",
+      "Tests d'intrusion, analyses post-incident (forensics)",
+      "Intégration des normes et obligations légales"
+     ]
+    },
+    {
+     "name": "MBA 2 (année 2)",
+     "semesterOrBlock": "Année 2 – distanciel (rentrée sept. 2027)",
+     "hours": 455,
+     "ects": null,
+     "description": "Sécurité avancée, audit, pentest, droit, projet fil rouge.",
+     "topics": [
+      "Architecture et sécurité avancée : cloud sécurisé, cryptographie, hardening, DevSecOps",
+      "Méthodes d'audit et analyse forensics",
+      "Ethical hacking et pentest : méthodologie PTES, outils attaque/défense, cybersécurité applicative",
+      "Sécurité des systèmes embarqués et IoT",
+      "Droit et conformité : RGPD, normes ISO, gestion de crise",
+      "Projet fil rouge et mémoire : audit de sécurité, stratégie cybersécurité, soutenance"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bachelor Développeur Cybersécurité",
+   "level": "bac+3",
+   "url": "https://3wacademy.fr/formations/parcours-post-bac/cycle-bachelor/bachelor-developpeur-cybersecurite",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "Bachelor Développeur Data/IA",
+   "level": "bac+3",
+   "url": "https://3wacademy.fr/formations/parcours-post-bac/cycle-bachelor/bachelor-developpeur-data-ia",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "MBA Spécialisé Expert Data/IA",
+   "level": "bac+5",
+   "url": "https://3wacademy.fr/formations/parcours-post-bac/cycle-expert/mba-data-ia",
+   "detailed": false,
+   "courses": []
+  },
+  {
+   "name": "MBA IA et Data (Digital Marketing & Business IA & Data)",
+   "level": "bac+5",
+   "url": "https://3wacademy.fr/formations/parcours-post-bac/cycle-expert/mba-ia-et-data",
+   "detailed": false,
+   "courses": []
+  }
+ ],
+ "jobOffers": [],
+ "teachingOpportunities": "Aucune page de recrutement d'intervenants (celle de l'index est 404 ; le menu « Carrières » du site concerne les métiers visés par les étudiants). Seule voie : formulaire https://3wacademy.fr/contact ou candidature spontanée. Les cours de l'année 3 et des MBA se font en classe virtuelle (Teams) : un intervenant à distance est donc plausible.",
+ "sources": [
+  "https://3wacademy.fr/",
+  "https://3wacademy.fr/formations/parcours-post-bac/cycle-bachelor/bachelor-developpeur-full-stack",
+  "https://3wacademy.fr/formations/parcours-post-bac/cycle-expert/mba-cybersecurite",
+  "recherche web (aucun résultat de recrutement formateur)"
+ ],
+ "dataQuality": "bonne pour les 2 cursus détaillés (pages officielles ouvertes, thèmes par année, pas de détail par cours/heures) ; faible pour le recrutement (aucune offre)."
+}
