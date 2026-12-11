@@ -1,0 +1,31 @@
+{
+  "region": "montpellier",
+  "max": 30,
+  "scope": "CONTEXTE : étude de marché pour un formateur/enseignant en informatique basé à Montpellier. On recense TOUS les établissements situés à moins de 20 km du centre de Montpellier (Montpellier, Lattes, Pérols, Castelnau-le-Lez, Saint-Jean-de-Védas, Mauguio, Baillargues, Le Crès, Jacou, Clapiers, Grabels, Juvignac, Saint-Clément-de-Rivière, Saint-Gély-du-Fesc, Vendargues, Castries, Saint-Aunès, Palavas, Villeneuve-lès-Maguelone, Fabrègues, Montferrier, etc. — PAS Sète, Lunel, Nîmes, Béziers, Alès) qui proposent des formations en informatique/numérique OU simplement des options/enseignements d'informatique (ex : lycée avec NSI/SNT, BTS SIO, BTS CIEL, CPGE MP2I ; université ; IUT ; école d'ingénieurs ; école privée ; école de commerce/design/jeu vidéo avec cours de code/data ; centre de formation, CFA, GRETA, AFPA, bootcamp, association). Écoles publiques ET privées. Nous sommes en décembre 2026 : privilégie les informations à jour (rentrée 2026-2027).",
+  "angles": [
+    {
+      "key": "public-sup",
+      "prompt": "Enseignement supérieur PUBLIC : Université de Montpellier (Faculté des Sciences : licence informatique, masters informatique et leurs parcours, MIAGE éventuelle, IAE), IUT Montpellier-Sète (BUT Informatique et autres BUT avec info, site de Montpellier), Polytech Montpellier (IG, MI, SE, etc.), Université Paul-Valéry Montpellier 3 (MIASHS, humanités numériques), Institut Agro Montpellier (AgroTIC), CNAM Occitanie à Montpellier, ENSCM, INSPE, DU/formation continue de l'UM, écoles publiques d'art/architecture avec numérique. Recense chaque composante comme un établissement distinct quand elle a sa propre offre de formation."
+    },
+    {
+      "key": "lycees",
+      "prompt": "LYCÉES publics et privés (généraux, technologiques, professionnels) de la zone proposant : spécialité NSI, SNT, STI2D option SIN, bac pro CIEL (ex-SN), BTS SIO (SLAM/SISR), BTS CIEL, CPGE MP2I/MPI/MPSI option info, classes passerelles. Exemples à vérifier (et à compléter) : lycée Joffre, Jean Mermoz, Jules Guesde, Georges Clemenceau, Jean Monnet, Mendès France, Champollion (Lattes), Georges Pompidou (Castelnau), Frédéric Bazille, La Merci, Notre-Dame de la Merci, Nevers, Saint-Joseph Pierre Rouge, lycée de Baillargues/Mauguio/Saint-Clément/Jacou... Utilise Onisep, Parcoursup (carte des formations), sites des lycées, académie de Montpellier."
+    },
+    {
+      "key": "ecoles-privees",
+      "prompt": "ÉCOLES PRIVÉES post-bac d'informatique / numérique / cybersécurité / data / jeu vidéo ayant un campus dans la zone : par ex. Epitech Montpellier, EPSI Montpellier, Montpellier Ynov Campus, ESGI, IPSSI, MyDigitalSchool, Digital Campus, Sup de Vinci, CESI Montpellier, EPF Montpellier, Supinfo, ISCOD, Studi campus, Guardia Cybersecurity School, école IA Microsoft, Holberton, La Capsule, ArtFX, Objectif 3D, ESMA, Brassart, e-artsup, Studio M, ESICAD, Pigier, ESARC, IEF2I, Ipac, Idrac, Montpellier Business School (MSc data/digital), ESG, ISEFAC, etc. Vérifie pour chacune qu'elle a bien un campus à moins de 20 km et liste ses cursus informatiques (bachelor, mastère, BTS SIO, titres RNCP)."
+    },
+    {
+      "key": "centres-formation",
+      "prompt": "CENTRES DE FORMATION PROFESSIONNELLE, CFA, organismes de formation continue, bootcamps et associations de la zone : AFPA (Saint-Jean-de-Védas), GRETA Montpellier Littoral, CCI Hérault / Purple Campus, Simplon Occitanie Montpellier, BeWeb / Fondation FACE Hérault, ADRAR, Human Booster, M2i Formation Montpellier, Dawan Montpellier, ORSYS, ib Cegos, ENI, 2i Tech Academy, Aformac, Doranco, Nextformation, La Passerelle, Passe Numérique, formations France Travail / Région Occitanie (catalogue 'Me former en Occitanie'), CFA de l'enseignement supérieur (CFA EnSup-LR), Compagnons du Devoir, Wild Code School, Le Wagon, écoles de la 2e chance, fablabs, etc. Liste les titres professionnels (DWWM, CDA, TSSR, AIS, concepteur développeur, data...) proposés."
+    },
+    {
+      "key": "offres-emploi",
+      "prompt": "OFFRES D'EMPLOI : recherche les offres d'emploi actuelles ou récentes (2026) de 'formateur informatique', 'formateur développeur web', 'formateur cybersécurité/réseaux/data', 'intervenant informatique', 'enseignant vacataire informatique', 'professeur contractuel NSI/SNT/numérique', 'chargé d'enseignement', 'mentor' localisées à Montpellier et alentours (Indeed, HelloWork, France Travail, Welcome to the Jungle, LinkedIn, Jooble, Glassdoor, sites carrières des écoles, place-emploi-public, académie de Montpellier). Pour chaque offre, identifie l'établissement recruteur → c'est un établissement à recenser. Renseigne jobOffers (titre, url, contrat, matières)."
+    },
+    {
+      "key": "annuaires",
+      "prompt": "ANNUAIRES ET BASES OFFICIELLES : balaye systématiquement Onisep (recherche géolocalisée Montpellier, domaine informatique), Parcoursup (formations informatique à Montpellier), MonMaster, L'Étudiant, Diplomeo, Studyrama, France Compétences / Mon Compte Formation (formations informatiques en présentiel à Montpellier), Carif-Oref Occitanie ('Me former en Occitanie'), annuaire de l'académie de Montpellier, Campus France. Objectif : faire remonter les établissements que les autres angles pourraient manquer (petites écoles, lycées périphériques, organismes peu connus)."
+    }
+  ]
+}
