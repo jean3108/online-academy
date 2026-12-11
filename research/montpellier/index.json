@@ -1,0 +1,848 @@
+{
+  "region": "montpellier",
+  "establishments": [
+    {
+      "priority": 1,
+      "slug": "um-faculte-sciences-informatique",
+      "name": "Université de Montpellier - Faculté des Sciences, département Informatique",
+      "kind": "université",
+      "sector": "public",
+      "city": "Montpellier",
+      "distanceKm": 3,
+      "address": "Campus Triolet, Place Eugène Bataillon, 34095 Montpellier",
+      "website": "https://informatique-fds.edu.umontpellier.fr/",
+      "itOfferings": [
+        "Licence Informatique (L1 portail, L2, L3 dont apprentissage), double licence Maths-Info",
+        "Masters Informatique (Algo, GL, Imagine, IASD, ICo), Master Bioinformatique, CMI",
+        "Master MEEF NSI, master Géomatique"
+      ],
+      "evidenceUrls": [
+        "https://informatique-fds.edu.umontpellier.fr/etudiants/offre-de-formation-licence/",
+        "https://formations.umontpellier.fr/fr/formations/master-XB/master-informatique-ME154.html",
+        "https://informatique-fds.edu.umontpellier.fr/enseignant/recrutement/"
+      ],
+      "jobOfferUrls": [
+        "https://informatique-fds.edu.umontpellier.fr/enseignant/recrutement/"
+      ],
+      "jobOffers": [
+        {
+          "title": "Recrutement de vacataires d'enseignement au département Informatique (procédure permanente)",
+          "url": "https://informatique-fds.edu.umontpellier.fr/enseignant/recrutement/",
+          "contract": "vacations",
+          "remote": "présentiel",
+          "subjects": [
+            "UE licence/master informatique"
+          ],
+          "datePosted": "non daté"
+        }
+      ],
+      "recruitsRemoteTeachers": "non",
+      "notes": "Vacataires via responsable d'UE puis dossier OSE ; aucune offre datée ; enseignement en présentiel. Inclut aussi les départements Maths/Physique/EEA (data, IA)."
+    },
+    {
+      "priority": 2,
+      "slug": "iut-montpellier-sete",
+      "name": "IUT Montpellier-Sète - BUT Informatique (campus Montpellier)",
+      "kind": "iut",
+      "sector": "public",
+      "city": "Montpellier",
+      "distanceKm": 3.5,
+      "address": "99 avenue d'Occitanie, 34296 Montpellier Cedex 5",
+      "website": "https://iut-montpellier-sete.edu.umontpellier.fr/",
+      "itOfferings": [
+        "BUT Informatique (3 parcours, alternance dès la 2e année)",
+        "BUT GEII, BUT TC marketing digital"
+      ],
+      "evidenceUrls": [
+        "https://iut-montpellier-sete.edu.umontpellier.fr/formations/bachelor-universaire-de-technologie/b-u-t-informatique/",
+        "https://www.umontpellier.fr/wp-content/uploads/2025/12/Livret-IUT-SETE-MONTPELLIER-2026-2027.pdf"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "non",
+      "notes": "Environ 400 intervenants professionnels ; aucune offre publiée, contact iutms-info@umontpellier.fr."
+    },
+    {
+      "priority": 3,
+      "slug": "polytech-montpellier",
+      "name": "Polytech Montpellier",
+      "kind": "école d'ingénieurs",
+      "sector": "public",
+      "city": "Montpellier",
+      "distanceKm": 3,
+      "address": "Campus Triolet, 34095 Montpellier Cedex 5",
+      "website": "https://www.polytech.umontpellier.fr/",
+      "itOfferings": [
+        "Ingénieur Informatique DaMS",
+        "Ingénieur Informatique DO (DevOps, apprentissage)",
+        "Ingénieur Systèmes embarqués / MEA",
+        "MS SECNUM sécurité numérique"
+      ],
+      "evidenceUrls": [
+        "https://www.polytech.umontpellier.fr/formation/cycle-ingenieur/informatique/dams-data-science-management-software-architecture",
+        "https://www.polytech.umontpellier.fr/formation/cycle-ingenieur/informatique/do-developpement-informatique-et-exploitation-operationnelle"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "non",
+      "notes": "250 intervenants extérieurs ; aucune offre publiée, approcher les responsables de spécialité."
+    },
+    {
+      "priority": 4,
+      "slug": "epitech-montpellier",
+      "name": "Epitech Montpellier (IONIS)",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 1,
+      "address": "3 place Paul Bec, 34000 Montpellier",
+      "website": "https://www.epitech.eu/ecole-informatique-montpellier/",
+      "itOfferings": [
+        "Programme Grande École bac+5",
+        "Bachelors IA, Cybersécurité, CDA Web",
+        "MSc Cybersécurité, Cloud, Big Data, IA, VR, Robotique",
+        "Coding Academy"
+      ],
+      "evidenceUrls": [
+        "https://www.epitech.eu/ecole-informatique-montpellier/"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Aucune offre d'intervenant trouvée ; contact direct au responsable pédagogique."
+    },
+    {
+      "priority": 5,
+      "slug": "ynov-campus-montpellier",
+      "name": "Ynov Campus Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 3,
+      "address": "61 rue Jacques Derrida, 34000 Montpellier",
+      "website": "https://www.ynov.com/campus/montpellier",
+      "itOfferings": [
+        "BTS SIO SISR/SLAM, BTS CIEL",
+        "Bachelors Informatique, Cybersécurité, IA & data",
+        "Mastères développement, cybersécurité, data, IA, Game Programmer"
+      ],
+      "evidenceUrls": [
+        "https://www.ynov.com/campus/montpellier",
+        "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/montpellier-ynov-campus"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "probable",
+      "notes": "Plus gros catalogue IT privé de la ville ; intervenants professionnels ; aucune annonce publique trouvée."
+    },
+    {
+      "priority": 6,
+      "slug": "epsi-montpellier",
+      "name": "EPSI Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 3.5,
+      "address": "349 rue de la Cavalade, 34000 Montpellier",
+      "website": "https://www.epsi.fr/campus/montpellier/",
+      "itOfferings": [
+        "BTS SIO",
+        "Bachelors Informatique, AI Developer, Admin systèmes/réseaux/cybersécurité",
+        "Experts Cybersécurité, IA & Data, DevOps, Cloud (bac+5)"
+      ],
+      "evidenceUrls": [
+        "https://www.epsi.fr/campus/montpellier/",
+        "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/ecole-privee-des-sciences-informatiques-campus-montpellier"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Alternance ; onglet Carrières du site à examiner."
+    },
+    {
+      "priority": 7,
+      "slug": "cnam-occitanie-montpellier",
+      "name": "Cnam Occitanie - centre de Montpellier",
+      "kind": "organisme formation continue",
+      "sector": "public",
+      "city": "Montpellier",
+      "distanceKm": 5,
+      "address": "989 rue de la Croix Verte, 34000 Montpellier",
+      "website": "https://www.cnam-occitanie.fr/",
+      "itOfferings": [
+        "Licence Informatique générale + certificat cybersécurité (alternance)",
+        "Master Informatique sécurité/cybermenaces (alternance)",
+        "BIM / transitions numériques bâtiment"
+      ],
+      "evidenceUrls": [
+        "https://www.cnam-occitanie.fr/cnam-occitanie/rejoignez-l-equipe-enseignante-du-cnam-occitanie-1625667.kjsp",
+        "https://www.cnam-occitanie.fr/nos-formations-en-alternance/"
+      ],
+      "jobOfferUrls": [
+        "https://www.cnam-occitanie.fr/cnam-occitanie/rejoignez-l-equipe-enseignante-du-cnam-occitanie-1625667.kjsp"
+      ],
+      "jobOffers": [
+        {
+          "title": "Rejoignez l'équipe enseignante du Cnam Occitanie - intervenants recherchés (UE cybersécurité)",
+          "url": "https://www.cnam-occitanie.fr/cnam-occitanie/rejoignez-l-equipe-enseignante-du-cnam-occitanie-1625667.kjsp",
+          "contract": "vacataire",
+          "remote": "présentiel (distanciel non précisé)",
+          "subjects": [
+            "Menaces informatiques",
+            "Contrôle d'accès",
+            "Détection des attaques",
+            "Homologation de sécurité"
+          ],
+          "datePosted": "non datée (actuelle au 10/12/2026)"
+        }
+      ],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Seule offre d'intervenant informatique explicite : UE cybersécurité, candidature par e-mail (cecile.latourelle@lecnam.net). Modalités à distance non précisées."
+    },
+    {
+      "priority": 8,
+      "slug": "simplon-montpellier",
+      "name": "Simplon.co - campus Montpellier / Castelnau-le-Lez",
+      "kind": "bootcamp",
+      "sector": "associatif",
+      "city": "Montpellier",
+      "distanceKm": 5,
+      "address": "",
+      "website": "https://simplon.co/campus/montpellier",
+      "itOfferings": [
+        "Concepteur développeur d'applications, Développeur web, Dev IA",
+        "Data Analyst/Engineer, cybersécurité, réseaux, cloud"
+      ],
+      "evidenceUrls": [
+        "https://simplon.co/campus/montpellier",
+        "https://jobs.makesense.org/fr/jobs/simplonco-formateurrice-developpeurse-en-ia-6V5liBH23mWQHfj6k1ag"
+      ],
+      "jobOfferUrls": [
+        "https://jobs.makesense.org/fr/jobs/simplonco-formateurrice-developpeurse-en-ia-6V5liBH23mWQHfj6k1ag"
+      ],
+      "jobOffers": [
+        {
+          "title": "Formateur·rice développeur·se en IA - Montpellier",
+          "url": "https://jobs.makesense.org/fr/jobs/simplonco-formateurrice-developpeurse-en-ia-6V5liBH23mWQHfj6k1ag",
+          "contract": "CDD",
+          "remote": "présentiel",
+          "subjects": [
+            "IA",
+            "fullstack"
+          ],
+          "datePosted": "2026-02-20"
+        }
+      ],
+      "recruitsRemoteTeachers": "non confirmé",
+      "notes": "Porte d'entrée : lien « Devenir formateur » (/recrutement-formateur). Annonce de février 2026 en présentiel, désormais clôturée."
+    },
+    {
+      "priority": 9,
+      "slug": "lycee-jean-mermoz-montpellier",
+      "name": "Lycée polyvalent Jean Mermoz",
+      "kind": "lycée",
+      "sector": "public",
+      "city": "Montpellier",
+      "distanceKm": 4,
+      "address": "717 avenue Jean Mermoz, 34060 Montpellier",
+      "website": "https://jean-mermoz-montpellier.mon-ent-occitanie.fr/l-etablissement/",
+      "itOfferings": [
+        "BTS SIO SISR/SLAM",
+        "BTS CIEL",
+        "STI2D SIN, spécialité NSI"
+      ],
+      "evidenceUrls": [
+        "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-polyvalent-jean-mermoz"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "non",
+      "notes": "Recrutement Éducation nationale (rectorat)."
+    },
+    {
+      "priority": 10,
+      "slug": "lycee-joffre-montpellier",
+      "name": "Lycée Joffre",
+      "kind": "lycée",
+      "sector": "public",
+      "city": "Montpellier",
+      "distanceKm": 2,
+      "address": "150 allée de la Citadelle, 34000 Montpellier",
+      "website": "https://lycee-joffre-montpellier.mon-ent-occitanie.fr/",
+      "itOfferings": [
+        "Spécialité NSI",
+        "CPGE MP2I, MPSI/MP option info, MPI",
+        "CPES Modélisation et numérique avec l'UM"
+      ],
+      "evidenceUrls": [
+        "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-joffre"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "non",
+      "notes": "Pôle prépa informatique le plus complet ; recrutement Éducation nationale."
+    },
+    {
+      "priority": 11,
+      "slug": "ipssi-montpellier",
+      "name": "IPSSI Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 4,
+      "address": "290 avenue Nina Simone, 34000 Montpellier (fiche tierce)",
+      "website": "https://diplomeo.com/etablissement-ipssi_montpellier-12936",
+      "itOfferings": [
+        "BTS SIO",
+        "Bachelors Informatique/Cybersécurité, SecOps, IA Fullstack DevOps",
+        "Mastères cybersécurité/cloud/IA"
+      ],
+      "evidenceUrls": [
+        "https://diplomeo.com/etablissement-ipssi_montpellier-12936",
+        "https://diplomeo.com/diplomes/176621"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Preuve par annuaire seulement ; site officiel non ouvert ; à confirmer."
+    },
+    {
+      "priority": 12,
+      "slug": "iris-montpellier",
+      "name": "IRIS Montpellier (MediaSchool)",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 3,
+      "address": "1348 avenue Raymond Dugrand, 34000 Montpellier",
+      "website": "https://lexpress-education.com/ecole/iris/",
+      "itOfferings": [
+        "BTS SIO SISR/SLAM",
+        "Bachelor développement web, admin infrastructures sécurisées",
+        "Mastères cybersécurité/dev/big data"
+      ],
+      "evidenceUrls": [
+        "https://lexpress-education.com/ecole/iris/programme/bachelor-developpement-web/",
+        "https://lexpress-education.com/ecole/iris/programme/bts-sio-option-slam/"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Alternance ; site officiel non joignable."
+    },
+    {
+      "priority": 13,
+      "slug": "cesi-montpellier",
+      "name": "CESI campus de Montpellier",
+      "kind": "école d'ingénieurs",
+      "sector": "privé",
+      "city": "Mauguio",
+      "distanceKm": 10,
+      "address": "",
+      "website": "https://montpellier.cesi.fr",
+      "itOfferings": [
+        "Ingénieur Informatique (apprentissage)",
+        "Bachelor CDA, Manager infrastructures et cybersécurité",
+        "Maintenance et support informatique bac+2"
+      ],
+      "evidenceUrls": [
+        "https://montpellier.cesi.fr",
+        "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/cesi-campus-de-montpellier"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Localisation Mauguio selon Onisep, à confirmer ; consulter la page carrière."
+    },
+    {
+      "priority": 14,
+      "slug": "studi-en-ligne",
+      "name": "Studi (école 100 % en ligne)",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne",
+      "distanceKm": 0,
+      "address": "",
+      "website": "https://www.studi.com/fr",
+      "itOfferings": [
+        "Bachelors dev web/Java, BTS SIO SLAM, infrastructures sécurisées, Flutter"
+      ],
+      "evidenceUrls": [
+        "https://www.studi.com/fr",
+        "https://fr.indeed.com/q-studi-emplois.html"
+      ],
+      "jobOfferUrls": [
+        "https://fr.indeed.com/q-studi-emplois.html"
+      ],
+      "jobOffers": [
+        {
+          "title": "Formateur(trice) - Expert(e) Développement web",
+          "url": "https://fr.indeed.com/q-studi-emplois.html",
+          "contract": "inconnu",
+          "remote": "inconnu",
+          "subjects": [
+            "développement web"
+          ],
+          "datePosted": "inconnu"
+        }
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "notes": "Formations 100 % à distance ; annonce formateur développement web vue en résultats de recherche (non rouverte, non datée)."
+    },
+    {
+      "priority": 15,
+      "slug": "afpa-saint-jean-de-vedas",
+      "name": "Afpa - centre de Montpellier / Saint-Jean-de-Védas",
+      "kind": "centre de formation",
+      "sector": "public",
+      "city": "Saint-Jean-de-Védas",
+      "distanceKm": 6,
+      "address": "12 rue Jean Mermoz, Parc de la Lauze, 34430 Saint-Jean-de-Védas",
+      "website": "https://www.afpa.fr",
+      "itOfferings": [
+        "TP Développeur web et web mobile",
+        "TP Concepteur développeur d'applications",
+        "TP TSSR",
+        "TP Administrateur d'infrastructures sécurisées"
+      ],
+      "evidenceUrls": [
+        "https://www.afpa.fr/actualites/vous-recherchez-des-alternants-dans-le-secteur-de-l-informatique-et-ou-du-numerique-l-afpa-de-montpellier-saint-jean-de-vedas-en-occitanie-propose-plusieurs-sessions-en-alternance"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Source de 2023 : offre 2026-2027 à reconfirmer ; contact recrutement.montpellier@afpa.fr."
+    },
+    {
+      "priority": 16,
+      "slug": "dawan-montpellier",
+      "name": "Dawan - centre de Montpellier",
+      "kind": "organisme formation continue",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 1,
+      "address": "26 allée de Mycènes, 34000 Montpellier",
+      "website": "https://www.dawan.fr",
+      "itOfferings": [
+        "TSSR, Admin infrastructures sécurisées",
+        "CDA Python, Développeur web",
+        "Réseaux, sysadmin, sécurité, bureautique"
+      ],
+      "evidenceUrls": [
+        "https://www.dawan.fr/formations/bureautique/formations-windows-et-internet-Montpellier"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Sessions 2027 confirmées ; aucune annonce de formateur trouvée."
+    },
+    {
+      "priority": 17,
+      "slug": "jedha-montpellier",
+      "name": "Jedha Bootcamp - campus Montpellier",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 2,
+      "address": "222 place Ernest Granier, 34000 Montpellier",
+      "website": "https://www.jedha.co/campus/montpellier",
+      "itOfferings": [
+        "Data Fullstack, IA Fullstack, Data Essentials, cybersécurité",
+        "Présentiel ou distanciel"
+      ],
+      "evidenceUrls": [
+        "https://www.jedha.co/campus/montpellier"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Formats à distance existants ; aucune offre de formateur trouvée."
+    },
+    {
+      "priority": 18,
+      "slug": "diginamic-montpellier",
+      "name": "Diginamic Montpellier",
+      "kind": "centre de formation",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 1,
+      "address": "",
+      "website": "https://www.diginamic.fr",
+      "itOfferings": [
+        "Développeur web et mobile (RNCP 37674)",
+        "Concepteur développeur full-stack et IA",
+        "Lead developer / Data engineer"
+      ],
+      "evidenceUrls": [
+        "https://www.francecompetences.fr/recherche/RNCP/37674"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Confiance faible : site non ouvert, information issue de résultats de recherche et France Compétences."
+    },
+    {
+      "priority": 19,
+      "slug": "adrar-formation-montpellier",
+      "name": "ADRAR Formation - Montpellier",
+      "kind": "CFA",
+      "sector": "associatif",
+      "city": "Montpellier",
+      "distanceKm": 1,
+      "address": "",
+      "website": "https://www.adrar-formation.com/formation-montpellier/",
+      "itOfferings": [
+        "Secteur Numérique, TSSR",
+        "Alternance"
+      ],
+      "evidenceUrls": [
+        "https://www.adrar-formation.com/formation-montpellier/"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "probable",
+      "notes": "Page cite 70+ formateurs et un site d'offres d'emploi ; catalogue local exact non confirmé."
+    },
+    {
+      "priority": 20,
+      "slug": "mydigitalschool-montpellier",
+      "name": "MyDigitalSchool Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 1,
+      "address": "",
+      "website": "https://www.mydigitalschool.com/ecole-multimedia-montpellier",
+      "itOfferings": [
+        "Bachelor Développeur web (alternance)",
+        "BTS SIO, cybersécurité, design web"
+      ],
+      "evidenceUrls": [
+        "https://www.mydigitalschool.com/ecole-multimedia-montpellier",
+        "https://diplomeo.com/diplomes/111450"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Campus confirmé ; catalogue local à préciser."
+    },
+    {
+      "priority": 21,
+      "slug": "2i-academy-montpellier",
+      "name": "2i Academy (groupe M2i) Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 2,
+      "address": "",
+      "website": "https://lexpress-education.com/ecole/2i-academy/programme/formation-developpeur-web-web-mobile/",
+      "itOfferings": [
+        "Développeur web et web mobile (RNCP 5, alternance)",
+        "Technicien systèmes et réseaux"
+      ],
+      "evidenceUrls": [
+        "https://lexpress-education.com/ecole/2i-academy/programme/formation-developpeur-web-web-mobile/",
+        "https://diplomeo.com/etablissement-2i_academy_montpellier-23490"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Durée incohérente entre sources ; pas de page officielle ouverte."
+    },
+    {
+      "priority": 22,
+      "slug": "keyce-open-it-perols",
+      "name": "Keyce Informatique / Open IT (Pérols)",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Pérols",
+      "distanceKm": 8,
+      "address": "",
+      "website": "https://www.orientation.com/etablissements/keyce-informatique",
+      "itOfferings": [
+        "BTS SIO, développeur web, TSR",
+        "Bachelors et mastères réseaux/dev"
+      ],
+      "evidenceUrls": [
+        "https://www.orientation.com/etablissements/keyce-informatique"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Annuaire seulement ; site officiel en erreur ; à reconfirmer."
+    },
+    {
+      "priority": 23,
+      "slug": "esicad-montpellier",
+      "name": "ESICAD Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 4,
+      "address": "140 rue Robert Koch, 34090 Montpellier",
+      "website": "https://www.esicad.com/",
+      "itOfferings": [
+        "BTS SIO SISR/SLAM (initial et alternance)",
+        "Secteur Informatique"
+      ],
+      "evidenceUrls": [
+        "https://www.esicad.com/",
+        "https://diplomeo.com/diplomes/7703"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Détail à vérifier sur /formation-informatique."
+    },
+    {
+      "priority": 24,
+      "slug": "artfx-montpellier",
+      "name": "ARTFX Montpellier",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 2,
+      "address": "",
+      "website": "https://artfx.school/",
+      "itOfferings": [
+        "Game Programming",
+        "BTS SIO",
+        "3D/VFX, animation"
+      ],
+      "evidenceUrls": [
+        "https://artfx.school/"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Page officielle : Montpellier, BTS SIO et Game Programming listés."
+    },
+    {
+      "priority": 25,
+      "slug": "upv-miashs",
+      "name": "Université Paul-Valéry Montpellier 3 - MIASHS / Humanités numériques",
+      "kind": "université",
+      "sector": "public",
+      "city": "Montpellier",
+      "distanceKm": 3,
+      "address": "Route de Mende, 34199 Montpellier",
+      "website": "https://www.umpv.fr/",
+      "itOfferings": [
+        "Licence et Master MIASHS (data)",
+        "DU Data scientist / Data analyst",
+        "Master Humanités numériques 100 % à distance"
+      ],
+      "evidenceUrls": [
+        "https://www.umpv.fr/fr/formations/offre-de-formation/diplome-d-universite-niveau-master-UD/sciences-humaines-et-sociales-SHS/diplome-d-universite-data-scientist-JHKKIH5E.html",
+        "https://www.umpv.fr/fr/formations/offre-de-formation/master-lmd-XB/arts-lettres-langues-ALL/master-1-humanites-numeriques-ead-IADYKE28.html"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Aucune offre d'enseignant informatique le 10/12/2026 ; contact ufr6.fc@umpv.fr."
+    },
+    {
+      "priority": 26,
+      "slug": "um-faculte-economie",
+      "name": "Université de Montpellier - Faculté d'Économie (DU Big Data / Data Analyst)",
+      "kind": "université",
+      "sector": "public",
+      "city": "Montpellier",
+      "distanceKm": 1.5,
+      "address": "Espace Richter, 34960 Montpellier",
+      "website": "https://economie.edu.umontpellier.fr/",
+      "itOfferings": [
+        "DU Big Data, Data Science sous Python (hybride Zoom)",
+        "DU Data Analyst, master Économie numérique"
+      ],
+      "evidenceUrls": [
+        "https://formations-en.umontpellier.fr/fr/formations/diplome-universite-niv-form-bac-4-UE/diplome-d-universite-big-data-data-science-et-analyse-des-risques-sous-python-JHVOG40I.html"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "DU hybride : piste pour intervenant Python/data ; aucune offre."
+    },
+    {
+      "priority": 27,
+      "slug": "avama-mauguio",
+      "name": "AVAMA Association - campus Montpellier (Mauguio)",
+      "kind": "CFA",
+      "sector": "associatif",
+      "city": "Mauguio",
+      "distanceKm": 10,
+      "address": "380 rue du Salaison, 34130 Mauguio",
+      "website": "https://www.orientation.com/etablissements/avama-formations",
+      "itOfferings": [
+        "Administrateur systèmes, réseaux et cybersécurité (bac+3, alternance)"
+      ],
+      "evidenceUrls": [
+        "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/avama-campus-de-montpellier/administrateur-systemes-reseaux-et-cybersecurite"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Site officiel non ouvert."
+    },
+    {
+      "priority": 28,
+      "slug": "lycee-pierre-rouge-montferrier",
+      "name": "Lycée privé Saint-Joseph Pierre Rouge",
+      "kind": "lycée",
+      "sector": "privé sous contrat",
+      "city": "Montferrier-sur-Lez",
+      "distanceKm": 9,
+      "address": "600 avenue du campus Agropolis, 34980 Montferrier-sur-Lez",
+      "website": "http://www.pierrerouge.com",
+      "itOfferings": [
+        "Bac pro CIEL, BTS CIEL option B",
+        "STI2D SIN, spécialité NSI"
+      ],
+      "evidenceUrls": [
+        "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-prive-polyvalent-saint-joseph-pierre-rouge"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Privé sous contrat : recrutement direct possible, à vérifier."
+    },
+    {
+      "priority": 29,
+      "slug": "lycee-champollion-lattes",
+      "name": "Lycée polyvalent Jean-François Champollion",
+      "kind": "lycée",
+      "sector": "public",
+      "city": "Lattes",
+      "distanceKm": 8,
+      "address": "34970 Lattes",
+      "website": "https://jean-francois-champollion-lattes.mon-ent-occitanie.fr/",
+      "itOfferings": [
+        "Spécialité NSI",
+        "STI2D SIN",
+        "BTS ERPC plurimédia"
+      ],
+      "evidenceUrls": [
+        "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/lycee-polyvalent-champollion"
+      ],
+      "jobOfferUrls": [],
+      "jobOffers": [],
+      "recruitsRemoteTeachers": "inconnu",
+      "notes": "Label lycée des métiers du numérique."
+    },
+    {
+      "priority": 30,
+      "slug": "h3-campus-montpellier",
+      "name": "H3 Campus (Montpellier)",
+      "kind": "centre de formation",
+      "sector": "privé",
+      "city": "Montpellier",
+      "distanceKm": 1,
+      "address": "",
+      "website": "https://www.the-intelligence-academy.com/job-board/offre/formateur-formatrice-claude-ia-generative-freelance-h3-campus-199019",
+      "itOfferings": [
+        "Formations IA générative pour salariés en Occitanie"
+      ],
+      "evidenceUrls": [
+        "https://www.the-intelligence-academy.com/job-board/offre/formateur-formatrice-claude-ia-generative-freelance-h3-campus-199019"
+      ],
+      "jobOfferUrls": [
+        "https://www.the-intelligence-academy.com/job-board/offre/formateur-formatrice-claude-ia-generative-freelance-h3-campus-199019",
+        "https://www.the-intelligence-academy.com/job-board/offre/formateur-formatrice-claude-ia-generative-freelance-h3-campus-online-199190"
+      ],
+      "jobOffers": [
+        {
+          "title": "Formateur/Formatrice Claude (IA générative) - Freelance",
+          "url": "https://www.the-intelligence-academy.com/job-board/offre/formateur-formatrice-claude-ia-generative-freelance-h3-campus-199019",
+          "contract": "Freelance",
+          "remote": "inconnu",
+          "subjects": [
+            "IA générative"
+          ],
+          "datePosted": "2026"
+        },
+        {
+          "title": "Formateur Claude - Freelance, H3 Campus Online",
+          "url": "https://www.the-intelligence-academy.com/job-board/offre/formateur-formatrice-claude-ia-generative-freelance-h3-campus-online-199190",
+          "contract": "Freelance",
+          "remote": "inconnu",
+          "subjects": [
+            "IA générative"
+          ],
+          "datePosted": "2026"
+        }
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "notes": "Deux annonces freelance 2026 (dont H3 Campus Online) ; modalité distance non précisée."
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Guardia Cybersecurity School",
+      "reason": "Contradictoire : campus en ligne selon une page, aucun campus Montpellier selon une autre"
+    },
+    {
+      "name": "ESGI Montpellier",
+      "reason": "Absent de la liste officielle des campus"
+    },
+    {
+      "name": "Pigier Montpellier",
+      "reason": "Aucune formation informatique"
+    },
+    {
+      "name": "Lycée privé Nevers",
+      "reason": "Aucune formation informatique"
+    },
+    {
+      "name": "Lycée privé Notre-Dame de la Merci",
+      "reason": "Pas de NSI"
+    },
+    {
+      "name": "Lycée professionnel Pierre Mendès France",
+      "reason": "Aucune formation informatique"
+    },
+    {
+      "name": "CoderDojo Montpellier",
+      "reason": "Association probablement inactive, aucune activité 2026"
+    },
+    {
+      "name": "UGECAM Occitanie",
+      "reason": "Annonce de 2025 expirée (404)"
+    },
+    {
+      "name": "Mon Campus",
+      "reason": "Domaine informatique non confirmé, annonce 404"
+    },
+    {
+      "name": "Rectorat de l'académie de Montpellier",
+      "reason": "Annonce hors académie, dépubliée"
+    },
+    {
+      "name": "IESCA Montpellier",
+      "reason": "Aucune filière informatique confirmée"
+    },
+    {
+      "name": "GRETA CFA Montpellier Littoral",
+      "reason": "Aucune formation informatique confirmée (bureautique/Pix)"
+    },
+    {
+      "name": "Liora, INFODI, Notos",
+      "reason": "Organismes en ligne ou non vérifiés, uniquement via comparateur"
+    },
+    {
+      "name": "Purple Campus, Institut G4, ESILV, MBS, Digital Campus, e-artsup, ESMA, Brassart",
+      "reason": "Offre informatique faible ou non confirmée : hors top 30"
+    },
+    {
+      "name": "Lycées NSI (Combes, Clemenceau, Bazille, Jean Monnet, Guesde, Pompidou, Jean Jaurès)",
+      "reason": "Spécialité NSI seulement, recrutement Éducation nationale : hors top 30"
+    },
+    {
+      "name": "Facultés UM (Éducation, IAE, MOMA, Droit, ESN, SFC), Paul-Valéry UFR1/3, Institut Agro, AgroParisTech, ENSCM, ENSAM, EPF, CFA EnSup-LR, Joffre CPES, Jean Monnet CCPM",
+      "reason": "Informatique d'appui ou composantes déjà couvertes : hors top 30"
+    },
+    {
+      "name": "Ynov, EPSI, Epitech, IPSSI, IRIS, MyDigitalSchool, Studi, CESI, Simplon (doublons)",
+      "reason": "Fusionnés dans l'entrée principale"
+    }
+  ]
+}
