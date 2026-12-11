@@ -1,0 +1,1371 @@
+{
+  "region": "france-remote",
+  "establishments": [
+    {
+      "slug": "openclassrooms",
+      "name": "OpenClassrooms",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne (siège Paris)",
+      "address": "100% en ligne",
+      "distanceKm": 0,
+      "website": "https://openclassrooms.com",
+      "itOfferings": [
+        "Développeur web / full stack",
+        "Data / IA",
+        "Cybersécurité (dont EU Cybersecurity Skills Bootcamp)",
+        "Systèmes et réseaux"
+      ],
+      "recruitsRemoteTeachers": "oui (preuve)",
+      "jobOffers": [
+        {
+          "title": "Programme Mentors : candidature permanente (CV + vidéo), séances en visio",
+          "url": "https://mentors.openclassrooms.com/en",
+          "remote": "100% distanciel",
+          "contract": "Freelance, 25-40 EUR/h par étudiant",
+          "datePosted": "permanente",
+          "subjects": [
+            "développement",
+            "data",
+            "IA",
+            "cybersécurité"
+          ]
+        },
+        {
+          "title": "Mentor EU Cybersecurity Skills Bootcamp (pourvue)",
+          "url": "https://mentors.openclassrooms.com/jobs/6063453-eu-cybersecurity-skills-bootcamp",
+          "remote": "100% distanciel",
+          "contract": "Prestataire indépendant",
+          "datePosted": "clôturée",
+          "subjects": [
+            "cybersécurité"
+          ]
+        }
+      ],
+      "evidenceUrls": [
+        "https://mentors.openclassrooms.com/en",
+        "https://mentors.openclassrooms.com/en-GB/jobs",
+        "https://openclassrooms.com/fr/courses/5154936-devenez-mentor-chez-openclassrooms"
+      ],
+      "notes": "Au 11/12/2026 la page d'offres n'affiche que 2 missions santé US ; candidature spontanée possible. Statut freelance/société requis, 2 ans d'expérience minimum.",
+      "priority": 1
+    },
+    {
+      "slug": "cned",
+      "name": "CNED (Centre national d'enseignement à distance)",
+      "kind": "organisme public d'enseignement à distance",
+      "sector": "public",
+      "city": "Poitiers / Futuroscope (activité 100% à distance)",
+      "address": "Téléport 2, Chasseneuil-du-Poitou",
+      "distanceKm": 0,
+      "website": "https://www.cned.fr",
+      "itOfferings": [
+        "BTS CIEL (cybersécurité, informatique et réseaux) à distance",
+        "BTS SIO à distance",
+        "Assistant en cybersécurité (400 h)"
+      ],
+      "recruitsRemoteTeachers": "oui (preuve)",
+      "jobOffers": [
+        {
+          "title": "Vacataires pédagogiques : correction, e-tutorat, classes virtuelles (vivier permanent)",
+          "url": "https://www.cned.fr/espace-recrutement/assurer-des-missions-daccompagnement-pedagogique",
+          "remote": "100% distanciel",
+          "contract": "Vacation",
+          "datePosted": "permanente",
+          "subjects": [
+            "cybersécurité",
+            "informatique"
+          ]
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.cned.fr/espace-recrutement/assurer-des-missions-daccompagnement-pedagogique",
+        "https://www.cned.fr/bts/bts-cybersecurite-informatique-et-reseaux-electronique"
+      ],
+      "notes": "Priorité aux enseignants de l'Éducation nationale ; la cybersécurité est citée comme discipline ouverte à d'autres profils.",
+      "priority": 2
+    },
+    {
+      "slug": "afpa-territoire-digital",
+      "name": "Afpa - Territoire Digital",
+      "kind": "organisme formation continue",
+      "sector": "public",
+      "city": "Montreuil (télétravail national)",
+      "address": "3 rue Franklin, 93100 Montreuil",
+      "distanceKm": 0,
+      "website": "https://www.afpa.fr/centre/territoire-digital",
+      "itOfferings": [
+        "Développeur web et web mobile (100% à distance)",
+        "Concepteur développeur d'applications",
+        "TSSR",
+        "Administrateur infrastructures sécurisées"
+      ],
+      "recruitsRemoteTeachers": "oui (preuve)",
+      "jobOffers": [
+        {
+          "title": "Formateur Systèmes et Réseaux 100% à distance (Montreuil)",
+          "url": "https://candidat.francetravail.fr/offres/recherche/detail/3942795",
+          "remote": "100% distanciel",
+          "contract": "CDI",
+          "datePosted": "2025-04-09 (probablement expirée, 404)",
+          "subjects": [
+            "systèmes et réseaux"
+          ]
+        },
+        {
+          "title": "Formateur informatique 100% à distance (mission La Poste)",
+          "url": "https://espace-emploi.agefiph.fr/candidat/offres/offre-d-emploi-formateur-informatique-h-f-montreuil-ile-de-france-cdi-21415445",
+          "remote": "100% distanciel",
+          "contract": "CDI",
+          "datePosted": "2025",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.afpa.fr/centre/territoire-digital",
+        "https://www.afpa.fr/formation/nos-formations-nos-domaines/cent-pour-cent-a-distan-1",
+        "https://www.afpa.fr/afpa/connaitre-l-afpa/l-afpa-recrute"
+      ],
+      "notes": "Annonces connues datant de 2025, à revérifier ; recruteur récurrent de formateurs à distance.",
+      "priority": 3
+    },
+    {
+      "slug": "ironhack",
+      "name": "Ironhack (campus remote, France)",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.ironhack.com/fr",
+      "itOfferings": [
+        "Développement Web avec IA",
+        "Data Analytics / Data Science & ML",
+        "Cybersécurité",
+        "DevOps & Cloud"
+      ],
+      "recruitsRemoteTeachers": "oui (preuve)",
+      "jobOffers": [
+        {
+          "title": "Lead Frontend Instructor Vue.js & AI (francophone, remote)",
+          "url": "https://dailyremote.com/remote-job/lead-frontend-instructor-vue-js-ai-french-speaking-5168294",
+          "remote": "100% distanciel",
+          "contract": "Freelance",
+          "datePosted": "mi-2026, statut inconnu",
+          "subjects": []
+        },
+        {
+          "title": "Lead Teacher Data Engineering 100% remote",
+          "url": "https://dynamitejobs.com/company/ironhack/remote-job/lead-teacher-data-engineering-100-remote",
+          "remote": "100% distanciel",
+          "contract": "Freelance",
+          "datePosted": "20/08/2026, fermée",
+          "subjects": []
+        },
+        {
+          "title": "AI Product Management Lead Teacher 100% remote",
+          "url": "https://ironhackers.teamtailor.com/jobs/8091709",
+          "remote": "100% distanciel",
+          "contract": "",
+          "datePosted": "inactive",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.ironhack.com/fr",
+        "https://ironhackers.teamtailor.com/jobs"
+      ],
+      "notes": "Recruteur régulier de lead instructors freelance 100% remote ; cours souvent en anglais. Surveiller la page Teamtailor.",
+      "priority": 4
+    },
+    {
+      "slug": "simplon",
+      "name": "Simplon.co",
+      "kind": "centre de formation",
+      "sector": "associatif",
+      "city": "Montreuil (réseau national, présentiel/distanciel)",
+      "address": "Montreuil (93)",
+      "distanceKm": 0,
+      "website": "https://simplon.co",
+      "itOfferings": [
+        "Développeur web et web mobile",
+        "Data analyst / data engineer",
+        "Développeur IA",
+        "Cybersécurité (POEC)"
+      ],
+      "recruitsRemoteTeachers": "oui (preuve)",
+      "jobOffers": [
+        {
+          "title": "Formateur.rice IA RH : prompting, éthique (1 jour, remote)",
+          "url": "https://www.welcometothejungle.com/fr/companies/simplon-co-1/jobs/formateur-rice-ia-rh-cas-d-usage-prompting-ethique-france_montreuil",
+          "remote": "100% distanciel",
+          "contract": "Freelance 500 EUR/jour",
+          "datePosted": "~novembre 2026",
+          "subjects": [
+            "IA",
+            "prompting"
+          ]
+        },
+        {
+          "title": "Formateur.rice Data Engineer (Villeurbanne, TJM 400 EUR)",
+          "url": "https://www.welcometothejungle.com/en/companies/simplon-co-1/jobs/formateur-rice-data-engineer_villeurbanne_SIMPL_oRo53RM",
+          "remote": "inconnu",
+          "contract": "Freelance",
+          "datePosted": "~novembre 2026",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://simplon.co",
+        "https://www.welcometothejungle.com/fr/companies/simplon-co-1/jobs/formateur-rice-ia-rh-cas-d-usage-prompting-ethique-france_montreuil"
+      ],
+      "notes": "Publie régulièrement des missions freelance de formateur ; seule l'offre IA RH est confirmée distancielle.",
+      "priority": 5
+    },
+    {
+      "slug": "the-intelligence-academy",
+      "name": "The Intelligence Academy",
+      "kind": "organisme formation continue",
+      "sector": "privé",
+      "city": "En ligne (France, DOM, Belgique, Suisse)",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.the-intelligence-academy.com",
+      "itOfferings": [
+        "IA appliquée, prompting, automatisation (n8n), Claude Code"
+      ],
+      "recruitsRemoteTeachers": "oui (preuve)",
+      "jobOffers": [
+        {
+          "title": "Recrutement permanent de formateurs freelance, coaching individuel IA en visio",
+          "url": "https://www.the-intelligence-academy.com/devenir-formateur",
+          "remote": "100% distanciel",
+          "contract": "Freelance, 50 EUR/h",
+          "datePosted": "permanente",
+          "subjects": [
+            "IA",
+            "automatisation"
+          ]
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.the-intelligence-academy.com/devenir-formateur",
+        "https://www.the-intelligence-academy.com/devenir-formateur/expert-metier"
+      ],
+      "notes": "Test technique vidéo puis entretien, 5 ans d'expérience métier. Sert aussi de job-board relayant des offres de formateurs IT.",
+      "priority": 6
+    },
+    {
+      "slug": "alphorm",
+      "name": "Alphorm",
+      "kind": "plateforme e-learning",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "Paris (en ligne)",
+      "distanceKm": 0,
+      "website": "https://www.alphorm.com",
+      "itOfferings": [
+        "650+ formations vidéo IT : cybersécurité, IA, cloud, DevOps, réseaux, développement"
+      ],
+      "recruitsRemoteTeachers": "oui (preuve)",
+      "jobOffers": [
+        {
+          "title": "Formateur IT indépendant (création de contenu vidéo)",
+          "url": "https://weworkremotely.com/remote-jobs/alphorm-formateur-it-independant-cybersecurite-ia-cloud-devops-et-reseaux",
+          "remote": "100% distanciel",
+          "contract": "Indépendant",
+          "datePosted": "non vérifiée (403)",
+          "subjects": [
+            "cybersécurité",
+            "IA",
+            "cloud",
+            "DevOps",
+            "réseaux"
+          ]
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.alphorm.com",
+        "https://www.the-intelligence-academy.com/job-board/offre/formateur-it-independant-cybersecurite-ia-cloud-devops-et-reseaux-alphorm-25154"
+      ],
+      "notes": "Rubrique 'Devenir formateur' sur le site (170+ formateurs). Annonce relayée datée de février 2026.",
+      "priority": 7
+    },
+    {
+      "slug": "studi",
+      "name": "Studi",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne (Niort / Montpellier)",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.studi.com",
+      "itOfferings": [
+        "Bachelor Développement web, Cybersécurité, Data",
+        "Graduate Développeur web et mobile",
+        "MBA Informatique / Cybersécurité",
+        "BTS SIO"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [
+        {
+          "title": "Formateur pour adultes BU Design/IA (alternance)",
+          "url": "https://career.studi.com/jobs/8844318-formateur-pour-adultes-bu-design-ia-f-h-alternance",
+          "remote": "inconnu",
+          "contract": "Alternance",
+          "datePosted": "",
+          "subjects": []
+        },
+        {
+          "title": "Candidature spontanée",
+          "url": "https://career.studi.com/jobs/1842218-candidature-spontanee",
+          "remote": "inconnu",
+          "contract": "",
+          "datePosted": "",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.studi.com/fr/formation-a-distance/informatique",
+        "https://career.studi.com/jobs"
+      ],
+      "notes": "École 100% en ligne ; aucune offre IT 100% distancielle confirmée en déc. 2026 ; candidature spontanée possible.",
+      "priority": 8
+    },
+    {
+      "slug": "livementor",
+      "name": "LiveMentor",
+      "kind": "plateforme e-learning",
+      "sector": "privé",
+      "city": "Paris (missions 100% télétravail)",
+      "address": "Paris",
+      "distanceKm": 0,
+      "website": "https://www.welcometothejungle.com/fr/companies/livementor",
+      "itOfferings": [
+        "Agents IA et automatisations (n8n, Make)",
+        "Intervenants développeurs (Angular, React, Vue)"
+      ],
+      "recruitsRemoteTeachers": "oui (preuve)",
+      "jobOffers": [
+        {
+          "title": "Mentor - Encadrement à la création d'agents IA",
+          "url": "https://www.welcometothejungle.com/fr/companies/livementor/jobs/mentor-encadrement-a-la-creation-d-agents-ia_paris",
+          "remote": "100% distanciel",
+          "contract": "Freelance",
+          "datePosted": "candidatures dès 19/10/2026, clôturée",
+          "subjects": [
+            "agents IA",
+            "n8n",
+            "Make"
+          ]
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.welcometothejungle.com/fr/companies/livementor/jobs/mentor-encadrement-a-la-creation-d-agents-ia_paris"
+      ],
+      "notes": "Recrute régulièrement des mentors freelance à distance ; offre actuelle clôturée.",
+      "priority": 9
+    },
+    {
+      "slug": "codeur-com",
+      "name": "Codeur.com",
+      "kind": "place de marché freelance",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.codeur.com",
+      "itOfferings": [
+        "Missions de formation : IA, agents IA/RAG, SharePoint, web, cybersécurité"
+      ],
+      "recruitsRemoteTeachers": "oui (preuve)",
+      "jobOffers": [
+        {
+          "title": "Formateur développeur SharePoint en distanciel",
+          "url": "https://www.codeur.com/projects/490042-formateur-developpeur-sharepoint-en-distanciel",
+          "remote": "100% distanciel",
+          "contract": "Mission freelance",
+          "datePosted": "2026-09-21, fermée",
+          "subjects": []
+        },
+        {
+          "title": "Formateur bootcamp Agents IA / RAG / MCP",
+          "url": "https://www.codeur.com/projects/488039-recherche-formateur-bootcamp-agents-ia-rag-mcp-claude-mistral",
+          "remote": "100% distanciel",
+          "contract": "Mission freelance",
+          "datePosted": "2026-08-10, fermée",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.codeur.com/formateur",
+        "https://www.codeur.com/projects/490042-formateur-developpeur-sharepoint-en-distanciel"
+      ],
+      "notes": "Marketplace, pas un établissement : utile pour la veille de missions ponctuelles.",
+      "priority": 10
+    },
+    {
+      "slug": "le-wagon",
+      "name": "Le Wagon",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "Paris / online",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.lewagon.com/fr/data-science-course",
+      "itOfferings": [
+        "Web development (online ou campus)",
+        "Data Science & IA (RNCP38616)",
+        "Data Analytics"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [
+        {
+          "title": "Teaching & Teaching Assistants (page carrières)",
+          "url": "https://lewagon.teamtailor.com/departments/teaching-teaching-assistants",
+          "remote": "inconnu",
+          "contract": "",
+          "datePosted": "",
+          "subjects": []
+        },
+        {
+          "title": "AI Product Builder specialist - Teacher",
+          "url": "https://www.collective.work/jobs/fr/ai-product-builder-specialist-teacher-an0q",
+          "remote": "inconnu",
+          "contract": "Freelance",
+          "datePosted": "expirée",
+          "subjects": [
+            "IA"
+          ]
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.lewagon.com/fr/data-science-course",
+        "https://lewagon.teamtailor.com"
+      ],
+      "notes": "Formation online confirmée ; aucune offre online FR ouverte constatée.",
+      "priority": 11
+    },
+    {
+      "slug": "wild-code-school",
+      "name": "Wild Code School (groupe Simplon)",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "Campus + remote",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.wildcodeschool.com/en-gb/campus/remote",
+      "itOfferings": [
+        "Développeur Web Full-Stack",
+        "Data Analyst & IA",
+        "TSSR / Admin système DevOps",
+        "Alternance 100% à distance"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [
+        {
+          "title": "Formateur TSSR - CDD ou freelance",
+          "url": "https://www.welcometothejungle.co/en/companies/wild-code-school",
+          "remote": "inconnu",
+          "contract": "CDD / Freelance",
+          "datePosted": "",
+          "subjects": []
+        },
+        {
+          "title": "Formateur JS (Lyon)",
+          "url": "https://www.welcometothejungle.co/companies/wild-code-school/jobs/formateur-js-h-f_lyon",
+          "remote": "inconnu",
+          "contract": "",
+          "datePosted": "",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.wildcodeschool.com/en-gb/campus/remote"
+      ],
+      "notes": "Offres vues via recherche uniquement ; candidature spontanée à tenter.",
+      "priority": 12
+    },
+    {
+      "slug": "oclock",
+      "name": "O'clock",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://oclock.io",
+      "itOfferings": [
+        "Développement web",
+        "Cybersécurité et infrastructure",
+        "IA & no-code"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://oclock.io"
+      ],
+      "notes": "École 100% en ligne en téléprésentiel (cours live) ; aucune offre datée trouvée.",
+      "priority": 13
+    },
+    {
+      "slug": "la-capsule",
+      "name": "La Capsule",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "Paris / 100% à distance",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.lacapsule.academy",
+      "itOfferings": [
+        "Développeur web & mobile augmenté IA",
+        "Data Analyst & IA",
+        "Cloud & DevOps"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.lacapsule.academy"
+      ],
+      "notes": "Sessions 100% à distance, rentrée 4 janvier 2027 ; pas d'offre trouvée.",
+      "priority": 14
+    },
+    {
+      "slug": "liora",
+      "name": "Liora (ex DataScientest)",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://liora.io",
+      "itOfferings": [
+        "Data Science / Analyst / Engineer",
+        "IA",
+        "Cybersécurité (RNCP 7)",
+        "Cloud & Dev"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://liora.io/methode-pedagogique"
+      ],
+      "notes": "Masterclasses en visio animées par des experts ; site non joignable lors du test technique (000), à revérifier.",
+      "priority": 15
+    },
+    {
+      "slug": "icademie",
+      "name": "Icademie",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne (Toulon / Paris)",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.icademie.com",
+      "itOfferings": [
+        "Scrum Master",
+        "Ingénieur cybersécurité",
+        "Concepteur développeur d'applications"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.icademie.com/etude/guide-informaticien"
+      ],
+      "notes": "Formations informatiques Bac+2 à Bac+5 exclusivement à distance ; aucune offre trouvée.",
+      "priority": 16
+    },
+    {
+      "slug": "ipssi",
+      "name": "IPSSI (cursus 100% à distance)",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Paris / en ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/",
+      "itOfferings": [
+        "Bachelor Cybersécurité & Cloud",
+        "Mastère Cybersécurité, Hacking, Cloud",
+        "Big Data, IA & Dév"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://ecole-ipssi.com/ecole-informatique-distance-en-ligne/bachelor-cybersecurite-cloud-distance/"
+      ],
+      "notes": "Cours en visio (Teams) par des intervenants ; pas de page recrutement, contacter l'école.",
+      "priority": 17
+    },
+    {
+      "slug": "connect-ynov-campus",
+      "name": "Connect Ynov Campus (Ynov)",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "En ligne (siège Mérignac)",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.ynov.com",
+      "itOfferings": [
+        "Mastère IA",
+        "Mastère Cybersécurité",
+        "Mastère Data Engineer",
+        "Mastère Full Stack"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.ynov.com/ynov-recrute"
+      ],
+      "notes": "Campus 100% en ligne ; l'URL de la page Connect a répondu 404 lors du contrôle, page recrutement à vérifier.",
+      "priority": 18
+    },
+    {
+      "slug": "alyra",
+      "name": "Alyra (école Blockchain & IA)",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.alyra.fr",
+      "itOfferings": [
+        "Développement blockchain",
+        "Développement IA"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.alyra.fr"
+      ],
+      "notes": "100% en ligne, lives en soirée, nombreux experts intervenants ; aucune offre trouvée.",
+      "priority": 19
+    },
+    {
+      "slug": "eni-ecole-informatique",
+      "name": "ENI École Informatique",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Nantes (campus en ligne)",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.eni-ecole.fr/",
+      "itOfferings": [
+        "Développeur Full-Stack IA",
+        "Administrateur système DevOps",
+        "Expert sécurité digitale"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.eni-ecole.fr/"
+      ],
+      "notes": "Campus en ligne listé sur le site ; aucune offre d'intervenant trouvée.",
+      "priority": 20
+    },
+    {
+      "slug": "diginamic",
+      "name": "Diginamic",
+      "kind": "centre de formation",
+      "sector": "privé",
+      "city": "Montpellier / en ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.diginamic.fr",
+      "itOfferings": [
+        "Concepteur développeur d'applications full stack et IA",
+        "Data engineer"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.onisep.fr/ressources/structures-enseignement/occitanie/herault/diginamic"
+      ],
+      "notes": "Site protégé (403 au contrôle) ; formations à distance annoncées via recherche ; aucune offre trouvée.",
+      "priority": 21
+    },
+    {
+      "slug": "skill-and-you-educatel",
+      "name": "Skill and You / Educatel (groupe Studi)",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.skillandyou.com",
+      "itOfferings": [
+        "Technicien informatique de proximité (RNCP, 100% à distance)",
+        "TSSR",
+        "Technicien d'assistance informatique"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.skillandyou.com/fr/formations/web-informatique/titre-professionnel-technicien-assistance-en-informatique",
+        "https://www.educatel.fr/formation/web-informatique/technicien-informatique"
+      ],
+      "notes": "Marque 100% à distance avec tuteurs pédagogiques ; aucune offre trouvée.",
+      "priority": 22
+    },
+    {
+      "slug": "iscod",
+      "name": "ISCOD",
+      "kind": "école en ligne",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.iscod.fr",
+      "itOfferings": [
+        "Cursus Business & IT en ligne en alternance"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.iscod.fr"
+      ],
+      "notes": "Détail des cursus IT et recrutement non vérifiés.",
+      "priority": 23
+    },
+    {
+      "slug": "aivancity",
+      "name": "aivancity (Online MSc Applied AI & Data Science)",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Paris / Cachan / en ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.aivancity.ai/",
+      "itOfferings": [
+        "Online MSc Applied AI and Data Science (100% en ligne)"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.aivancity.ai/"
+      ],
+      "notes": "Programme 100% en ligne affiché sur le site ; aucune offre trouvée.",
+      "priority": 24
+    },
+    {
+      "slug": "cnam-informatique",
+      "name": "Cnam - département Informatique (FOAD)",
+      "kind": "établissement public",
+      "sector": "public",
+      "city": "Paris (enseignement à distance national)",
+      "address": "292 rue Saint-Martin, 75003 Paris",
+      "distanceKm": 0,
+      "website": "https://www.cnam.fr",
+      "itOfferings": [
+        "Master Informatique cybersécurité (100% à distance)",
+        "Licence Informatique jeux vidéo",
+        "Ingénieur informatique en distanciel"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.cnam.fr/formation/rechercher-par-departements-du-cnam/informatique"
+      ],
+      "notes": "Recrutement de vacataires via départements ; aucune annonce ouverte trouvée.",
+      "priority": 25
+    },
+    {
+      "slug": "ied-paris-8",
+      "name": "IED - Université Paris 8",
+      "kind": "université",
+      "sector": "public",
+      "city": "Saint-Denis",
+      "address": "2 rue de la Liberté, 93526 Saint-Denis",
+      "distanceKm": 0,
+      "website": "https://www.univ-paris8.fr/Institut-d-enseignement-a-distance-IED",
+      "itOfferings": [
+        "Licence Informatique à distance"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.univ-paris8.fr/Diplomes-a-distance"
+      ],
+      "notes": "L'IED publie des fiches d'e-tuteurs ; aucune offre informatique 2026 trouvée.",
+      "priority": 26
+    },
+    {
+      "slug": "upjv-e-miage",
+      "name": "Université de Picardie Jules Verne - e-MIAGE",
+      "kind": "université",
+      "sector": "public",
+      "city": "Amiens",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.u-picardie.fr",
+      "itOfferings": [
+        "Master MIAGE M1/M2 à distance (e-MIAGE)"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://u-picardie.fr/sites/default/files/media/2024-10/m1-emiage.pdf"
+      ],
+      "notes": "Aucune offre de vacation trouvée.",
+      "priority": 27
+    },
+    {
+      "slug": "consortium-e-miage",
+      "name": "Consortium e-MIAGE (Lyon 1, Nantes, Grenoble, Toulouse...)",
+      "kind": "université",
+      "sector": "public",
+      "city": "Multi-sites",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://polytech.univ-lyon1.fr/english-version/programs/computer-science/e-miage",
+      "itOfferings": [
+        "Master MIAGE à distance"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://sciences-techniques.univ-nantes.fr/programme-du-m1-miage-e-miage"
+      ],
+      "notes": "Recrutement via chaque université partenaire.",
+      "priority": 28
+    },
+    {
+      "slug": "unilim-cvtic",
+      "name": "Université de Limoges - CVTIC",
+      "kind": "université",
+      "sector": "public",
+      "city": "Limoges",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.sciences.unilim.fr/tic",
+      "itOfferings": [
+        "Licence pro informatique web à distance",
+        "Master Informatique CRYPTIS"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.sciences.unilim.fr/wp-content/uploads/sites/7/2023/10/MasterINFO-Cryptis-Qualiopi-A4-09-23VF-web.pdf"
+      ],
+      "notes": "Contact secretariat-tic@unilim.fr ; aucune annonce trouvée.",
+      "priority": 29
+    },
+    {
+      "slug": "umlp-sup-fc",
+      "name": "Université Marie et Louis Pasteur (SUP-FC)",
+      "kind": "université",
+      "sector": "public",
+      "city": "Besançon",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://sup-fc.univ-fcomte.fr",
+      "itOfferings": [
+        "Licence Informatique L3 à distance"
+      ],
+      "recruitsRemoteTeachers": "inconnu",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://sup-fc.univ-fcomte.fr/sites/default/files/documents/GDE-INFORMATIQUE-2627-01_3.pdf"
+      ],
+      "notes": "Guide 2026-2027 disponible ; aucune offre de tuteur.",
+      "priority": 30
+    },
+    {
+      "slug": "amu-licence-info-ead",
+      "name": "Aix-Marseille Université - Licence Informatique EAD",
+      "kind": "université",
+      "sector": "public",
+      "city": "Marseille",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://sciences.univ-amu.fr",
+      "itOfferings": [
+        "Licence Informatique Math-Info à distance"
+      ],
+      "recruitsRemoteTeachers": "inconnu",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://sciences.univ-amu.fr/sites/default/files/ressources_docs/Fiche%20Licence%20Info-MI_TE%2024-25_revCM%2025%20juin24.pdf"
+      ],
+      "notes": "TP et examens en présentiel ; aucune offre.",
+      "priority": 31
+    },
+    {
+      "slug": "insa-lyon-if-distanciel",
+      "name": "INSA Lyon - Ingénieur informatique distanciel",
+      "kind": "école d'ingénieurs",
+      "sector": "public",
+      "city": "Villeurbanne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.insa-lyon.fr",
+      "itOfferings": [
+        "Diplôme d'ingénieur informatique à distance (formation continue)"
+      ],
+      "recruitsRemoteTeachers": "inconnu",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.insa-lyon.fr/sites/www.insa-lyon.fr/files/diplome_if_distanciel.pdf"
+      ],
+      "notes": "Aucune offre trouvée.",
+      "priority": 32
+    },
+    {
+      "slug": "imt",
+      "name": "Institut Mines-Télécom",
+      "kind": "école d'ingénieurs",
+      "sector": "public",
+      "city": "Palaiseau / Évry / Douai",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.imt.fr",
+      "itOfferings": [
+        "Ingénieur Télécoms et Informatique (mixte)",
+        "MOOC informatique et data"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [
+        {
+          "title": "Chargé d'enseignement IA, CDD 12 mois (Télécom SudParis)",
+          "url": "https://candidat.francetravail.fr/offres/recherche/detail/5717418",
+          "remote": "inconnu",
+          "contract": "CDD",
+          "datePosted": "",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://candidat.francetravail.fr/offres/recherche/detail/5717418"
+      ],
+      "notes": "Distanciel non confirmé.",
+      "priority": 33
+    },
+    {
+      "slug": "tenors",
+      "name": "Tenors",
+      "kind": "plateforme de vacations",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.tenors.fr",
+      "itOfferings": [
+        "Annonces de vacations (informatique, cyber) publiées par des écoles"
+      ],
+      "recruitsRemoteTeachers": "oui (preuve)",
+      "jobOffers": [
+        {
+          "title": "Vacation sécurité informatique / CEH (ESAIP, hybride)",
+          "url": "https://www.tenors.fr/offres-de-recrutement/06dc44f0-6221-4370-8ed5-eb714b057ad3",
+          "remote": "hybride",
+          "contract": "Vacation",
+          "datePosted": "retirée (404)",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.tenors.fr"
+      ],
+      "notes": "Plateforme gratuite pour intervenants ; bon canal de veille pour vacations distancielles.",
+      "priority": 34
+    },
+    {
+      "slug": "les-sherpas",
+      "name": "Les Sherpas",
+      "kind": "plateforme e-learning",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://sherpas.com",
+      "itOfferings": [
+        "Cours particuliers d'informatique : programmation, NSI, SNT"
+      ],
+      "recruitsRemoteTeachers": "oui (preuve)",
+      "jobOffers": [
+        {
+          "title": "Devenir professeur particulier d'informatique",
+          "url": "https://sherpas.com/donner-cours-particuliers/informatique",
+          "remote": "100% distanciel",
+          "contract": "Indépendant micro-entreprise",
+          "datePosted": "permanente",
+          "subjects": [
+            "NSI",
+            "programmation"
+          ]
+        }
+      ],
+      "evidenceUrls": [
+        "https://sherpas.com/donner-cours-particuliers/informatique"
+      ],
+      "notes": "Bac+2 minimum, tarif moyen ~15 EUR/h.",
+      "priority": 35
+    },
+    {
+      "slug": "jedha",
+      "name": "Jedha Bootcamp",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "Paris / remote",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.jedha.co",
+      "itOfferings": [
+        "IA / agents IA",
+        "Data",
+        "Cybersécurité",
+        "Cloud DevOps"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [
+        {
+          "title": "Teacher AI-Essential (remote/hybride)",
+          "url": "https://www.collective.work/jobs/en/teacher-ai-essential-pprk",
+          "remote": "hybride",
+          "contract": "",
+          "datePosted": "19/03/2026",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.jedha.co"
+      ],
+      "notes": "Aucun poste 100% distanciel prouvé.",
+      "priority": 36
+    },
+    {
+      "slug": "cesi",
+      "name": "CESI École d'Ingénieurs",
+      "kind": "école d'ingénieurs",
+      "sector": "privé",
+      "city": "Nanterre / multi-campus",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.cesi.fr",
+      "itOfferings": [
+        "Manager infrastructures et cybersécurité (distanciel)",
+        "Ingénieur informatique"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.cesi.fr/carrieres/devenir-intervenant-cesi/"
+      ],
+      "notes": "Page 'Devenir intervenant' : 10 ans d'expérience requis, 30 interventions/an max.",
+      "priority": 37
+    },
+    {
+      "slug": "3w-academy",
+      "name": "3W Academy",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Paris",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://3wacademy.fr/",
+      "itOfferings": [
+        "Bachelor Full-Stack / Cybersécurité / Data-IA",
+        "MBA avec cours à distance"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://3wacademy.fr/"
+      ],
+      "notes": "MBA en alternance avec cours à distance ; page recrutement 404.",
+      "priority": 38
+    },
+    {
+      "slug": "m2i-formation",
+      "name": "M2i Formation",
+      "kind": "organisme formation continue",
+      "sector": "privé",
+      "city": "Paris (réseau national)",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.m2iformation.fr",
+      "itOfferings": [
+        "Catalogue IT en classe virtuelle, blended et présentiel"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.maformation.fr/centres/marque_m2i-formation.html"
+      ],
+      "notes": "Preuves indirectes uniquement.",
+      "priority": 39
+    },
+    {
+      "slug": "cegos",
+      "name": "Cegos",
+      "kind": "organisme formation continue",
+      "sector": "privé",
+      "city": "Paris La Défense (réseau national)",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.cegos.com",
+      "itOfferings": [
+        "Formations digital et IA"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [
+        {
+          "title": "Réseau de formateurs indépendants",
+          "url": "https://www.cegos.com/en/careers/join-the-trainers-network",
+          "remote": "inconnu",
+          "contract": "",
+          "datePosted": "",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.cegos.com/en/careers/join-the-trainers-network"
+      ],
+      "notes": "4 500 formateurs indépendants ; distanciel et IT non précisés.",
+      "priority": 40
+    },
+    {
+      "slug": "dawan",
+      "name": "Dawan",
+      "kind": "organisme formation continue",
+      "sector": "privé",
+      "city": "Paris (agences régionales)",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.dawan.fr",
+      "itOfferings": [
+        "Formations informatiques en présentiel et distanciel"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.dawan.fr/formations/formateurs/formateurs-avance/formateur-animer-une-formation-a-distance.pdf"
+      ],
+      "notes": "Offres de formateurs indépendants seulement vues via recherche.",
+      "priority": 41
+    },
+    {
+      "slug": "malt",
+      "name": "Malt (formateurs freelances)",
+      "kind": "place de marché freelance",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.malt.fr",
+      "itOfferings": [
+        "Missions de formation informatique en distanciel"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.malt.fr/profile/pierrerobelot"
+      ],
+      "notes": "Canal de visibilité, pas une offre vérifiée.",
+      "priority": 42
+    },
+    {
+      "slug": "superprof",
+      "name": "Superprof",
+      "kind": "plateforme e-learning",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.superprof.fr",
+      "itOfferings": [
+        "Cours particuliers de développement en ligne"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.superprof.fr/cours/langages-informatiques/online/"
+      ],
+      "notes": "Le professeur publie sa propre annonce.",
+      "priority": 43
+    },
+    {
+      "slug": "holberton-school-france",
+      "name": "Holberton School France",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "7 campus + Virtual Campus",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.holbertonschool.fr",
+      "itOfferings": [
+        "Bac+2 FullStack IA",
+        "Bachelors AI, Cybersécurité"
+      ],
+      "recruitsRemoteTeachers": "inconnu",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://www.holbertonschool.fr"
+      ],
+      "notes": "Virtual Campus ; pas de preuve de recrutement à distance.",
+      "priority": 44
+    },
+    {
+      "slug": "artefact-school-of-data",
+      "name": "Artefact School of Data",
+      "kind": "école privée",
+      "sector": "privé",
+      "city": "Paris",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://schoolofdata.artefact.com/en",
+      "itOfferings": [
+        "Data science",
+        "Data engineering"
+      ],
+      "recruitsRemoteTeachers": "inconnu",
+      "jobOffers": [
+        {
+          "title": "Formateur / Chargé pédagogique (CDI)",
+          "url": "https://job-boards.greenhouse.io/artefactjobs/jobs/8345555002",
+          "remote": "inconnu",
+          "contract": "CDI",
+          "datePosted": "",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://schoolofdata.artefact.com/en"
+      ],
+      "notes": "Pertinence faible pour le 100% distanciel.",
+      "priority": 45
+    },
+    {
+      "slug": "databird",
+      "name": "DataBird",
+      "kind": "bootcamp",
+      "sector": "privé",
+      "city": "Paris",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.data-bird.co",
+      "itOfferings": [
+        "Data analyst, data et IA (distanciel possible)"
+      ],
+      "recruitsRemoteTeachers": "inconnu",
+      "jobOffers": [
+        {
+          "title": "Formateur Data Analyst freelance (présentiel Paris)",
+          "url": "https://www.welcometothejungle.com/fr/companies/data-bird/jobs/formateur-rice-data-analyst-freelance-presentiel_paris",
+          "remote": "présentiel",
+          "contract": "Freelance",
+          "datePosted": "",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.data-bird.co"
+      ],
+      "notes": "Offre vue en présentiel.",
+      "priority": 46
+    },
+    {
+      "slug": "tutkit",
+      "name": "TutKit.com",
+      "kind": "plateforme e-learning",
+      "sector": "privé",
+      "city": "En ligne",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.tutkit.com",
+      "itOfferings": [
+        "Tutoriels vidéo design, IA et développement"
+      ],
+      "recruitsRemoteTeachers": "probable",
+      "jobOffers": [
+        {
+          "title": "Créateurs de contenu / formateurs",
+          "url": "https://www.tutkit.com/fr/devenir-formateur",
+          "remote": "inconnu",
+          "contract": "",
+          "datePosted": "",
+          "subjects": []
+        }
+      ],
+      "evidenceUrls": [
+        "https://www.tutkit.com/fr/devenir-formateur"
+      ],
+      "notes": "Création de contenu rémunérée ; distanciel implicite.",
+      "priority": 47
+    },
+    {
+      "slug": "fun-mooc",
+      "name": "France Université Numérique (FUN MOOC)",
+      "kind": "plateforme e-learning",
+      "sector": "public",
+      "city": "Paris (en ligne)",
+      "address": "",
+      "distanceKm": 0,
+      "website": "https://www.fun-mooc.fr",
+      "itOfferings": [
+        "MOOC informatiques et numériques"
+      ],
+      "recruitsRemoteTeachers": "inconnu",
+      "jobOffers": [],
+      "evidenceUrls": [
+        "https://fun-mooc.fr/en/about-fun"
+      ],
+      "notes": "Tutorat assuré par les établissements concepteurs.",
+      "priority": 48
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Beauvoir (école Data, IA & Automatisation)",
+      "reason": "Offre uniquement connue par extraits de recherche, pages 404, site officiel non identifié : invérifiable"
+    },
+    {
+      "name": "Walter Learning",
+      "reason": "Pertinence informatique non confirmée, e-learning asynchrone"
+    },
+    {
+      "name": "Groupe ENSUP (ENSITECH)",
+      "reason": "Offre en présentiel exclusif, datée de 2025"
+    },
+    {
+      "name": "Sorbonne Université - EAD",
+      "reason": "Pas de formation informatique à distance"
+    },
+    {
+      "name": "GRETA / EPIDE",
+      "reason": "Aucune offre distancielle, présentiel probable"
+    },
+    {
+      "name": "Learningpro",
+      "reason": "Site officiel introuvable, informatique non confirmée"
+    },
+    {
+      "name": "Magic Makers",
+      "reason": "Distanciel non confirmé, public enfants"
+    },
+    {
+      "name": "ORSYS",
+      "reason": "Site injoignable lors du contrôle, aucune offre vérifiée"
+    },
+    {
+      "name": "Efrei",
+      "reason": "Aucune preuve de recrutement distanciel"
+    },
+    {
+      "name": "HETIC",
+      "reason": "Aucune preuve de recrutement distanciel"
+    },
+    {
+      "name": "École 2600",
+      "reason": "Aucune preuve de recrutement distanciel"
+    },
+    {
+      "name": "ESGI",
+      "reason": "Aucune preuve de recrutement distanciel"
+    },
+    {
+      "name": "Sup de Vinci",
+      "reason": "Aucune preuve de recrutement distanciel"
+    }
+  ]
+}

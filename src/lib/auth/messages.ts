@@ -26,6 +26,7 @@ export const AUTH_NOTICES = {
   compte_supprime: "Votre compte et vos données ont été supprimés. À bientôt, peut-être.",
   deconnexion: "Vous êtes déconnecté·e. À bientôt !",
   compte_lie: "Le compte a bien été lié à votre profil.",
+  compte_delie: "Le compte a été délié de votre profil.",
 } as const;
 
 export type AuthNoticeCode = keyof typeof AUTH_NOTICES;

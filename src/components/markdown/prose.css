@@ -1,0 +1,79 @@
+/* Typographie « prose » maison : lecture longue confortable, pilotée par les tokens. */
+.oa-prose {
+  max-width: 72ch;
+  color: var(--text);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.oa-prose > :first-child { margin-top: 0; }
+.oa-prose > :last-child { margin-bottom: 0; }
+.oa-prose p, .oa-prose ul, .oa-prose ol, .oa-prose blockquote, .oa-prose figure, .oa-prose .oa-table-wrap, .oa-prose .katex-display, .oa-prose hr { margin: 1.1em 0; }
+.oa-prose-inline { max-width: none; font-size: inherit; line-height: inherit; }
+.oa-prose-inline p { margin: 0; display: inline; }
+.oa-prose-inline > :not(p) { margin: 0.25em 0; }
+.oa-prose h1, .oa-prose h2, .oa-prose h3, .oa-prose h4, .oa-prose h5, .oa-prose h6 {
+  position: relative;
+  font-family: var(--font-display);
+  line-height: 1.25;
+  margin: 1.8em 0 0.6em;
+  scroll-margin-top: 5rem;
+}
+.oa-prose h1 { font-size: 2rem; }
+.oa-prose h2 { font-size: 1.5rem; padding-bottom: 0.3em; border-bottom: 1px solid var(--border); }
+.oa-prose h3 { font-size: 1.25rem; }
+.oa-prose h4 { font-size: 1.0625rem; }
+.oa-prose h5, .oa-prose h6 { font-size: 1rem; color: var(--text-muted); }
+.oa-prose .oa-anchor {
+  display: inline-flex; margin-left: 0.4em; color: var(--text-subtle); opacity: 0; vertical-align: middle;
+  transition: opacity 120ms; text-decoration: none; border-radius: var(--radius-sm);
+}
+.oa-prose :is(h1,h2,h3,h4,h5,h6):hover .oa-anchor, .oa-prose .oa-anchor:focus-visible { opacity: 1; }
+@media (hover: none) { .oa-prose .oa-anchor { opacity: 0.6; } }
+.oa-prose a:not(.oa-anchor) { color: var(--primary); text-decoration: underline; text-decoration-thickness: 1px; }
+.oa-prose a:not(.oa-anchor):hover { text-decoration-thickness: 2px; }
+.oa-prose strong { font-weight: 650; }
+.oa-prose ul, .oa-prose ol { padding-left: 1.5em; }
+.oa-prose ul { list-style: disc; }
+.oa-prose ol { list-style: decimal; }
+.oa-prose li { margin: 0.35em 0; padding-left: 0.2em; }
+.oa-prose li::marker { color: var(--text-subtle); }
+.oa-prose li > ul, .oa-prose li > ol { margin: 0.3em 0; }
+.oa-prose ul:has(> li > input.oa-task) { list-style: none; padding-left: 0.2em; }
+.oa-prose input.oa-task { margin-right: 0.55em; accent-color: var(--primary); vertical-align: middle; }
+.oa-prose blockquote {
+  padding: 0.2em 1.1em; border-left: 4px solid var(--primary); background: var(--primary-soft);
+  border-radius: 0 var(--radius) var(--radius) 0; color: var(--text);
+}
+.oa-prose blockquote > :first-child { margin-top: 0.6em; }
+.oa-prose blockquote > :last-child { margin-bottom: 0.6em; }
+.oa-prose hr { border: 0; border-top: 1px solid var(--border); }
+.oa-prose img { display: block; max-width: 100%; height: auto; border-radius: var(--radius); margin: 1.2em 0; }
+.oa-prose :not(pre) > code {
+  font-size: 0.88em; padding: 0.15em 0.4em; border-radius: var(--radius-sm);
+  background: var(--surface-2); border: 1px solid var(--border); color: var(--text);
+}
+.oa-prose kbd { font-size: 0.85em; padding: 0.1em 0.45em; border: 1px solid var(--border-strong); border-bottom-width: 2px; border-radius: var(--radius-sm); background: var(--surface); }
+.oa-prose mark { background: var(--warning-soft); color: var(--text); padding: 0 0.2em; border-radius: 3px; }
+
+/* Tableaux */
+.oa-prose .oa-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); }
+.oa-prose table { width: 100%; border-collapse: collapse; font-size: 0.95em; line-height: 1.5; }
+.oa-prose th, .oa-prose td { padding: 0.55em 0.9em; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+.oa-prose th { background: var(--surface-2); font-weight: 600; white-space: nowrap; }
+.oa-prose tr:last-child td { border-bottom: 0; }
+.oa-prose tbody tr:nth-child(even) td { background: color-mix(in srgb, var(--surface-2) 45%, transparent); }
+
+/* Blocs de code */
+.oa-code { margin: 1.3em 0; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface-2); overflow: hidden; max-width: 100%; }
+.oa-code-head { display: flex; align-items: center; gap: 0.6rem; padding: 0.2rem 0.5rem 0.2rem 0.9rem; border-bottom: 1px solid var(--border); background: var(--bg-subtle); font-family: var(--font-body); font-size: 0.75rem; line-height: 1.2; min-height: 2.1rem; }
+.oa-code-file { font-family: var(--font-mono); color: var(--text); font-weight: 500; }
+.oa-code-lang { color: var(--text-muted); text-transform: none; letter-spacing: 0.02em; }
+.oa-code pre { margin: 0; padding: 0.9rem 1rem; overflow-x: auto; font-size: 0.875rem; line-height: 1.65; tab-size: 4; color: var(--text); background: transparent; }
+.oa-code pre code { font-family: var(--font-mono); background: none; border: 0; padding: 0; font-size: inherit; white-space: pre; }
+.oa-code span[style*="--shiki-light"] { color: var(--shiki-light); }
+[data-theme="dark"] .oa-code span[style*="--shiki-dark"], [data-theme="dark"] .oa-cm-static span[style*="--shiki-dark"] { color: var(--shiki-dark); }
+
+/* KaTeX */
+.oa-prose .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.3em 0; }
+.oa-prose .katex { font-size: 1.05em; }
