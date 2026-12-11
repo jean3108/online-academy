@@ -27,9 +27,9 @@ questions:
     explanation: La clé primaire garantit l'unicité et l'absence de valeur vide. C'est la clé étrangère, pas la primaire, qui référence une autre table.
     difficulty: facile
   - type: truefalse
-    prompt: Dans un `SELECT`, on peut utiliser dans `WHERE` un alias défini par `AS` dans la même requête.
+    prompt: En SQL standard, on peut utiliser dans `WHERE` un alias défini par `AS` dans le `SELECT` de la même requête.
     answer: false
-    explanation: "`WHERE` est évalué avant le `SELECT`, donc l'alias n'existe pas encore. En revanche, `ORDER BY` s'exécute après et peut l'utiliser."
+    explanation: "`WHERE` est évalué avant le `SELECT`, donc l'alias n'existe pas encore (SQLite le tolère, mais PostgreSQL ou SQL Server le refusent). En revanche, `ORDER BY` s'exécute après et peut l'utiliser."
     difficulty: moyen
   - type: numeric
     prompt: Combien de lignes renvoie `SELECT titre FROM livres WHERE genre_id = 2 AND stock > 0` ? (La science-fiction compte 6 livres, dont un en rupture de stock.)
