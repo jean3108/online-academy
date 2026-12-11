@@ -1,0 +1,39 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Mono:wght@400;700&family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Manrope:wght@200..800&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=IBM+Plex+Mono:wght@400;500;600&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Fredoka:wght@300..700&family=Fira+Code:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Inter+Tight:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&family=Pixelify+Sans:wght@400..700&family=Silkscreen:wght@400;700&family=Press+Start+2P&family=VT323&family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wdth,wght@75..100,400..700&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&family=Onest:wght@100..900&family=Figtree:wght@300..900&family=Atkinson+Hyperlegible+Next:wght@200..800&family=Atkinson+Hyperlegible+Mono:wght@200..800&family=Lexend:wght@100..900&family=Space+Grotesk:wght@300..700&family=Funnel+Display:wght@300..800&family=Schibsted+Grotesk:wght@400..900&family=Mona+Sans:wdth,wght@75..125,200..900&family=Geist+Pixel&family=Doto:wght@100..900&family=Martian+Mono:wght@100..800&family=Crimson+Pro:wght@200..900&family=Young+Serif&family=Gabarito:wght@400..900&family=Sora:wght@100..800&family=Outfit:wght@100..900&family=Google+Sans+Code:wght@300..800&family=Commit+Mono&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{background:#f3f1ec;padding:20px;width:1880px;font:14px system-ui;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.s{background:#fff;border-radius:12px;padding:20px;display:grid;gap:10px;align-content:start;min-height:330px}
+.s small{font:11px ui-monospace,monospace;color:#666;text-transform:uppercase;letter-spacing:.06em}
+.s h2{font-size:38px;line-height:1.05;text-wrap:balance}
+.s p{font-size:16px;line-height:1.55;color:#333}
+.s code{font-size:13.5px;display:block;background:#f4f4f1;padding:10px;border-radius:6px;white-space:pre}
+.dark{background:#0b0e14;color:#d9e0ea}.dark p{color:#b8c2d0}.dark code{background:#11151d;color:#3ddc97}.dark small{color:#8e99ab}
+.night{background:#14122b;color:#edeaff}.night p{color:#c9c4ee}.night code{background:#1d1a3b;color:#ffcc33}.night small{color:#a8a2d4}
+</style></head><body>
+<script>
+const T='Algorithmes & structures de données';const P='Vous apprendrez à modéliser un problème, à choisir la bonne structure — liste, pile, file, arbre — et à évaluer le coût d’un algorithme. Œuvre pratique : 12 exercices notés « à la volée ».';const C='def tri(xs: list[int]) -> list[int]:\n    return sorted(xs)  # O(n log n) != 0';
+const S=[
+['A · Atelier — éditorial','Fraunces','font-variation-settings:"SOFT" 50,"WONK" 0;font-weight:560;letter-spacing:-.02em','Hanken Grotesk','JetBrains Mono',''],
+['A bis — éditorial sobre','Instrument Serif','font-weight:400;font-size:46px;letter-spacing:-.01em','Instrument Sans','Geist Mono',''],
+['A ter — lecture longue','Newsreader','font-weight:560;letter-spacing:-.015em','Source Serif 4','IBM Plex Mono',''],
+['B · Bloc — néo-brutalisme doux','Bricolage Grotesque','font-weight:800;letter-spacing:-.03em','DM Sans','Space Mono',''],
+['C · Bento — SaaS','Geist','font-weight:650;letter-spacing:-.035em','Geist','Geist Mono',''],
+['C bis — Bento','Onest','font-weight:700;letter-spacing:-.03em','Onest','JetBrains Mono',''],
+['D · Verre — glass sobre','Plus Jakarta Sans','font-weight:700;letter-spacing:-.03em','Plus Jakarta Sans','Geist Mono',''],
+['E · Terminal — dark IDE','JetBrains Mono','font-weight:700;letter-spacing:-.04em;font-size:32px','IBM Plex Sans','JetBrains Mono','dark'],
+['E bis — Terminal','Geist Mono','font-weight:600;letter-spacing:-.04em;font-size:32px','Geist','Geist Mono','dark'],
+['F · Récré — pastel ludique','Fredoka','font-weight:600;letter-spacing:-.01em','Nunito','Fira Code',''],
+['F bis — ludique sobre','Gabarito','font-weight:800;letter-spacing:-.02em','Figtree','Fira Code',''],
+['G · Grille — suisse minimal','Inter Tight','font-weight:650;letter-spacing:-.035em','Inter','IBM Plex Mono',''],
+['G bis — suisse condensé','Archivo','font-weight:750;font-stretch:88%;letter-spacing:-.025em','Inter','IBM Plex Mono',''],
+['H · Pixel — rétro RPG','Pixelify Sans','font-weight:600;font-size:36px','DM Sans','JetBrains Mono','night'],
+['H bis — pixel accent seul','Silkscreen','font-weight:400;font-size:26px','Space Grotesk','Martian Mono','night'],
+['Accessibilité — dys','Atkinson Hyperlegible Next','font-weight:700;letter-spacing:-.015em','Atkinson Hyperlegible Next','Atkinson Hyperlegible Mono',''],
+];
+for(const [n,h,hs,b,m,cls] of S) document.body.insertAdjacentHTML('beforeend',`<section class="s ${cls}"><small>${n}</small><h2 style="font-family:'${h}';${hs}">${T}</h2><p style="font-family:'${b}'">${P}</p><code style="font-family:'${m}'">${C}</code><small>${h} / ${b} / ${m}</small></section>`);
+window.cover=async()=>{await document.fonts.ready;const chars=[...'éèêëàâçùûîïôœæÉÈÀÇŒÆ«»’€—…·≠≤→'];const fams=['Fraunces','Hanken Grotesk','JetBrains Mono','Bricolage Grotesque','DM Sans','Space Mono','Geist','Geist Mono','Plus Jakarta Sans','Manrope','IBM Plex Sans','IBM Plex Mono','Nunito','Fredoka','Fira Code','Inter','Inter Tight','Archivo','Pixelify Sans','Silkscreen','Press Start 2P','VT323','Instrument Serif','Instrument Sans','Newsreader','Source Serif 4','Onest','Figtree','Atkinson Hyperlegible Next','Atkinson Hyperlegible Mono','Lexend','Space Grotesk','Funnel Display','Schibsted Grotesk','Mona Sans','Geist Pixel','Doto','Martian Mono','Crimson Pro','Young Serif','Gabarito','Sora','Outfit','Google Sans Code'];
+ const c=document.createElement('canvas').getContext('2d');const out={};
+ for(const f of fams){const loaded=document.fonts.check(`20px "${f}"`);await document.fonts.load(`20px "${f}"`,chars.join('')).catch(()=>{});await new Promise(r=>setTimeout(r,150));const miss=[];for(const ch of chars){c.font=`40px "${f}", monospace`;const a=c.measureText(ch).width;c.font=`40px "${f}", serif`;const b=c.measureText(ch).width;c.font=`40px "${f}", cursive`;const d=c.measureText(ch).width;if(Math.abs(a-b)>0.01||Math.abs(a-d)>0.01)miss.push(ch)}out[f]=miss.join('')||'OK'}
+ return out}
+</script></body></html>

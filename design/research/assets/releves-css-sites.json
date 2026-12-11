@@ -1,0 +1,5625 @@
+{
+ "_meta": {
+  "date": "2026-12-10",
+  "methode": "Playwright Chromium 158, viewport 1280x800, deviceScaleFactor 1, locale fr-FR, page chargee puis styles calcules (getComputedStyle) ; echantillon non representatif",
+  "nb": 79
+ },
+ "sites": {
+  "scrimba": {
+   "url": "https://scrimba.com/",
+   "titre": "Learn to code with Scrimba",
+   "fond": "lch(96.5 0.6 250)",
+   "h1": {
+    "font": "system-ui, sans-serif",
+    "size": "48px",
+    "weight": "800",
+    "ls": "normal",
+    "color": "lch(13 2 250)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "system-ui, sans-serif",
+    "size": "20px",
+    "weight": "300",
+    "ls": "normal",
+    "color": "lch(40 3 250)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "system-ui, sans-serif",
+    "size": "14px",
+    "lh": "22px",
+    "color": "lch(40 3 250)"
+   },
+   "code": null,
+   "boutons": [],
+   "polices_chargees": [
+    "Roboto Condensed"
+   ],
+   "fonds_dominants": [
+    "lch(96.5 0.6 250)",
+    "lch(97 0.5 250)",
+    "lch(97 0.5 250 / 0.97)",
+    "lch(96.5 0.6 250 / 0.7)",
+    "lch(90 12 270)",
+    "lch(96.5 0.6 250 / 0.85)"
+   ],
+   "textes_dominants": [
+    "lch(38 46.2 270)",
+    "lch(40 3 250)",
+    "lch(13 2 250)",
+    "lch(100 0 287)",
+    "lch(100 0 18.05)"
+   ],
+   "carte": {
+    "radius": "6px",
+    "border": "1px solid lch(82 2 250 / 0)",
+    "shadow": "rgba(0, 0, 0, 0.3) 0px 0px 2px 0px",
+    "bg": "lch(97 0.5 250)"
+   }
+  },
+  "frontendmasters": {
+   "url": "https://frontendmasters.com/",
+   "titre": "Master.dev (formerly Frontend Masters) | Full Stack and AI Courses",
+   "fond": "rgb(17, 17, 17)",
+   "h1": {
+    "font": "system-ui, -apple-system, blinkmacsystemfont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", ",
+    "size": "48px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(230, 230, 230)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "system-ui, -apple-system, blinkmacsystemfont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", ",
+    "size": "24px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(230, 230, 230)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "system-ui, -apple-system, blinkmacsystemfont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", ",
+    "size": "18px",
+    "lh": "25.2px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Join Now",
+     "bg": "rgb(192, 45, 40)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Get Started with GitHub",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "4px",
+     "border": "0px none rgb(0, 0, 0)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [],
+   "fonds_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(249, 250, 251)",
+    "rgba(0, 0, 0, 0.7)",
+    "rgb(255, 255, 255)",
+    "rgb(192, 45, 40)"
+   ],
+   "textes_dominants": [
+    "rgb(230, 230, 230)",
+    "rgb(255, 255, 255)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(17, 17, 17)",
+    "rgb(0, 0, 0)"
+   ],
+   "carte": {
+    "radius": "8px",
+    "border": "1px solid rgb(62, 62, 62)",
+    "shadow": "none",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "bootdev": {
+   "url": "https://www.boot.dev/",
+   "titre": "Learn to Code | Boot.dev",
+   "fond": "rgb(37, 41, 54)",
+   "h1": {
+    "font": "Arcuata, serif",
+    "size": "48px",
+    "weight": "800",
+    "ls": "normal",
+    "color": "rgb(232, 236, 241)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "DMSans, sans-serif",
+    "size": "20px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(215, 222, 230)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "DMSans, sans-serif",
+    "size": "20px",
+    "lh": "28px",
+    "color": "rgb(232, 236, 241)"
+   },
+   "code": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+   "boutons": [
+    {
+     "text": "WRITE SOME CODE",
+     "bg": "rgb(42, 28, 12)",
+     "color": "rgb(215, 222, 230)",
+     "radius": "2px",
+     "border": "2px solid rgb(193, 133, 0)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    }
+   ],
+   "polices_chargees": [
+    "Arcuata",
+    "ArcuataExtBd",
+    "ArcuataLight",
+    "ArcuataMed",
+    "DMSans"
+   ],
+   "fonds_dominants": [
+    "rgb(32, 35, 48)",
+    "rgb(42, 28, 12)"
+   ],
+   "textes_dominants": [
+    "rgb(163, 179, 199)",
+    "rgb(232, 236, 241)",
+    "rgb(215, 222, 230)"
+   ],
+   "carte": null
+  },
+  "brilliant": {
+   "url": "https://brilliant.org/",
+   "titre": "Brilliant | Your Personal Tutor for Math and Coding",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "\"CoFo Robert\", sans-serif",
+    "size": "54px",
+    "weight": "500",
+    "ls": "-1px",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"CoFo Robert\", sans-serif",
+    "size": "44px",
+    "weight": "500",
+    "ls": "-0.84px",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"CoFo Brilliant\", sans-serif",
+    "size": "18px",
+    "lh": "27px",
+    "color": "rgba(0, 0, 0, 0.4)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Got It",
+     "bg": "rgb(50, 50, 50)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "60px",
+     "border": "",
+     "shadow": "rgb(0, 0, 0) 0px 4px 0px 0px"
+    }
+   ],
+   "polices_chargees": [
+    "CoFo Brilliant",
+    "CoFo Robert"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(245, 243, 241)",
+    "rgb(248, 248, 248)",
+    "rgba(0, 0, 0, 0.05)",
+    "rgb(41, 204, 87)",
+    "rgb(50, 50, 50)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0.6)",
+    "rgba(0, 0, 0, 0.4)",
+    "rgb(255, 255, 255)",
+    "rgb(39, 155, 141)"
+   ],
+   "carte": {
+    "radius": "22.4px",
+    "border": "0px solid rgb(0, 0, 0)",
+    "shadow": "rgba(0, 0, 0, 0.05) 0px 0px 30px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "codecademy": {
+   "url": "https://www.codecademy.com/",
+   "titre": "Learn to Code - for Free | Codecademy",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "Apercu, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica ",
+    "size": "76px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Apercu, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica ",
+    "size": "22px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(16, 22, 47)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Apercu, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica ",
+    "size": "14px",
+    "lh": "19.6px",
+    "color": "rgb(72, 72, 72)"
+   },
+   "code": "Monaco, Menlo, \"Ubuntu Mono\", \"Droid Sans Mono\", Consolas, monospace",
+   "boutons": [
+    {
+     "text": "Join Pro",
+     "bg": "rgb(16, 22, 47)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "border": "2px solid rgba(0, 0, 0, 0)",
+     "shadow": "none"
+    },
+    {
+     "text": "Sign Up",
+     "bg": "rgb(255, 211, 0)",
+     "color": "rgb(16, 22, 47)",
+     "radius": "4px",
+     "border": "2px solid rgba(0, 0, 0, 0)",
+     "shadow": "none"
+    },
+    {
+     "text": "Sign up with Google",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(16, 22, 47)",
+     "radius": "4px",
+     "border": "1px solid rgb(255, 255, 255)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Apercu",
+    "Suisse"
+   ],
+   "fonds_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(10, 13, 28)",
+    "rgb(255, 211, 0)",
+    "rgb(16, 22, 47)",
+    "rgb(255, 255, 255)",
+    "rgba(0, 0, 0, 0.95)"
+   ],
+   "textes_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(16, 22, 47)",
+    "rgba(16, 22, 47, 0.75)",
+    "rgb(10, 13, 28)",
+    "rgb(255, 211, 1)"
+   ],
+   "carte": {
+    "radius": "16px",
+    "border": "1px solid rgba(255, 255, 255, 0.2)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px",
+    "bg": "rgb(16, 22, 47)"
+   }
+  },
+  "exercism": {
+   "url": "https://exercism.org/",
+   "titre": "Exercism",
+   "fond": "rgb(251, 252, 254)",
+   "h1": {
+    "font": "Poppins, PoppinsInitial, sans-serif",
+    "size": "48px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(19, 11, 67)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Poppins, PoppinsInitial, sans-serif",
+    "size": "39px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(19, 11, 67)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Poppins, PoppinsInitial, sans-serif",
+    "size": "14px",
+    "lh": "22.4px",
+    "color": "rgb(19, 11, 67)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "👋\nTu apprends à coder ? Découvre notre ",
+     "bg": "rgb(19, 11, 67)",
+     "color": "rgb(240, 243, 249)",
+     "radius": "0px",
+     "border": "0px solid rgb(240, 243, 249)",
+     "shadow": "none"
+    },
+    {
+     "text": "S'inscrire",
+     "bg": "rgb(96, 79, 205)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "5px",
+     "border": "1px solid rgb(19, 11, 67)",
+     "shadow": "rgba(79, 114, 205, 0.2) 0px 2px 4px 0px"
+    },
+    {
+     "text": "Se connecter",
+     "bg": "rgb(250, 250, 255)",
+     "color": "rgb(96, 79, 205)",
+     "radius": "5px",
+     "border": "1px solid rgb(96, 79, 205)",
+     "shadow": "rgba(79, 114, 205, 0.2) 0px 2px 4px 0px"
+    }
+   ],
+   "polices_chargees": [
+    "Poppins",
+    "Source Code Pro",
+    "League Spartan",
+    "IBM Plex Mono",
+    "Caveat",
+    "PoppinsInitial"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(250, 250, 255)",
+    "rgb(240, 243, 249)",
+    "rgb(19, 11, 67)",
+    "rgb(96, 79, 205)",
+    "rgb(242, 240, 252)"
+   ],
+   "textes_dominants": [
+    "rgb(19, 11, 67)",
+    "rgb(63, 58, 90)",
+    "rgb(92, 85, 137)",
+    "rgb(118, 112, 159)",
+    "rgb(240, 243, 249)"
+   ],
+   "carte": {
+    "radius": "8px",
+    "border": "0px solid rgb(63, 58, 90)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(79, 114, 205, 0.5) 0px 6px 28px 4px",
+    "bg": "rgb(240, 243, 249)"
+   }
+  },
+  "odin": {
+   "url": "https://www.theodinproject.com/",
+   "titre": "Your Career in Web Development Starts Here | The Odin Project",
+   "fond": "oklch(0.985 0.002 247.839)",
+   "h1": {
+    "font": "Inter, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "60px",
+    "weight": "500",
+    "ls": "-3px",
+    "color": "oklch(0.373 0.034 259.733)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Inter, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "30px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "oklch(0.278 0.033 256.848)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Inter, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "20px",
+    "lh": "28px",
+    "color": "oklch(0.551 0.027 264.364)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Get Started",
+     "bg": "oklch(0.511 0.096 186.391)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "6px",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    },
+    {
+     "text": "View Full Curriculum",
+     "bg": "rgb(255, 255, 255)",
+     "color": "oklch(0.373 0.034 259.733)",
+     "radius": "6px",
+     "border": "1px solid oklch(0.872 0.01 258.338)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    }
+   ],
+   "polices_chargees": [
+    "Inter"
+   ],
+   "fonds_dominants": [
+    "oklch(0.967 0.003 264.542)",
+    "rgb(255, 255, 255)",
+    "oklch(0.511 0.096 186.391)"
+   ],
+   "textes_dominants": [
+    "oklch(0.446 0.03 256.802)",
+    "oklch(0.551 0.027 264.364)",
+    "oklch(0.373 0.034 259.733)",
+    "oklch(0.278 0.033 256.848)",
+    "rgb(255, 255, 255)"
+   ],
+   "carte": null
+  },
+  "executeprogram": {
+   "url": "https://www.executeprogram.com/",
+   "titre": "Execute Program",
+   "fond": "rgb(237, 235, 244)",
+   "h1": null,
+   "h2": {
+    "font": "Inconsolata-lgc-ep, Consolas, Monaco, monospace",
+    "size": "36px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(27, 25, 42)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Inconsolata-lgc-ep, Consolas, Monaco, monospace",
+    "size": "16px",
+    "lh": "24px",
+    "color": "rgb(190, 184, 224)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Start Now",
+     "bg": "rgb(85, 64, 191)",
+     "color": "rgb(243, 242, 247)",
+     "radius": "4px",
+     "border": "2px solid rgb(85, 64, 191)",
+     "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px"
+    },
+    {
+     "text": "Get 16 Free Lessons",
+     "bg": "rgb(71, 71, 230)",
+     "color": "rgb(237, 237, 252)",
+     "radius": "4px",
+     "border": "2px solid rgb(71, 71, 230)",
+     "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px"
+    }
+   ],
+   "polices_chargees": [
+    "IBM Plex Sans",
+    "Inconsolata-lgc-ep"
+   ],
+   "fonds_dominants": [
+    "rgb(248, 248, 252)",
+    "rgb(237, 235, 244)",
+    "rgb(255, 255, 255)",
+    "rgb(19, 15, 41)",
+    "rgb(71, 71, 230)",
+    "rgb(44, 44, 129)"
+   ],
+   "textes_dominants": [
+    "rgb(58, 54, 78)",
+    "rgb(109, 106, 129)",
+    "rgb(27, 25, 42)",
+    "rgb(237, 237, 252)",
+    "rgb(255, 255, 255)"
+   ],
+   "carte": {
+    "radius": "6px",
+    "border": "0px solid rgb(229, 231, 235)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "duolingo": {
+   "url": "https://www.duolingo.com/",
+   "titre": "Duolingo - Le moyen d'apprendre le plus populaire au monde",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "duolingo-sans, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(75, 75, 75)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "feather, sans-serif",
+    "size": "48px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(88, 204, 2)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "duolingo-sans, sans-serif",
+    "size": "17px",
+    "lh": "24px",
+    "color": "rgb(119, 119, 119)"
+   },
+   "code": null,
+   "boutons": [],
+   "polices_chargees": [
+    "duolingo-sans",
+    "feather"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)"
+   ],
+   "textes_dominants": [
+    "rgb(175, 175, 175)"
+   ],
+   "carte": null
+  },
+  "mimo": {
+   "url": "https://mimo.org/",
+   "titre": "Learn to Code in Python, JavaScript, HTML, CSS, & more | Mimo",
+   "fond": "rgb(37, 39, 70)",
+   "h1": {
+    "font": "aeonikFono, \"aeonikFono Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fi",
+    "size": "56px",
+    "weight": "500",
+    "ls": "-2.2px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "aeonik, \"aeonik Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\"",
+    "size": "18px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "aeonik, \"aeonik Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\"",
+    "size": "12px",
+    "lh": "16px",
+    "color": "rgb(185, 187, 210)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Start learning for free",
+     "bg": "rgb(126, 75, 222)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "10px",
+     "border": "0px solid rgb(255, 255, 255)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    },
+    {
+     "text": "Sign up with Google",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(37, 39, 70)",
+     "radius": "12px",
+     "border": "0px none rgb(98, 101, 150)",
+     "shadow": "none"
+    },
+    {
+     "text": "Start learning for free",
+     "bg": "rgb(126, 75, 222)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "12px",
+     "border": "0px solid rgb(255, 255, 255)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    }
+   ],
+   "polices_chargees": [
+    "aeonik",
+    "aeonik Fallback",
+    "aeonikFono",
+    "aeonikFono Fallback",
+    "aeonikMono",
+    "aeonikMono Fallback",
+    "Aeonik Pro",
+    "Aeonik Mono"
+   ],
+   "fonds_dominants": [
+    "rgb(37, 39, 70)",
+    "rgb(25, 27, 51)",
+    "rgb(255, 255, 255)",
+    "rgb(51, 54, 97)",
+    "rgb(126, 75, 222)",
+    "rgb(184, 156, 237)"
+   ],
+   "textes_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(184, 156, 237)",
+    "rgb(185, 187, 210)",
+    "rgba(255, 255, 255, 0.6)",
+    "rgb(206, 187, 243)"
+   ],
+   "carte": {
+    "radius": "16px",
+    "border": "1px solid rgb(51, 54, 97)",
+    "shadow": "none",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "laracasts": {
+   "url": "https://laracasts.com/",
+   "titre": "Learn Laravel | Laracasts",
+   "fond": null,
+   "h1": {
+    "font": "\"Hanken Grotesk\", \"sans-serif\"",
+    "size": "78px",
+    "weight": "900",
+    "ls": "-3.12px",
+    "color": "oklch(1 0 0)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"Hanken Grotesk\", \"sans-serif\"",
+    "size": "40px",
+    "weight": "900",
+    "ls": "-0.56px",
+    "color": "oklch(1 0 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"Hanken Grotesk\", \"sans-serif\"",
+    "size": "15px",
+    "lh": "21.4286px",
+    "color": "oklch(0.742 0.039489 252.5)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Start Learning",
+     "bg": "oklch(0.689 0.180546 246)",
+     "color": "oklch(1 0 0)",
+     "radius": "8px",
+     "border": "0px solid oklch(1 0 0)",
+     "shadow": "none"
+    },
+    {
+     "text": "Explore Series",
+     "bg": "oklch(0.279 0.040797 255.8)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "8px",
+     "border": "0px solid rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Ctrl\nK",
+     "bg": "oklab(0.176 -0.00563346 -0.0376944 / 0.9)",
+     "color": "oklch(0.597 0.044227 253.1)",
+     "radius": "8px",
+     "border": "1px solid oklch(0.279 0.040797 255.8)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Hanken Grotesk",
+    "Shadow Noir",
+    "Dank Mono",
+    "Press Start 2P"
+   ],
+   "fonds_dominants": [
+    "oklch(0.129 0.043591 261.3)",
+    "oklch(0.249 0.042203 261.1)",
+    "oklch(0.371 0.043777 252.7)",
+    "oklch(0.176 0.038113 261.5)",
+    "oklch(0.689 0.180546 246)",
+    "oklch(0.279 0.040797 255.8)"
+   ],
+   "textes_dominants": [
+    "oklch(0.742 0.039489 252.5)",
+    "oklch(1 0 0)"
+   ],
+   "carte": {
+    "radius": "12px",
+    "border": "5px solid rgba(0, 0, 0, 0)",
+    "shadow": "none",
+    "bg": "oklch(0.249 0.042203 261.1)"
+   }
+  },
+  "freecodecamp": {
+   "url": "https://www.freecodecamp.org/",
+   "titre": "Learn to Code for Free. Coding Courses & Certifications | freeCodeCamp",
+   "fond": "rgb(245, 246, 247)",
+   "h1": {
+    "font": "Lato, sans-serif",
+    "size": "72px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(27, 27, 50)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Lato, sans-serif",
+    "size": "36px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(223, 223, 226)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Lato, sans-serif",
+    "size": "23.4px",
+    "lh": "35.1px",
+    "color": "rgb(27, 27, 50)"
+   },
+   "code": null,
+   "boutons": [],
+   "polices_chargees": [
+    "Lato",
+    "NotoSansArabic",
+    "NotoSansJapanese",
+    "Hack-ZeroSlash",
+    "codicon"
+   ],
+   "fonds_dominants": [
+    "rgb(245, 246, 247)",
+    "rgb(59, 59, 79)",
+    "rgb(255, 255, 255)",
+    "rgb(10, 10, 35)",
+    "rgb(254, 172, 50)"
+   ],
+   "textes_dominants": [
+    "rgb(59, 59, 79)",
+    "rgb(223, 223, 226)",
+    "rgb(27, 27, 50)",
+    "rgb(208, 208, 213)",
+    "rgb(10, 10, 35)"
+   ],
+   "carte": null
+  },
+  "vercel": {
+   "url": "https://vercel.com/",
+   "titre": "Agentic Infrastructure - Vercel",
+   "fond": "rgb(250, 250, 250)",
+   "h1": {
+    "font": "GeistSans, \"GeistSans Fallback\"",
+    "size": "64px",
+    "weight": "400",
+    "ls": "-3.84px",
+    "color": "rgb(23, 23, 23)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "GeistSans, \"GeistSans Fallback\"",
+    "size": "56px",
+    "weight": "450",
+    "ls": "-3.36px",
+    "color": "rgb(23, 23, 23)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "GeistSans, \"GeistSans Fallback\"",
+    "size": "14px",
+    "lh": "20px",
+    "color": "rgb(23, 23, 23)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Get a Demo",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(23, 23, 23)",
+     "radius": "6px",
+     "border": "0px solid rgb(235, 235, 235)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    },
+    {
+     "text": "Log In",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(23, 23, 23)",
+     "radius": "6px",
+     "border": "0px solid rgb(235, 235, 235)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    },
+    {
+     "text": "Sign Up",
+     "bg": "rgb(23, 23, 23)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "6px",
+     "border": "0px solid rgb(235, 235, 235)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Geist Mono",
+    "GeistSans",
+    "GeistSans Fallback",
+    "GeistPixelSquare",
+    "GeistPixelGrid",
+    "GeistPixelCircle",
+    "GeistPixelTriangle",
+    "GeistPixelLine"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "oklab(0.984799 0.0000446141 0.0000197291 / 0.5)",
+    "rgb(250, 250, 250)",
+    "rgb(23, 23, 23)"
+   ],
+   "textes_dominants": [
+    "rgb(23, 23, 23)",
+    "rgb(77, 77, 77)",
+    "rgb(255, 255, 255)",
+    "rgb(0, 114, 245)",
+    "rgb(0, 104, 214)"
+   ],
+   "carte": {
+    "radius": "7px 7px 0px",
+    "border": "0px solid rgb(235, 235, 235)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "gumroad": {
+   "url": "https://gumroad.com/",
+   "titre": "Earn your first dollar online with Gumroad",
+   "fond": "rgb(244, 244, 240)",
+   "h1": {
+    "font": "\"ABC Favorit\"",
+    "size": "96px",
+    "weight": "400",
+    "ls": "-0.4px",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"ABC Favorit\"",
+    "size": "48px",
+    "weight": "400",
+    "ls": "-0.4px",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"ABC Favorit\"",
+    "size": "16px",
+    "lh": "24px",
+    "color": "oklab(0.259939 -0.000510752 0.00176638 / 0.5)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "About",
+     "bg": "rgb(0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "3.35544e+07px",
+     "border": "1px solid rgb(0, 0, 0)",
+     "shadow": "none"
+    },
+    {
+     "text": "Log in",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "0px",
+     "border": "",
+     "shadow": "none"
+    },
+    {
+     "text": "Start selling",
+     "bg": "rgb(0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "ABC Favorit"
+   ],
+   "fonds_dominants": [
+    "rgb(244, 244, 240)",
+    "rgb(255, 255, 255)",
+    "rgb(0, 0, 0)",
+    "rgb(241, 243, 51)",
+    "rgb(220, 52, 30)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(255, 255, 255)"
+   ],
+   "carte": {
+    "radius": "24px",
+    "border": "1px solid oklab(0.259939 -0.000510752 0.00176638 / 0.5)",
+    "shadow": "none",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "linear": {
+   "url": "https://linear.app/",
+   "titre": "Linear – Plan, build, and review software",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"O",
+    "size": "44px",
+    "weight": "590",
+    "ls": "-0.44px",
+    "color": "rgb(247, 248, 248)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"O",
+    "size": "32px",
+    "weight": "590",
+    "ls": "-0.16px",
+    "color": "rgb(247, 248, 248)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"O",
+    "size": "13.8182px",
+    "lh": "14.7394px",
+    "color": "rgb(247, 248, 248)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Skip to content →",
+     "bg": "rgb(94, 106, 210)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Sign up",
+     "bg": "rgb(229, 229, 230)",
+     "color": "rgb(8, 9, 10)",
+     "radius": "9999px",
+     "border": "1px solid rgb(229, 229, 230)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04)"
+    },
+    {
+     "text": "Get started",
+     "bg": "rgb(229, 229, 230)",
+     "color": "rgb(8, 9, 10)",
+     "radius": "9999px",
+     "border": "1px solid rgb(229, 229, 230)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04)"
+    }
+   ],
+   "polices_chargees": [
+    "Inter Variable",
+    "Berkeley Mono"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(8, 9, 10)",
+    "rgb(9, 10, 11)",
+    "rgb(16, 17, 18)",
+    "rgb(15, 16, 17)",
+    "rgba(255, 255, 255, 0.08)"
+   ],
+   "textes_dominants": [
+    "rgb(138, 143, 152)",
+    "rgb(208, 214, 224)",
+    "rgb(247, 248, 248)",
+    "rgb(40, 42, 48)",
+    "rgb(8, 9, 10)"
+   ],
+   "carte": {
+    "radius": "19.3455px",
+    "border": "0px none rgb(247, 248, 248)",
+    "shadow": "rgba(255, 255, 255, 0.08) 0px 0px 0px 1px inset, rgb(8, 9, 10) 0px 11.0545px 29.4788px 0px",
+    "bg": "rgb(19, 20, 21)"
+   }
+  },
+  "posthog": {
+   "url": "https://posthog.com/",
+   "titre": "PostHog – Your product’s context layer",
+   "fond": "rgb(238, 239, 233)",
+   "h1": {
+    "font": "RoundHog, sans-serif",
+    "size": "36px",
+    "weight": "800",
+    "ls": "-0.9px",
+    "color": "rgb(17, 24, 39)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "RoundHog, sans-serif",
+    "size": "24px",
+    "weight": "700",
+    "ls": "-0.6px",
+    "color": "rgb(17, 24, 39)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "RoundHog, sans-serif",
+    "size": "17px",
+    "lh": "25.5px",
+    "color": "rgb(55, 65, 81)"
+   },
+   "code": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+   "boutons": [
+    {
+     "text": "Get started – free",
+     "bg": "rgb(205, 132, 7)",
+     "color": "rgb(35, 37, 29)",
+     "radius": "6px",
+     "border": "1px solid rgb(177, 120, 22)",
+     "shadow": "none"
+    },
+    {
+     "text": "Get started",
+     "bg": "rgb(205, 132, 7)",
+     "color": "rgb(17, 17, 17)",
+     "radius": "8px",
+     "border": "1px solid rgb(177, 120, 22)",
+     "shadow": "none"
+    },
+    {
+     "text": "Install with AI",
+     "bg": "rgb(235, 157, 42)",
+     "color": "rgb(17, 17, 17)",
+     "radius": "8px",
+     "border": "1px solid rgb(177, 120, 22)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Source Code Pro",
+    "Fairytale",
+    "Computer Modern",
+    "Squeak",
+    "RoundHog",
+    "Charter",
+    "swiper-icons",
+    "Reenie Beanie",
+    "TwigDMSans",
+    "TwigFraunces",
+    "TwigBricolage",
+    "TwigCompactSans",
+    "PlaygroundSourceCodePro",
+    "PlaygroundRoundHog"
+   ],
+   "fonds_dominants": [
+    "rgb(211, 218, 198)",
+    "rgba(229, 231, 224, 0.2)",
+    "rgb(255, 255, 255)",
+    "rgb(182, 42, 217)",
+    "rgb(253, 253, 248)",
+    "color(srgb 0.95451 0.957647 0.934902)"
+   ],
+   "textes_dominants": [
+    "rgb(17, 17, 17)",
+    "rgb(255, 255, 255)",
+    "rgb(101, 103, 94)",
+    "rgb(55, 65, 81)",
+    "rgb(17, 24, 39)"
+   ],
+   "carte": {
+    "radius": "6px",
+    "border": "1px solid rgb(191, 193, 183)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    "bg": "rgb(253, 253, 248)"
+   }
+  },
+  "joshcomeau": {
+   "url": "https://www.joshwcomeau.com/",
+   "titre": "Josh W. Comeau",
+   "fond": "rgb(160, 212, 238)",
+   "h1": {
+    "font": "Wotfard, Wotfard-fallback, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(10, 12, 16)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Wotfard, Wotfard-fallback, sans-serif",
+    "size": "16px",
+    "weight": "500",
+    "ls": "2px",
+    "color": "rgb(230, 0, 103)",
+    "tt": "uppercase"
+   },
+   "p": {
+    "font": "Wotfard, Wotfard-fallback, sans-serif",
+    "size": "16px",
+    "lh": "24px",
+    "color": "rgb(10, 12, 16)"
+   },
+   "code": "\"Cartograph CF\", monospace",
+   "boutons": [],
+   "polices_chargees": [
+    "Wotfard-fallback",
+    "Wotfard",
+    "Cartograph CF",
+    "Sriracha"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(160, 212, 238)",
+    "rgba(255, 255, 255, 0.9)",
+    "rgb(177, 223, 246)"
+   ],
+   "textes_dominants": [
+    "rgb(10, 12, 16)",
+    "rgb(90, 96, 114)",
+    "rgb(66, 66, 250)",
+    "rgb(230, 0, 103)"
+   ],
+   "carte": null
+  },
+  "raycast": {
+   "url": "https://www.raycast.com/",
+   "titre": "Raycast - Your shortcut to everything",
+   "fond": "rgb(7, 8, 10)",
+   "h1": {
+    "font": "Inter, \"Inter Fallback\", sans-serif",
+    "size": "64px",
+    "weight": "600",
+    "ls": "-1.28px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Inter, \"Inter Fallback\", sans-serif",
+    "size": "20px",
+    "weight": "500",
+    "ls": "0.2px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Inter, \"Inter Fallback\", sans-serif",
+    "size": "18px",
+    "lh": "normal",
+    "color": "rgb(255, 255, 255)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Download for Mac",
+     "bg": "rgb(230, 230, 230)",
+     "color": "rgb(47, 48, 49)",
+     "radius": "8px",
+     "border": "0px none rgb(47, 48, 49)",
+     "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 0px 2px, rgba(255, 255, 255, 0.19) 0px 0px 14px 0px, rgba(0, 0,"
+    }
+   ],
+   "polices_chargees": [
+    "Inter",
+    "Inter Fallback",
+    "GeistMono",
+    "jetBrainsMono",
+    "jetBrainsMono Fallback",
+    "Instrument Serif",
+    "Instrument Serif Fallback",
+    "VT323",
+    "VT323 Fallback"
+   ],
+   "fonds_dominants": [
+    "rgb(7, 8, 10)",
+    "rgb(230, 230, 230)",
+    "rgb(69, 35, 36)",
+    "rgb(19, 13, 14)"
+   ],
+   "textes_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(156, 156, 157)",
+    "rgb(47, 48, 49)",
+    "rgb(106, 107, 108)"
+   ],
+   "carte": {
+    "radius": "20px",
+    "border": "0px none rgb(255, 255, 255)",
+    "shadow": "rgba(255, 255, 255, 0.1) 0px 1px 0px 0px inset, rgba(7, 13, 79, 0.05) 0px 0px 20px 3px, rgba(7, 13, 79, 0.05) 0px 0px 40",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "cssforjs": {
+   "url": "https://css-for-js.dev/",
+   "titre": "CSS for JavaScript Developers | An online course that teaches the fundamentals of CSS for React/Vue ",
+   "fond": "rgb(21, 17, 24)",
+   "h1": {
+    "font": "Wotfard, Futura, -apple-system, sans-serif",
+    "size": "72px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Wotfard, Futura, -apple-system, sans-serif",
+    "size": "30px",
+    "weight": "300",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Wotfard, Futura, -apple-system, sans-serif",
+    "size": "28px",
+    "lh": "40.6px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "code": "Wotfard, Futura, -apple-system, sans-serif",
+   "boutons": [],
+   "polices_chargees": [
+    "Sriracha",
+    "Wotfard",
+    "League Mono"
+   ],
+   "fonds_dominants": [
+    "rgba(21, 17, 24, 0.5)",
+    "rgb(255, 178, 62)",
+    "oklch(0.6 0.3 20.33)"
+   ],
+   "textes_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(148, 151, 158)"
+   ],
+   "carte": {
+    "radius": "16px",
+    "border": "4px dashed rgb(255, 204, 51)",
+    "shadow": "none",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "maven": {
+   "url": "https://maven.com/",
+   "titre": "Maven | Unlock your career growth",
+   "fond": "rgb(8, 12, 40)",
+   "h1": {
+    "font": "fontBureauSans, \"fontBureauSans Fallback\"",
+    "size": "28px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(247, 251, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "fontBureauSerif, \"fontBureauSerif Fallback\"",
+    "size": "32px",
+    "weight": "300",
+    "ls": "-1.28px",
+    "color": "rgb(247, 251, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "fontBureauSerif, \"fontBureauSerif Fallback\"",
+    "size": "72px",
+    "lh": "80px",
+    "color": "rgb(247, 251, 255)"
+   },
+   "code": null,
+   "boutons": [],
+   "polices_chargees": [
+    "fontZenDots",
+    "fontZenDots Fallback",
+    "fontGraphik",
+    "fontGraphik Fallback",
+    "fontSentient",
+    "fontSentient Fallback",
+    "fontTickerbit",
+    "fontTickerbit Fallback",
+    "fontDomaine",
+    "fontDomaine Fallback",
+    "fontBureauSans",
+    "fontBureauSans Fallback",
+    "fontBureauSerif",
+    "fontBureauSerif Fallback"
+   ],
+   "fonds_dominants": [
+    "rgb(8, 12, 40)",
+    "rgb(255, 255, 255)",
+    "rgb(236, 239, 245)",
+    "rgb(229, 229, 229)",
+    "rgb(16, 21, 49)",
+    "rgb(248, 248, 243)"
+   ],
+   "textes_dominants": [
+    "rgb(23, 23, 23)",
+    "rgb(115, 115, 115)",
+    "rgb(247, 251, 255)",
+    "rgb(255, 255, 255)",
+    "rgba(255, 255, 255, 0.7)"
+   ],
+   "carte": {
+    "radius": "12px",
+    "border": "1px solid rgb(229, 229, 229)",
+    "shadow": "none",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "lewagon": {
+   "url": "https://www.lewagon.com/fr",
+   "titre": "Formation Tech n°1 | Apprenez le Code, la Data et l’IA avec Le Wagon",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "CircularStd-Medium, Helvetica, sans-serif",
+    "size": "14px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(33, 37, 41)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "CircularStd-Medium, Helvetica, sans-serif",
+    "size": "44px",
+    "weight": "500",
+    "ls": "-1px",
+    "color": "rgb(27, 23, 23)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "-apple-system, sans-serif",
+    "size": "12px",
+    "lh": "16.8px",
+    "color": "rgb(33, 37, 41)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Refuser",
+     "bg": "rgba(255, 255, 255, 0)",
+     "color": "rgb(33, 37, 41)",
+     "radius": "8px",
+     "border": "0px none rgb(33, 37, 41)",
+     "shadow": "none"
+    },
+    {
+     "text": "Accepter",
+     "bg": "rgb(103, 11, 255)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "8px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Postuler",
+     "bg": "rgb(103, 11, 255)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "8px",
+     "border": "1px solid rgb(103, 11, 255)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "CircularStd-Medium",
+    "Inter"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(55, 19, 115)",
+    "rgb(253, 249, 250)",
+    "rgb(103, 11, 255)",
+    "rgb(255, 243, 232)",
+    "rgb(255, 236, 208)"
+   ],
+   "textes_dominants": [
+    "rgb(27, 23, 23)",
+    "rgb(255, 255, 255)",
+    "rgb(33, 37, 41)",
+    "rgb(103, 11, 255)",
+    "rgb(166, 100, 0)"
+   ],
+   "carte": {
+    "radius": "16px",
+    "border": "0px none rgb(27, 23, 23)",
+    "shadow": "rgba(0, 0, 0, 0.1) 0px 1px 10px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px -1px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "stripe": {
+   "url": "https://stripe.com/fr",
+   "titre": "Stripe | Plateforme et solution de paiement en ligne",
+   "fond": null,
+   "h1": {
+    "font": "sohne-var, \"SF Pro Display\", sans-serif",
+    "size": "40px",
+    "weight": "300",
+    "ls": "-0.8px",
+    "color": "rgb(129, 184, 26)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "sohne-var, \"SF Pro Display\", sans-serif",
+    "size": "32px",
+    "weight": "300",
+    "ls": "-0.64px",
+    "color": "rgb(6, 27, 49)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "sohne-var, \"SF Pro Display\", sans-serif",
+    "size": "32px",
+    "lh": "35.2px",
+    "color": "rgb(100, 116, 141)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Contacter notre équipe",
+     "bg": "rgb(83, 58, 253)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Démarrer maintenant",
+     "bg": "rgb(83, 58, 253)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "S'inscrire avec Google",
+     "bg": "rgba(255, 255, 255, 0.65)",
+     "color": "rgb(83, 58, 253)",
+     "radius": "4px",
+     "border": "1px solid rgb(185, 185, 249)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "sohne-var",
+    "SourceCodePro"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(229, 237, 245)",
+    "rgb(83, 58, 253)",
+    "rgba(255, 255, 255, 0.65)",
+    "rgb(248, 250, 253)",
+    "rgb(237, 251, 224)"
+   ],
+   "textes_dominants": [
+    "rgb(100, 116, 141)",
+    "rgb(6, 27, 49)",
+    "rgb(80, 97, 122)",
+    "rgba(0, 0, 0, 0)",
+    "rgb(83, 58, 253)"
+   ],
+   "carte": {
+    "radius": "6px",
+    "border": "0px none rgb(0, 0, 0)",
+    "shadow": "rgba(50, 50, 93, 0.12) 0px 16px 32px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "adatech": {
+   "url": "https://adatechschool.fr/",
+   "titre": "École d’informatique | Ada Tech School",
+   "fond": null,
+   "h1": {
+    "font": "Oswald, sans-serif",
+    "size": "25px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "uppercase"
+   },
+   "h2": {
+    "font": "Oswald, sans-serif",
+    "size": "42px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "uppercase"
+   },
+   "p": {
+    "font": "Chivo, sans-serif",
+    "size": "14px",
+    "lh": "21px",
+    "color": "rgb(10, 10, 12)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "CANDIDATER",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(231, 76, 52)",
+     "radius": "0px",
+     "border": "2px solid rgb(231, 76, 52)",
+     "shadow": "none"
+    },
+    {
+     "text": "INSCRIPTION GRATUITE",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(231, 76, 52)",
+     "radius": "0px",
+     "border": "0px none rgb(231, 76, 52)",
+     "shadow": "none"
+    },
+    {
+     "text": "NOTRE PÉDAGOGIE",
+     "bg": "rgb(231, 76, 52)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "2px solid rgb(231, 76, 52)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Oswald",
+    "Chivo"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(255, 243, 241)",
+    "rgb(253, 216, 208)",
+    "rgb(231, 76, 52)",
+    "rgb(40, 94, 235)",
+    "rgb(104, 71, 224)"
+   ],
+   "textes_dominants": [
+    "rgb(231, 76, 52)",
+    "rgb(255, 255, 255)",
+    "rgb(0, 0, 0)",
+    "rgb(249, 218, 88)",
+    "rgb(104, 71, 224)"
+   ],
+   "carte": null
+  },
+  "notion": {
+   "url": "https://www.notion.com/",
+   "titre": "A shared brain for your team and agents | Notion",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "\"Die Grotesk\", Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, ",
+    "size": "80px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgba(0, 0, 0, 0.95)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "system-ui, ui-sans-serif, -apple-system, blinkmacsystemfont, \"Segoe UI Variable Display\", \"Segoe UI\", helvetica, \"Apple ",
+    "size": "40px",
+    "weight": "750",
+    "ls": "normal",
+    "color": "oklch(0.2928 0.0018 106.84)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"Die Grotesk\", Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, ",
+    "size": "18px",
+    "lh": "28px",
+    "color": "rgba(0, 0, 0, 0.898)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Get Notion free",
+     "bg": "rgb(0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "9999.01px",
+     "border": "1px solid rgba(255, 255, 255, 0)",
+     "shadow": "none"
+    },
+    {
+     "text": "Request a demo",
+     "bg": "rgb(246, 245, 244)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "9999.01px",
+     "border": "1px solid rgba(255, 255, 255, 0)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "NotionInter",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    "Lyon Text",
+    "iA Writer Mono",
+    "Die Grotesk",
+    "Termoli",
+    "NotionHand",
+    "Permanent Marker"
+   ],
+   "fonds_dominants": [
+    "oklch(1 0.0001 263.28)",
+    "rgb(255, 255, 255)",
+    "rgb(246, 245, 244)",
+    "oklch(0.9796 0.0016 67.01)",
+    "rgba(255, 255, 255, 0.75)",
+    "rgb(0, 0, 0)"
+   ],
+   "textes_dominants": [
+    "rgba(0, 0, 0, 0.95)",
+    "rgba(0, 0, 0, 0.898)",
+    "rgba(0, 0, 0, 0.54)",
+    "rgb(0, 0, 0)",
+    "oklch(0.2928 0.0018 106.84)"
+   ],
+   "carte": {
+    "radius": "16px",
+    "border": "0px none rgba(0, 0, 0, 0.898)",
+    "shadow": "rgba(0, 0, 0, 0.016) 0px 0.7px 1.462px 0px, rgba(0, 0, 0, 0.03) 0px 3px 9px 0px",
+    "bg": "rgb(246, 245, 244)"
+   }
+  },
+  "teachable": {
+   "url": "https://teachable.com/",
+   "titre": "Teachable — Build & Sell Online Courses, Coaching, Memberships & More",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "Ivyprestoheadline, Georgia, sans-serif",
+    "size": "73.1109px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Ivyprestoheadline, Georgia, sans-serif",
+    "size": "73.1109px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Peridotpenormvf, Arial, sans-serif",
+    "size": "19.0088px",
+    "lh": "28.5132px",
+    "color": "rgb(0, 0, 0)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Start for free",
+     "bg": "rgb(230, 255, 50)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "800px",
+     "border": "1px solid rgb(0, 0, 0)",
+     "shadow": "none"
+    },
+    {
+     "text": "Start for free",
+     "bg": "rgb(230, 255, 50)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "800px",
+     "border": "1px solid rgb(0, 0, 0)",
+     "shadow": "none"
+    },
+    {
+     "text": "Explore our plans",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "800px",
+     "border": "1px solid rgb(0, 0, 0)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "webflow-icons",
+    "Ivyprestoheadline",
+    "Peridotpenormvf",
+    "Hotmart Sans",
+    "Hotmart Display"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(240, 240, 240)",
+    "rgb(0, 0, 0)",
+    "rgba(255, 255, 255, 0)",
+    "rgb(230, 255, 50)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(104, 115, 23)",
+    "rgb(255, 255, 255)",
+    "rgb(34, 34, 34)"
+   ],
+   "carte": {
+    "radius": "4.38665px",
+    "border": "1px solid rgb(240, 240, 240)",
+    "shadow": "none",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "roadmapsh": {
+   "url": "https://roadmap.sh/",
+   "titre": "Developer Roadmaps - roadmap.sh",
+   "fond": null,
+   "h1": {
+    "font": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "48px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgba(0, 0, 0, 0)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "14px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "oklch(0.869 0.022 252.894)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "18px",
+    "lh": "24px",
+    "color": "rgb(33, 33, 33)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Reject All",
+     "bg": "rgb(24, 99, 220)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "2px",
+     "border": "2px solid rgb(24, 99, 220)",
+     "shadow": "none"
+    },
+    {
+     "text": "Accept All",
+     "bg": "rgb(24, 99, 220)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "2px",
+     "border": "2px solid rgb(24, 99, 220)",
+     "shadow": "none"
+    },
+    {
+     "text": "Home",
+     "bg": "oklch(0.279 0.041 260.031)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "8px",
+     "border": "0px solid oklch(0.928 0.006 264.531)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "balsamiq",
+    "cinzel"
+   ],
+   "fonds_dominants": [
+    "oklch(0.208 0.042 265.755)",
+    "rgb(255, 255, 255)",
+    "rgb(24, 99, 220)",
+    "rgba(255, 255, 255, 0)",
+    "oklch(0.279 0.041 260.031)",
+    "rgb(208, 213, 210)"
+   ],
+   "textes_dominants": [
+    "oklch(0.704 0.04 256.788)",
+    "oklch(0.554 0.046 257.417)",
+    "rgb(255, 255, 255)",
+    "rgb(33, 33, 33)",
+    "oklch(0.869 0.022 252.894)"
+   ],
+   "carte": {
+    "radius": "6px",
+    "border": "1px solid rgb(244, 244, 244)",
+    "shadow": "rgba(172, 171, 171, 0.3) 0px -1px 10px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "codedex": {
+   "url": "https://www.codedex.io/",
+   "titre": "Codédex | Start Your Coding Adventure ⋆˙⟡",
+   "fond": "rgb(2, 6, 23)",
+   "h1": null,
+   "h2": {
+    "font": "\"Press Start 2P\"",
+    "size": "24px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(33, 37, 41)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Mulish, sans-serif",
+    "size": "15px",
+    "lh": "21px",
+    "color": "rgb(214, 208, 240)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "HOLIDAY2026",
+     "bg": "rgba(11, 6, 22, 0.75)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "1px dashed rgba(196, 181, 253, 0.55)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Hack",
+    "Press Start 2P",
+    "Open Sans",
+    "Work Sans",
+    "Dogica",
+    "Noto Sans Mono",
+    "Montserrat",
+    "Mulish",
+    "PixelGridS",
+    "PixelGridM",
+    "PixelGridXL",
+    "ScrambledEggs",
+    "Empire7h",
+    "Empire7p"
+   ],
+   "fonds_dominants": [
+    "rgb(2, 6, 23)",
+    "rgb(30, 41, 59)",
+    "rgb(21, 125, 208)",
+    "rgb(4, 45, 77)",
+    "rgb(15, 23, 42)",
+    "rgb(250, 204, 21)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 123, 255)",
+    "rgb(203, 213, 225)",
+    "rgb(255, 255, 255)",
+    "rgb(148, 163, 184)",
+    "rgb(248, 250, 252)"
+   ],
+   "carte": {
+    "radius": "8px",
+    "border": "3px solid rgb(44, 186, 255)",
+    "shadow": "none",
+    "bg": "rgb(4, 45, 77)"
+   }
+  },
+  "astro": {
+   "url": "https://astro.build/",
+   "titre": "Astro",
+   "fond": "rgb(6, 9, 19)",
+   "h1": {
+    "font": "Obviously, obviously-fallback, system-ui, sans-serif",
+    "size": "48px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(242, 246, 250)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Obviously, obviously-fallback, system-ui, sans-serif",
+    "size": "36px",
+    "weight": "300",
+    "ls": "normal",
+    "color": "rgb(242, 246, 250)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Inter, inter-fallback, system-ui, sans-serif",
+    "size": "18px",
+    "lh": "27px",
+    "color": "rgb(191, 193, 201)"
+   },
+   "code": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+   "boutons": [
+    {
+     "text": "Astro 7.5\nAvailable now!",
+     "bg": "rgba(6, 9, 19, 0.55)",
+     "color": "rgb(242, 246, 250)",
+     "radius": "9999px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "shadow": "none"
+    },
+    {
+     "text": "Get Started",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(242, 246, 250)",
+     "radius": "9999px",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Obviously",
+    "Inter",
+    "MDIO",
+    "md-io-fallback",
+    "obviously-fallback",
+    "inter-fallback"
+   ],
+   "fonds_dominants": [
+    "rgb(12, 15, 25)",
+    "rgba(13, 15, 20, 0.3)",
+    "rgb(52, 56, 65)",
+    "rgb(13, 15, 20)",
+    "rgba(6, 9, 19, 0.55)",
+    "rgb(255, 255, 255)"
+   ],
+   "textes_dominants": [
+    "rgb(242, 246, 250)",
+    "rgb(191, 193, 201)",
+    "rgb(255, 255, 255)",
+    "rgb(133, 139, 152)",
+    "rgba(0, 0, 0, 0)"
+   ],
+   "carte": {
+    "radius": "16px",
+    "border": "1px solid rgb(35, 38, 45)",
+    "shadow": "none",
+    "bg": "rgb(7, 4, 15)"
+   }
+  },
+  "mdn": {
+   "url": "https://developer.mozilla.org/fr/",
+   "titre": "MDN Web Docs",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Inter, sans-serif",
+    "size": "24px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Inter, sans-serif",
+    "size": "16px",
+    "lh": "24px",
+    "color": "rgb(164, 206, 254)"
+   },
+   "code": null,
+   "boutons": [],
+   "polices_chargees": [
+    "Inter",
+    "JetBrains Mono",
+    "BarlowCondensed-SemiBold"
+   ],
+   "fonds_dominants": [
+    "rgb(33, 36, 38)",
+    "rgb(247, 247, 248)",
+    "rgb(24, 25, 27)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(255, 255, 255)",
+    "rgb(81, 86, 93)",
+    "rgb(164, 206, 254)",
+    "rgb(4, 76, 159)"
+   ],
+   "carte": {
+    "radius": "8px",
+    "border": "1px solid rgb(195, 199, 203)",
+    "shadow": "none",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "tailwind": {
+   "url": "https://tailwindcss.com/",
+   "titre": "Tailwind CSS - Rapidly build modern websites without ever leaving your HTML.",
+   "fond": null,
+   "h1": {
+    "font": "inter, \"inter Fallback\", system-ui",
+    "size": "96px",
+    "weight": "400",
+    "ls": "-4.8px",
+    "color": "lab(1.90334 0.278696 -5.48866)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "inter, \"inter Fallback\", system-ui",
+    "size": "40px",
+    "weight": "500",
+    "ls": "-2px",
+    "color": "lab(1.90334 0.278696 -5.48866)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "inter, \"inter Fallback\", system-ui",
+    "size": "18px",
+    "lh": "28px",
+    "color": "lab(35.6337 -1.58697 -10.8425)"
+   },
+   "code": "plexMono, \"plexMono Fallback\", monospace",
+   "boutons": [
+    {
+     "text": "Get started",
+     "bg": "rgb(0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "32px",
+     "border": "0px solid rgb(255, 255, 255)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "inter",
+    "inter Fallback",
+    "source",
+    "source Fallback",
+    "plexMono",
+    "plexMono Fallback",
+    "ubuntuMono",
+    "ubuntuMono Fallback"
+   ],
+   "fonds_dominants": [
+    "oklab(0.129999 -0.00404751 -0.027702 / 0.05)",
+    "lab(1.90334 0.278696 -5.48866)",
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+    "rgb(255, 255, 255)",
+    "oklab(0 0 0 / 0.05)",
+    "rgb(0, 0, 0)"
+   ],
+   "textes_dominants": [
+    "lab(65.5349 -2.25151 -14.5072)",
+    "lab(64.5597 64.3615 -12.7988)",
+    "lab(1.90334 0.278696 -5.48866)",
+    "lab(80.3307 -20.2945 -31.385)",
+    "lab(84.7652 -1.94535 -7.93337)"
+   ],
+   "carte": {
+    "radius": "12px",
+    "border": "0px solid lab(1.90334 0.278696 -5.48866)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.129999 -0.00404751 -0.027702 / 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "zed": {
+   "url": "https://zed.dev/",
+   "titre": "Zed — Your last next editor",
+   "fond": "oklab(0.846996 0.000175842 0.0101865 / 0.2)",
+   "h1": {
+    "font": "plexSerif, \"plexSerif Fallback\"",
+    "size": "44.8px",
+    "weight": "340",
+    "ls": "-0.896px",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "plexSerif, \"plexSerif Fallback\"",
+    "size": "25.6px",
+    "weight": "390",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"IBM Plex Sans\", ui-sans-serif, system-ui, sans-serif",
+    "size": "12px",
+    "lh": "16px",
+    "color": "rgb(36, 37, 41)"
+   },
+   "code": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+   "boutons": [
+    {
+     "text": "Sign up\nS",
+     "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "4px",
+     "border": "1px solid oklab(0.806496 0.00056386 -0.010806 / 0.5)",
+     "shadow": "rgba(121, 126, 134, 0.1) 0px -2px 0px 0px inset"
+    },
+    {
+     "text": "Download\nZ",
+     "bg": "oklab(0.622989 -0.0378532 -0.210606 / 0.08)",
+     "color": "lab(26.1542 15.7545 -51.5504)",
+     "radius": "4px",
+     "border": "1px solid oklab(0.622989 -0.0378532 -0.210606 / 0.25)",
+     "shadow": "rgba(23, 87, 207, 0.12) 0px -2px 0px 0px inset"
+    },
+    {
+     "text": "Download\nD",
+     "bg": "oklab(0.590007 0.156868 0.0980442 / 0.08)",
+     "color": "lab(25.003 25.6541 19.7028)",
+     "radius": "4px",
+     "border": "1px solid oklab(0.590007 0.156868 0.0980442 / 0.25)",
+     "shadow": "rgba(190, 59, 39, 0.12) 0px -2px 0px 0px inset"
+    }
+   ],
+   "polices_chargees": [
+    "writer",
+    "writer Fallback",
+    "zedMono",
+    "zedMono Fallback",
+    "plexSans",
+    "plexSans Fallback",
+    "plexSerif",
+    "plexSerif Fallback",
+    "IBM Plex Sans"
+   ],
+   "fonds_dominants": [
+    "oklch(0.965994 0.00230275 89.011)",
+    "rgb(247, 247, 244)",
+    "rgb(220, 220, 221)",
+    "rgb(231, 232, 229)",
+    "rgb(250, 250, 250)",
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)"
+   ],
+   "textes_dominants": [
+    "rgb(77, 79, 82)",
+    "rgb(36, 37, 41)",
+    "rgb(56, 130, 183)",
+    "rgb(180, 180, 187)",
+    "rgb(88, 88, 90)"
+   ],
+   "carte": {
+    "radius": "4px 0px 0px 4px",
+    "border": "",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "resend": {
+   "url": "https://resend.com/",
+   "titre": "Resend · Email for developers",
+   "fond": "rgb(0, 0, 0)",
+   "h1": {
+    "font": "domaine, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emo",
+    "size": "96px",
+    "weight": "400",
+    "ls": "-0.96px",
+    "color": "rgb(240, 240, 240)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "aBCFavorit, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color ",
+    "size": "56px",
+    "weight": "400",
+    "ls": "-2.8px",
+    "color": "rgb(240, 240, 240)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"Inter Website\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto C",
+    "size": "18px",
+    "lh": "27px",
+    "color": "rgb(161, 164, 165)"
+   },
+   "code": "\"Commit Mono Website\", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospac",
+   "boutons": [],
+   "polices_chargees": [
+    "inter",
+    "aBCFavorit",
+    "domaine",
+    "commitMono",
+    "Inter Website",
+    "Commit Mono Website"
+   ],
+   "fonds_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(240, 240, 240)"
+   ],
+   "textes_dominants": [
+    "rgb(160, 160, 160)",
+    "rgb(161, 164, 165)",
+    "rgb(67, 74, 77)",
+    "rgb(235, 236, 237)",
+    "rgb(108, 108, 108)"
+   ],
+   "carte": {
+    "radius": "24px",
+    "border": "",
+    "shadow": "none",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "clerk": {
+   "url": "https://clerk.com/",
+   "titre": "Clerk | Authentication and User Management",
+   "fond": "rgb(247, 247, 248)",
+   "h1": {
+    "font": "geistNumbers, suisse, \"suisse Fallback\"",
+    "size": "56px",
+    "weight": "700",
+    "ls": "-1.96px",
+    "color": "rgb(19, 19, 22)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "geistNumbers, suisse, \"suisse Fallback\"",
+    "size": "13px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(151, 133, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "geistNumbers, suisse, \"suisse Fallback\"",
+    "size": "18px",
+    "lh": "27.9px",
+    "color": "rgb(94, 95, 110)"
+   },
+   "code": "soehneMono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+   "boutons": [
+    {
+     "text": "Configure Clerk with your agent\nInstall ",
+     "bg": "rgb(19, 19, 22)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "0px solid rgb(217, 217, 222)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "geistNumbers",
+    "suisse",
+    "suisse Fallback",
+    "soehneMono"
+   ],
+   "fonds_dominants": [
+    "rgb(247, 247, 248)",
+    "rgb(255, 255, 255)",
+    "rgb(19, 19, 22)",
+    "rgb(33, 33, 38)",
+    "rgb(47, 48, 55)",
+    "oklab(0.56965 0.00427368 -0.0242401 / 0.05)"
+   ],
+   "textes_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(147, 148, 161)",
+    "rgb(19, 19, 22)",
+    "rgb(183, 184, 194)",
+    "rgb(94, 95, 110)"
+   ],
+   "carte": {
+    "radius": "16px",
+    "border": "0px solid rgb(217, 217, 222)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "bg": "rgb(33, 33, 38)"
+   }
+  },
+  "supabase": {
+   "url": "https://supabase.com/",
+   "titre": "Supabase | The Postgres Development Platform",
+   "fond": "oklch(0.995 0 337.5)",
+   "h1": {
+    "font": "Manrope, \"Manrope Fallback\", system-ui, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "46px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "oklch(0.1 0 337.5)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Manrope, \"Manrope Fallback\", system-ui, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "16px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "oklch(0.1 0 337.5)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Inter, \"Inter Fallback\", system-ui, \"Helvetica Neue\", Helvetica, Arial, sans-serif, Inter, \"Helvetica Neue\", Helvetica, ",
+    "size": "14px",
+    "lh": "20px",
+    "color": "oklch(0.1 0 337.5)"
+   },
+   "code": "\"Source Code Pro\", \"Source Code Pro Fallback\", \"Source Code Pro\", \"Office Code Pro\", Menlo, monospace, \"Source Code Pro\"",
+   "boutons": [
+    {
+     "text": "Start your project",
+     "bg": "oklch(0.525 0.12 157.5)",
+     "color": "oklch(0.99 0.00275 157.5)",
+     "radius": "9.29231px",
+     "border": "0px solid oklch(0.1 0 337.5 / 0.0812725)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    },
+    {
+     "text": "Request a demo",
+     "bg": "oklch(1 0 337.5)",
+     "color": "oklch(0.1 0 337.5)",
+     "radius": "9.29231px",
+     "border": "0px solid oklch(0.1 0 337.5 / 0.0812725)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    }
+   ],
+   "polices_chargees": [
+    "Inter",
+    "Inter Fallback",
+    "Manrope",
+    "Manrope Fallback",
+    "Source Code Pro",
+    "Source Code Pro Fallback"
+   ],
+   "fonds_dominants": [
+    "oklch(1 0 337.5)",
+    "oklch(0.995 0 337.5)",
+    "oklch(0.525 0.12 157.5)",
+    "rgb(169, 241, 202)",
+    "oklab(0.995 0 0 / 0.5)",
+    "oklch(0.1 0 337.5 / 0.0812725)"
+   ],
+   "textes_dominants": [
+    "oklch(0.1 0 337.5)",
+    "oklch(0.394455 0 337.5)",
+    "oklch(0.52065 0 337.5)",
+    "oklch(0.99 0.00275 157.5)",
+    "oklch(0.525 0.12 157.5)"
+   ],
+   "carte": {
+    "radius": "8px",
+    "border": "1px solid oklch(0.1 0 337.5 / 0.0812725)",
+    "shadow": "none",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "synthesis": {
+   "url": "https://www.synthesis.com/",
+   "titre": "Synthesis Tutor",
+   "fond": "rgb(1, 13, 41)",
+   "h1": {
+    "font": "\"Work Sans\", sans-serif",
+    "size": "58px",
+    "weight": "700",
+    "ls": "0.8px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"Work Sans\", sans-serif",
+    "size": "50px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"Work Sans\", sans-serif",
+    "size": "13px",
+    "lh": "19.5px",
+    "color": "rgb(178, 169, 255)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Tutor",
+     "bg": "rgba(255, 255, 255, 0)",
+     "color": "rgb(56, 211, 255)",
+     "radius": "0px",
+     "border": "0px none rgb(56, 211, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Camp",
+     "bg": "rgba(255, 255, 255, 0)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "For Educators",
+     "bg": "rgba(255, 255, 255, 0)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "webflow-icons",
+    "Signature",
+    "Inter",
+    "Montserrat",
+    "Roboto Mono",
+    "Varela",
+    "Work Sans"
+   ],
+   "fonds_dominants": [
+    "rgb(10, 16, 151)",
+    "rgba(255, 255, 255, 0)",
+    "rgba(0, 0, 0, 0.05)",
+    "rgb(255, 208, 0)",
+    "rgba(111, 102, 255, 0.4)"
+   ],
+   "textes_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(2, 7, 24)",
+    "rgb(241, 221, 228)",
+    "rgb(78, 20, 51)",
+    "rgb(56, 211, 255)"
+   ],
+   "carte": {
+    "radius": "20px",
+    "border": "1px solid rgb(119, 112, 181)",
+    "shadow": "none",
+    "bg": "rgb(40, 36, 90)"
+   }
+  },
+  "educative": {
+   "url": "https://www.educative.io/",
+   "titre": "Educative: The #1 Tech Interview Prep & Upskilling Platform",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "\"Helvetica Neue\", \"SF Pro Display\", Arial, Roboto, system-ui",
+    "size": "48px",
+    "weight": "700",
+    "ls": "-0.48px",
+    "color": "rgb(243, 244, 246)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"Helvetica Neue\", \"SF Pro Display\", Arial, Roboto, system-ui",
+    "size": "40px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(12, 19, 34)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"Helvetica Neue\", \"SF Pro Display\", Arial, Roboto, system-ui",
+    "size": "20px",
+    "lh": "28px",
+    "color": "rgb(192, 189, 203)"
+   },
+   "code": "ui-monospace, SFMono-Regular, Menlo, \"Courier New\", monospace",
+   "boutons": [
+    {
+     "text": "Log In",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgba(0, 0, 0, 0.87)",
+     "radius": "4px",
+     "border": "0px none rgba(0, 0, 0, 0.87)",
+     "shadow": "rgba(16, 24, 40, 0.05) 0px 1px 2px 0px"
+    },
+    {
+     "text": "Start learning",
+     "bg": "rgb(71, 71, 179)",
+     "color": "rgb(215, 215, 239)",
+     "radius": "12px",
+     "border": "0px outset rgb(0, 0, 0)",
+     "shadow": "none"
+    },
+    {
+     "text": "Interview Prep",
+     "bg": "rgb(42, 42, 106)",
+     "color": "rgb(215, 215, 239)",
+     "radius": "9999px",
+     "border": "1px solid rgb(61, 59, 183)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(248, 248, 255)",
+    "rgb(249, 250, 251)",
+    "rgb(237, 237, 238)",
+    "rgb(55, 65, 81)",
+    "rgb(238, 238, 255)"
+   ],
+   "textes_dominants": [
+    "rgb(107, 114, 128)",
+    "rgb(55, 65, 81)",
+    "rgb(12, 19, 34)",
+    "rgb(43, 42, 131)",
+    "rgb(243, 244, 246)"
+   ],
+   "carte": {
+    "radius": "12px",
+    "border": "1px solid rgb(229, 231, 235)",
+    "shadow": "rgba(12, 19, 34, 0.14) 0px 12px 32px 0px, rgba(12, 19, 34, 0.06) 0px 2px 6px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "hyperskill": {
+   "url": "https://hyperskill.org/",
+   "titre": "Hyperskill - Learn to code and break into tech",
+   "fond": "rgb(247, 249, 250)",
+   "h1": {
+    "font": "\"PT Root UI\", sans-serif",
+    "size": "48px",
+    "weight": "700",
+    "ls": "-0.24px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"PT Root UI\", sans-serif",
+    "size": "40px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"PT Root UI\", sans-serif",
+    "size": "20px",
+    "lh": "28px",
+    "color": "rgb(0, 0, 0)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Start now",
+     "bg": "rgb(93, 114, 233)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "8px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Let’s go",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "8px",
+     "border": "0px none rgb(0, 0, 0)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "webflow-icons",
+    "PT Root UI",
+    "Jetbrainsmono",
+    "Inter"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(0, 0, 0)",
+    "rgb(237, 237, 237)",
+    "rgb(140, 90, 255)",
+    "rgb(239, 250, 247)",
+    "rgb(247, 243, 255)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(255, 255, 255)",
+    "rgb(34, 34, 34)",
+    "rgb(62, 62, 62)",
+    "rgb(31, 188, 134)"
+   ],
+   "carte": {
+    "radius": "24px",
+    "border": "0px none rgb(255, 255, 255)",
+    "shadow": "rgba(6, 14, 95, 0.4) 0px 8px 20px 0px",
+    "bg": "rgb(0, 0, 0)"
+   }
+  },
+  "sololearn": {
+   "url": "https://www.sololearn.com/",
+   "titre": "Learn to Code for Free: Python, JavaScript & More | Sololearn",
+   "fond": null,
+   "h1": {
+    "font": "\"Fira Sans\", sans-serif",
+    "size": "56px",
+    "weight": "600",
+    "ls": "-1.68px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"Fira Sans\", sans-serif",
+    "size": "64px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(45, 56, 70)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "sans-serif",
+    "size": "15px",
+    "lh": "24px",
+    "color": "rgb(242, 242, 242)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Register",
+     "bg": "rgb(36, 147, 223)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Log in with Google",
+     "bg": "rgb(20, 158, 242)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "6px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Fira Sans",
+    "Fira Mono",
+    "Plus Jakarta Sans",
+    "GothamRounded-Light",
+    "GothamRounded-Normal",
+    "GothamRounded-Medium",
+    "GothamRounded-Bold",
+    "Gloria Hallelujah",
+    "Caveat",
+    "Panton",
+    "SF Mono"
+   ],
+   "fonds_dominants": [
+    "rgb(20, 20, 20)"
+   ],
+   "textes_dominants": [
+    "rgb(242, 242, 242)",
+    "rgb(46, 167, 255)"
+   ],
+   "carte": {
+    "radius": "8px",
+    "border": "2px solid rgb(107, 127, 153)",
+    "shadow": "none",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "kodekloud": {
+   "url": "https://kodekloud.com/",
+   "titre": "Master DevOps, Cloud & AI with Hands-on Labs and Guided Videos",
+   "fond": "rgb(0, 0, 0)",
+   "h1": {
+    "font": "Poppins, sans-serif",
+    "size": "64px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Poppins, sans-serif",
+    "size": "30px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Inter, sans-serif",
+    "size": "12px",
+    "lh": "16px",
+    "color": "rgb(17, 2, 59)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Claim Up to 55% Off",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(17, 24, 39)",
+     "radius": "555px",
+     "border": "0px none rgb(17, 24, 39)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "webflow-icons",
+    "Inconsolata",
+    "Inter",
+    "Montserrat",
+    "Poppins",
+    "Ubuntu",
+    "Varela"
+   ],
+   "fonds_dominants": [
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0.7)",
+    "rgba(19, 19, 19, 0)",
+    "rgba(0, 0, 0, 0.6)",
+    "rgba(221, 221, 221, 0)",
+    "rgb(255, 255, 255)"
+   ],
+   "textes_dominants": [
+    "rgb(255, 255, 255)",
+    "rgba(255, 255, 255, 0.6)",
+    "rgb(29, 172, 254)",
+    "rgb(156, 163, 175)",
+    "rgb(17, 24, 39)"
+   ],
+   "carte": {
+    "radius": "14px",
+    "border": "2px solid rgba(255, 255, 255, 0.16)",
+    "shadow": "none",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "epicweb": {
+   "url": "https://www.epicweb.dev/",
+   "titre": "Ship Modern Full-Stack Web Applications",
+   "fond": "rgb(8, 11, 22)",
+   "h1": {
+    "font": "\"DM Sans\", \"DM Sans Fallback\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Sy",
+    "size": "48px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(229, 231, 235)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"DM Sans\", \"DM Sans Fallback\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Sy",
+    "size": "36px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(243, 244, 246)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"DM Sans\", \"DM Sans Fallback\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Sy",
+    "size": "20px",
+    "lh": "36px",
+    "color": "rgb(229, 231, 235)"
+   },
+   "code": null,
+   "boutons": [],
+   "polices_chargees": [
+    "DM Sans",
+    "DM Sans Fallback",
+    "JetBrains Mono",
+    "JetBrains Mono Fallback"
+   ],
+   "fonds_dominants": [
+    "rgb(8, 11, 22)",
+    "rgb(59, 59, 59)"
+   ],
+   "textes_dominants": [
+    "rgb(229, 231, 235)",
+    "rgb(103, 232, 249)",
+    "rgb(255, 255, 255)",
+    "rgb(243, 244, 246)"
+   ],
+   "carte": {
+    "radius": "8px",
+    "border": "0px solid rgb(40, 43, 57)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "dyma": {
+   "url": "https://dyma.fr/",
+   "titre": "Dyma - Formations IA en ligne et certifications",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "Lexend, \"Lexend Fallback\"",
+    "size": "60px",
+    "weight": "700",
+    "ls": "-1.5px",
+    "color": "rgb(244, 247, 251)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Lexend, \"Lexend Fallback\"",
+    "size": "40px",
+    "weight": "500",
+    "ls": "-1px",
+    "color": "rgb(27, 27, 27)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Roboto, \"Roboto Fallback\"",
+    "size": "16px",
+    "lh": "24px",
+    "color": "rgb(244, 247, 251)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Commencer",
+     "bg": "rgb(11, 87, 208)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "3.35544e+07px",
+     "border": "0px solid rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Commencer\narrow_forward",
+     "bg": "rgb(11, 87, 208)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "3.35544e+07px",
+     "border": "0px solid rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "J’ai compris",
+     "bg": "rgb(48, 48, 48)",
+     "color": "rgb(244, 247, 251)",
+     "radius": "3.35544e+07px",
+     "border": "0px solid rgb(244, 247, 251)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Roboto",
+    "Roboto Fallback",
+    "Lexend",
+    "Lexend Fallback",
+    "Material Symbols Outlined"
+   ],
+   "fonds_dominants": [
+    "rgb(248, 250, 253)",
+    "rgb(0, 0, 0)",
+    "oklab(0.0296919 -0.00195063 -0.0117887)",
+    "rgb(255, 255, 255)",
+    "rgb(48, 48, 48)",
+    "rgb(11, 87, 208)"
+   ],
+   "textes_dominants": [
+    "rgb(68, 71, 70)",
+    "rgb(244, 247, 251)",
+    "rgb(27, 27, 27)",
+    "rgb(255, 255, 255)",
+    "oklab(0.974995 -0.00151724 -0.00600773 / 0.8)"
+   ],
+   "carte": {
+    "radius": "16px",
+    "border": "0px solid rgb(27, 27, 27)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(196, 199, 197)",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "totaltypescript": {
+   "url": "https://www.totaltypescript.com/",
+   "titre": "Professional TypeScript Training by Matt Pocock | Total TypeScript",
+   "fond": "rgb(15, 22, 36)",
+   "h1": {
+    "font": "magnatHead, \"magnatHead Fallback\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe U",
+    "size": "60px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "magnatText, \"magnatText Fallback\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe U",
+    "size": "24px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgba(0, 0, 0, 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "larsseit, \"larsseit Fallback\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Sy",
+    "size": "20px",
+    "lh": "36px",
+    "color": "rgb(193, 209, 230)"
+   },
+   "code": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+   "boutons": [
+    {
+     "text": "Get Access",
+     "bg": "rgb(136, 247, 241)",
+     "color": "rgb(16, 36, 39)",
+     "radius": "4px",
+     "border": "0px solid rgb(31, 43, 65)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "larsseit",
+    "larsseit Fallback",
+    "magnatHead",
+    "magnatHead Fallback",
+    "magnatText",
+    "magnatText Fallback"
+   ],
+   "fonds_dominants": [
+    "rgb(15, 22, 36)",
+    "rgb(136, 247, 241)",
+    "rgba(255, 255, 255, 0.1)"
+   ],
+   "textes_dominants": [
+    "rgb(193, 209, 230)",
+    "rgb(255, 255, 255)",
+    "rgb(203, 213, 225)",
+    "rgb(16, 36, 39)",
+    "rgba(0, 0, 0, 0)"
+   ],
+   "carte": null
+  },
+  "grafikart": {
+   "url": "https://grafikart.fr/",
+   "titre": "Tutoriels et Formations vidéos sur le développement web | Grafikart",
+   "fond": "rgb(247, 250, 251)",
+   "h1": {
+    "font": "\"Crimson Pro\", serif",
+    "size": "72px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(18, 28, 66)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"Crimson Pro\", serif",
+    "size": "60px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(18, 28, 66)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Inter, sans-serif",
+    "size": "24px",
+    "lh": "32px",
+    "color": "oklab(0.242045 -0.000987515 -0.0731127 / 0.6)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Choisir mon cursus",
+     "bg": "rgb(72, 105, 238)",
+     "color": "rgb(239, 251, 236)",
+     "radius": "4px",
+     "border": "0px solid rgb(213, 227, 236)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    }
+   ],
+   "polices_chargees": [
+    "Crimson Pro",
+    "Inter"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(247, 250, 251)",
+    "rgb(0, 0, 0)",
+    "oklab(0.90797 -0.0108986 -0.0160452 / 0.2)",
+    "oklab(0.975136 -0.00545618 -0.0113845 / 0.7)",
+    "rgb(72, 105, 238)"
+   ],
+   "textes_dominants": [
+    "oklab(0.242045 -0.000987515 -0.0731127 / 0.6)",
+    "rgb(18, 28, 66)",
+    "oklab(0.242045 -0.000987515 -0.0731127 / 0.85)",
+    "rgb(72, 105, 238)",
+    "rgb(244, 159, 1)"
+   ],
+   "carte": {
+    "radius": "8px",
+    "border": "1px solid rgb(213, 227, 236)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "frameruniversity": {
+   "url": "https://framer.university/",
+   "titre": "#1 Place to Learn Framer — Framer University",
+   "fond": "rgb(0, 0, 0)",
+   "h1": null,
+   "h2": {
+    "font": "\"Geist Variable\", \"Geist Variable Placeholder\", sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"Geist Variable\", \"Geist Variable Placeholder\", sans-serif",
+    "size": "12px",
+    "lh": "18px",
+    "color": "rgb(115, 115, 115)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Join waitlist\nJoin waitlist",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "10px",
+     "border": "0px none rgb(0, 0, 0)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Fragment Mono",
+    "Geist Variable",
+    "SuisseIntl-SemiBold-WebS ¶",
+    "SuisseIntl-Medium-WebS ¶",
+    "SuisseIntl-Regular-WebS ¶",
+    "SuisseIntl-Book-WebS ¶",
+    "University Sans SemiBold",
+    "University Sans Regular",
+    "Inter",
+    "Inter Variable",
+    "Inter Display",
+    "Geist Variable Placeholder",
+    "SuisseIntl-SemiBold-WebS ¶ Placeholder",
+    "SuisseIntl-Medium-WebS ¶ Placeholder"
+   ],
+   "fonds_dominants": [
+    "rgb(0, 0, 0)",
+    "rgba(10, 10, 10, 0.75)",
+    "rgb(36, 36, 36)",
+    "rgb(26, 26, 26)",
+    "rgb(255, 255, 255)"
+   ],
+   "textes_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(148, 148, 148)",
+    "rgb(0, 0, 0)",
+    "rgb(115, 115, 115)",
+    "rgb(163, 163, 163)"
+   ],
+   "carte": null
+  },
+  "interfacecraft": {
+   "url": "https://www.interfacecraft.dev/",
+   "titre": "Interface Craft: design with uncommon care, by Josh Puckett",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "Signifier, serif",
+    "size": "50px",
+    "weight": "400",
+    "ls": "-1.25px",
+    "color": "lab(9.03835 1.15298 1.92955)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Signifier, serif",
+    "size": "28px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(255, 255, 194)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+    "size": "18px",
+    "lh": "26px",
+    "color": "lab(48.1164 2.35701 4.26852)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Login",
+     "bg": "lab(96.5286 -0.0991821 0.364268)",
+     "color": "lab(35.5168 1.08604 4.07829)",
+     "radius": "8px",
+     "border": "0px solid lab(35.5168 1.08604 4.07829)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Geist Mono",
+    "GeistSans",
+    "GeistSans Fallback",
+    "GeistMono",
+    "GeistPixelSquare",
+    "GeistPixelGrid",
+    "GeistPixelCircle",
+    "GeistPixelTriangle",
+    "GeistPixelLine",
+    "Plus Jakarta Sans",
+    "Caveat",
+    "Eighties Comeback",
+    "Signifier",
+    "Founders Grotesk"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(229, 79, 16)",
+    "rgb(33, 31, 30)",
+    "rgb(246, 235, 217)",
+    "rgb(10, 144, 210)",
+    "rgb(83, 243, 153)"
+   ],
+   "textes_dominants": [
+    "lab(35.5168 1.08604 4.07829)",
+    "lab(9.03835 1.15298 1.92955)",
+    "lab(48.1164 2.35701 4.26852)",
+    "oklab(0.374 0.00381358 0.00925091 / 0.9)",
+    "rgb(255, 255, 194)"
+   ],
+   "carte": {
+    "radius": "16px",
+    "border": "0px solid rgb(23, 23, 23)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "devouringdetails": {
+   "url": "https://devouringdetails.com/",
+   "titre": "Devouring Details",
+   "fond": "rgb(252, 252, 252)",
+   "h1": {
+    "font": "DD, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", san",
+    "size": "16px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "DD, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", san",
+    "size": "32px",
+    "weight": "400",
+    "ls": "-0.4px",
+    "color": "rgb(23, 23, 23)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "DD, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", san",
+    "size": "24px",
+    "lh": "40px",
+    "color": "rgb(0, 0, 0)"
+   },
+   "code": null,
+   "boutons": [],
+   "polices_chargees": [
+    "DD",
+    "JetBrains Mono",
+    "System",
+    "Caveat",
+    "a"
+   ],
+   "fonds_dominants": [
+    "rgb(237, 237, 237)",
+    "rgb(255, 255, 255)",
+    "rgb(248, 248, 248)",
+    "rgb(252, 252, 252)",
+    "rgba(0, 0, 0, 0.145)",
+    "color(display-p3 0.99 0.4 0.02)"
+   ],
+   "textes_dominants": [
+    "rgb(23, 23, 23)",
+    "rgb(0, 0, 0)",
+    "rgb(111, 111, 111)",
+    "rgb(255, 255, 255)"
+   ],
+   "carte": null
+  },
+  "databaseschool": {
+   "url": "https://databaseschool.com/",
+   "titre": "Database School",
+   "fond": "oklab(0.958935 0.00465822 0.0221441 / 0.4)",
+   "h1": {
+    "font": "\"DM Serif Display\", ui-serif, Georgia, Cambria, \"Times New Roman\", Times, serif",
+    "size": "48px",
+    "weight": "700",
+    "ls": "-0.4px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"DM Serif Display\", ui-serif, Georgia, Cambria, \"Times New Roman\", Times, serif",
+    "size": "48px",
+    "weight": "800",
+    "ls": "-0.4px",
+    "color": "rgb(30, 30, 30)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"Open Sans\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color",
+    "size": "20px",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Register",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(34, 56, 51)",
+     "radius": "4px",
+     "border": "0px solid rgba(30, 30, 30, 0.2)",
+     "shadow": "none"
+    },
+    {
+     "text": "View all series →",
+     "bg": "rgb(241, 88, 44)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "6px",
+     "border": "0px solid rgba(30, 30, 30, 0.2)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Open Sans",
+    "JetBrains Mono",
+    "DM Serif Display"
+   ],
+   "fonds_dominants": [
+    "rgb(250, 240, 225)",
+    "rgb(255, 255, 255)",
+    "rgb(50, 121, 204)",
+    "rgb(241, 88, 44)"
+   ],
+   "textes_dominants": [
+    "rgb(30, 30, 30)",
+    "rgb(255, 255, 255)",
+    "rgb(241, 88, 44)",
+    "rgb(34, 56, 51)",
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.6)"
+   ],
+   "carte": {
+    "radius": "24px",
+    "border": "0px solid rgba(30, 30, 30, 0.2)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "superhi": {
+   "url": "https://www.superhi.com/",
+   "titre": "Online code, design, and project management courses • SuperHi",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "__haasGrotDisp_332926, __haasGrotDisp_Fallback_332926",
+    "size": "92px",
+    "weight": "400",
+    "ls": "-2.76px",
+    "color": "rgb(17, 17, 24)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "__haasGrotDisp_332926, __haasGrotDisp_Fallback_332926",
+    "size": "42px",
+    "weight": "400",
+    "ls": "-0.16px",
+    "color": "rgb(17, 17, 24)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "__haasGrotText_7ea857, __haasGrotText_Fallback_7ea857",
+    "size": "24px",
+    "lh": "30px",
+    "color": "rgb(17, 17, 24)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Essential cookies only",
+     "bg": "rgb(0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "32px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Sure thing",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "32px",
+     "border": "0px none rgb(0, 0, 0)",
+     "shadow": "none"
+    },
+    {
+     "text": "See our catalog",
+     "bg": "rgb(39, 39, 230)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "48px",
+     "border": "0px none rgb(39, 39, 230)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "__haasGrotDisp_332926",
+    "__haasGrotDisp_Fallback_332926",
+    "__haasGrotText_7ea857",
+    "__haasGrotText_Fallback_7ea857",
+    "__IBM_Plex_Mono_21eb4d",
+    "__IBM_Plex_Mono_Fallback_21eb4d",
+    "__adieuLight_65be8f",
+    "__adieuLight_Fallback_65be8f",
+    "__martianMono_eeab0a",
+    "__martianMono_Fallback_eeab0a"
+   ],
+   "fonds_dominants": [
+    "rgb(240, 246, 255)",
+    "rgb(255, 255, 255)",
+    "rgb(255, 207, 214)",
+    "rgb(22, 171, 89)",
+    "rgb(255, 119, 21)",
+    "rgb(225, 237, 255)"
+   ],
+   "textes_dominants": [
+    "rgb(17, 17, 24)",
+    "rgb(255, 255, 255)",
+    "rgb(0, 0, 0)"
+   ],
+   "carte": {
+    "radius": "24px",
+    "border": "0px none rgb(17, 17, 24)",
+    "shadow": "rgba(18, 18, 151, 0.133) 0px 3.2px 4px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "pencil": {
+   "url": "https://www.pencil.dev/",
+   "titre": "pen.dev - Claude and ChatGPT Design Canvas",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "InterDisplay, sans-serif",
+    "size": "32px",
+    "weight": "400",
+    "ls": "-0.64px",
+    "color": "rgb(13, 13, 13)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "InterDisplay, \"Inter Display\", Inter, system-ui, sans-serif",
+    "size": "32px",
+    "weight": "400",
+    "ls": "-0.64px",
+    "color": "rgb(13, 13, 13)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "InterDisplay, sans-serif",
+    "size": "20px",
+    "lh": "24px",
+    "color": "rgba(0, 0, 0, 0.44)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Create",
+     "bg": "rgb(222, 222, 225)",
+     "color": "rgb(13, 13, 13)",
+     "radius": "999px",
+     "border": "0px none rgb(13, 13, 13)",
+     "shadow": "none"
+    },
+    {
+     "text": "Download",
+     "bg": "rgb(13, 13, 13)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "9999px",
+     "border": "1px solid rgb(13, 13, 13)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Inter",
+    "Inter Fallback",
+    "InterDisplay",
+    "PenCursor",
+    "Urbanist",
+    "Outfit",
+    "Roboto Mono",
+    "JetBrains Mono",
+    "Barlow",
+    "InterGoodies"
+   ],
+   "fonds_dominants": [
+    "rgb(219, 224, 230)",
+    "rgb(244, 244, 245)",
+    "rgb(17, 18, 20)",
+    "rgba(0, 0, 0, 0.15)",
+    "rgba(219, 224, 230, 0.88)",
+    "rgb(20, 20, 20)"
+   ],
+   "textes_dominants": [
+    "rgba(0, 0, 0, 0.44)",
+    "rgb(255, 255, 255)",
+    "rgb(13, 13, 13)"
+   ],
+   "carte": null
+  },
+  "neobrutalismdev": {
+   "url": "https://www.neobrutalism.dev/",
+   "titre": "Neobrutalism components - Start making neobrutalism layouts today",
+   "fond": null,
+   "h1": {
+    "font": "\"DM Sans\", sans-serif",
+    "size": "60px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "oklch(0 0 0)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"DM Sans\", sans-serif",
+    "size": "18px",
+    "weight": "700",
+    "ls": "-0.45px",
+    "color": "oklch(0 0 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"DM Sans\", sans-serif",
+    "size": "14px",
+    "lh": "20px",
+    "color": "oklch(0 0 0)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Search\n⌘ K",
+     "bg": "oklch(1 0 0)",
+     "color": "oklch(0 0 0)",
+     "radius": "5px",
+     "border": "2px solid oklch(0 0 0)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    },
+    {
+     "text": "Get started",
+     "bg": "rgb(82, 148, 255)",
+     "color": "oklch(0 0 0)",
+     "radius": "5px",
+     "border": "2px solid oklch(0 0 0)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    }
+   ],
+   "polices_chargees": [
+    "DM Sans"
+   ],
+   "fonds_dominants": [
+    "rgb(220, 235, 254)",
+    "oklch(1 0 0)",
+    "rgb(250, 204, 0)",
+    "rgb(82, 148, 255)"
+   ],
+   "textes_dominants": [
+    "oklch(0 0 0)",
+    "rgb(0, 0, 0)",
+    "rgb(5, 225, 122)"
+   ],
+   "carte": null
+  },
+  "retroui": {
+   "url": "https://www.retroui.dev/",
+   "titre": "NeoBrutalism — Retro UI components for React",
+   "fond": null,
+   "h1": {
+    "font": "\"Space Grotesk\", \"Space Grotesk Fallback\"",
+    "size": "60px",
+    "weight": "700",
+    "ls": "-1.5px",
+    "color": "rgb(0, 0, 0)",
+    "tt": "uppercase"
+   },
+   "h2": {
+    "font": "\"Space Grotesk\", \"Space Grotesk Fallback\"",
+    "size": "48px",
+    "weight": "700",
+    "ls": "-1.2px",
+    "color": "rgb(0, 0, 0)",
+    "tt": "uppercase"
+   },
+   "p": {
+    "font": "\"Space Grotesk\", \"Space Grotesk Fallback\"",
+    "size": "18px",
+    "lh": "28px",
+    "color": "rgb(107, 99, 85)"
+   },
+   "code": "Geist, \"Geist Fallback\"",
+   "boutons": [
+    {
+     "text": "Search\nCtrl\nK",
+     "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+     "color": "oklab(0 0 0 / 0.6)",
+     "radius": "0px",
+     "border": "2px solid oklab(0 0 0 / 0.3)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    },
+    {
+     "text": "Get Started",
+     "bg": "rgb(255, 220, 88)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "4px",
+     "border": "2px solid rgb(0, 0, 0)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    },
+    {
+     "text": "Get All Access",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "4px",
+     "border": "2px solid rgb(0, 0, 0)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    }
+   ],
+   "polices_chargees": [
+    "Geist",
+    "Geist Fallback",
+    "Space Grotesk",
+    "Space Grotesk Fallback",
+    "Geist Mono",
+    "Noto Sans Arabic",
+    "Noto Sans Arabic Fallback",
+    "Noto Sans Hebrew",
+    "Noto Sans Hebrew Fallback",
+    "Lexend",
+    "Lexend Fallback",
+    "DM Serif Display",
+    "DM Serif Display Fallback",
+    "Space Mono"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 247, 232)",
+    "rgb(255, 255, 255)",
+    "rgb(0, 0, 0)",
+    "rgb(255, 220, 88)",
+    "rgb(196, 161, 255)",
+    "rgb(1, 255, 204)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(255, 247, 232)",
+    "rgb(255, 255, 255)",
+    "rgb(107, 99, 85)",
+    "oklab(0 0 0 / 0.6)"
+   ],
+   "carte": {
+    "radius": "4px",
+    "border": "2px solid rgb(0, 0, 0)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "fcc-learn": {
+   "url": "https://www.freecodecamp.org/learn/",
+   "titre": "Learn to Code for Free. Coding Courses & Certifications | freeCodeCamp",
+   "fond": "rgb(245, 246, 247)",
+   "h1": {
+    "font": "Lato, sans-serif",
+    "size": "27px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(27, 27, 50)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Lato, sans-serif",
+    "size": "22.5px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(27, 27, 50)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Lato, sans-serif",
+    "size": "22.5px",
+    "lh": "27px",
+    "color": "rgb(27, 27, 50)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Sign in to save your progress (it's free",
+     "bg": "rgb(254, 172, 50)",
+     "color": "rgb(10, 10, 35)",
+     "radius": "0px",
+     "border": "3px solid rgb(254, 172, 50)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Lato",
+    "NotoSansArabic",
+    "NotoSansJapanese",
+    "Hack-ZeroSlash",
+    "codicon"
+   ],
+   "fonds_dominants": [
+    "rgb(245, 246, 247)",
+    "rgb(208, 208, 213)",
+    "rgb(10, 10, 35)",
+    "rgb(254, 172, 50)",
+    "rgb(59, 59, 79)"
+   ],
+   "textes_dominants": [
+    "rgb(27, 27, 50)",
+    "rgb(10, 10, 35)",
+    "rgb(255, 255, 255)"
+   ],
+   "carte": null
+  },
+  "odin-path": {
+   "url": "https://www.theodinproject.com/paths/foundations/courses/foundations",
+   "titre": "Foundations | The Odin Project",
+   "fond": "oklch(0.985 0.002 247.839)",
+   "h1": {
+    "font": "Inter, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "30px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "oklch(0.278 0.033 256.848)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Inter, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "18px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "oklch(0.373 0.034 259.733)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Inter, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "16px",
+    "lh": "28px",
+    "color": "oklch(0.551 0.027 264.364)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Get Started",
+     "bg": "oklch(0.511 0.096 186.391)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "6px",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    }
+   ],
+   "polices_chargees": [
+    "Inter"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "oklch(0.511 0.096 186.391)"
+   ],
+   "textes_dominants": [
+    "oklch(0.278 0.033 256.848)",
+    "oklch(0.551 0.027 264.364)",
+    "rgb(255, 255, 255)",
+    "oklch(0.373 0.034 259.733)"
+   ],
+   "carte": null
+  },
+  "exercism-track": {
+   "url": "https://exercism.org/tracks/python",
+   "titre": "Python sur Exercism",
+   "fond": "rgb(251, 252, 254)",
+   "h1": {
+    "font": "Poppins, PoppinsInitial, sans-serif",
+    "size": "39px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(19, 11, 67)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Poppins, PoppinsInitial, sans-serif",
+    "size": "31px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(19, 11, 67)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Poppins, PoppinsInitial, sans-serif",
+    "size": "14px",
+    "lh": "22.4px",
+    "color": "rgb(19, 11, 67)"
+   },
+   "code": "\"Source Code Pro\", monospace",
+   "boutons": [
+    {
+     "text": "👋\nTu apprends à coder ? Découvre notre ",
+     "bg": "rgb(19, 11, 67)",
+     "color": "rgb(240, 243, 249)",
+     "radius": "0px",
+     "border": "0px solid rgb(240, 243, 249)",
+     "shadow": "none"
+    },
+    {
+     "text": "S'inscrire",
+     "bg": "rgb(96, 79, 205)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "5px",
+     "border": "1px solid rgb(19, 11, 67)",
+     "shadow": "rgba(79, 114, 205, 0.2) 0px 2px 4px 0px"
+    },
+    {
+     "text": "Se connecter",
+     "bg": "rgb(250, 250, 255)",
+     "color": "rgb(96, 79, 205)",
+     "radius": "5px",
+     "border": "1px solid rgb(96, 79, 205)",
+     "shadow": "rgba(79, 114, 205, 0.2) 0px 2px 4px 0px"
+    }
+   ],
+   "polices_chargees": [
+    "Poppins",
+    "Source Code Pro",
+    "League Spartan",
+    "IBM Plex Mono",
+    "Caveat",
+    "PoppinsInitial"
+   ],
+   "fonds_dominants": [
+    "rgb(251, 252, 254)",
+    "rgb(255, 255, 255)",
+    "rgb(240, 243, 249)",
+    "rgb(250, 250, 255)",
+    "rgb(19, 11, 67)",
+    "rgb(225, 235, 255)"
+   ],
+   "textes_dominants": [
+    "rgb(46, 87, 232)",
+    "rgb(19, 11, 67)",
+    "rgb(63, 58, 90)",
+    "rgb(92, 85, 137)",
+    "rgb(39, 27, 114)"
+   ],
+   "carte": {
+    "radius": "8px",
+    "border": "0px solid rgb(63, 58, 90)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(79, 114, 205, 0.5) 0px 6px 28px 4px",
+    "bg": "rgb(240, 243, 249)"
+   }
+  },
+  "roadmap-fe": {
+   "url": "https://roadmap.sh/frontend",
+   "titre": "Frontend Developer Roadmap: What is Frontend Development?",
+   "fond": null,
+   "h1": {
+    "font": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "48px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "14px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "18px",
+    "lh": "24px",
+    "color": "rgb(33, 33, 33)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Reject All",
+     "bg": "rgb(24, 99, 220)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "2px",
+     "border": "2px solid rgb(24, 99, 220)",
+     "shadow": "none"
+    },
+    {
+     "text": "Accept All",
+     "bg": "rgb(24, 99, 220)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "2px",
+     "border": "2px solid rgb(24, 99, 220)",
+     "shadow": "none"
+    },
+    {
+     "text": "Sign Up",
+     "bg": "oklch(0.546 0.245 262.881)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "6px",
+     "border": "0px solid oklch(0.928 0.006 264.531)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "balsamiq",
+    "cinzel"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "oklch(0.985 0.002 247.839)",
+    "oklch(0.208 0.042 265.755)",
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+    "rgb(24, 99, 220)",
+    "oklch(0.987 0.026 102.212)"
+   ],
+   "textes_dominants": [
+    "oklch(0.551 0.027 264.364)",
+    "rgb(255, 255, 255)",
+    "oklch(0.554 0.046 257.417)",
+    "rgb(0, 0, 0)",
+    "rgb(33, 33, 33)"
+   ],
+   "carte": {
+    "radius": "6px",
+    "border": "1px solid rgb(244, 244, 244)",
+    "shadow": "rgba(172, 171, 171, 0.3) 0px -1px 10px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "bootdev-courses": {
+   "url": "https://www.boot.dev/courses",
+   "titre": "Online Coding Courses | Boot.dev",
+   "fond": "rgb(37, 41, 54)",
+   "h1": {
+    "font": "Arcuata, serif",
+    "size": "48px",
+    "weight": "800",
+    "ls": "normal",
+    "color": "rgb(232, 236, 241)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "DMSans, sans-serif",
+    "size": "20px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(215, 222, 230)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "DMSans, sans-serif",
+    "size": "14px",
+    "lh": "20px",
+    "color": "rgb(215, 222, 230)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Filter",
+     "bg": "rgb(24, 27, 38)",
+     "color": "rgb(163, 179, 199)",
+     "radius": "0px",
+     "border": "1px solid rgb(96, 104, 119)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Arcuata",
+    "ArcuataExtBd",
+    "ArcuataLight",
+    "ArcuataMed",
+    "DMSans"
+   ],
+   "fonds_dominants": [
+    "rgb(28, 30, 41)",
+    "rgb(32, 35, 48)",
+    "rgb(24, 27, 38)",
+    "rgb(178, 193, 208)",
+    "rgb(253, 223, 143)"
+   ],
+   "textes_dominants": [
+    "rgb(163, 179, 199)",
+    "rgb(215, 222, 230)",
+    "rgb(145, 157, 171)",
+    "rgb(18, 22, 32)",
+    "rgb(232, 236, 241)"
+   ],
+   "carte": {
+    "radius": "4px",
+    "border": "1px solid rgb(60, 66, 79)",
+    "shadow": "none",
+    "bg": "rgb(28, 30, 41)"
+   }
+  },
+  "scrimba-course": {
+   "url": "https://scrimba.com/learn-html-and-css-c0p",
+   "titre": "Learn HTML and CSS: Free Hands-On Tutorial | Scrimba",
+   "fond": "lch(96.5 0.6 250)",
+   "h1": {
+    "font": "system-ui, sans-serif",
+    "size": "48px",
+    "weight": "800",
+    "ls": "normal",
+    "color": "lch(13 2 250)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "system-ui, sans-serif",
+    "size": "24px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "lch(40 3 250)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "system-ui, sans-serif",
+    "size": "20px",
+    "lh": "30px",
+    "color": "lch(40 3 250)"
+   },
+   "code": null,
+   "boutons": [],
+   "polices_chargees": [
+    "Roboto Condensed"
+   ],
+   "fonds_dominants": [
+    "lch(96.5 0.6 250)",
+    "lch(97 0.5 250 / 0.97)",
+    "rgba(250, 204, 21, 0.1)",
+    "lch(90 12 270)",
+    "lch(97 0.5 250)",
+    "lch(96.5 0.6 250 / 0.85)"
+   ],
+   "textes_dominants": [
+    "rgb(23, 103, 184)",
+    "lch(40 3 250)",
+    "lch(44 3 250)",
+    "lch(13 2 250)",
+    "lch(38 46.2 270)"
+   ],
+   "carte": {
+    "radius": "4px",
+    "border": "1px solid lch(82 2 250)",
+    "shadow": "none",
+    "bg": "lch(97 0.5 250)"
+   }
+  },
+  "epitech": {
+   "url": "https://www.epitech.eu/",
+   "titre": "Epitech, l’École de l’excellence informatique",
+   "fond": "rgb(242, 244, 248)",
+   "h1": {
+    "font": "Anton, sans-serif, sans-serif",
+    "size": "22.223px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(242, 244, 248)",
+    "tt": "uppercase"
+   },
+   "h2": {
+    "font": "Anton, sans-serif, sans-serif",
+    "size": "53.3338px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(24, 24, 24)",
+    "tt": "uppercase"
+   },
+   "p": {
+    "font": "\"IBM Plex Sans\", sans-serif, sans-serif",
+    "size": "36.4445px",
+    "lh": "45.5556px",
+    "color": "rgb(242, 244, 248)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "JE M’INSCRIS !",
+     "bg": "rgb(0, 255, 151)",
+     "color": "rgb(24, 24, 24)",
+     "radius": "0px",
+     "border": "0px none rgb(24, 24, 24)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Anton",
+    "IBM Plex Sans",
+    "icomoon",
+    "swiper-icons",
+    "Montserrat",
+    "Montserrat sd-fallback-arial",
+    "Montserrat sd-fallback-roboto"
+   ],
+   "fonds_dominants": [
+    "rgba(0, 0, 0, 0.3)",
+    "rgb(1, 58, 251)",
+    "rgb(242, 244, 248)",
+    "rgb(0, 255, 151)",
+    "rgb(255, 255, 255)"
+   ],
+   "textes_dominants": [
+    "rgb(24, 24, 24)",
+    "rgb(1, 58, 251)",
+    "rgb(242, 244, 248)",
+    "rgb(0, 0, 0)",
+    "rgb(255, 90, 58)"
+   ],
+   "carte": null
+  },
+  "ynov": {
+   "url": "https://www.ynov.com/",
+   "titre": "L'école des transformations digitales - Ynov",
+   "fond": "rgb(234, 240, 235)",
+   "h1": {
+    "font": "\"LT Superior Serif\", serif",
+    "size": "16px",
+    "weight": "500",
+    "ls": "-0.32px",
+    "color": "rgb(29, 29, 29)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"LT Superior Serif\", serif",
+    "size": "56px",
+    "weight": "500",
+    "ls": "-1.12px",
+    "color": "rgb(10, 0, 6)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"LT Superior\", sans-serif",
+    "size": "16px",
+    "lh": "17.6px",
+    "color": "rgb(10, 0, 6)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Candidater",
+     "bg": "rgb(234, 240, 235)",
+     "color": "rgb(10, 0, 6)",
+     "radius": "16px",
+     "border": "0px none rgb(10, 0, 6)",
+     "shadow": "none"
+    },
+    {
+     "text": "3D & Gaming",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(10, 0, 6)",
+     "radius": "100px",
+     "border": "0px none rgb(10, 0, 6)",
+     "shadow": "none"
+    },
+    {
+     "text": "UX Design",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(10, 0, 6)",
+     "radius": "100px",
+     "border": "0px none rgb(10, 0, 6)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "LT Superior",
+    "LT Superior Serif",
+    "montserrat-fallback",
+    "Montserrat",
+    "Axeptio CJK Fallback"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(10, 0, 6)",
+    "rgb(234, 240, 235)",
+    "rgb(29, 29, 29)",
+    "rgb(255, 132, 239)",
+    "rgb(90, 255, 182)"
+   ],
+   "textes_dominants": [
+    "rgb(10, 0, 6)",
+    "rgb(255, 255, 255)",
+    "rgba(10, 0, 6, 0.7)",
+    "rgb(29, 29, 29)",
+    "rgb(234, 240, 235)"
+   ],
+   "carte": {
+    "radius": "64px 64px 0px 0px",
+    "border": "1px solid rgba(0, 0, 0, 0)",
+    "shadow": "none",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "simplon": {
+   "url": "https://simplon.co/",
+   "titre": "Simplon - Formez-vous à la Tech simplement",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "\"DM Sans\", sans-serif",
+    "size": "44.8px",
+    "weight": "800",
+    "ls": "normal",
+    "color": "rgb(18, 55, 68)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"DM Sans\", sans-serif",
+    "size": "35.2px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Poppins, sans-serif",
+    "size": "16px",
+    "lh": "24px",
+    "color": "rgb(30, 39, 42)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Candidater",
+     "bg": "rgb(18, 55, 68)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "8px",
+     "border": "1px solid rgb(18, 55, 68)",
+     "shadow": "none"
+    },
+    {
+     "text": "Candidater",
+     "bg": "rgb(18, 55, 68)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "8px",
+     "border": "1px solid rgb(18, 55, 68)",
+     "shadow": "none"
+    },
+    {
+     "text": "Découvrir les filières",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(18, 55, 68)",
+     "radius": "8px",
+     "border": "1px solid rgb(18, 55, 68)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "webflow-icons",
+    "Filson Pro",
+    "Proxima Nova",
+    "DM Sans",
+    "Poppins",
+    "Axeptio CJK Fallback"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(252, 243, 243)",
+    "rgba(0, 0, 0, 0.7)",
+    "rgb(18, 55, 68)",
+    "rgb(252, 226, 222)",
+    "rgb(206, 0, 51)"
+   ],
+   "textes_dominants": [
+    "rgb(18, 55, 68)",
+    "rgb(255, 255, 255)",
+    "rgb(206, 0, 51)",
+    "rgb(94, 106, 110)",
+    "rgb(6, 16, 20)"
+   ],
+   "carte": {
+    "radius": "24px",
+    "border": "0px none rgb(18, 55, 68)",
+    "shadow": "rgba(68, 18, 32, 0.06) 0px 24px 48px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "oclock": {
+   "url": "https://oclock.io/",
+   "titre": "O'clock, l'école tech : développement web, IA & cybersécurité",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "LULO, sans-serif",
+    "size": "34px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "uppercase"
+   },
+   "h2": {
+    "font": "LULO, sans-serif",
+    "size": "16px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "capitalize"
+   },
+   "p": {
+    "font": "Nunito, sans-serif",
+    "size": "17px",
+    "lh": "35px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "COMMENCER MA CANDIDATURE",
+     "bg": "rgb(217, 63, 65)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "20px",
+     "border": "3px solid rgb(217, 63, 65)",
+     "shadow": "none"
+    },
+    {
+     "text": "+33 1 89 71 65 30",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "20px",
+     "border": "3px solid rgb(217, 63, 65)",
+     "shadow": "none"
+    },
+    {
+     "text": "Obtenir des informations",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(217, 63, 65)",
+     "radius": "50px",
+     "border": "1px solid rgb(217, 63, 65)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Lexend",
+    "Nunito",
+    "Poppins",
+    "Space Mono",
+    "Teko",
+    "LULO",
+    "Axeptio CJK Fallback"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgba(2, 1, 1, 0)",
+    "rgb(0, 0, 0)",
+    "rgb(3, 36, 55)",
+    "rgb(217, 63, 65)"
+   ],
+   "textes_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(0, 0, 0)",
+    "rgb(224, 145, 58)",
+    "rgb(223, 223, 223)",
+    "rgb(221, 221, 221)"
+   ],
+   "carte": {
+    "radius": "5px",
+    "border": "2px solid rgb(27, 37, 47)",
+    "shadow": "none",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "wild": {
+   "url": "https://www.wildcodeschool.com/fr-fr/",
+   "titre": "Trouvez la formation tech et IA qui vous correspond",
+   "fond": null,
+   "h1": {
+    "font": "\"Filson Pro\", sans-serif",
+    "size": "44px",
+    "weight": "900",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "uppercase"
+   },
+   "h2": {
+    "font": "\"Filson Pro\", sans-serif",
+    "size": "35px",
+    "weight": "900",
+    "ls": "normal",
+    "color": "rgb(247, 20, 107)",
+    "tt": "uppercase"
+   },
+   "p": {
+    "font": "\"Filson Pro\", sans-serif",
+    "size": "20px",
+    "lh": "23px",
+    "color": "rgb(29, 29, 27)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Candidater",
+     "bg": "rgb(247, 20, 107)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "50px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Choisir sa formation",
+     "bg": "rgb(247, 20, 107)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "50px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Filson Pro",
+    "Proxima Nova",
+    "Axeptio CJK Fallback"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgba(0, 0, 0, 0.7)",
+    "rgba(247, 20, 107, 0.05)",
+    "rgba(0, 0, 0, 0.3)",
+    "rgb(247, 20, 107)",
+    "rgb(251, 223, 234)"
+   ],
+   "textes_dominants": [
+    "rgb(29, 29, 27)",
+    "rgb(255, 255, 255)",
+    "rgb(247, 20, 107)",
+    "rgb(0, 0, 0)"
+   ],
+   "carte": {
+    "radius": "4px",
+    "border": "0px none rgb(29, 29, 27)",
+    "shadow": "rgba(247, 20, 107, 0.15) 0px 2px 4px 0px",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "holberton": {
+   "url": "https://www.holbertonschool.fr/",
+   "titre": "Holberton, Actual Digital School - École et Formation Informatique",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "Aktivgrotesk, sans-serif",
+    "size": "64px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(241, 242, 242)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Aktivgrotesk, sans-serif",
+    "size": "36px",
+    "weight": "700",
+    "ls": "-1.08px",
+    "color": "rgb(41, 38, 39)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Aktivgrotesk, sans-serif",
+    "size": "16px",
+    "lh": "24px",
+    "color": "rgb(23, 23, 23)"
+   },
+   "code": null,
+   "boutons": [],
+   "polices_chargees": [
+    "webflow-icons",
+    "Pressstart2p",
+    "Aktivgrotesk",
+    "Aktivgrotesk hairline",
+    "Merriweather",
+    "Outfit"
+   ],
+   "fonds_dominants": [
+    "rgb(0, 0, 0)",
+    "rgba(225, 0, 60, 0.1)",
+    "rgb(255, 255, 255)",
+    "rgba(255, 255, 255, 0.7)",
+    "rgb(41, 38, 39)",
+    "rgba(225, 0, 60, 0.2)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(152, 153, 173)",
+    "rgb(241, 242, 242)",
+    "rgb(255, 255, 255)",
+    "rgb(26, 27, 31)"
+   ],
+   "carte": {
+    "radius": "20px",
+    "border": "1px solid rgb(241, 242, 242)",
+    "shadow": "rgba(41, 38, 39, 0.1) 0px 2px 30px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "umontpellier": {
+   "url": "https://www.umontpellier.fr/",
+   "titre": "Université de Montpellier",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "Oswald",
+    "size": "62.5px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "uppercase"
+   },
+   "h2": {
+    "font": "Oswald, sans-serif",
+    "size": "25px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "uppercase"
+   },
+   "p": {
+    "font": "\"Open Sans\", sans-serif",
+    "size": "20px",
+    "lh": "24px",
+    "color": "rgb(34, 34, 34)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Tout accepter",
+     "bg": "rgb(222, 47, 73)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Tout refuser",
+     "bg": "rgb(222, 47, 73)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Personnaliser",
+     "bg": "rgb(245, 245, 245)",
+     "color": "rgb(51, 51, 51)",
+     "radius": "4px",
+     "border": "0px none rgb(51, 51, 51)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Open Sans",
+    "Oswald",
+    "icones"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(89, 189, 187)",
+    "rgb(244, 244, 244)",
+    "rgb(231, 49, 75)",
+    "rgb(0, 0, 0)",
+    "rgb(245, 245, 245)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(255, 255, 255)",
+    "rgb(231, 49, 75)",
+    "rgb(51, 51, 51)"
+   ],
+   "carte": {
+    "radius": "5px 5px 0px 0px",
+    "border": "",
+    "shadow": "rgba(0, 0, 0, 0.25) 0px 20px 60px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "studi": {
+   "url": "https://www.studi.com/fr",
+   "titre": "Réinventez-vous avec la Formation 100% en Ligne | Studi",
+   "fond": null,
+   "h1": {
+    "font": "Merriweather, Charter, \"Bitstream Charter\", \"Sitka Text\", Cambria, serif",
+    "size": "64px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(9, 9, 11)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Roboto, \"Segoe UI\", -apple-system, BlinkMacSystemFont, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+    "size": "30.3427px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(9, 9, 11)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Roboto, \"Segoe UI\", -apple-system, BlinkMacSystemFont, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+    "size": "18px",
+    "lh": "23.4px",
+    "color": "rgb(9, 9, 11)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Studi Lives !",
+     "bg": "rgb(255, 250, 235)",
+     "color": "rgb(9, 9, 11)",
+     "radius": "4px",
+     "border": "0px none rgb(9, 9, 11)",
+     "shadow": "none"
+    },
+    {
+     "text": "Rapport d'impact",
+     "bg": "rgb(255, 250, 235)",
+     "color": "rgb(9, 9, 11)",
+     "radius": "4px",
+     "border": "0px none rgb(9, 9, 11)",
+     "shadow": "none"
+    },
+    {
+     "text": "Chattez avec un conseiller",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(9, 9, 11)",
+     "radius": "9999px",
+     "border": "1px solid rgba(9, 9, 11, 0.04)",
+     "shadow": "rgba(9, 9, 11, 0.098) 0px 20px 24px -4px, rgba(9, 9, 11, 0.04) 0px 8px 8px -4px"
+    }
+   ],
+   "polices_chargees": [
+    "Merriweather",
+    "Font Awesome 6 Pro",
+    "Font Awesome 6 Brands",
+    "swiper-icons"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(247, 244, 242)",
+    "rgb(249, 249, 251)",
+    "rgb(255, 202, 74)",
+    "rgb(255, 250, 235)",
+    "rgb(32, 32, 45)"
+   ],
+   "textes_dominants": [
+    "rgb(9, 9, 11)",
+    "rgb(111, 113, 136)",
+    "rgb(255, 255, 255)"
+   ],
+   "carte": {
+    "radius": "20px",
+    "border": "1px solid rgb(237, 237, 241)",
+    "shadow": "none",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "mds": {
+   "url": "https://www.mydigitalschool.com/",
+   "titre": "Ecole multimédia - MyDigitalSchool",
+   "fond": null,
+   "h1": {
+    "font": "\"Bricolage Grotesque\"",
+    "size": "48px",
+    "weight": "800",
+    "ls": "-1px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"Bricolage Grotesque\"",
+    "size": "40px",
+    "weight": "800",
+    "ls": "-1px",
+    "color": "rgb(60, 60, 59)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Inter",
+    "size": "14px",
+    "lh": "21px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "code": null,
+   "boutons": [],
+   "polices_chargees": [
+    "Poppins",
+    "Bricolage Grotesque",
+    "Inter",
+    "Teko",
+    "Archivo",
+    "Bebas Neue",
+    "Anton",
+    "Roboto",
+    "Barlow Condensed",
+    "Plus Jakarta Sans",
+    "Jost"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(224, 245, 247)",
+    "rgb(102, 36, 131)",
+    "rgb(60, 60, 59)",
+    "rgb(231, 29, 115)",
+    "rgb(225, 226, 230)"
+   ],
+   "textes_dominants": [
+    "rgb(60, 60, 59)",
+    "rgb(255, 255, 255)",
+    "rgb(102, 36, 131)",
+    "rgb(117, 118, 120)"
+   ],
+   "carte": null
+  },
+  "3wa": {
+   "url": "https://3wa.fr/",
+   "titre": "École informatique à Paris | Développement, cyber & IA - 3W Academy",
+   "fond": "rgb(0, 0, 0)",
+   "h1": {
+    "font": "\"Space Grotesk\", sans-serif",
+    "size": "36px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"Space Grotesk\", sans-serif",
+    "size": "28px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"Space Grotesk\", sans-serif",
+    "size": "15px",
+    "lh": "20px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "BROCHURE",
+     "bg": "rgb(205, 19, 22)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "NOUS RENCONTRER",
+     "bg": "rgb(205, 19, 22)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "CANDIDATER",
+     "bg": "rgb(205, 19, 22)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Space Grotesk",
+    "slick",
+    "Axeptio CJK Fallback",
+    "Axeptio Source Sans 3"
+   ],
+   "fonds_dominants": [
+    "rgb(237, 237, 237)",
+    "rgb(0, 0, 0)",
+    "rgba(0, 0, 0, 0.2)",
+    "rgb(255, 255, 255)",
+    "rgb(205, 19, 22)",
+    "rgb(244, 245, 248)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(255, 255, 255)",
+    "rgb(44, 48, 64)",
+    "rgb(182, 186, 196)",
+    "rgb(35, 38, 46)"
+   ],
+   "carte": {
+    "radius": "16px",
+    "border": "0px none rgb(255, 255, 255)",
+    "shadow": "rgba(20, 22, 60, 0.1) 0px 4px 14px 0px, rgba(20, 22, 60, 0.16) 0px 18px 48px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "esgi": {
+   "url": "https://www.esgi.fr/",
+   "titre": "École d'informatique en alternance | ESGI",
+   "fond": "rgb(0, 27, 64)",
+   "h1": {
+    "font": "\"ESGI Monument\", \"Monument Extended\", ui-sans-serif, system-ui, sans-serif",
+    "size": "60px",
+    "weight": "400",
+    "ls": "3px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "uppercase"
+   },
+   "h2": {
+    "font": "\"ESGI Monument\", \"Monument Extended\", ui-sans-serif, system-ui, sans-serif",
+    "size": "32px",
+    "weight": "400",
+    "ls": "1.6px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "uppercase"
+   },
+   "p": {
+    "font": "\"ESGI Roboto\", Roboto, ui-sans-serif, system-ui, sans-serif",
+    "size": "16px",
+    "lh": "16.8px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Brochure",
+     "bg": "rgba(5, 28, 63, 0.3)",
+     "color": "rgb(0, 234, 255)",
+     "radius": "4px",
+     "border": "0px solid rgb(0, 73, 138)",
+     "shadow": "none"
+    },
+    {
+     "text": "Portes Ouvertes",
+     "bg": "rgba(0, 27, 64, 0.8)",
+     "color": "rgb(0, 234, 255)",
+     "radius": "4px",
+     "border": "0px solid rgb(0, 73, 138)",
+     "shadow": "none"
+    },
+    {
+     "text": "Choix de confidentialité",
+     "bg": "rgb(0, 234, 255)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "12px 12px 12px 0px",
+     "border": "1px solid rgb(255, 255, 255)",
+     "shadow": "rgba(0, 0, 0, 0.125) 0px -5px 12px -2px"
+    }
+   ],
+   "polices_chargees": [
+    "TenantHeading",
+    "TenantBody",
+    "ESGI Monument",
+    "ESGI Roboto",
+    "Roboto",
+    "Roboto sd-fallback-arial",
+    "Roboto sd-fallback-roboto"
+   ],
+   "fonds_dominants": [
+    "rgb(0, 103, 112)",
+    "rgba(0, 27, 64, 0.8)",
+    "rgba(5, 28, 63, 0.3)",
+    "rgb(0, 234, 255)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 27, 64)",
+    "rgb(255, 255, 255)",
+    "rgb(0, 234, 255)"
+   ],
+   "carte": {
+    "radius": "8px",
+    "border": "0px solid rgb(0, 73, 138)",
+    "shadow": "rgba(0, 234, 255, 0.38) 100px 100px 200px -20px, rgb(0, 0, 0) 0px 60px 60px -35px",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  },
+  "ipssi": {
+   "url": "https://ecole-ipssi.com/",
+   "titre": "École de cybersécurité et d'informatique - IPSSI",
+   "fond": "rgb(11, 18, 31)",
+   "h1": {
+    "font": "Archia, sans-serif",
+    "size": "71.68px",
+    "weight": "900",
+    "ls": "-2.4px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "archiamedium, sans-serif",
+    "size": "64px",
+    "weight": "950",
+    "ls": "-2.4px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "sans-serif",
+    "size": "15px",
+    "lh": "24px",
+    "color": "rgb(182, 190, 205)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Tout autoriser",
+     "bg": "rgb(187, 255, 52)",
+     "color": "rgb(11, 18, 31)",
+     "radius": "3.75px",
+     "border": "2px solid rgb(189, 247, 74)",
+     "shadow": "none"
+    },
+    {
+     "text": "Autoriser la sélection",
+     "bg": "rgb(20, 29, 43)",
+     "color": "rgb(250, 250, 250)",
+     "radius": "3.75px",
+     "border": "2px solid rgb(181, 181, 181)",
+     "shadow": "none"
+    },
+    {
+     "text": "CANDIDATURE",
+     "bg": "rgb(187, 255, 52)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "4px",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Archia",
+    "Merriweather",
+    "Open Sans",
+    "Montserrat",
+    "archiamedium"
+   ],
+   "fonds_dominants": [
+    "rgb(10, 18, 31)",
+    "rgba(0, 0, 0, 0.7)",
+    "rgb(3, 11, 25)",
+    "rgb(20, 28, 45)",
+    "rgb(11, 18, 31)",
+    "rgba(255, 255, 255, 0.024)"
+   ],
+   "textes_dominants": [
+    "rgb(182, 190, 205)",
+    "rgba(255, 255, 255, 0.87)",
+    "rgb(255, 255, 255)",
+    "rgb(187, 255, 52)",
+    "rgb(0, 0, 0)"
+   ],
+   "carte": {
+    "radius": "32px",
+    "border": "1px solid rgba(187, 255, 52, 0.18)",
+    "shadow": "rgba(0, 0, 0, 0.42) 0px 32px 90px 0px",
+    "bg": "rgba(255, 255, 255, 0.024)"
+   }
+  },
+  "polytech-mtp": {
+   "url": "https://www.polytech.umontpellier.fr/",
+   "titre": "Polytech Montpellier - Accueil",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "Poppins, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "size": "64px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(0, 51, 102)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Poppins, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "size": "24px",
+    "weight": "500",
+    "ls": "0.5px",
+    "color": "rgb(255, 255, 255)",
+    "tt": "uppercase"
+   },
+   "p": {
+    "font": "Poppins, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "size": "16px",
+    "lh": "25.6px",
+    "color": "rgb(0, 51, 102)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Tout refuser",
+     "bg": "rgb(0, 51, 102)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "border": "1px solid rgb(0, 51, 102)",
+     "shadow": "none"
+    },
+    {
+     "text": "Tout accepter",
+     "bg": "rgb(0, 51, 102)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "border": "1px solid rgb(0, 51, 102)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(0, 51, 102)",
+    "rgb(0, 125, 180)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 125, 180)",
+    "rgb(255, 255, 255)",
+    "rgb(0, 51, 102)",
+    "rgb(0, 27, 76)",
+    "rgb(68, 68, 68)"
+   ],
+   "carte": {
+    "radius": "6px",
+    "border": "",
+    "shadow": "rgba(0, 0, 0, 0.18) 0px 8px 24px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "cesi": {
+   "url": "https://www.cesi.fr/",
+   "titre": "École d'ingénieurs et formations du bac+ 2 au bac+8 - CESI",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "faktum, Arial, Helvetica, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "fkscreamer, Impact, Arial, Helvetica, sans-serif",
+    "size": "74px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "faktum, Arial, Helvetica, sans-serif",
+    "size": "20px",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "PROGRAMME GRANDE ÉCOLE",
+     "bg": "rgb(251, 226, 22)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "50px",
+     "border": "1px solid rgb(251, 226, 22)",
+     "shadow": "rgb(175, 165, 209) 0px 5px 0px 0px"
+    },
+    {
+     "text": "CYCLE TECHNICIEN·NE SUPÉRIEUR·E (BAC+2)",
+     "bg": "rgb(251, 226, 22)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "50px",
+     "border": "1px solid rgb(251, 226, 22)",
+     "shadow": "rgb(175, 165, 209) 0px 5px 0px 0px"
+    },
+    {
+     "text": "BACHELORS (BAC+3)",
+     "bg": "rgb(251, 226, 22)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "50px",
+     "border": "1px solid rgb(251, 226, 22)",
+     "shadow": "rgb(175, 165, 209) 0px 5px 0px 0px"
+    }
+   ],
+   "polices_chargees": [
+    "Material Icons",
+    "faktum",
+    "fkscreamer",
+    "phonk",
+    "icons"
+   ],
+   "fonds_dominants": [
+    "rgb(245, 245, 245)",
+    "rgb(228, 225, 234)",
+    "rgb(255, 255, 255)",
+    "rgb(175, 165, 209)",
+    "rgb(251, 226, 22)",
+    "rgb(240, 134, 157)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 0, 0)"
+   ],
+   "carte": null
+  },
+  "lacapsule": {
+   "url": "https://www.lacapsule.academy/",
+   "titre": "La Capsule : école et bootcamp tech (IA, Data, Dev, DevOps)",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "\"Segoe UI\", \"Helvetica Neue\", Roboto, Arial, sans-serif",
+    "size": "33.28px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(2, 0, 48)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "\"Segoe UI\", \"Helvetica Neue\", Roboto, Arial, sans-serif",
+    "size": "33.28px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"Segoe UI\", \"Helvetica Neue\", Roboto, Arial, sans-serif",
+    "size": "17px",
+    "lh": "26px",
+    "color": "rgb(2, 0, 48)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Postuler",
+     "bg": "rgb(249, 74, 86)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "8px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "rgba(0, 0, 0, 0.08) 3px 3px 16px 0px"
+    },
+    {
+     "text": "Voir nos programmes",
+     "bg": "rgb(249, 74, 86)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "999px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Postuler",
+     "bg": "rgb(249, 74, 86)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "8px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "rgba(0, 0, 0, 0.08) 3px 3px 16px 0px"
+    }
+   ],
+   "polices_chargees": [
+    "webflow-icons"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(221, 221, 221)",
+    "rgb(243, 246, 249)",
+    "rgb(240, 239, 255)",
+    "rgb(249, 74, 86)",
+    "rgb(83, 71, 235)"
+   ],
+   "textes_dominants": [
+    "rgb(2, 0, 48)",
+    "rgb(255, 255, 255)",
+    "rgb(249, 74, 86)",
+    "rgb(83, 71, 235)",
+    "rgb(34, 34, 34)"
+   ],
+   "carte": {
+    "radius": "24px",
+    "border": "1px solid rgb(236, 235, 245)",
+    "shadow": "none",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "ironhack": {
+   "url": "https://www.ironhack.com/fr",
+   "titre": "Bootcamps en Développement Web, Data Analyse & UX/UI Design| Ironhack",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "Poppins, sans-serif",
+    "size": "54px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Poppins, sans-serif",
+    "size": "34px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Poppins, sans-serif",
+    "size": "13px",
+    "lh": "18.2px",
+    "color": "rgb(0, 0, 0)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "France",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(154, 22, 240)",
+     "radius": "9999px",
+     "border": "1px solid rgb(154, 22, 240)",
+     "shadow": "none"
+    },
+    {
+     "text": "En savoir plus",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(154, 22, 240)",
+     "radius": "9999px",
+     "border": "1px solid rgb(154, 22, 240)",
+     "shadow": "none"
+    },
+    {
+     "text": "Obtenir mon plan de carrière",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(154, 22, 240)",
+     "radius": "9999px",
+     "border": "1px solid rgb(154, 22, 240)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Poppins"
+   ],
+   "fonds_dominants": [
+    "rgb(242, 242, 242)",
+    "rgb(255, 255, 255)",
+    "rgba(255, 255, 255, 0.1)",
+    "rgb(239, 239, 239)"
+   ],
+   "textes_dominants": [
+    "rgb(0, 0, 0)",
+    "rgb(255, 255, 255)",
+    "rgb(154, 22, 240)",
+    "rgb(91, 91, 91)",
+    "rgb(250, 242, 52)"
+   ],
+   "carte": {
+    "radius": "16px",
+    "border": "0px solid rgb(26, 32, 44)",
+    "shadow": "rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "supdevinci": {
+   "url": "https://www.supdevinci.fr/",
+   "titre": "Sup de Vinci : votre Ecole d'Informatique en Alternance - Hors Parcoursup",
+   "fond": "rgb(229, 231, 235)",
+   "h1": {
+    "font": "Ambit, sans-serif",
+    "size": "53px",
+    "weight": "300",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Ambit, sans-serif",
+    "size": "38px",
+    "weight": "400",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "Orbitron, sans-serif",
+    "size": "64px",
+    "lh": "76.8px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Test d'orientation",
+     "bg": "rgb(202, 191, 255)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "9999px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "shadow": "none"
+    },
+    {
+     "text": "Brochure",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "9999px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "shadow": "none"
+    },
+    {
+     "text": "Contact",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "9999px",
+     "border": "0px solid rgb(229, 231, 235)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "swiper-icons",
+    "Gilroy",
+    "Ambit",
+    "Orbitron",
+    "Inter",
+    "Apivet",
+    "Cesacom",
+    "Axeptio CJK Fallback"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(238, 234, 255)",
+    "rgba(33, 0, 81, 0.4)",
+    "rgb(202, 191, 255)",
+    "rgb(30, 115, 190)",
+    "rgb(38, 5, 92)"
+   ],
+   "textes_dominants": [
+    "rgb(33, 0, 81)",
+    "rgb(255, 255, 255)",
+    "rgb(0, 25, 53)"
+   ],
+   "carte": null
+  },
+  "jedha": {
+   "url": "https://www.jedha.co/",
+   "titre": "Jedha - Formations en IA, Data & Cybersécurité",
+   "fond": "rgb(249, 250, 252)",
+   "h1": {
+    "font": "Lexend, Tahoma, sans-serif",
+    "size": "56px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(14, 23, 43)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Lexend, Tahoma, sans-serif",
+    "size": "40px",
+    "weight": "600",
+    "ls": "normal",
+    "color": "rgb(14, 23, 43)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "sans-serif",
+    "size": "15px",
+    "lh": "24px",
+    "color": "rgb(50, 65, 88)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Tout autoriser",
+     "bg": "rgb(16, 50, 207)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "3.75px",
+     "border": "2px solid rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Personnaliser",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(20, 20, 20)",
+     "radius": "3.75px",
+     "border": "2px solid rgb(16, 50, 207)",
+     "shadow": "none"
+    },
+    {
+     "text": "Refuser",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(20, 20, 20)",
+     "radius": "3.75px",
+     "border": "2px solid rgb(16, 50, 207)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "webflow-icons",
+    "Inter",
+    "Librebaskerville",
+    "Lexend"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgba(0, 0, 0, 0.8)",
+    "rgb(255, 98, 157)",
+    "rgba(0, 0, 0, 0.6)",
+    "rgb(241, 245, 249)",
+    "rgb(254, 241, 200)"
+   ],
+   "textes_dominants": [
+    "rgb(14, 23, 43)",
+    "rgb(50, 65, 88)",
+    "rgb(255, 255, 255)",
+    "rgb(0, 0, 0)",
+    "rgb(21, 47, 252)"
+   ],
+   "carte": {
+    "radius": "20px",
+    "border": "1px solid rgb(232, 243, 255)",
+    "shadow": "rgba(170, 51, 203, 0.1) 0px 8px 16px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "radixcolors": {
+   "url": "https://www.radix-ui.com/colors/custom",
+   "titre": "Create a custom palette – Radix Colors",
+   "fond": null,
+   "h1": {
+    "font": "untitledSans, \"untitledSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif, \"App",
+    "size": "35px",
+    "weight": "500",
+    "ls": "-0.7px",
+    "color": "rgb(30, 31, 36)",
+    "tt": "none"
+   },
+   "h2": null,
+   "p": {
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI (Custom)\", Roboto, \"Helvetica Neue\", \"Open Sans (Custom)\", system-ui, sans-",
+    "size": "14px",
+    "lh": "20px",
+    "color": "rgba(0, 44, 183, 0.776)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Copy",
+     "bg": "rgb(61, 99, 221)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Submit",
+     "bg": "rgb(61, 99, 221)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "border": "0px none rgb(255, 255, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Box",
+     "bg": "rgba(0, 71, 241, 0.07)",
+     "color": "rgb(29, 46, 92)",
+     "radius": "0px",
+     "border": "0px none rgb(29, 46, 92)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "adobeTextPro",
+    "adobeTextPro Fallback",
+    "soehneMono",
+    "soehneMono Fallback",
+    "untitledSans",
+    "untitledSans Fallback",
+    "Segoe UI (Custom)",
+    "Open Sans (Custom)",
+    "Consolas (Custom)"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "rgb(249, 249, 251)",
+    "rgba(0, 0, 85, 0.024)",
+    "rgba(255, 255, 255, 0.85)",
+    "rgba(0, 71, 241, 0.07)",
+    "rgb(61, 99, 221)"
+   ],
+   "textes_dominants": [
+    "rgba(0, 2, 17, 0.616)",
+    "rgb(30, 31, 36)",
+    "rgba(0, 44, 183, 0.776)",
+    "rgb(255, 255, 255)",
+    "rgb(29, 46, 92)"
+   ],
+   "carte": null
+  },
+  "digitalcampus": {
+   "url": "https://www.digital-campus.fr/",
+   "titre": "Digital Campus - N°1 des écoles du digital",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "CircularBold, CircularBoldFallback, CircularBoldFallback2, Helvetica, Arial, sans-serif",
+    "size": "56px",
+    "weight": "300",
+    "ls": "normal",
+    "color": "rgb(33, 37, 41)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "CircularBold, Helvetica, Arial, sans-serif",
+    "size": "40px",
+    "weight": "500",
+    "ls": "normal",
+    "color": "rgb(0, 146, 189)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "CircularBold, Helvetica, Arial, sans-serif",
+    "size": "74px",
+    "lh": "83.25px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Je veux étudier à",
+     "bg": "rgb(239, 239, 239)",
+     "color": "rgb(0, 0, 0)",
+     "radius": "0px",
+     "border": "0px none rgb(0, 0, 0)",
+     "shadow": "none"
+    },
+    {
+     "text": "Brochure",
+     "bg": "rgb(248, 124, 86)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "shadow": "none"
+    },
+    {
+     "text": "Candidature",
+     "bg": "rgb(248, 124, 86)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "0px",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "FontAwesome",
+    "CircularMediumFallback",
+    "CircularMediumFallback2",
+    "CircularMedium",
+    "CircularBoldFallback",
+    "CircularBoldFallback2",
+    "CircularBold",
+    "CircularBookFallback",
+    "CircularBookFallback2",
+    "CircularBook",
+    "icons",
+    "Inter"
+   ],
+   "fonds_dominants": [
+    "rgb(235, 235, 235)",
+    "rgb(255, 255, 255)",
+    "rgb(248, 124, 86)",
+    "rgb(239, 239, 239)",
+    "rgb(0, 146, 189)"
+   ],
+   "textes_dominants": [
+    "rgb(51, 51, 51)",
+    "rgb(33, 37, 41)",
+    "rgb(0, 146, 189)",
+    "rgb(0, 0, 0)",
+    "rgb(255, 255, 255)"
+   ],
+   "carte": {
+    "radius": "10px",
+    "border": "0px none rgb(33, 37, 41)",
+    "shadow": "rgba(97, 97, 97, 0.42) 0px 20px 53px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "alyra": {
+   "url": "https://www.alyra.fr/",
+   "titre": "Alyra - La référence formation et conseil Blockchain et IA",
+   "fond": "rgb(246, 245, 251)",
+   "h1": {
+    "font": "Sora, \"Sora Fallback\", system-ui, sans-serif",
+    "size": "34.96px",
+    "weight": "700",
+    "ls": "normal",
+    "color": "rgb(38, 34, 95)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "Sora, \"Sora Fallback\", system-ui, sans-serif",
+    "size": "21.76px",
+    "weight": "700",
+    "ls": "-0.2176px",
+    "color": "rgb(38, 34, 95)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "12px",
+    "lh": "18px",
+    "color": "rgb(51, 71, 91)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Accepter",
+     "bg": "rgb(65, 51, 255)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "3px",
+     "border": "1px solid rgb(65, 51, 255)",
+     "shadow": "none"
+    },
+    {
+     "text": "Particulier",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(77, 72, 255)",
+     "radius": "999px",
+     "border": "0px none rgb(77, 72, 255)",
+     "shadow": "rgba(34, 31, 116, 0.12) 0px 2px 7px 0px"
+    },
+    {
+     "text": "Rendez-vous",
+     "bg": "rgb(77, 72, 255)",
+     "color": "rgb(255, 255, 255)",
+     "radius": "999px",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "shadow": "none"
+    }
+   ],
+   "polices_chargees": [
+    "Manrope",
+    "Manrope Fallback",
+    "Sora",
+    "Sora Fallback"
+   ],
+   "fonds_dominants": [
+    "rgb(246, 245, 251)",
+    "rgb(255, 255, 255)",
+    "rgba(0, 0, 0, 0.7)",
+    "rgb(31, 27, 98)",
+    "rgb(247, 247, 253)",
+    "rgba(255, 255, 255, 0.86)"
+   ],
+   "textes_dominants": [
+    "rgb(31, 27, 98)",
+    "rgb(255, 255, 255)",
+    "rgb(75, 79, 99)",
+    "rgb(77, 72, 255)",
+    "rgb(36, 32, 95)"
+   ],
+   "carte": {
+    "radius": "18px",
+    "border": "1px solid rgba(38, 34, 95, 0.14)",
+    "shadow": "rgba(15, 18, 38, 0.14) 0px 20px 40px 0px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  },
+  "tweakcn": {
+   "url": "https://tweakcn.com/",
+   "titre": "Beautiful themes for shadcn/ui — tweakcn | Theme Editor & Generator",
+   "fond": "rgb(255, 255, 255)",
+   "h1": {
+    "font": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", s",
+    "size": "96px",
+    "weight": "700",
+    "ls": "-2.4px",
+    "color": "rgba(0, 0, 0, 0)",
+    "tt": "none"
+   },
+   "h2": {
+    "font": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", s",
+    "size": "60px",
+    "weight": "700",
+    "ls": "-1.5px",
+    "color": "rgb(10, 10, 10)",
+    "tt": "none"
+   },
+   "p": {
+    "font": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", s",
+    "size": "20px",
+    "lh": "32.5px",
+    "color": "rgb(115, 115, 115)"
+   },
+   "code": null,
+   "boutons": [
+    {
+     "text": "Try It Now",
+     "bg": "rgb(23, 23, 23)",
+     "color": "rgb(250, 250, 250)",
+     "radius": "3.35544e+07px",
+     "border": "0px solid rgb(229, 229, 229)",
+     "shadow": "none"
+    },
+    {
+     "text": "Start Customizing",
+     "bg": "rgb(23, 23, 23)",
+     "color": "rgb(250, 250, 250)",
+     "radius": "3.35544e+07px",
+     "border": "0px solid rgb(229, 229, 229)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    },
+    {
+     "text": "Browse Community",
+     "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+     "color": "rgb(10, 10, 10)",
+     "radius": "3.35544e+07px",
+     "border": "1px solid rgb(229, 229, 229)",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0"
+    }
+   ],
+   "polices_chargees": [
+    "Architects Daughter",
+    "DM Sans",
+    "Fira Code",
+    "Geist",
+    "Geist Mono",
+    "IBM Plex Mono",
+    "IBM Plex Sans",
+    "Inter",
+    "JetBrains Mono",
+    "Libre Baskerville",
+    "Lora",
+    "Merriweather",
+    "Montserrat",
+    "Open Sans"
+   ],
+   "fonds_dominants": [
+    "rgb(255, 255, 255)",
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    "rgba(96, 96, 96, 0.1)",
+    "rgba(99, 102, 241, 0.1)",
+    "oklab(0.204998 0.00000935048 0.00000409782 / 0.1)",
+    "rgba(59, 130, 246, 0.1)"
+   ],
+   "textes_dominants": [
+    "rgb(10, 10, 10)",
+    "rgb(115, 115, 115)",
+    "rgb(51, 51, 51)",
+    "rgb(0, 0, 0)",
+    "rgb(55, 65, 81)"
+   ],
+   "carte": {
+    "radius": "14px",
+    "border": "1px solid rgb(229, 229, 229)",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  }
+ }
+}

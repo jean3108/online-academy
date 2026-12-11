@@ -1,0 +1,69 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Stress test theming OKLCH</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:14px/1.45 system-ui,sans-serif;background:#e9e9e9;padding:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:1840px}
+h1{grid-column:1/-1;font-size:18px}
+.t{
+  --p: var(--brand);
+  --p-fill: var(--p);
+  --on-p: contrast-color(var(--p-fill));
+  --p-hover: oklch(from var(--p) calc(l - 0.05) c h);
+  --p-text: oklch(from var(--p) min(l, 0.50) c h);
+  --p-ui: oklch(from var(--p) min(l, 0.62) c h);
+  --p-soft: oklch(from var(--p) 0.955 min(c, 0.035) h);
+  --p-soft-ink: oklch(from var(--p) 0.36 min(c, 0.12) h);
+  --bg: oklch(from var(--p) 0.985 0.004 h);
+  --surface: #fff;
+  --ink: oklch(from var(--p) 0.21 0.015 h);
+  --muted: oklch(from var(--p) 0.47 0.02 h);
+  --line: oklch(from var(--p) 0.90 0.008 h);
+  background:var(--bg);color:var(--ink);padding:14px;border-radius:14px;display:grid;gap:10px;align-content:start
+}
+.t.dark{
+  --p-fill: oklch(from var(--p) max(l, 0.60) c h);
+  --p-text: oklch(from var(--p) max(l, 0.74) min(c, 0.17) h);
+  --p-ui: oklch(from var(--p) max(l, 0.62) c h);
+  --p-soft: oklch(from var(--p) 0.27 min(c, 0.06) h);
+  --p-soft-ink: oklch(from var(--p) 0.88 min(c, 0.08) h);
+  --bg: oklch(from var(--p) 0.16 0.012 h);
+  --surface: oklch(from var(--p) 0.205 0.014 h);
+  --ink: oklch(from var(--p) 0.93 0.008 h);
+  --muted: oklch(from var(--p) 0.72 0.02 h);
+  --line: oklch(from var(--p) 0.30 0.014 h);
+}
+.name{font:600 12px ui-monospace,monospace;color:var(--muted);display:flex;justify-content:space-between}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:8px}
+.card h2{font-size:17px;letter-spacing:-.01em}
+.card p{color:var(--muted)}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.btn{background:var(--p-fill);color:var(--on-p);border:0;box-shadow:inset 0 0 0 1.5px var(--p-ui);border-radius:8px;padding:8px 14px;font:600 14px system-ui}
+.btn.ghost{background:transparent;color:var(--p-text);box-shadow:inset 0 0 0 1.5px var(--p-ui)}
+.badge{background:var(--p-soft);color:var(--p-soft-ink);border-radius:99px;padding:2px 10px;font-size:12px;font-weight:600}
+a{color:var(--p-text);font-weight:600}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:62%;background:var(--p-ui)}
+.band{height:6px;border-radius:99px;background:var(--p)}
+.m{font:11px ui-monospace,monospace;color:var(--muted)}
+.m b.bad{color:#fff;background:#c00;padding:0 4px}
+</style></head><body>
+<h1>Stress test white-label : 1 couleur de marque → tous les tokens (CSS natif, OKLCH relatif + contrast-color)</h1>
+<script>
+const brands=[['Epitech','#013afb'],['Simplon','#ce0033'],["O'clock",'#d93f41'],['Wild Code School','#f7146b'],['Univ. Montpellier','#de2f49'],['Studi','#ffca4a'],['MyDigitalSchool','#662483'],['ESGI cyan','#00eaff'],['IPSSI lime','#bbff34'],['Polytech Mtp','#003366'],['CESI','#fbe216'],['La Capsule','#f94a56'],['Ironhack','#9a16f0'],['Sup de Vinci','#210051'],['Digital Campus','#f87c56'],['Epitech vert','#00ff97'],['Ada Tech School','#e74c34'],['Le Wagon','#670bff'],['Odin teal','#0f7d77'],['Ynov rose','#ff84ef']];
+for(const mode of ['','dark']) for(const [n,c] of brands){
+  document.body.insertAdjacentHTML('beforeend',`<section class="t ${mode}" style="--brand:${c}" data-n="${n}" data-c="${c}"><div class="name"><span>${n} ${mode||'light'}</span><span>${c}</span></div><div class="band"></div><div class="card"><div class="row"><span class="badge">Parcours</span><span class="badge">12 cours</span></div><h2>Développement web full-stack</h2><p>HTML, CSS, JavaScript, bases de données et déploiement. <a href="#">Voir le programme</a></p><div class="bar"><i></i></div><div class="row"><button class="btn">Continuer</button><button class="btn ghost">Détails</button></div></div><div class="m"></div></section>`);
+}
+const cv=document.createElement('canvas').getContext('2d',{willReadFrequently:true});
+function rgb(c){cv.clearRect(0,0,1,1);cv.fillStyle='#000';cv.fillStyle=c;cv.fillRect(0,0,1,1);return [...cv.getImageData(0,0,1,1).data].slice(0,3)}
+function Y(c){const [r,g,b]=rgb(c).map(v=>{v/=255;return v<=0.04045?v/12.92:((v+0.055)/1.055)**2.4});return .2126*r+.7152*g+.0722*b}
+function cr(a,b){const x=Y(a),y=Y(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)}
+window.RES=[];
+document.querySelectorAll('.t').forEach(t=>{
+  const g=(el,p)=>getComputedStyle(el)[p];
+  const card=t.querySelector('.card'),btn=t.querySelector('.btn'),gh=t.querySelector('.ghost'),bd=t.querySelector('.badge'),a=t.querySelector('a'),p=t.querySelector('p'),h=t.querySelector('h2'),bar=t.querySelector('.bar i');
+  const surf=g(card,'backgroundColor');
+  const r={n:t.dataset.n,mode:t.classList.contains('dark')?'dark':'light',
+   onP:cr(g(btn,'color'),g(btn,'backgroundColor')), link:cr(g(a,'color'),surf), ghost:cr(g(gh,'color'),surf), badge:cr(g(bd,'color'),g(bd,'backgroundColor')), muted:cr(g(p,'color'),surf), ink:cr(g(h,'color'),surf), barUI:cr(g(bar,'backgroundColor'),g(t.querySelector('.bar'),'backgroundColor')), barVsSurf:cr(g(bar,'backgroundColor'),surf), btnVsSurf:Math.max(cr(g(btn,'backgroundColor'),surf),cr(getComputedStyle(t).getPropertyValue('--p-ui')?g(bar,'backgroundColor'):'#000',surf))};
+  window.RES.push(r);
+  const f=(k,v,min)=>`${k} <b class="${v<min?'bad':''}">${v.toFixed(1)}</b>`;
+  t.querySelector('.m').innerHTML=[f('on-p',r.onP,4.5),f('lien',r.link,4.5),f('badge',r.badge,4.5),f('muted',r.muted,4.5),f('barre',r.barVsSurf,3),f('btn/surf',r.btnVsSurf,3)].join(' · ');
+});
+</script></body></html>

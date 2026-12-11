@@ -117,6 +117,16 @@ export const emailOutbox = sqliteTable("email_outbox", {
   createdAt: createdAt(),
 });
 
+/**
+ * Limitation de débit (fenêtre fixe) compatible serverless : un compteur par clé
+ * (ex. « login:ip:203.0.113.4 »), remis à zéro quand `resetAt` est dépassé. Voir src/lib/auth/rate-limit.ts.
+ */
+export const rateLimits = sqliteTable("rate_limits", {
+  key: text("key").primaryKey(),
+  count: integer("count").notNull().default(0),
+  resetAt: integer("reset_at", { mode: "timestamp" }).notNull(),
+});
+
 /* ------------------------------------------------------------------ */
 /* Écoles (marques / branding)                                         */
 /* ------------------------------------------------------------------ */
